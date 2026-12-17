@@ -1,1 +1,1 @@
-# NexUP---Spatial-Computing-Platform
+# NexUP-Spatial-Computing
