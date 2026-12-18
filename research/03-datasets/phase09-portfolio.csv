@@ -1,0 +1,28 @@
+ID,technology,offering,stage,user,customer,responsibility,alternative,dependency,benefit,operations,assumption,proof,evidence
+P9-PORTFOLIO01,NexNodes,Storage,Early expansion,App engineer,Studio,Keep room manifests,SQLite,Schema and object store,Portable save,Migrate records,Repeated schema work,Two migrations,X05
+P9-PORTFOLIO02,NexNodes,Restoration,Initial candidate,Tools engineer,Training studio,Validate return,Native saves,Stable parents and revisions,Fewer broken returns,Backups and refusal handling,Failures persist,Matched recovery losses,X05
+P9-PORTFOLIO03,NexNodes,Shared state,Future service,Room builder,Application owner,Accept edits,Colyseus,Trusted writer,Clear authority,Failover,Teams delegate custody,Partition evidence,NA04
+P9-PORTFOLIO04,NexNodes,Synchronization,Future service,Network engineer,Studio,Repair missed updates,Photon,Revision receipts,Predictable reconnect,Monitor splits,Repair costly,Conflict workload,X10
+P9-PORTFOLIO05,NexNodes,Compute coordination,Long-term research,Backend lead,Operator,Place jobs,Cloud queue,Policy and telemetry,Lower delays,Capacity management,Mixed workload,Equal-quality total cost,X07
+P9-PORTFOLIO06,NexNodes,AI processing,Insufficient evidence,Guide author,Venue,Suggest hints,Scripts,Model and consent,Contextual help,Review outputs,Hints improve tasks,Blind comparison,X07
+P9-PORTFOLIO07,NexNodes,Recovery service,Future service,Operator,Enterprise,Rebuild accepted history,Database backup,Protected head,Auditable return,Restore drills,Loss justifies fee,Independent restore,V03
+P9-PORTFOLIO08,NexNodes,Managed hosting,Deferred,Backend team,Enterprise,Operate tenant rooms,PlayFab,Isolation and staff,Less internal duty,On-call and export,Outsourcing allowed,Contract and margin,B09
+P9-PORTFOLIO09,NexEngine,Local libraries,Early expansion,Programmer,Studio,Expose typed checks,Shared script,Stable schema,Reuse,Version fixes,Recurring integration,Unaided repeat,X14
+P9-PORTFOLIO10,NexEngine,Asset Property Check,Initial candidate,Technical artist,Training studio,Compare one tag,Preset and scripts,Two pinned readers,Locate mismatch,Maintain adapters,Residual labor,DV1 and parity test,X01
+P9-PORTFOLIO11,NexEngine,Interaction toolkit,Initial candidate,Designer,Studio,Map one action,Native handler,Two hosts,Fewer repeated edits,Check lifecycle,Repeated rules,Authoring comparison,X08
+P9-PORTFOLIO12,NexEngine,Behavior tools,Long-term research,Rule author,App owner,Order timed effects,Deadlines,Durable ledger,Explain actions,Handle late work,Timing matters,Replay evidence,V02
+P9-PORTFOLIO13,NexEngine,Simulation bridge,Insufficient evidence,Analyst,Engineering firm,Record solver profile,Native solver,Reference task,Expose drift,Calibration,Portable task,Tolerance tests,X09
+P9-PORTFOLIO14,NexEngine,Creation tools,Early expansion,Artist,Studio,Review templates,Blender editor,Source mappings,Fewer omissions,Support exporters,Templates reused,Observed edits,RA18
+P9-PORTFOLIO15,NexEngine,Runtime adapters,Early expansion,Host engineer,App owner,Translate events,Native code,Version pins,Reuse logic,Regression review,Meaning travels,Real host comparison,X08
+P9-PORTFOLIO16,NexEngine,SDK,Deferred,Developer,Platform lead,Package integrations,Direct calls,Stable contracts,Faster setup,Examples and retirement,Repeated friction,Independent exit,X14
+P9-PORTFOLIO17,NexWorld,Shared rooms,First-party experience,Group,Facilitator,Host activity,Video call,Roles and presence,Shared context,Moderation,Spatial benefit,Voluntary returns,WORLD
+P9-PORTFOLIO18,NexWorld,Educational lab,First-party experience,Learner,School,Resume lesson,Learning system,Checkpoint,Continue work,Accessible content,Learning improves,Task comparison,X06
+P9-PORTFOLIO19,NexWorld,Design review,First-party experience,Designer,Firm,Retain annotations,Screen share,Object versions,Precise feedback,Repair stale notes,Fewer revisions,Review outcomes,INTERACT
+P9-PORTFOLIO20,NexWorld,Continuing world,Long-term research,Participant,Venue,Advance activities,Frozen rooms,Timed execution,Meaningful absence,Idle cost,Time matters,Repeat use and cost,X06
+P9-PORTFOLIO21,NexWorld,User publishing,Deferred,Creator,Community operator,Publish rooms,Curated assets,Rights register,More content,Review and appeal,Creator supply,Moderation budget,RIGHTS
+P9-PORTFOLIO22,NexHousing,Personal room,First-party experience,Individual,Individual,Keep preferences,Saved desktop,Local storage,Familiar return,Recovery help,Voluntary reuse,Return diaries,HOUSING
+P9-PORTFOLIO23,NexHousing,Spatial workspace,First-party experience,Designer,Practice,Organize projects,Folders,Host viewer,Resume context,Device support,Spatial organization useful,Compared task times,HOUSING
+P9-PORTFOLIO24,NexHousing,Persistent layout,First-party experience,Resident,Resident,Restore arrangement,Native save,Stable identity,Avoid rearranging,Migration,Changes recur,Repeat setup effort,X05
+P9-PORTFOLIO25,NexHousing,Organization room,First-party experience,Staff,IT owner,Filter workspace,Shared drive,Directory,Controlled handover,Revoke and audit,Approved custody,Access review,X12
+P9-PORTFOLIO26,NexHousing,Physical continuity,Long-term research,Site member,Site owner,Relocate note,Manual placement,Fresh reference,Less searching,Recalibrate,Trusted accuracy,Independent ground truth,X03
+P9-PORTFOLIO27,NexHousing,AR preview,Deferred,Visitor,Venue,Overlay labels,Digital list,Tracked device,Contextual cues,Safety and consent,Device access,Field usability,X11

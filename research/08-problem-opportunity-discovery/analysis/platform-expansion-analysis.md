@@ -1,0 +1,18 @@
+# What would justify a platform?
+
+> **004-R1 · 14 December 2026** — The six discovery hypotheses address limited jobs. Technical scores and potential expansion paths do not establish division scope, external platform demand or first-party adoption. [Current interpretation](../../09-commercial-validation/strategic-reconciliation/opportunity-technology-mapping.md).
+
+A utility handles one job. A service repeats it for multiple customers. A family shares interfaces across jobs. A platform requires independent extensions and recurring adoption. An ecosystem also requires enduring third-party investment and governance. These are qualitative ceilings to test. Retention should come from useful history and compatible tooling, with export available.
+
+| ID | Possible reach | Contexts | Integration | Repeat use and exit | Individual and organizational use | Expansion and constraint |
+| --- | --- | --- | --- | --- | --- | --- |
+| O1 | QA utility → repeat release checks | Games and training | CI result API, test runner and optional lab | Each release adds baselines. Export action names, timestamps and device versions. | Solo local comparisons, enterprise device pool and approval history | Engine maintainers might publish fixtures. RA19 supports replay, RA22 limits engine coverage. |
+| O2 | Audit utility → site service | Navigation and maintenance | Provider adapters, reference records and site change log | Return drills build history. Export IDs and observations, provider maps may remain closed. | Manual reference for one location, multi-site review requires staff | Integrators could share checklists. RB08 ties success to observation quality. |
+| O3 | Review utility → possible service family with O1 | Training and collaboration | Schema import, SDK inventory and retention checks | Release changes repeat. Export findings and rule versions, omit raw data. | Local field lists for small teams, approval trails for larger teams | Reviewers might contribute rules. RE23 shows precedent and scope beyond app exports. |
+| O4 | Possible service, no platform case | Games and design review | Room API, durable log and access policy | Each session has writes. Export revisions, conflict semantics remain local. | Hosted backend may help small teams, large firms need tenancy and recovery guarantees | Transport adapters possible. RC02 and RB13 support separate existing paths. |
+| O5 | Capital intensive service | Remote design and simulation | Session broker, GPU regions and network telemetry | Session volume matters. Export path measurements, codec and carrier terms constrain moves. | Low utilization penalizes small users, large buyers need coverage guarantees | Carrier relationships needed. RC18 and RC19 already provide complementary controls. |
+| O6 | Build utility → shared release checks with O1 | Games, design and simulation | Importer hooks, portable expectation files and CI summaries | Each asset revision can reuse expected values. Export field paths and tolerances, keep licensed assets local. | Single-file desktop checks, large studios need version and exception review | Artist-contributed fixtures possible. RA15 supports the problem while RE13 enables incumbent plugins. |
+
+The most plausible shared surface is a portable description of expected and observed results. An artist could specify the state of a material at a frame. QA might specify an action after resume. Reuse requires evidence that the same team maintains both sets and that combined review saves time over separate tools. Privacy review may need an entirely different approver. No platform or ecosystem is established.
+
+[Discovery index](../README.md) · [Verification register](../../03-datasets/source-verification-register.csv)

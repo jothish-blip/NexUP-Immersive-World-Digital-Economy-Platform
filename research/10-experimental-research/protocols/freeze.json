@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-14T10:49:12.346427+00:00",
+  "files": {
+    "10-experimental-research/protocols/X01.md": "f75ffe23741c49ebd1d91b4fd4a308ec1686034c9757e9c94eb34035750001c2",
+    "10-experimental-research/protocols/X02.md": "54d0cd6b14b550eb11f671abd7fcc1fc53fb06466e1f8ee51ca163f303044c67",
+    "10-experimental-research/protocols/X03.md": "c54f7ad5be3c307f9e5d26fa88c8237a9e62309039f6a4359d5ab4553eec5494",
+    "10-experimental-research/protocols/X04.md": "2e774eab7d18d4a188f087fa09f04386c9b1f41314a14bd36fa23c46397b92c0",
+    "10-experimental-research/protocols/X05.md": "a6556421f80560d4b31955848bc393843a005a13a0ecb81374c7dbb3838bc824",
+    "10-experimental-research/protocols/X06.md": "84b674dba2e194514a570118311d28fd99b6d452682ce815dfd9f0e6c2456d1e",
+    "10-experimental-research/protocols/X07.md": "22e7d44878df3367498db9659b4beb3c271843c709172f6b9171651e1ff0eb4d",
+    "10-experimental-research/protocols/X08.md": "779f710ed95ae753ff73afc2fb74c7ec3cb18a05318a350c91613634eeb714d6",
+    "10-experimental-research/protocols/X09.md": "e8f1f04fdfb6c9f19eb4a19895feeccba5f69973200a4cf29c86d5bfc86f5745",
+    "10-experimental-research/protocols/X10.md": "ef1dd41c494178c1034bf570a51833449837d3231ad3b19409d1cfddb92db28f",
+    "10-experimental-research/protocols/X11.md": "4516d55f3afdaa6acf08de8d78d2a889ef53449773cf0e6a4a7d56afbfd17595",
+    "10-experimental-research/protocols/X12.md": "ab126631958e2c04f54167ec741c7b2c60995bce3b39a0e285b9d8f469d9d358",
+    "10-experimental-research/protocols/X13.md": "0a77d1b4f2d771e1dc616584515003a2bcfc51512ab96a6e56975f1014c8b947",
+    "10-experimental-research/protocols/X14.md": "1c5897b43d44293fa62eace387016a7e92441b7976f401db09246db5cf253f3a",
+    "10-experimental-research/experimental-methodology.md": "27fd331d2669eaea17f98dbe3727367dafc976f2a789184b8ce3df9c8cfaecd9",
+    "10-experimental-research/environment-assessment.md": "898397823991b2755ad41db94932b455d0d914dd0a8cbc1afca16e315d895187",
+    "03-datasets/experimental-protocol-register.csv": "3f5be8b659a47b67199e6bbeacd8de5db20fd49e635d48f59505398243a9fcbf",
+    "10-experimental-research/package-lock.json": "b965a901dfa16566926130fa5afc59b9a35a6a86f6e60030614b50317744634b",
+    "10-experimental-research/package.json": "4f7bf352756aa5001a82af3cf9b6fedbe32e7158e649f29f8841a9c9c6a048cd"
+  }
+}

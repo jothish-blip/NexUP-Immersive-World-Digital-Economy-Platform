@@ -1,0 +1,7 @@
+# Environment · preflight 14 December 2026
+
+Apple System Profiler identified a MacBook Air, Apple M5, 4 super and 6 efficiency cores, 8 GPU cores and Metal support. Node reported 10 available logical cores and 17,179,869,184 bytes of physical RAM. macOS 27.2.1 build 26B131, Darwin 27.2.0 arm64. df reported 320 GiB available on a 460 GiB data volume. Memory availability fluctuates. sysctl access was denied, so the figures come from the other probes. GPU performance is unmeasured.
+
+Python 3.15.2, SQLite 3.53.4 via Python, NumPy 2.5.5, Node 26.13.1 and npm 11.20.0 available. Swift, Clang, Ruby, Java launcher and sqlite3 on PATH. Rust, Go, Blender, Godot, Docker, Podman and psql not found there. No Unity or Unreal app found in the inspected Applications list. VirtualBox 7.2.22 available, guest access untested. Safari, Chrome and Firefox present. No browser automation permitted. No qualified independent reviewers, approved sensing sites, calibrated physical reference or two XR profiles available to this assignment. A USB name check cannot prove hardware ownership.
+
+Ordinary sandbox npm lookup failed with ENOTFOUND. The authorized scoped install with scripts disabled succeeded in a staging directory (npm reported 8 seconds, five packages, about 94 MiB). See [lockfile](package-lock.json). No administrator installation or paid resource. Experimental processes use files, pipes and in-memory synthetic messages. No external calls needed for measurement.

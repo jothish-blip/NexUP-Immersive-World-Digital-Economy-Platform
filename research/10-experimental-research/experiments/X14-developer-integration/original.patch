@@ -1,0 +1,13 @@
+diff --git b/research/10-experimental-research/integrate.py a/research/10-experimental-research/integrate.py
+index d2ee32a..4c6d221 100644
+--- b/research/10-experimental-research/integrate.py
++++ a/research/10-experimental-research/integrate.py
+@@ -37,7 +37,7 @@ def clients():
+  for client in ['lesson','motion']:
+   for kind in ['json','sqlite']:
+    key=client+'_'+kind
+-   out,ms=timed(lambda:subprocess.check_output([sys.executable,'-B',client+'.py'],env=dict(os.environ,BACKEND=kind)))
++   out,ms=timed(subprocess.check_output,[sys.executable,'-B',client+'.py'],env=dict(os.environ,BACKEND=kind))
+    logs[key]=x=json.loads(out)
+    metrics[key+'_ms']=ms;metrics[key+'_pass_count']=int(x['ok'] and not (tmp/'dataset').exists())
+    metrics[key+'_bytes']=len(encode(x['reference']))

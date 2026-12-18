@@ -1,0 +1,9 @@
+ID,failure,invariant,detection,response,remaining_gap,evidence
+RECOVERY01,Interrupted save,Only complete generation visible,Digest and sequence verification,Use verified prior generation with loss disclosed,Power loss durability unknown,X05
+RECOVERY02,Rewritten history,Independent evidence of accepted head,Compare external protected record,Isolate and investigate before replay,Common administrator compromise,V03
+RECOVERY03,Duplicate action,One scoped accepted result,ID and payload match,Return permitted receipt or reconcile unknown outcome,External effects and expiry,V02
+RECOVERY04,Late event,Do not rewrite acknowledged effects silently,Compare cursor,Hold for replay or explicit compensation decision,Domain policy required,V01
+RECOVERY05,Equal revision split,No arbitrary winner,Compare digests at same revision,"Block edits, adjudicate and issue newer version",Owner unavailable,X10
+RECOVERY06,Revocation during outage,No privileged stale view,Policy age or subscription gap,"Suspend, fetch current grants and rebuild projection",Offline copies,X12 X13
+RECOVERY07,Region failure,At most one accepted writer,Owner lease and progress evidence,Fence old writer before new authority or stay unavailable,Partition and clock assumptions,X10
+RECOVERY08,Lost physical tracking,No trusted placement inferred,Reference validity and current site evidence,Return to unbound layout,No calibrated observation,X03 X11

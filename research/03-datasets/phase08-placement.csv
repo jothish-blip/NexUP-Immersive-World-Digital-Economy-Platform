@@ -1,0 +1,7 @@
+ID,workload,default,alternative,prerequisite,rejection,evidence
+PLACEMENT01,Head pose and drawing,Device,Reduced local view,Current runtime input,Stop if tracking lost,X04
+PLACEMENT02,Private map,Device,Approved restricted processing,"Current consent, defined expiry",No disclosure on ambiguous scope,X11
+PLACEMENT03,Static assets,Local cache,Nearby edge cache,Revocable version and access,No private shared cache,X13
+PLACEMENT04,Hints,Script,Device model then optional nearby or cloud worker,"Consent, quality, expiry, measured end-to-end benefit",Drop stale results or high transfer cost,X07
+PLACEMENT05,Durable change,App transaction,Managed owner per shared room,Current role and expected revision,Hold if ownership uncertain,X10
+PLACEMENT06,Backups,Protected separate copy,Independent provider,Restore evidence and key access,No recovery claim without rehearsal,V03 NE03

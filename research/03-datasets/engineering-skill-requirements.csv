@@ -1,0 +1,9 @@
+ID,stage,role,capability,proof_of_readiness,alternative,evidence
+SK1,Discovery,Founder,Workflow interviewing and costing,Reconcile operator and buyer accounts,Independent moderator,CV-02
+SK2,Proof,Tools engineer,"Pinned readers, metrics, reproducibility",Independent baseline implementation reviewed,Narrow scope,X01
+SK3,Proof,Technical artist,Map intent and intentional baking,Independent labels and rights log,Postpone without adjudicator,RA15
+SK4,Proof,Independent participants,Blinded diagnosis and unaided setup,Two reviewers and two external integrators,No founder substitution,X01 X14
+SK5,Before product,Security and reliability lead,File isolation and recovery,Abuse review and incident drill,Limit to synthetic local data,X12 X13
+SK6,Shared service,Distributed systems engineer,"Authority, durability and reconciliation",Competing writer exercise,Managed controls,X10
+SK7,Field work,Vision and calibration specialist,Measure pose truth and uncertainty,Two site protocol,Digital-only study,X03
+SK8,Advanced research,"Simulation, graphics and ML specialists","Fidelity, runtime performance and compute placement",Independent task-specific reference,Use host and local model,X07 X09

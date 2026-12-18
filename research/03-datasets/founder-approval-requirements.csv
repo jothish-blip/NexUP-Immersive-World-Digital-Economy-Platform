@@ -1,0 +1,9 @@
+ID,choice,proposed_baseline,alternative,consequence,reversal,trigger,confidence,evidence,status
+FD-A,Authority,"Application local, managed writer later",Independent operators,One repair owner,Revisit before shared deployment,Documented control conflict,Medium,X07 X10,Pending
+FD-B,Execution,"Save, reconstruct or schedule by deadline",Continuous simulation,Late events need replay policy,Change per rule before deployment,Externally visible deadline,Medium,X06 V01 V02,Pending
+FD-C,Housing,"Independent digital option, withhold physical scope",World-linked or physical,No placement promise,Test links separately,"Site accuracy, rescan, revocation, sensing and retention decisions",Medium,X03 X11 X12,Pending
+FD-D,Strategic entry,"A, O6 first","A1, B, C or D",One external workflow only,Revisit after discovery,Different recurring pain,Medium,S04,Pending
+FD-E,Validation or pause,Approve discovery separately or pause,No contact,Recruitment and consent burden,Stop at any point,Case access and qualified channels,Medium,CVG1 CVG2,Pending
+FD-07,Phase 07,"Hold until separate written scope, staffing, frozen thresholds and budget",Validation only,Caps research exposure,Stop before any expansion,Discovery pass and licensed cases,High,S18,Pending
+FD-08,Commercial investment,Hold for primary and technical proof plus cost review,Stop or service only,No engineering commitment,New budget review,CVG5 and technical pass,High,CV-11,Pending
+FD-09,Launch and expansion,Hold for repeat demand and operations review,Private pilots only,Avoid unsupported scale,Separate product approvals,Measured support capacity and renewals,High,CV-12,Pending

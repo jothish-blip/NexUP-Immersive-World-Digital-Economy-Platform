@@ -1,0 +1,8 @@
+ID,technology,portable_meaning,missing_meaning,migration_gate,evidence
+STANDARDS01,glTF 2.0,Scene and asset representation,Required custom property intent,Observe values in each reader,RA14 RA18
+STANDARDS02,OpenUSD,Composed scene,Resolved runtime behavior and plugin support,Freeze references and compare resolved stage,C06
+STANDARDS03,OpenXR,Runtime action and device interfaces,Persistent map or identical input profile,Native per-target review,B15 X04
+STANDARDS04,WebXR,Browser XR session interface,Universal browser availability,Permission and actual device evidence,B20
+STANDARDS05,OAuth,Delegated resource access,Room ownership and current membership,Verify audience and grant independently,NE02
+STANDARDS06,WebRTC data channels,Configured delivery properties,Authority or durable replay,Recover missed state separately,C28
+STANDARDS07,Provider anchor,Vendor-specific opaque reference,Cross-vendor physical location,Unbind and obtain fresh local evidence,X11

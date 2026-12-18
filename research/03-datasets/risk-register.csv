@@ -1,0 +1,21 @@
+Risk,Basis,Impact,Likelihood assumption,Early warning,Mitigation and stop,Owner
+Unobservable failures,D03 B05,High,High,Unknown phase dominates,Allow abstention and stop if no better than native,XR lead
+Incorrect spatial match,A28 D04,High,Medium,Reference shifts after re-entry,Independent landmark check and fail closed,Field lead
+Concurrent edit loss,B10 C37,High,Medium,Duplicate commits,Version checks and restore drills,Backend
+Tenant data leakage,C25 D28,High,Medium,Unscoped exports,Tenant tests and suspend sharing on failure,Security
+Movement re-identification,C35 D35,High,Medium,Raw paths requested,Local summaries only and review before retention,Privacy
+Supplier retirement,C33 C41,High,Medium,New account restrictions,Export drill and exit clause,Founder
+Device drift across updates,D06 D09,High,High,Baseline changes,Version fixtures and supported matrix,QA
+Operating losses,C19 D14,High,Medium,Support hours exceed break even,Usage caps and no capacity reservation,Finance
+No budget,D23 D27 indirect,High,High,Praise without paid repeat,Stop recurring offer,Founder
+Bundle competition,D39 D40 D41,High,High,Native tool reaches parity,Run baseline first and abandon duplicate work,Product
+SDK redistribution restrictions,B05 D36,High,Medium,Unclear rights to bundle,Require written rights or customer supplied dependencies,Counsel
+Inaccessible workflow,D29,Medium,Medium,Hand-only confirmation,"Alternative keyboard or assisted flow, field review",UX
+Latency and battery overhead,A29 C08,High,Medium,Trace alters frame times,"Compare instrumented and clean runs, drop sampling",Performance
+Site-specific overfit,Inference from distinct contexts D02 D03. Recurrence unproven,High,High,Manual custom rules grow,Hold out a second customer,Research
+Supply chain drift,D09,High,Medium,Unsigned dependency change,"Lock versions, review provenance and rehearse rollback",Release lead
+Historical evidence inflates urgency,RA16 RC10 D01,High,Unknown,Current target passes baseline,Reclassify fixed cases. Stop on parity.,Research lead
+Incorrect asset alerts,RA07 RA15 RE13,Medium,Unknown,Baked tracks differ intentionally,Use labeled clean transfers. Reject on persistent false alarms.,Tools lead
+Sensitive diagnostic exports,RE23 RE12 A30,High,Unknown,Raw rooms required,Synthetic comparisons first. Stop without permission.,Privacy lead
+Supplier spending mistaken for demand,RE22 RC11 RC12,High,Unknown,No attributable purchase,Require budget evidence for this specific task.,Founder
+Metadata rights and migration loss,P081 P171 C33,High,Unknown,Opaque binding or inaccessible export,Test restoration rights separately. Avoid portability claims.,Data lead

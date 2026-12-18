@@ -1,0 +1,11 @@
+ID,segment,user_and_task,buying_hypothesis,decision,evidence
+IC1,Independent XR makers,Developer checking exports,"Self-funded, native script likely",Exclude single target,CV-01
+IC2,Spatial studios,Tools lead delivering to two readers,Producer approves release QA,Priority if training workflow fits,Q10
+IC3,Technical artists,Author defining expected behavior,"Influencer, not necessarily payer",Recruit within IC2,Q11
+IC4,Multiplayer developers,Network engineer restoring sessions,Live operations owner,Separate B discovery only,Q12
+IC5,Enterprise training suppliers,Integrator obtaining client acceptance,Delivery director controls rework budget,Priority subset of IC2,CV-03
+IC6,Industrial simulation,Simulation engineer certifying motion,Domain assurance lead,Exclude fidelity claims,X09
+IC7,Digital twins,Integrator aligning live state,Asset operations owner,Defer until ground truth,TWIN
+IC8,Education technology,Content team publishing lessons,Institutional procurement,Only if two-reader criteria met,K19
+IC9,Research labs,Researcher measuring reproducibility,Grant holder,"Reviewer potential, no purchase inference",Q21
+IC10,Enterprise engineering,Platform team controlling imports,IT procurement and security,Later due onboarding costs,CV-09

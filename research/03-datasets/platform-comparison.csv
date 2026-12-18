@@ -1,0 +1,8 @@
+platform,application_route,lifecycle_or_host,spatial_path,portability_boundary,verification,source_ids,reviewed,device_or_integration_test
+visionOS,SwiftUI and RealityKit,Shared Space or Full Space,ARKit in Full Space,system gaze and entitlement limits,deny tracking then restore,B05 B06 B32,2026-12-13,Not performed
+Android XR,Jetpack XR or native OpenXR 1.1,Home or Full Space for spatial UI,XR_ANDROID_anchor_sharing_export covers running apps. Check coarse scene permission.,device extensions and permissions,query on target hardware,B04 B19 B33 B29,2026-12-13,Not performed
+Meta Horizon OS,OpenXR mobile or Unity with Meta XR,Android package and XR session,OVRSpatialAnchor,provider scope and standalone versus tethered,reopen shared anchor on separate device,B03 B17 B18,2026-12-13,Not performed
+Windows Mixed Reality legacy,WMR on older Windows 11,23H2 Steam support window past,WMR platform legacy,removed path in 24H2 guidance,inventory exact runtime before migration,B01,2026-12-13,Not performed
+Linux Monado,OpenXR loader,optional separate service,runtime-dependent,driver and compositor build,check active runtime and input,B02 B17,2026-12-13,Not performed
+Mobile iOS,ARKit or ARCore bridge,ARWorldTrackingConfiguration for collaboration,peer maps or Cloud Anchors,overlap and cloud quotas,test cross-platform relocalization,B07 B28,2026-12-13,Not performed
+Browser,WebXR,XRSession,reference spaces,mode and browser availability,test immersive mode and fallback,B20,2026-12-13,Not performed

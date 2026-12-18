@@ -1,0 +1,12 @@
+ID,phase,objective_and_scope,completed_record,limit,pending_decision,study,implementation,validation,classification,evidence
+P9-AUDIT01,00,Desk foundations,R01–14,Evolving tools,Refresh when relevant,A,None authorized,Check versions before use,Planning,R01
+P9-AUDIT02,01,Correct evidence,Revision and completion reports,Sources change,Reopen material changes,A,None,Refresh stale claims,Desk,R08
+P9-AUDIT03,02A,Prepare learning,14 modules and assessments,No proficiency,Choose study pace,A–G,None,Knowledge checks pending,Study,R04
+P9-AUDIT04,02B,Genuine founder learning paused,Materials only,Unassessed,Record actual study,A–G,None,Founder demonstration,Study,S01
+P9-AUDIT05,03,Identify problems,Q01–22 and opportunities,Selection bias,Pick target,E,No product,Recurrence,Developers,Q08
+P9-AUDIT06,04,Commercial desk reconciliation,CV-01–12,No primary demand,Buyer and scope,F,No sales,CVG1–5,Commercial,CV-05
+P9-AUDIT07,05,Authorized local research,14 protocols and R1,Two partial two blocked,Hardware and independent scope,C D,No new trials,Real cases and devices,Independent Hardware,X03 X04
+P9-AUDIT08,06,Strategic alternatives,S01–18 and selection,Approval open,Founder decision,G,No proof,DV1,Approval,S04
+P9-AUDIT09,07,MVP concepts,12 investigations,Three conditional options,Retain narrow or defer,E,Proof and prototype pending,Independent workflow,Implementation,X14
+P9-AUDIT10,08,Technical architecture,60 topics and five designs,No operating load,Authority and boundaries,C D,No infrastructure,Recovery and field evidence,Independent Hardware,X10 X11
+P9-AUDIT11,09,Business desk study and consolidation,18 lessons and final library,No actual unit economics,Ownership and funding,F G,No commercialization,Buyers and professional review,Commercial Legal,S14

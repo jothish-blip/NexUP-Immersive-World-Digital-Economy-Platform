@@ -1,0 +1,5 @@
+ID,option,strategy,trust,adoption,upkeep,contributions,security,income,rights,competition,evidence
+P9-OPEN01,A,Open libraries paid hosting,Inspect locally,SDK reuse,Maintain public core,Review patches,Coordinate disclosure,Operations margin,Check contributor grants,Provider can copy,BZ05
+P9-OPEN02,B,Private implementation public contract,Rely on tests,Stable API,Vendor owns fixes,External examples,Independent review needed,Licence renewal,Clear interface terms,Exit fears,S15
+P9-OPEN03,C,Open formats and adapters private service,Visible boundaries,Portable data,Dual compatibility,Adapter community,Audit both layers,Managed differentiation,Separate dependencies,Commoditized adapters,RA18
+P9-OPEN04,D,Licensed integrations,Supplier reputation,Familiar tools,Track upstream,Report upstream,Supplier patch dependency,Integration fees,Confirm resale,Vendor bundles feature,K07

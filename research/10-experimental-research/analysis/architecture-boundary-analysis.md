@@ -1,0 +1,7 @@
+# Where the boundaries held
+
+X13 connects five concerns through Python values. The authority owns object revisions. The scheduler receives a start state and time window. The grant check receives identity, tenant, time and version. The frame guard receives a reference. A projection exposes only shared revisions and rule state. Local disconnection drops live variables before reopening. This arrangement has one process, two interchangeable persistence paths and no external service. Its shared schema could let a new field bypass intent if a whole object were published. Test audience checks during recovery before relying on isolation.
+
+X14 uses a narrower interface. Start a provider with an isolated working dataset, send JSON lines and consume one response per request. The client retains its application model. Each uses Python and its standard library, one subprocess mechanism, three opens and seven calls. Only the harness selects the backend. Two successful swaps show data independence within the contract. A second write to the same SQLite revision is outside the contract. Erase removes a local file and says nothing about backup destruction.
+
+X08 maps one finite description onto three host properties. Both adapters still know the native scene APIs. These results support a replaceable storage boundary and selected shared rules. They leave distributed transactions, peer governance and the value of coupling housing to a world unsettled.

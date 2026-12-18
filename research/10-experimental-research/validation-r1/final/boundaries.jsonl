@@ -1,0 +1,13 @@
+{"id": "X05-partial-staging", "observed": 123}
+{"id": "X05-missing-file", "observed": "rejected"}
+{"id": "X05-same-length-edit", "observed": "rejected"}
+{"id": "X05-replaced-pair", "observed": 999}
+{"id": "X05-ingest-missing", "observed": "rejected"}
+{"id": "X05-ingest-duplicated", "observed": "rejected"}
+{"id": "X05-ingest-conflict", "observed": "rejected"}
+{"id": "X10-equal-split", "observed": [[[5, 10]], [[5, 99]]]}
+{"id": "X10-new-authority", "observed": [[[6, 10]], [[6, 10]]]}
+{"id": "X12-refusal", "observed": "policy revision conflict"}
+{"id": "X12-equal-json", "observed": "a"}
+{"id": "X11-unobserved-move", "observed": [9.0, 1.0]}
+{"id": "X13-public-event-ids", "observed": {"value": 6, "version": 1, "lit": false, "seen": []}}

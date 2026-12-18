@@ -1,0 +1,9 @@
+ID,boundary,risk,control,observable,recovery,residual,evidence
+PROTECTION01,Local intake,Untrusted file or dependency,Bounded isolated parsing and reviewed pinned packages,Failure reason and version,Quarantine and revert to known version,Dependency compromise remains possible,X01
+PROTECTION02,App to service,Wrong audience or tenant,"Encrypted authenticated connection, audience and tenant checks per operation",Redacted denials by tenant,Invalidate access and review disclosures,Policy mistakes,NE02
+PROTECTION03,Database and backups,Private content disclosure,Encryption at rest with scoped key custody and separate restore permissions,Key access history,Restrict access and rotate affected keys with restore review,Lost keys or prior copies,NA05
+PROTECTION04,Worker,AI suggestion treated as command,"Minimal allowed context, human confirmation and current revision",Expired output count,Discard and revert to fixed choice,Plausible incorrect advice,X07
+PROTECTION05,Audience,Private IDs in shared view,Allowlist fields and review nested values,Rejected projection,Suppress view and invalidate caches,Inference from metadata,X13
+PROTECTION06,Physical room,Stale map or bystander exposure,"Device default, consent, expiry and no automatic actuation",Binding failures without coordinates,Unbind and request fresh evidence,Valid looking stale input,X11
+PROTECTION07,Social room,Harassment or inaccessible exit,"Block, accessible exit, private reporting and staffed review",Time to human review,Restrict room and enable appeal,Repeat abuse and staffing gaps,D29 WORLD
+PROTECTION08,Operations,Logs become tracking records,Short purpose-specific retention and access audit,Unexpected field counts,Stop collection and purge unauthorized copies,Correlation across records,X02

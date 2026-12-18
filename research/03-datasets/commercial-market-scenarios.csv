@@ -1,0 +1,19 @@
+opportunity,case,qualification,fit_pct,reach_pct,capacity_accounts,TAM_accounts,SAM_accounts,SOM_accounts,TAM_USD_index,SAM_USD_index,SOM_USD_index
+O1,Low,"Two configurations, recurring releases, usable logs",10.0,20.0,5,42,8,0,50400,9600,0
+O1,Base,"Two configurations, recurring releases, usable logs",20,40,5,84,33,3,100800,39600,3600
+O1,High,"Two configurations, recurring releases, usable logs",30.0,60.0,5,126,75,5,151200,90000,6000
+O2,Low,Repeat site operations and reference access,5.0,10.0,2,21,2,0,25200,2400,0
+O2,Base,Repeat site operations and reference access,10,20,2,42,8,0,50400,9600,0
+O2,High,Repeat site operations and reference access,15.0,30.0,2,63,18,1,75600,21600,1200
+O3,Low,Sensitive trace collection and review authority,7.5,10.0,2,31,3,0,37200,3600,0
+O3,Base,Sensitive trace collection and review authority,15,20,2,63,12,1,75600,14400,1200
+O3,High,Sensitive trace collection and review authority,22.5,30.0,2,94,28,2,112800,33600,2400
+O4,Low,Persistent multiplayer with material conflicts,7.5,12.5,2,31,3,0,37200,3600,0
+O4,Base,Persistent multiplayer with material conflicts,15,25,2,63,15,1,75600,18000,1200
+O4,High,Persistent multiplayer with material conflicts,22.5,37.5,2,94,35,2,112800,42000,2400
+O5,Low,Remote rendering at sustained utilization,2.5,5.0,0,10,0,0,12000,0,0
+O5,Base,Remote rendering at sustained utilization,5,10,0,21,2,0,25200,2400,0
+O5,High,Remote rendering at sustained utilization,7.5,15.0,0,31,4,0,37200,4800,0
+O6,Low,Repeated conversions with authored expectations,12.5,20.0,5,52,10,1,62400,12000,1200
+O6,Base,Repeated conversions with authored expectations,25,40,5,105,42,4,126000,50400,4800
+O6,High,Repeated conversions with authored expectations,37.5,60.0,5,157,94,5,188400,112800,6000

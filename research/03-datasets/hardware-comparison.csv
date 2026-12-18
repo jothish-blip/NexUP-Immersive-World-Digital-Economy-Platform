@@ -1,0 +1,16 @@
+supplier,device_or_layer,form_or_host,capability_evidence,access_or_dependency,status_evidence,price_USD_if_verified_at_launch,sources,reviewed,device_or_integration_test
+Apple,Vision Pro M5,video MR,23M pixels micro OLED and LiDAR + four IMUs,main camera via enterprise APIs,2025 model documented,,A01 A02 T01,2026-12-13,Not performed
+Meta,Quest 3,video MR,forward-facing cameras,"Horizon OS v74 Camera2 with permission, check capture dimensions after v83",API listed Nov 2026,,A03,2026-12-13,Not performed
+Meta,Quest 3S,video MR,forward-facing cameras,"Horizon OS v74 Camera2 with permission, check capture dimensions after v83",API listed Nov 2026,,A03,2026-12-13,Not performed
+Meta,Meta VR Glasses,VR,forward-facing cameras,Camera2 and permission,API listed only - shipping unverified,,A03,2026-12-13,Not performed
+Meta,Ray-Ban Display,AI glasses,HUD navigation,do not assume full world tracking,online ordering announced Sep 2026,,A04,2026-12-13,Not performed
+Samsung and Google,Galaxy XR,video MR Android XR,27M pixels micro OLED and depth + eye and hand,XR2+ Gen 2,US launch Oct 2025,1799.99,A05,2026-12-13,Not performed
+XREAL and Google,AURA,transparent wired Android XR,70 degree vendor FOV,Reality Elite puck,orders opened Oct 2026 US Canada Korea,1099,A06,2026-12-13,Not performed
+Sony,PS VR2,PS5 or PC VR,eye and advanced haptic on PS5,basic vibration but no eye tracking on PC,documented support,,A07,2026-12-13,Not performed
+HTC,VIVE Focus Vision,standalone or PC,LCD 2448x2448 per eye + gaze and depth,Wi-Fi 6E by country and DP mode dependent,listed specs,,A08,2026-12-13,Not performed
+Magic Leap,Magic Leap 2,enterprise AR,world / depth / video cameras,check contract,Direct sales cutoff Mar 31 2026 and reseller delivery through Dec 31 2026 subject to terms,,A09 D44,2026-12-13,Not performed
+Qualcomm,Snapdragon XR2+ Gen 2,chip,12+ concurrent cameras supported,OEM configuration,shipping design in Galaxy XR,,A10 A05,2026-12-13,Not performed
+NVIDIA,CloudXR,remote GPU runtime,Apple client options,server and transport required,SDK documented,,A11,2026-12-13,Not performed
+Google,ARCore Depth,compatible phones,motion depth and optional ToF,device check required,SDK documented,,A12,2026-12-13,Not performed
+Google,Glass Enterprise,wearable,legacy apps,updates ended,Google support ended Sep 2023,,A15,2026-12-13,Not performed
+Microsoft,HoloLens 2,MR,legacy fleet,security servicing only after final feature release,Production ended Dec 2024. General servicing Dec 2027 with a separate UK statement through Feb 28 2028 for qualifying units,,A16,2026-12-13,Not performed

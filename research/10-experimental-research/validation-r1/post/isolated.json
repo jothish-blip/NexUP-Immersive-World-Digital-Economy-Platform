@@ -1,0 +1,26 @@
+{
+  "utc": "2026-12-14T11:24:39.842041+00:00",
+  "version": "r1",
+  "sources": {
+    "README.md": "2ea38bf3f9558b1fab2ff50ce1ef713c07148745eaa2cd2c48265ad3e71a42cf",
+    "advanced.py": "88f310e90afe27f374449fddc5fad555a0c7e8e0aece562f6baeba9ea4721a48",
+    "desktop.py": "bc780ab22061a1b98b9bc3281cb5b2fd1ff3b9f48a1697a069c250f7f67ca4e0",
+    "environment-assessment.md": "898397823991b2755ad41db94932b455d0d914dd0a8cbc1afca16e315d895187",
+    "experiment-status.md": "4a3fe20e4f4717039de9a88853cf82714b7644e200709b4b471315744ee4e856",
+    "experimental-methodology.md": "27fd331d2669eaea17f98dbe3727367dafc976f2a789184b8ce3df9c8cfaecd9",
+    "hosts.mjs": "2f630fbb628d6b254aa5f50972b989ad0ce2817300fea2709954e465c10a5da4",
+    "integrate.py": "be797c1449c4c423403ed0a249cbd7e68281e944dd4dbe3e91362de44b4cbfbc",
+    "lesson.py": "f703f56adda766ceddcb30959906b15672300818e406fd8b71acfa6daa8395e4",
+    "motion.py": "4529d64d6f057c2ab253fd068b22b4d2ce84b52305e3dd288a3a2e887a09754d",
+    "package-lock.json": "b965a901dfa16566926130fa5afc59b9a35a6a86f6e60030614b50317744634b",
+    "package.json": "4f7bf352756aa5001a82af3cf9b6fedbe32e7158e649f29f8841a9c9c6a048cd",
+    "provider.py": "da520778ed9798b27123f833bab4460074b8de6e9621ec9b47cdff7fe1bc9fc1",
+    "research-charter.md": "f85d5fd0f6e4ac705e7604bf3fea6aac1eb641bb40b9ff79d32d80f3b12c456b",
+    "run.py": "62be167bc2473e3dc0c07ca649789b3ac59ce65e375f3843d6381e389d64d2ff",
+    "supplement.mjs": "4e6bbcd67c934e4ca2e345fac69a6f605d53ecbfb0d45c406f91b2ad3f06672a",
+    "verify.py": "8206d3d8e2297e27eb524b23d2dc93c3133e2ca8b4e2c87477a9ea76e4cc49a6"
+  },
+  "origin": "1b2977803f52349d2463278a45a7a3739c64363e53ec6139572bfcf96ee77ddb",
+  "isolation": "83262ec96ba6cc497847e43f207d4ff8d02a0d52d05bbb35a7eb034998f9c256",
+  "harness": "1942a658a1f8b464da3452ee8b79d516dcc9da765133a3eb5dc4eb0cba8bd2c5"
+}

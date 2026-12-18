@@ -1,0 +1,9 @@
+ID,requirement,boundary,evidence,test
+PR1,Record authored intent once,"Stable path, extras key, second UV sample and translation keys only",X01,AT01 AT02
+PR2,Read two supported targets,"Pinned loaders, no pixels or physical conclusions",Q10,AT01 AT05
+PR3,"Separate mismatch, intentional conversion, unknown and error",Unknown cannot pass silently,RA15,AT02 AT06
+PR4,Export minimal evidence,"No names of users, local paths or raw asset in report",X13,AT06
+PR5,Recover after interruption,"No partial success, immutable input",V03,AT04
+PR6,Reproduce offline,Locked packages and fixture fingerprints,L054,AT03 AT08
+PR7,Measure unaided adoption and incremental labor,Comparable scripts and routine review,X14,AT05 AT07
+PR8,Independent truth,Licensed real failures and blinded counterbalancing,X01,AT01 AT07

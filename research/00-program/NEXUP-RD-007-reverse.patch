@@ -1,0 +1,207 @@
+diff --git b/research/00-program/decision-register.md a/research/00-program/decision-register.md
+index 936c763..efc487b 100644
+--- b/research/00-program/decision-register.md
++++ a/research/00-program/decision-register.md
+@@ -1,15 +1,3 @@
+-# Decision register · NEXUP-RD-008
+-
+-14 December 2026
+-
+-Proposed for review only. Keep native host components and application control by default. Delegate contested changes to one logical owner only where required. Leave physical placement unbound without fresh permission and independent evidence. Retain all three initial candidates. No strategic choice, investment or new activity approved. Phase 08 technology and infrastructure research is complete for founder review. No infrastructure construction, product, proof, prototype or validation was authorized. Phase 02B remains paused. Phase 06 approval and genuine developer validation remain outstanding, with zero qualified responses. Phase 07 research is complete. Phase 09 business and ecosystem research is pending separate authorization.
+-
+-[Phase 08 index](../13-technology-infrastructure-research/README.md)
+-
+----
+-
+-## Historical record · earlier statements describe their release
+-
+ # Decision register · NEXUP-RD-007 · 14 December 2026
+ 
+ MA has provisional priority for problem investigation. Ordinary scripts may suffice. MB and MC need independent justification. No selection, outreach or development decision recorded. Phase 07 MVP and developer platform research is complete for review. Only research and planning are authorized for remaining phases. Phase 06 strategic research is complete for review. Founder understanding, final selection and developer validation remain pending. Zero qualified responses. Phase 02B remains paused. No proof, prototype, infrastructure implementation or commercialization is authorized. Phase 08 and 09 research remain proposed.
+diff --git b/research/00-program/master-roadmap.md a/research/00-program/master-roadmap.md
+index 6aa352b..8edb525 100644
+--- b/research/00-program/master-roadmap.md
++++ a/research/00-program/master-roadmap.md
+@@ -11,9 +11,9 @@
+ | 05 | Experimental Research & Technical Validation | Local research and independent correction review accepted |
+ | 06 | Strategic direction | Strategic research complete for review. Understanding, approval and developer validation outstanding |
+ | 07 | MVP and developer platform research | Research complete for review. Prototype and proof of concept unstarted and unauthorized |
+-| 08 | Technology and infrastructure research | Authorized research complete for review. Infrastructure development unstarted and unauthorized |
+-| 09 | Business and ecosystem research | Pending subsequent authorization. No commercialization or ecosystem expansion authorized |
++| 08 | Technology and infrastructure research | Proposed. Infrastructure development unauthorized |
++| 09 | Business and ecosystem research | Proposed. Commercialization and ecosystem expansion unauthorized |
+ 
+-14 December 2026 · NEXUP-RD-008. Phase 08 technology and infrastructure research is complete for founder review. No infrastructure construction, product, proof, prototype or validation was authorized. Phase 02B remains paused. Phase 06 approval and genuine developer validation remain outstanding, with zero qualified responses. Phase 07 research is complete. Phase 09 business and ecosystem research is pending separate authorization.
++14 December 2026 · NEXUP-RD-007. Phase 07 MVP and developer platform research is complete for review. Only research and planning are authorized for remaining phases. Phase 06 strategic research is complete for review. Founder understanding, final selection and developer validation remain pending. Zero qualified responses. Phase 02B remains paused. No proof, prototype, infrastructure implementation or commercialization is authorized. Phase 08 and 09 research remain proposed.
+ 
+-Original implementation objectives remain open. Preserve founder understanding, recorded selection, independent technical evidence, primary commercial evidence and separate investment decisions. [Charter](../13-technology-infrastructure-research/assignment-charter.md) · [Founder decisions](../11-strategic-direction/selection/decision-status.md) · [Phase 09 questions](../13-technology-infrastructure-research/final-reports/phase-09-research-handoff.md)
++Original implementation objectives remain open. Actual learning is required for education progress. Preserve independent technical review, founder approvals, genuine developer and buyer evidence and separate investment decisions before any development commitment. [Research charter](../12-mvp-developer-platform-research/assignment-charter.md) · [Outstanding decisions](../11-strategic-direction/selection/decision-status.md)
+diff --git b/research/00-program/repository-consolidation.md a/research/00-program/repository-consolidation.md
+index b74f1b0..bf3bc2d 100644
+--- b/research/00-program/repository-consolidation.md
++++ a/research/00-program/repository-consolidation.md
+@@ -1,21 +1,3 @@
+-# Repository consolidation · NEXUP-RD-008
+-
+-14 December 2026
+-
+-The incoming NEXUP-RD-007 archive matched all 502 parent files, including 314 Markdown documents, 84 CSV datasets and 259 registered sources. NEXUP-RD-008 contains 540 research files, 338 Markdown documents, 97 CSV datasets and 274 registered sources. There are 38 additions, nine modified records and no deletions.
+-
+-The unchanged 493 files include the study modules, prior strategies, workload implementations and raw results. The only edit under experimental research updates eight administrative or source digests in the R1 inventory. The [reverse patch](NEXUP-RD-007-reverse.patch) restores the nine modified parent files in a disposable extraction with git apply from its NexUP root. Compare the 502 original paths. Git retains the complete earlier tree.
+-
+-Release checks cover local Markdown targets, CSV structure, new evidence codes, unique catalogue IDs, 60 lessons and answers, 20 guide chapters, 20 diagrams, six scenarios, cost arithmetic, current R1 digests and unchanged prior source rows. Verify ZIP CRC, unique paths, identical file bytes and all parent paths reconstructed before replacement. External link availability is only established for scoped source checks. No research workloads rerun. Preserved 280 measured runs, 6,560 benchmark values and 105 corrected checks. No developer evidence added.
+-
+-One repository and one current archive. No superseded research folder found or removed. Finder metadata and Git internals excluded.
+-
+-[Phase 08 index](../13-technology-infrastructure-research/README.md)
+-
+----
+-
+-## Historical record · earlier statements describe their release
+-
+ # Repository consolidation · NEXUP-RD-007 · 14 December 2026
+ 
+ Incoming NEXUP-RD-006-R1 archive verified against all 460 parent paths and contents. Parent counts were 287 Markdown files, 70 CSVs and 257 source records. The new inventory has 502 files, 314 Markdown documents, 84 CSV datasets and 259 registered sources. There are 42 additions, nine modified files and zero deletions.
+diff --git b/research/00-program/research-charter.md a/research/00-program/research-charter.md
+index d3aa139..b489aea 100644
+--- b/research/00-program/research-charter.md
++++ a/research/00-program/research-charter.md
+@@ -1,15 +1,3 @@
+-# Research charter · NEXUP-RD-008
+-
+-14 December 2026
+-
+-Research, technical education materials, conceptual architecture and engineering planning only. Phase 08 technology and infrastructure research is complete for founder review. No infrastructure construction, product, proof, prototype or validation was authorized. Phase 02B remains paused. Phase 06 approval and genuine developer validation remain outstanding, with zero qualified responses. Phase 07 research is complete. Phase 09 business and ecosystem research is pending separate authorization.
+-
+-[Phase 08 index](../13-technology-infrastructure-research/README.md)
+-
+----
+-
+-## Historical record · earlier statements describe their release
+-
+ # Research charter · NEXUP-RD-007 · 14 December 2026
+ 
+ Research, learning materials, conceptual design and documentation only. Phase 07 MVP and developer platform research is complete for review. Only research and planning are authorized for remaining phases. Phase 06 strategic research is complete for review. Founder understanding, final selection and developer validation remain pending. Zero qualified responses. Phase 02B remains paused. No proof, prototype, infrastructure implementation or commercialization is authorized. Phase 08 and 09 research remain proposed.
+diff --git b/research/00-program/research-status.md a/research/00-program/research-status.md
+index f25cac2..982ad4d 100644
+--- b/research/00-program/research-status.md
++++ a/research/00-program/research-status.md
+@@ -1,15 +1,3 @@
+-# Research status · NEXUP-RD-008
+-
+-14 December 2026
+-
+-Phase 08 technology and infrastructure research is complete for founder review. No infrastructure construction, product, proof, prototype or validation was authorized. Phase 02B remains paused. Phase 06 approval and genuine developer validation remain outstanding, with zero qualified responses. Phase 07 research is complete. Phase 09 business and ecosystem research is pending separate authorization.
+-
+-[Phase 08 index](../13-technology-infrastructure-research/README.md)
+-
+----
+-
+-## Historical record · earlier statements describe their release
+-
+ # Research status · NEXUP-RD-007 · 14 December 2026
+ 
+ Phase 07 MVP and developer platform research is complete for review. Only research and planning are authorized for remaining phases. Phase 06 strategic research is complete for review. Founder understanding, final selection and developer validation remain pending. Zero qualified responses. Phase 02B remains paused. No proof, prototype, infrastructure implementation or commercialization is authorized. Phase 08 and 09 research remain proposed.
+diff --git b/research/00-program/revision-changelog.md a/research/00-program/revision-changelog.md
+index a47b00a..79165e9 100644
+--- b/research/00-program/revision-changelog.md
++++ a/research/00-program/revision-changelog.md
+@@ -1,15 +1,3 @@
+-# Revision changelog · NEXUP-RD-008
+-
+-14 December 2026
+-
+-Added 24 Markdown documents, 13 consolidated datasets and a parent restoration patch. Appended 15 source records. Updated six program files, the cumulative index, source register and eight affected entries in the R1 checksum inventory. Preserved all earlier study, strategy, experimental and MVP records.
+-
+-[Phase 08 index](../13-technology-infrastructure-research/README.md)
+-
+----
+-
+-## Historical record · earlier statements describe their release
+-
+ # Revision changelog · NEXUP-RD-007 · 14 December 2026
+ 
+ Added 27 Markdown files, 14 datasets and one reverse patch. Extended the source register with MP01 and MP02. Updated the research index, six program documents and affected digests in the R1 inventory. Earlier scores, the historical specification, study materials and experiments are unchanged.
+diff --git b/research/03-datasets/source-verification-register.csv a/research/03-datasets/source-verification-register.csv
+index 3df2bcb..b29fa87 100644
+--- b/research/03-datasets/source-verification-register.csv
++++ a/research/03-datasets/source-verification-register.csv
+@@ -258,18 +258,3 @@ L054,gltf-validator package manifest,Khronos Group,,2026-12-14,https://registry.
+ L055,three package manifest,Three.js contributors,,2026-12-14,https://registry.npmjs.org/three/-/three-0.185.1.tgz,package,X01 X08,Installed three 0.185.1. Manifest declares MIT. X01 X08 dependency.,Local manifest and lock only. No independent documentation or license audit.,,,,,,,2026-12-14,0.185.1,Installed package,Installed three 0.185.1. Manifest declares MIT. X01 X08 dependency.,,Local package verified,High,,,,,,
+ MP01,XR Interaction Toolkit,Unity,Undated,2026-12-14,https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@3.0/manual/index.html,Host documentation,07.03 07.08,"Components bind input to 3D and UI interactions through interactors, interactables and a manager.",Documentation scope only. No Phase 07 compatibility test or independent implementation.,,,,,,,2026-12-14,3.0.11,Official documentation,"Components bind input to 3D and UI interactions through interactors, interactables and a manager.",First party,Direct document review,High,,,,,,
+ MP02,glTF File Loader Plugin,Babylon.js,Undated,2026-12-14,https://doc.babylonjs.com/features/featuresDeepDive/importers/glTF/,Host documentation,07.03 07.08,The glTF loader plugin is available through the Babylon.js loaders package.,Documentation scope only. No Phase 07 compatibility test or independent implementation.,,,,,,,2026-12-14,"Online documentation, version unspecified",Official documentation,The glTF loader plugin is available through the Babylon.js loaders package.,First party,Direct document review,High,,,,,,
+-NA01,AWS Availability Zones,AWS,Undated,2026-12-14,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-availability-zones.html,Architecture documentation,08A,A region groups multiple availability zones.,No application availability or local inventory inferred.,,,,,,,2026-12-14,Live global infrastructure guide,Primary documentation,A region groups multiple availability zones.,First party or standards body,Direct document review,High within scope,,,,,,
+-NA02,Resource Management for Pods and Containers,Kubernetes,Undated,2026-12-14,https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/,Architecture documentation,08A,Describes resource requests for scheduling and container limits.,No cluster or isolation tested.,,,,,,,2026-12-14,Live documentation showing v1.37 navigation,Primary documentation,Describes resource requests for scheduling and container limits.,First party or standards body,Direct document review,High within scope,,,,,,
+-NA04,State Synchronization,Colyseus,Undated,2026-12-14,https://docs.colyseus.io/state,Architecture documentation,08A,Server modifies room state and clients request changes.,No evidence for durability after a room ends.,,,,,,,2026-12-14,v0.18,Primary documentation,Server modifies room state and clients request changes.,First party or standards body,Direct document review,High within scope,,,,,,
+-NA05,Zero Trust Architecture,NIST,2020-08,2026-12-14,https://csrc.nist.gov/pubs/sp/800/207/final,Architecture documentation,08A,Network location alone does not confer trust.,Conceptual guidance. No assessment of an implementation.,,,,,,,2026-12-14,SP 800-207 final,Primary documentation,Network location alone does not confer trust.,First party or standards body,Direct document review,High within scope,,,,,,
+-NB01,Idle and Physics Processing,Godot contributors,Undated,2026-12-14,https://docs.godotengine.org/en/stable/tutorials/scripting/idle_and_physics_processing.html,Architecture documentation,08B,"Frame processing and fixed physics intervals are separate, with 60 physics steps per second by default.",Mutable branch. No measured frame timing.,,,,,,,2026-12-14,Stable documentation,Primary documentation,"Frame processing and fixed physics intervals are separate, with 60 physics steps per second by default.",First party or standards body,Direct document review,High within scope,,,,,,
+-NB02,Using Jolt Physics,Godot contributors,Undated,2026-12-14,https://docs.godotengine.org/en/stable/tutorials/physics/using_jolt_physics.html,Architecture documentation,08B,Jolt is an alternative to Godot Physics with differences in supported joint properties.,Does not rank accuracy or certify an imported scene.,,,,,,,2026-12-14,"Stable documentation, integration since 4.4",Primary documentation,Jolt is an alternative to Godot Physics with differences in supported joint properties.,First party or standards body,Direct document review,High within scope,,,,,,
+-NB03,Built-in 3D physics,Unity,Undated,2026-12-14,https://docs.unity3d.com/6000.0/Documentation/Manual/PhysicsOverview.html,Architecture documentation,08B,Unity integrates Nvidia PhysX for object-oriented 3D projects.,Documentation only. No comparison runs.,,,,,,,2026-12-14,Unity 6.0,Primary documentation,Unity integrates Nvidia PhysX for object-oriented 3D projects.,First party or standards body,Direct document review,High within scope,,,,,,
+-NB04,sched — Event scheduler,Python Software Foundation,Undated,2026-12-14,https://docs.python.org/3/library/sched.html,Architecture documentation,08B,A general scheduler accepts a time source and delay function and allows timed actions with priority.,Current documentation differs from earlier local Python pin. No durable replay inference.,,,,,,,2026-12-14,3.15.3,Primary documentation,A general scheduler accepts a time source and delay function and allows timed actions with priority.,First party or standards body,Direct document review,High within scope,,,,,,
+-NC01,High-level multiplayer,Godot,Undated,2026-12-14,https://docs.godotengine.org/en/stable/tutorials/networking/high_level_multiplayer.html,Architecture documentation,08C,Authority remote calls default to server authority and can follow node assignment,Does not define product rights or recovery,,,,,,,2026-12-14,Stable branch,Primary documentation,Authority remote calls default to server authority and can follow node assignment,First party or standards body,Direct document review,High within scope,,,,,,
+-NE02,Best Current Practice for OAuth 2.0 Security,IETF,2025-01,2026-12-14,https://www.rfc-editor.org/rfc/rfc9700.html,Architecture documentation,08E,Audience restriction and checking at resource servers recommended,No product authentication design verified,,,,,,,2026-12-14,RFC 9700,Primary documentation,Audience restriction and checking at resource servers recommended,First party or standards body,Direct document review,High within scope,,,,,,
+-NE03,Continuous Archiving and Point-in-Time Recovery,PostgreSQL Global Development Group,Undated,2026-12-14,https://www.postgresql.org/docs/current/continuous-archiving.html,Architecture documentation,08E,Base backup and archived write ahead log enable replay,External blobs policies and configuration require separate recovery,,,,,,,2026-12-14,19 §25.3,Primary documentation,Base backup and archived write ahead log enable replay,First party or standards body,Direct document review,High within scope,,,,,,
+-ND01,RoomPlan,Apple,Undated,2026-12-14,https://developer.apple.com/documentation/roomplan,Architecture documentation,08D,Room capture uses camera and LiDAR and can produce parametric room data and USD assets.,Reviewed via official Markdown. Does not establish capture fidelity or desktop capture support.,,,,,,,2026-12-14,RoomPlan framework online guide,Primary documentation,Room capture uses camera and LiDAR and can produce parametric room data and USD assets.,First party or standards body,Direct document review,High within scope,,,,,,
+-ND02,Digital twins and the twin graph,Microsoft,Undated,2026-12-14,https://learn.microsoft.com/en-us/azure/digital-twins/concepts-twins-graph,Architecture documentation,08D,Model instances connect through relationships. Processing and optional source timestamps have different meanings.,Provider semantics only. No synchronization guarantee.,,,,,,,2026-12-14,Guide updated 2025-01-27. Source time references API 2022-05-31,Primary documentation,Model instances connect through relationships. Processing and optional source timestamps have different meanings.,First party or standards body,Direct document review,High within scope,,,,,,
+-ND03,Interaction Model Concepts,Google,Undated,2026-12-14,https://developers.home.google.com/matter/primer/interaction-model,Architecture documentation,08D,The interaction model distinguishes reads from writes and invocations.,Historical primer only. No device support or authority inferred.,,,,,,,2026-12-14,Matter primer updated 2022-07-13,Primary documentation,The interaction model distinguishes reads from writes and invocations.,First party or standards body,Direct document review,High within scope,,,,,,
+-ND04,Digital Identity Guidelines Authentication and Authenticator Management,NIST,2025-07,2026-12-14,https://pages.nist.gov/800-63-4/sp800-63b.html,Architecture documentation,08D,Account recovery has dedicated procedures when normal authentication is unavailable.,Identity guidance only. No room authorization or legal determination.,,,,,,,2026-12-14,SP 800-63B-4 section 4.2,Primary documentation,Account recovery has dedicated procedures when normal authentication is unavailable.,First party or standards body,Direct document review,High within scope,,,,,,
+diff --git b/research/10-experimental-research/validation-r1/evidence-sha256.json a/research/10-experimental-research/validation-r1/evidence-sha256.json
+index 4e6a5fd..7599718 100644
+--- b/research/10-experimental-research/validation-r1/evidence-sha256.json
++++ a/research/10-experimental-research/validation-r1/evidence-sha256.json
+@@ -1,13 +1,13 @@
+ {
+   "00-program/baseline.sha256": "0590669e28e30d58462ccfcc40af3fb211e715949e965400d80682554c7aa931",
+-  "00-program/decision-register.md": "be80159c1e29eae88c392717b0577f44da5373e9d36506cf58b8fa967f04aa82",
+-  "00-program/master-roadmap.md": "26c34dff31091361f5d09e43190657a2d46a6019b7ec3094f8919c672486a0b7",
+-  "00-program/repository-consolidation.md": "b05a711aed3feb866a8f69a61c5b333e915af742b903b4aace38f9f8d7f89716",
+-  "00-program/research-charter.md": "67083f236a252979066b505601309234962ce9b5d825cd54a9066876feff0d2e",
++  "00-program/decision-register.md": "e3d482e847c90b5dc47806730fd5c2c2396d7c68edaf1c00a618a6f62d3ba612",
++  "00-program/master-roadmap.md": "8a7dcdd70100e26913997f19dc45a7e87aa08f80cbdb28d23bd06e38bece637b",
++  "00-program/repository-consolidation.md": "a3014f555af312e48018741aebc7a07d449ab8f68bc2f9e47beecef23b9f28ba",
++  "00-program/research-charter.md": "de4756b278091f4a60069a70c9a5e86aee6a53b38ed8809753601bc032e96daa",
+   "00-program/research-methodology.md": "8eaed0905a1277ce9e21d2775bc6cb1175c467d52e8e4100544139a7938e0933",
+   "00-program/research-objectives.md": "2eb7950051638b0a638c3bffa830b0c82b0424620bc1b4a81658e1c0821edaf2",
+-  "00-program/research-status.md": "d9c061d32ebe7edc5a740a6758fa96a610e509829fcf15a7d38c6181a8cb5603",
+-  "00-program/revision-changelog.md": "3cc4c4d7361b022d9f0aad8110b188bd9ef1e14171417bc552a427e233c195e2",
++  "00-program/research-status.md": "c32ffe0ec1e12711e73767e31cac448073caec76955d95e40fac4e533b607c29",
++  "00-program/revision-changelog.md": "69c74c8c31c5b69f55937b16e6824acb74fd6983d1e8f94d54d019b6884ae85b",
+   "01-research-reports/R01-history-current-state.md": "c03a5464610cfccdfc2e50c4eb23bdf925b152c4eca5ec2e259b78d7aaf61eec",
+   "01-research-reports/R02-hardware-ecosystem.md": "9a723f17d73d28d235cfe9c773fe37baa2e6d4e824813fb01f193759314893cc",
+   "01-research-reports/R03-operating-systems-architecture.md": "d8d922f43582791ab4ba5c9ab23c66926f8333ab0bb7c369c18bad2eb3c42bd7",
+@@ -71,7 +71,7 @@
+   "03-datasets/research-gap-validation-matrix.csv": "620967d4e79b84a0b5d53fd6b6ff6243356011469f154e8c07595f6b0d64c390",
+   "03-datasets/resource-consumption-dataset.csv": "8997848fe07b0a00aaa061623ef6087f7a78b249bcb5f22e5badeb195ec553f6",
+   "03-datasets/risk-register.csv": "ae6959b570b0eb768242af9faed1d9c21b7f99fd0c4128cdec8dff205366945e",
+-  "03-datasets/source-verification-register.csv": "9d233ecff0c2eda361a9997a4241f910d8f2b33fc275eaa8602d83c310b75215",
++  "03-datasets/source-verification-register.csv": "555974d954976c16a422515f960ca23a96283ec8163475bd0484519a47711ed2",
+   "03-datasets/strategic-opportunity-mapping.csv": "6f9c6f299b20b4f01183f4855a1e4deda09ab8dfb69ad38d3874cfd66ff8cf0e",
+   "03-datasets/strategic-requirement-traceability.csv": "c1084cf2b9fa3828b3cd59fa32155ee6536729aeb18ea990f24df0bd55dc1da5",
+   "03-datasets/strategic-research-gaps.csv": "78db29147e0401ebc8c8ab9aad75f9bec8ce2f28cdea1e234e362e751017b15c",
+@@ -378,5 +378,5 @@
+   "10-experimental-research/validation-r1/trial/cases.jsonl": "3913588785e1cca75dbf821351c45eba91838fb3c1b23b5972988a4f5252c32e",
+   "10-experimental-research/validation-r1/trial/edge.json": "d922a2dc01422a375c4ba5c5c601f5481ddbe7e1ebc10ff841115e7309e88980",
+   "10-experimental-research/verify.py": "8206d3d8e2297e27eb524b23d2dc93c3133e2ca8b4e2c87477a9ea76e4cc49a6",
+-  "README.md": "8432bca3630403182b6544e3c8a6b88d34058ac2d4e2a14312b6d4eb7b69058f"
++  "README.md": "c637575ce13cd46e8b7dab9ecc1a1bd736fab961c3d0abd4bc2c3925d550b185"
+ }
+diff --git b/research/README.md a/research/README.md
+index 51c1633..09a55cf 100644
+--- b/research/README.md
++++ a/research/README.md
+@@ -1,15 +1,3 @@
+-# NexUP research · NEXUP-RD-008
+-
+-14 December 2026
+-
+-Phase 08 technology and infrastructure research is complete for founder review. No infrastructure construction, product, proof, prototype or validation was authorized. Phase 02B remains paused. Phase 06 approval and genuine developer validation remain outstanding, with zero qualified responses. Phase 07 research is complete. Phase 09 business and ecosystem research is pending separate authorization.
+-
+-[Master technology blueprint](13-technology-infrastructure-research/final-reports/nexup-master-technology-infrastructure-blueprint.md) · [Phase 08 index](13-technology-infrastructure-research/README.md) · [Company guide](13-technology-infrastructure-research/nexup-knowledge-guide/company.md) · [Master roadmap](00-program/master-roadmap.md) · [Verification](00-program/repository-consolidation.md)
+-
+----
+-
+-## Historical record · earlier statements describe their release
+-
+ # NexUP research · NEXUP-RD-007
+ 
+ Phase 07 MVP and developer platform research is complete for review. Only research and planning are authorized for remaining phases. Phase 06 strategic research is complete for review. Founder understanding, final selection and developer validation remain pending. Zero qualified responses. Phase 02B remains paused. No proof, prototype, infrastructure implementation or commercialization is authorized. Phase 08 and 09 research remain proposed.

@@ -1,0 +1,40 @@
+problem,opportunity,role,basis
+P06,O1,Scoped motivation or boundary,A real compatibility burden is plausible. General frequency unknown.
+P07,O1,Scoped motivation or boundary,Supports testing research O1 only. No direct evidence of O3 demand.
+P09,O1,Scoped motivation or boundary,Use as evidence for version controls only.
+P12,O1,Scoped motivation or boundary,"Specific unresolved ticket, not an ecosystem failure."
+P011,O1,Scoped motivation or boundary,Trace lifecycle before blaming runtime
+P091,O1,Scoped motivation or boundary,Regression tests per action and profile
+P141,O1,Scoped motivation or boundary,Counter provenance
+P142,O1,Scoped motivation or boundary,Record profiler version
+P151,O1,Scoped motivation or boundary,Shared assertion conventions only
+P02,O2,Scoped motivation or boundary,"Potential configuration or support boundary, no proven SDK defect."
+P03,O2,Scoped motivation or boundary,"Diagnostic ambiguity plausible, current SDK relevance unknown."
+P04,O2,Scoped motivation or boundary,Native guidance weakens O2 as a paid substitute.
+P041,O2,Scoped motivation or boundary,Separate pose from lookup outcome
+P051,O2,Scoped motivation or boundary,Evaluate uncertainty handoff
+P181,O3,Scoped motivation or boundary,Measure field-level review coverage.
+P121,O4,Scoped motivation or boundary,Check authority transitions
+P131,O4,Scoped motivation or boundary,Trace accepted revision
+P071,O4,Scoped motivation or boundary,Test handoff invariants across cache and identity providers.
+P031,O4,Scoped motivation or boundary,Generic baseline for scene restoration
+P221,O5,Scoped motivation or boundary,Session admission
+P081,O6,Scoped motivation or boundary,Compare mandatory fields across hops
+P101,O6,Scoped motivation or boundary,Per-target compatibility check
+P111,O6,Scoped motivation or boundary,Compare animation outcome after import
+P01,O2,Context only · excluded as demand,Use only as historical recovery evidence for O2.
+P13,O2,Context only · excluded as demand,"Supports exit planning, migration demand unknown."
+P10,O4,Context only · excluded as demand,"Adjacent multiplayer engineering evidence only, no direct XR need."
+P14,O4,Context only · excluded as demand,Existing engineering investment also demonstrates a working substitute.
+P05,O5,Context only · excluded as demand,Possible scene optimization work. No demonstrated need for O5.
+P11,O5,Context only · excluded as demand,Useful known-answer case for configuration checks only.
+P15,O1,Context only · excluded as demand,Retention concerns are relevant but P15 does not show O3 demand.
+P08,None,No separate proposal,"By design · UUM-131983 disposition by design, no bug fix indicated. None documented. Batch settings checks if useful."
+P021,None,No separate proposal,Adequate in case · Native option fixed case
+P061,None,No separate proposal,Adequate for linked accounts · Managed login and provider linking cover most sign-in needs.
+P161,None,No separate proposal,adequate in case · Local recovery sufficient
+P162,None,No separate proposal,vendor fix · Provider fixed
+P171,None,No separate proposal,Adequate path documented · Existing data preserved
+P191,None,No separate proposal,"Existing controls with integration · Role engines, row policies and moderation controls exist."
+P201,None,No separate proposal,Insufficiently understood · Existing model evaluation may isolate this case without XR-specific tooling.
+P211,None,No separate proposal,partial · State baseline replicated

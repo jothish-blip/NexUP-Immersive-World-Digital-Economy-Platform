@@ -1,0 +1,10 @@
+ID,record,minimum_fields,owner,migration_export,deletion,evidence
+AUTHORITY01,Environment,organization room schema revision parent generation,Application or delegated room owner,Export versioned manifest and dependencies,Withdraw entry and descendants before purge,X05
+AUTHORITY02,Object,environment instance generation parent transform asset digest,Room writer,Map parent before child and reject cycles,Tombstone stale identities,X05
+AUTHORITY03,Coordinates,frame units axes handedness timestamp,Host adapter,Explicit conversion and tolerances,Discard obsolete mappings,X11
+AUTHORITY04,Behavior,version inputs effect limits,Application publisher,Keep original rules or export outcome only,Disable withdrawn rule,X08
+AUTHORITY05,Operation,scoped ID actor base revision payload digest cursor outcome,Commit owner,Preserve receipts and replay horizon,Expire only after retry window and required review,V02
+AUTHORITY06,User,issuer subject alias preference,Identity provider and profile owner,Rebind after proof,Unlink profile and revoke sessions,ND04
+AUTHORITY07,Grant,tenant actor resource action policy version expiry,Organization policy administrator,Re-evaluate at destination,Revoke active consumers first,X12
+AUTHORITY08,Physical reference,site opaque anchor map revision source time confidence consent,Device or site custodian,Default omit and require reacquisition,Remove derivatives and age backups,V04 V05
+AUTHORITY09,Content,asset manifest licence audience digest,Publisher with documented permission,Carry notices and unsupported dependencies,"Withdraw versions, caches and links",X13

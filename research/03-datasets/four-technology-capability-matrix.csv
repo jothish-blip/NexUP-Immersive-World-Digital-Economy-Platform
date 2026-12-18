@@ -1,0 +1,19 @@
+ID,technology,capability,tests,classification,basis
+FOUR1,NexNodes,Persistence and recovery,X05,Existing technology appears sufficient,Eight ordinary recovery paths passed
+FOUR2,NexNodes,Synchronization,X10,Integration is technically feasible within tested conditions,Repair converged at two scales
+FOUR3,NexNodes,Intelligence placement,X07,Existing technology appears sufficient,Local classifier faster at concurrency one
+FOUR4,NexNodes,Independent infrastructure,X14,Integration is technically feasible within tested conditions,Two process clients swapped stores
+FOUR5,NexNodes,Independent node operators,X07 X10,Insufficient evidence,Only managed control tested
+FOUR6,NexEngine,World logic,X06,Integration is technically feasible within tested conditions,Return arithmetic matched ticks
+FOUR7,NexEngine,Behavior and runtime adapters,X08,Integration is technically feasible within tested conditions,Two hosts share three actions
+FOUR8,NexEngine,Simulation consistency,X09,Additional engineering research necessary,Twelve tolerance breaches
+FOUR9,NexEngine,Asset verification,X01,Additional engineering research necessary,Three mutation families detectable
+FOUR10,NexEngine,Developer diagnostics,X04,Physical validation necessary,No device comparison
+FOUR11,NexWorld,Continuing behavior,X06,Integration is technically feasible within tested conditions,Four events applied once
+FOUR12,NexWorld,Shared multi-user synchronization,X10,Integration is technically feasible within tested conditions,Final repair essential on this trace
+FOUR13,NexWorld,Session return,X13,Integration is technically feasible within tested conditions,Exact local projection after disconnect
+FOUR14,NexWorld,Retention,X13,Commercial validation necessary,No users
+FOUR15,NexHousing,Reference metadata and identity,X11,Integration is technically feasible within tested conditions,Twenty labels matched
+FOUR16,NexHousing,Physical continuity,X03 X11,Physical validation necessary,No surveyed truth
+FOUR17,NexHousing,Digital access and permissions,X12,Existing technology appears sufficient,Central policy matched all decisions
+FOUR18,NexHousing,Persistent arrangements,X05 X13,Integration is technically feasible within tested conditions,Eight objects restored on two stores

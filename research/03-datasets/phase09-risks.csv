@@ -1,0 +1,32 @@
+ID,risk,impact,unresolved_warning,validation,response_if_confirmed,evidence
+P9-RISKS01,No advantage,Maintenance without savings,Native parity,Blinded effort,Keep scripts,X01
+P9-RISKS02,Existing substitute,No residual market,Preset solves,Residual incidents,End gap claim,K08
+P9-RISKS03,Complexity,Release delays,Adapter branches increase,Maintenance log,Drop host,X08
+P9-RISKS04,Corruption,Lost work,Digest mismatch,Restore audit,Freeze writes,V03
+P9-RISKS05,Sync failure,Divergent rooms,Competing heads,Partition trial,Fence room,X10
+P9-RISKS06,Simulation drift,Wrong training outcomes,Tolerance breach,Reference task,Reject equivalence,X09
+P9-RISKS07,Hardware limits,Misplaced overlays,Lost tracking,Calibrated return,Stay digital,X03
+P9-RISKS08,Security,Unauthorized actions,Unexpected tenant access,Independent isolation review,Suspend sharing,X12
+P9-RISKS09,Privacy,Sensitive disclosures,Private identifier exposed,Projection audit,Block export,X13
+P9-RISKS10,Vendor dependency,Forced migration,API retirement,Migration rehearsal,Use portable fallback,S15
+P9-RISKS11,No demand,No repeat usage,No repeat incidents,DV1,Reject after adequate negative study,S14
+P9-RISKS12,Weak payment intent,No purchase,No budget path,Owner evidence,Hold paid offer,CV-05
+P9-RISKS13,Unsustainable price,Loss per sale,Negative contribution,Invoice-level costs,Cap or stop service,CV-06
+P9-RISKS14,Build overrun,Delayed payback,Missed estimate,Remaining effort review,Narrow scope,S16
+P9-RISKS15,Infrastructure expense,Cash drain,Idle bills,Utilization trace,Return local,BZ02
+P9-RISKS16,Funding gap,Unfunded obligations,Reserve below obligation,Cash calendar,Defer commitments,S17
+P9-RISKS17,Slow adoption,High onboarding burden,Setup abandonment,Unaided onboarding,Reduce dependencies,X14
+P9-RISKS18,Bundling,Renewal loss,Existing plan includes check,Equivalent workflow comparison,Withdraw duplicate,K02
+P9-RISKS19,Expertise gap,Unsafe design,Unreviewed decisions,Independent assessment,Defer specialty,R13
+P9-RISKS20,Scope overload,Delayed delivery,Unowned deliverables,Dependency review,One capability only,S04
+P9-RISKS21,Founder overload,No incident relief,All escalations depend on one person,Absence exercise,Limit support,S16
+P9-RISKS22,Hiring difficulty,Coverage shortfall,No backup cover,Coverage plan,Defer service,R13
+P9-RISKS23,Unclear ownership,Conflicting decisions,Competing approval paths,Decision trace,Assign one owner or hold,S11
+P9-RISKS24,Premature growth,Stranded capital,Expansion before reuse,Renewal evidence,Freeze expansion,S17
+P9-RISKS25,Developer dependency,Captive customers,No independent maintainer,Removal exercise,Document fallback,X14
+P9-RISKS26,Licence conflict,Blocked release,Missing notices,Legal inventory,Remove dependency,BZ08
+P9-RISKS27,Interoperability,Broken imports,Field lost,Target comparison,Narrow versions,X01
+P9-RISKS28,Support failure,Lost renewals,Unanswered incidents,Queue review,Restrict intake,S16
+P9-RISKS29,Lock-in,Unusable exit,Unrestorable export,Provider exit test,Retain source and defer migration,S13
+P9-RISKS30,Moderation,Participant harm,Reports unreviewed,Staffed appeal review,Disable publishing,S09
+P9-RISKS31,First-party conflict,External developer distrust,Preferential API access,Parity audit,Separate review or stop preference,DUAL

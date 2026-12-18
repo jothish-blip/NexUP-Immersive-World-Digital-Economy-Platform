@@ -1,0 +1,6 @@
+ID,workload,original,expected,corrected,cause,change,residual,pre_evidence,final_evidence
+V01,X06,"[12,[""B""],1]","[17,[""A"",""B""],1]","[17,[""A"",""B""],1]",Single slot per time overwrote earlier actions,Group events and sort identifiers within each timestamp,Tie order is a local convention,pre/cases.jsonl#L1,final/isolated.jsonl#L1
+V02,X06,"[20,[""A"",""A""],1]","[15,[""A""],1]","[15,[""A""],1]",Deduplication ended with each call,"Persist ID, operation and argument with state and time cursor",Unbounded ledger and no distributed guarantee,pre/cases.jsonl#L2,final/isolated.jsonl#L2
+V03,X05,999,"""rejected""","""rejected""",Snapshot checksum excluded raw event bytes,"Bind raw tail digest, count, end revision and final state digest to checkpoint",A writer replacing both files can recompute hashes,pre/cases.jsonl#L3,final/isolated.jsonl#L3
+V04,X11,"[3.0,1.0]",null,null,NaN evaded minimum comparison,"Enforce finite typed confidence in [0,1] before acceptance threshold",Synthetic threshold is uncalibrated,pre/cases.jsonl#L4,final/isolated.jsonl#L4
+V05,X11,"[""nan"",1.0]",null,null,Nonfinite offset propagated into the output,"Require finite inputs and output, exact shape and known reference metadata",Valid arithmetic cannot locate a physical object,pre/cases.jsonl#L5,final/isolated.jsonl#L5

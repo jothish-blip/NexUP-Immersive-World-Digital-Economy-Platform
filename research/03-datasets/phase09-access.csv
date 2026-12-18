@@ -1,0 +1,10 @@
+ID,route,audience,scope,cost,abuse,control_support,upgrade_reason,accessibility,evidence
+P9-ACCESS01,Free local,Individual,One check,Docs,Excess tickets,Self help and public fixes,Team reports,Offline use,X01
+P9-ACCESS02,Open library,Developers,Reader schema,Review,Unsafe forks,Provenance and issue triage,Managed updates,Inspectable examples,BZ05
+P9-ACCESS03,Education,Students,Learning fixtures,Teaching,Commercial resale,Eligibility and accessible notes,Institutional help,Low bandwidth,D29
+P9-ACCESS04,Limited hosted,Startup,Capped trial,Compute,Account cycling,Quota and expiry help,More volume,No surprise bills,BZ02
+P9-ACCESS05,Advanced tools,Studio,Batch review,Adapters,Seat sharing,Document supported versions,Automation,Keep basic exit free,K03
+P9-ACCESS06,Metered service,App owner,Verified operations,Burst,Retry storms,Deduplication and caps,Reserved budgets,Usage alerts,BZ03
+P9-ACCESS07,Support,Enterprise,Named response,Staff,Scope creep,Severity guide,Longer cover,Multiple channels,CV-06
+P9-ACCESS08,Commercial licensing,Integrator,Redistribution scope,Review,Untracked embedding,Notices and release help,More deployments,Clear language,BZ08
+P9-ACCESS09,Private installation,Regulated team,Pinned release,Migration,Version drift,Joint upgrade plan,Managed maintenance,Offline documentation,X13

@@ -1,0 +1,51 @@
+ID,option,dimension,weight,rating,rationale_with_evidence,assumption,counterevidence,confidence,unresolved
+A-Problem,A,Problem,15,3,Q08 Q11 Multiple reported transfer losses,Reported failures recur,current residual frequency unknown,Medium,Present incidence
+A-Increment,A,Increment,15,2,X01 Intent catches three seeded classes,Fair comparison available,good scripts can encode intent too,Low,Avoided work
+A-Vision,A,Vision,10,4,AUTHOR TOOLS Direct authoring feedback,Founder intent holds,narrow check leaves execution open,Medium,Founder tradeoffs
+A-Feasibility,A,Feasibility,10,4,X01 Two readers observed,Pinned setup available,no consequential defect established,Medium,Independent repeatability
+A-Commercial,A,Commercial,15,1,CV-05 No O6 purchase observed,Same buyer and payer,adjacent tools have buyers,High,Approved spend
+A-Team,A,Team,10,4,X01 Desktop feasible,Access to proposed skills,independent reviewers still needed,Medium,Real availability
+A-Reuse,A,Reuse,10,4,Q10 Same expectations could drive both targets,Second team can adopt,adapters diverge,Low,Switch cost
+A-Expansion,A,Expansion,5,3,X08 Actions might share an oracle,Adjacent need recurs,no adoption link,Low,Second use case
+A-Defense,A,Defense,5,2,CV-08 Licensed regression cases could compound,Learning remains usable,scripts are easy to copy,Low,Copy cost
+A-Speed,A,Speed,5,4,X01 Small fixture set,Permissions obtainable,permission lead time unknown,Medium,Calendar delay
+A1-Problem,A1,Problem,15,3,Q09 Q15 Profile failures recorded,Reported failures recur,supported fixes may resolve them,Medium,Present incidence
+A1-Increment,A1,Increment,15,2,X04 Paired traces could isolate onset,Fair comparison available,no lab evidence,Low,Avoided work
+A1-Vision,A1,Vision,10,4,EXEC Runtime outcomes matter,Founder intent holds,no creation path yet,Medium,Founder tradeoffs
+A1-Feasibility,A1,Feasibility,10,2,X04 Protocol ready,Pinned setup available,devices absent,High,Independent repeatability
+A1-Commercial,A1,Commercial,15,1,CV-05 No approved QA budget,Same buyer and payer,adjacent test spend only,High,Approved spend
+A1-Team,A1,Team,10,2,X04 Debugging skills transferable,Access to proposed skills,hardware burden,Medium,Real availability
+A1-Reuse,A1,Reuse,10,3,Q15 Assertion format reusable,Second team can adopt,device clocks differ,Low,Switch cost
+A1-Expansion,A1,Expansion,5,3,EXEC Could inform runtime adapters,Adjacent need recurs,may remain QA only,Low,Second use case
+A1-Defense,A1,Defense,5,2,CV-04 Cross-profile histories possible,Learning remains usable,platform observability stronger,Low,Copy cost
+A1-Speed,A1,Speed,5,2,X04 Ten pairs scoped,Permissions obtainable,access delay unknown,Medium,Calendar delay
+B-Problem,B,Problem,15,2,Q03 Q12 State failures exist,Reported failures recur,no shared residual requirement,Medium,Present incidence
+B-Increment,B,Increment,15,2,X10 Repair saved bytes locally,Fair comparison available,adaptive controls untested,Low,Avoided work
+B-Vision,B,Vision,10,5,STATE LOGIC Direct compute and rules,Founder intent holds,no proof they must bundle,High,Founder tradeoffs
+B-Feasibility,B,Feasibility,10,3,X13 X14 Recovery and exit locally,Pinned setup available,no independent trust,Medium,Independent repeatability
+B-Commercial,B,Commercial,15,1,CV-10 No separate payer,Same buyer and payer,incumbents already sell hosting,High,Approved spend
+B-Team,B,Team,10,2,V03 Local log feasible,Access to proposed skills,competing writers unresolved,Medium,Real availability
+B-Reuse,B,Reuse,10,4,X14 Two clients,Second team can adopt,same author and one write,Medium,Switch cost
+B-Expansion,B,Expansion,5,5,CHAIN X06 Multiple potential consumers,Adjacent need recurs,only one shared schema,Medium,Second use case
+B-Defense,B,Defense,5,2,X05 Recovery policy might differentiate,Learning remains usable,ordinary transactions passed,Low,Copy cost
+B-Speed,B,Speed,5,2,X10 Cheap simulation,Permissions obtainable,representative load needs operators,Medium,Calendar delay
+C-Problem,C,Problem,15,1,WORLD No repeated user outcome,Reported failures recur,instructor workflow is plausible,High,Present incidence
+C-Increment,C,Increment,15,1,X13 No comparison with saved classes,Fair comparison available,recovery worked,Low,Avoided work
+C-Vision,C,Vision,10,4,WORLD LINK Direct first-party fit,Founder intent holds,uncertain extraction,High,Founder tradeoffs
+C-Feasibility,C,Feasibility,10,2,X13 Synthetic state works,Pinned setup available,no user study,Medium,Independent repeatability
+C-Commercial,C,Commercial,15,1,CITIZEN No buyer or retention,Same buyer and payer,institutional bundles exist,High,Approved spend
+C-Team,C,Team,10,1,CV-11 Content and safety burden,Access to proposed skills,small desktop trial possible,Medium,Real availability
+C-Reuse,C,Reuse,10,1,DUAL No external reuse,Second team can adopt,later extraction possible,Low,Switch cost
+C-Expansion,C,Expansion,5,2,LINK Could reveal private-room needs,Adjacent need recurs,captive workload,Low,Second use case
+C-Defense,C,Defense,5,1,CV-08 No network effect,Learning remains usable,original lessons could help,Low,Copy cost
+C-Speed,C,Speed,5,1,WORLD Longitudinal evidence costly,Permissions obtainable,short demo cheap,Medium,Calendar delay
+D-Problem,D,Problem,15,3,Q08 CV-02 Targets reported losses,Reported failures recur,present incidence unknown,Medium,Present incidence
+D-Increment,D,Increment,15,2,CV-09 Can prevent waste,Fair comparison available,no developer outcome,Low,Avoided work
+D-Vision,D,Vision,10,2,DUAL Protects options,Founder intent holds,creates no infrastructure,Medium,Founder tradeoffs
+D-Feasibility,D,Feasibility,10,4,CV-09 Interview protocol ready,Pinned setup available,access unknown,Medium,Independent repeatability
+D-Commercial,D,Commercial,15,1,CV-05 No buyer proof,Same buyer and payer,direct interviews may help,High,Approved spend
+D-Team,D,Team,10,5,CV-06 No engineering spend needed,Access to proposed skills,founder time scarce,Medium,Real availability
+D-Reuse,D,Reuse,10,2,CV-02 Reusable acceptance questions,Second team can adopt,no code,Low,Switch cost
+D-Expansion,D,Expansion,5,2,CV-10 Can redirect strategy,Adjacent need recurs,builds no shared asset,Low,Second use case
+D-Defense,D,Defense,5,1,CV-08 No proprietary distinction,Learning remains usable,knowledge may accumulate,High,Copy cost
+D-Speed,D,Speed,5,5,CV-09 Stop after two rounds,Permissions obtainable,inability to recruit is ambiguous,Medium,Calendar delay

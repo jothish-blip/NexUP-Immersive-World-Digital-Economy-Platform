@@ -1,0 +1,12 @@
+ID,name,version,license_context,installation,purpose_limit,alternative
+M5-005,macOS,27.2.1,Apple proprietary,Preinstalled,arm64 local only,Other host untested
+PY,Python,3.15.2,PSF,Preinstalled,Local harness and processes,Node
+SQ,SQLite,3.53.4,Public domain,Python binding,Local transactions,JSON
+NP,NumPy,2.5.5,BSD-3-Clause plus bundled notices,Preinstalled,CPU vectors and simulation,Scalar math
+JS,Node,26.13.1,MIT plus third-party notices,Preinstalled,Headless execution,Browser outside scope
+PM,npm,11.20.0,Artistic-2.0 and dependency terms,Preinstalled,"Install only, 8 s",Offline cache
+L051,@babylonjs/core,8.0.0,Apache-2.0,npm ci from lock,X01 X08 headless only,Other loader or native host
+L052,@babylonjs/loaders,8.0.0,Apache-2.0,npm ci from lock,X01 headless only,Other loader or native host
+L053,babylonjs-gltf2interface,8.56.2,Apache-2.0,npm ci from lock,X01 headless only,Other loader or native host
+L054,gltf-validator,2.0.0-dev.3.10,Apache-2.0,npm ci from lock,X01 headless only,Other loader or native host
+L055,three,0.185.1,MIT,npm ci from lock,X01 X08 headless only,Other loader or native host

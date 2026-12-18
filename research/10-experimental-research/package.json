@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@babylonjs/core": "8.0.0",
+    "@babylonjs/loaders": "8.0.0",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "three": "0.185.1"
+  }
+}

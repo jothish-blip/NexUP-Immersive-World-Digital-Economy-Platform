@@ -1,0 +1,10 @@
+ID,team,range,contributors,hours,assumed_USD_per_hour,weeks_20h_each,research_support_USD,hardware_USD,infrastructure_USD,nonlabor_USD,economic_total_USD,basis
+Solo-Low,Solo,Low,1,40,35,2.0,0,0,0,0,1400,"Planning assumption S16, R13"
+Solo-Base,Solo,Base,1,80,35,4.0,300,0,0,300,3100,"Planning assumption S16, R13"
+Solo-High,Solo,High,1,120,35,6.0,800,0,0,800,5000,"Planning assumption S16, R13"
+Pair-Low,Pair,Low,2,100,50,2.5,300,0,0,300,5300,"Planning assumption S16, R13"
+Pair-Base,Pair,Base,2,180,50,4.5,700,0,0,700,9700,"Planning assumption S16, R13"
+Pair-High,Pair,High,2,300,50,7.5,1400,500,0,1900,16900,"Planning assumption S16, R13"
+Specialist-Low,Specialist,Low,4,400,75,5.0,1000,1000,0,2000,32000,"Planning assumption S16, R13"
+Specialist-Base,Specialist,Base,4,800,75,10.0,3000,4000,500,7500,67500,"Planning assumption S16, R13"
+Specialist-High,Specialist,High,4,1600,75,20.0,6000,10000,2000,18000,138000,"Planning assumption S16, R13"

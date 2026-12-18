@@ -1,0 +1,11 @@
+ID,area,provisional,alternative,rationale,risk_reopen,skill_and_resource,evidence
+T01,Language,JavaScript,Python bridge or TypeScript build,One language across both readers,Add typed tooling if schema errors dominate,"JS familiarity, low build cost",X01
+T02,Runtime,Node 26.13.1 research pin,Browser or desktop engine,Recorded M5 execution,Visible playback needs a new protocol,"Headless debugging, one process per trial",X08
+T03,Persistence,Read-only inputs and atomic result files,SQLite or object service,No shared mutable state required,Use transactions for multiple writers,"Low, local workspace",X05
+T04,Execution,One deterministic batch per delivery,Scheduler or queue,No background deadlines,Revisit only for repeated queued jobs,"Low, serial",X06
+T05,Network,Offline after approved install,Hosted API,Avoids sending assets,Cannot demonstrate remote CI,No hosting,X02
+T06,Access,Operator-owned isolated workspace,Managed identity,Single authorized reviewer per copy,"No tenant guarantees, reject remote inputs",File permissions and isolation review,X12
+T07,Testing,Khronos validator 2.0.0-dev.3.10 and direct assertions,Viewer-only review,Keep validation and human adjudication distinct,Development pin requires retest on change,Artist plus reviewer,L054
+T08,Integration,Local command and JSON,Host plugin or SDK,Simple exit and explicit statuses,Editor convenience untested,One independent integrator per team,X14
+T09,Observation,Three.js 0.185.1 and Babylon.js 8.0.0,"Godot, Blender or native target",Two locally exercised loaders,Headless values cannot prove pixels,Host adapter expertise,L051 L052 L055
+T10,Reproduction,"Lockfile, fixture hashes and fresh processes",Container or hosted CI,Existing machine and local records,Second OS compatibility unknown,Record versions and cache limits,R13 X01

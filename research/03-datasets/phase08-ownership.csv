@@ -1,0 +1,16 @@
+ID,capability,decision,reuse_or_alternative,responsibility,risk_and_exit,reconsider_when,evidence
+OWNERSHIP01,Graphics,Integrate,Godot or Unity renderer,Host draws and profiles,Engine terms and shader drift. Retain source materials,Native presentation fails a documented workload,R05
+OWNERSHIP02,Physics,Use,Host solver,Application owns tolerances,Pin solver and export constraints. No equivalent replay assumed,Approved reference task fails,X09
+OWNERSHIP03,Storage,Use,SQLite or managed SQL,Owner selects durability,Provider backup lock. Export schema and verify restoration,Migration loses acknowledged work,X05
+OWNERSHIP04,Networking,Integrate,WebRTC or hosted rooms,Separate transient and durable delivery,"Relay, availability and terms. Preserve independent state request",Loss or recovery fails declared target,C28 X10
+OWNERSHIP05,AI models,Defer,Scripts and approved hints,Operator reviews quality and context,"Weights, data rights and service retention. Keep script fallback",Controlled quality benefit after total costs,X07
+OWNERSHIP06,Spatial formats,Use,glTF or USD,Document units and lost semantics,Extension support varies. Retain original author source,Specific mapping fails in required hosts,RA18 C06
+OWNERSHIP07,Runtime integration,Extend,Native handlers or thin adapters,Version host events,Plugin breakage. Preserve direct host path,Independent maintainers show less repeated editing,X08
+OWNERSHIP08,World behavior,Research,Deadlines or native rules,Investigate ordered effects,Rule changes invalidate replay. Export versioned outcomes,Intermediate transitions demonstrably matter,V01 V02
+OWNERSHIP09,Developer interface,Specialize,Shared script versus scoped comparison report,Candidate owned typed observation only,Adapter burden. Export plain report and remove tool,Drop on parity with scripts or failed DV1,X01 S04
+OWNERSHIP10,State continuity,Research,Native save versus validated generation,Study object and revision semantics,Schema drift. Offer readable export with omissions,Two independent migration gaps persist,X05
+OWNERSHIP11,Recovery,Integrate,Backup service plus independent checkpoints,Application reconciles effects,Account compromise. Retain separately controlled evidence,Restore violates loss objective,NE03 V03
+OWNERSHIP12,Security policy,Extend,Identity provider and scoped application policy,Grant and audience decisions,Provider IDs change. Rebind explicitly and revoke old sessions,Tenant boundary cannot be verified,X12 NA05
+OWNERSHIP13,New general engine or OS,Reject,Existing host and device OS,No replacement remit,Excess engineering and distribution burden,Only revisit after documented unavoidable host gap,S01
+OWNERSHIP14,Physical reference,Research,Native anchor or manual unbound view,Freshness and consent rules,Provider maps may not export. Unbind and reacquire,Calibration and bystander safeguards independently supported,X03 X11
+OWNERSHIP15,Creator service,Defer,Curated releases,First party moderation,Rights disputes and takedowns. Retain withdrawal history,Demonstrated repeat publishing and funded moderation,WORLD CV-06

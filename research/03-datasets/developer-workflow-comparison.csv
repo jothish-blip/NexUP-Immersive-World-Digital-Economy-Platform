@@ -1,0 +1,14 @@
+ID,stage,tools,provided_by_existing,developer_responsibility,hypothetical_change,value_required,evidence
+WF01,Plan,Design brief and acceptance sheet,Record task and constraints,"Choose repeat task, audience and failure cost",Identify observable acceptance field,Two applications need same rule,S05
+WF02,Choose technology,"Unity, Unreal, Godot or web stack",Engine or library primitives,Select runtime and device profile,Check reader eligibility first,Avoid unsupported setup,Q01
+WF03,Create environment,Blender and host editor,Model and scene hierarchy,"Set units, scale, anchors and naming",Reserve stable object identity,Fewer ambiguous selections,Q03
+WF04,Prepare assets,Blender glTF export or USD composition,Serialize content,Select supported export options and intended losses,Compare actual source with declared requirement,Catch pre-import loss,RA18 C06
+WF05,Configure object,Three.js or Babylon.js loader,Read node data,Bind node to lesson behavior,Observe named property in both readers,Avoid duplicate edits,X01
+WF06,Program logic,"C#, Blueprints or engine scripts",Game and application event flow,Define progression and ordering,MC could map one condition,Reduce change effort,X08
+WF07,Interaction and sound,Unity XR tools or WebXR plus host audio,Input events and spatial mix,"Choose actions, feedback and accessibility",No MA runtime action,Host still passes input and audio checks,B31 C11 B20
+WF08,Physics and simulation,Engine physics solver,Motion and collision,Define fidelity and timing,No MA solver work,Retain independent tolerances,X09
+WF09,Save progress,SQLite or managed storage,Transactions and persistence,Define version migration and recovery,MB could restore logical IDs,No lost or stale objects,X05
+WF10,Networking,Managed multiplayer and backend,Transport and state distribution,"Choose authority, policy and conflict handling","No MA network, possible later repair",Converge with realistic faults,Q12 X10
+WF11,Test,"Validator, reference viewer, scripts and native logs",Format and task checks,Adjudicate failures and repeat,Run MA alongside best local controls,Less labor at equal quality,X01 S18
+WF12,Device integration,"Godot OpenXR, Unreal OpenXR or browser XR",Sessions and poses when available,"Check hardware, extensions, comfort and permissions",Keep physical tests separate,No unsupported compatibility claims,C03 B15 X04
+WF13,Ship and maintain,"Version control, release tools and cloud hosting",Build and delivery mechanisms,"Pin, monitor, diagnose and roll back",Archive minimal report with version pair,Cheaper repeat checks after upgrades,Q16 Q17

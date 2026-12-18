@@ -1,0 +1,10 @@
+ID,candidate,scenario,scope,roles,person_hours,assumed_USD_hour,nonlabor_allowance_USD,economic_total_USD,ideal_pair_weeks,evidence
+MA-Low,MA,Low,"Two reader comparison, local M5, no hosting",Tools engineer and artist,100,50,300,5300,2.5,S16 X01
+MA-Base,MA,Base,"Two reader comparison, local M5, no hosting",Tools engineer and artist,180,50,700,9700,4.5,S16 X01
+MA-High,MA,High,"Two reader comparison, local M5, no hosting",Tools engineer and artist,300,50,1900,16900,7.5,S16 X01
+MB-Low,MB,Low,"Local migration and restore, no shared service",Systems and application engineers,160,55,400,9200,4.0,X05 X13
+MB-Base,MB,Base,"Local migration and restore, no shared service",Systems and application engineers,300,55,1200,17700,7.5,X05 X13
+MB-High,MB,High,"Local migration and restore, no shared service",Systems and application engineers,520,55,3000,31600,13.0,X05 X13
+MC-Low,MC,Low,"Two host event mappings, no native devices",Host integrator and technical designer,140,55,400,8100,3.5,X08 S08
+MC-Base,MC,Base,"Two host event mappings, no native devices",Host integrator and technical designer,260,55,900,15200,6.5,X08 S08
+MC-High,MC,High,"Two host event mappings, no native devices",Host integrator and technical designer,440,55,2500,26700,11.0,X08 S08

@@ -1,0 +1,105 @@
+{"id": "X06-V01", "expected": [17, ["A", "B"], 1], "actual": [12, ["B"], 1], "passed": false}
+{"id": "X06-V02", "expected": [15, ["A"], 1], "actual": [20, ["A", "A"], 1], "passed": false}
+{"id": "X05-V03", "expected": "rejected", "actual": 999, "passed": false}
+{"id": "X11-V04", "expected": null, "actual": [3.0, 1.0], "passed": false}
+{"id": "X11-V05", "expected": null, "actual": ["nan", 1.0], "passed": false}
+{"id": "X06-order-tick", "expected": 0, "actual": 24, "passed": false}
+{"id": "X06-order-lazy", "expected": 0, "actual": 24, "passed": false}
+{"id": "X06-order-scheduled", "expected": 0, "actual": 24, "passed": false}
+{"id": "X06-out-of-order", "expected": [17, ["C", "A"], 1], "actual": [17, ["C", "A"], 1], "passed": true}
+{"id": "X06-conflict", "expected": "rejected", "actual": {"value": 11, "version": 1, "seen": ["A"], "lit": false}, "passed": false}
+{"id": "X06-cross-conflict", "expected": "rejected", "actual": {"value": 27, "version": 5, "seen": ["A", "A"], "lit": false}, "passed": false}
+{"id": "X06-late", "expected": "rejected", "actual": {"value": 15, "version": 1, "seen": ["A"], "lit": false}, "passed": false}
+{"id": "X06-replay", "expected": [15, ["A"], 1], "actual": [15, ["A"], 1], "passed": true}
+{"id": "X06-rule-version", "expected": "rejected", "actual": {"value": 7, "version": 1, "seen": ["Q"], "lit": false}, "passed": false}
+{"id": "X06-restart-json", "expected": [19, ["A", "R"], 3], "actual": [24, ["A", "A", "R"], 3], "passed": false}
+{"id": "X06-restart-sqlite", "expected": [19, ["A", "R"], 3], "actual": [24, ["A", "A", "R"], 3], "passed": false}
+{"id": "X05-missing", "expected": "rejected", "actual": 0, "passed": false}
+{"id": "X05-truncated", "expected": "rejected", "actual": "rejected", "passed": true}
+{"id": "X05-duplicate", "expected": "rejected", "actual": "rejected", "passed": true}
+{"id": "X05-gap", "expected": "rejected", "actual": "rejected", "passed": true}
+{"id": "X05-conflict", "expected": "rejected", "actual": "rejected", "passed": true}
+{"id": "X05-extra", "expected": "rejected", "actual": 123, "passed": false}
+{"id": "X05-corrupt", "expected": "rejected", "actual": "rejected", "passed": true}
+{"id": "X05-snapshot-False", "expected": "rejected", "actual": {"objects": [{"id": 0, "owner": "group0", "parent": null, "rotation": [0, 0, 0, 1], "tag": "lamp", "xyz": [123, 0, 0]}, {"id": 1, "owner": "group1", "parent": 0, "rotation": [0, 0, 0, 1], "tag": "lamp", "xyz": [1, 1, -1]}, {"id": 2, "owner": "group2", "parent": 0, "rotation": [0, 0, 0, 1], "tag": "lamp", "xyz": [2, 2, -2]}], "rev": 1, "schema": 2}, "passed": false}
+{"id": "X05-snapshot-True", "expected": "rejected", "actual": "rejected", "passed": true}
+{"id": "X05-schema", "expected": "rejected", "actual": "rejected", "passed": true}
+{"id": "X05-negative-index", "expected": false, "actual": true, "passed": false}
+{"id": "X05-stale", "expected": false, "actual": false, "passed": true}
+{"id": "X05-interrupt-json", "expected": true, "actual": true, "passed": true}
+{"id": "X05-interrupt-sqlite", "expected": true, "actual": true, "passed": true}
+{"id": "X11-posinf", "expected": null, "actual": ["inf", "nan"], "passed": false}
+{"id": "X11-neginf", "expected": null, "actual": ["nan", "-inf"], "passed": false}
+{"id": "X11-angle", "expected": null, "actual": ["nan", "nan"], "passed": false}
+{"id": "X11-offset", "expected": null, "actual": ["inf", 1.0], "passed": false}
+{"id": "X11-overflow", "expected": null, "actual": ["inf", 0.0], "passed": false}
+{"id": "X11-conf", "expected": null, "actual": [3.0, 1.0], "passed": false}
+{"id": "X11-negative", "expected": null, "actual": null, "passed": true}
+{"id": "X11-bool", "expected": null, "actual": [3.0, 1.0], "passed": false}
+{"id": "X11-text", "expected": null, "actual": {"exception": "TypeError", "detail": "'<' not supported between instances of 'str' and 'float'"}, "passed": false}
+{"id": "X11-missing", "expected": null, "actual": {"exception": "TypeError", "detail": "cannot unpack non-iterable NoneType object"}, "passed": false}
+{"id": "X11-string", "expected": null, "actual": {"exception": "TypeError", "detail": "can't multiply sequence by non-int of type 'float'"}, "passed": false}
+{"id": "X11-short", "expected": null, "actual": {"exception": "ValueError", "detail": "not enough values to unpack (expected 2, got 1)"}, "passed": false}
+{"id": "X11-long", "expected": null, "actual": {"exception": "ValueError", "detail": "too many values to unpack (expected 2, got 3)"}, "passed": false}
+{"id": "X11-flag", "expected": null, "actual": [3.0, 1.0], "passed": false}
+{"id": "X11-schema", "expected": null, "actual": [3.0, 1.0], "passed": false}
+{"id": "X11-frame", "expected": null, "actual": [3.0, 1.0], "passed": false}
+{"id": "X11-map", "expected": null, "actual": null, "passed": true}
+{"id": "X11-revision", "expected": null, "actual": null, "passed": true}
+{"id": "X11-obj", "expected": null, "actual": null, "passed": true}
+{"id": "X11-site", "expected": null, "actual": null, "passed": true}
+{"id": "X11-ref", "expected": null, "actual": null, "passed": true}
+{"id": "X11-missing-angle", "expected": null, "actual": {"exception": "KeyError", "detail": "'angle'"}, "passed": false}
+{"id": "X11-missing-point", "expected": null, "actual": {"exception": "KeyError", "detail": "'point'"}, "passed": false}
+{"id": "X11-missing-ref", "expected": null, "actual": {"exception": "KeyError", "detail": "'ref'"}, "passed": false}
+{"id": "X11-missing-confidence", "expected": null, "actual": {"exception": "KeyError", "detail": "'confidence'"}, "passed": false}
+{"id": "X11-missing-id", "expected": null, "actual": {"exception": "KeyError", "detail": "'id'"}, "passed": false}
+{"id": "X11-missing-site", "expected": null, "actual": {"exception": "KeyError", "detail": "'site'"}, "passed": false}
+{"id": "X11-missing-revision", "expected": null, "actual": {"exception": "KeyError", "detail": "'revision'"}, "passed": false}
+{"id": "X11-missing-offset", "expected": null, "actual": {"exception": "KeyError", "detail": "'offset'"}, "passed": false}
+{"id": "X11-missing-present", "expected": null, "actual": {"exception": "KeyError", "detail": "'present'"}, "passed": false}
+{"id": "X11-missing-map", "expected": null, "actual": {"exception": "KeyError", "detail": "'map'"}, "passed": false}
+{"id": "X11-valid", "expected": [3, 1], "actual": [3.0, 1.0], "passed": true}
+{"id": "X11-project", "expected": null, "actual": {"exception": "ValueError", "detail": "expected a finite input, got inf"}, "passed": false}
+{"id": "X10-equal", "expected": [false, [[3, 40]]], "actual": [false, [[3, 40]]], "passed": true}
+{"id": "X10-duplicate", "expected": [false, [[3, 40]]], "actual": [false, [[3, 40]]], "passed": true}
+{"id": "X10-stale", "expected": [false, [[3, 40]]], "actual": [false, [[3, 40]]], "passed": true}
+{"id": "X10-negative", "expected": [false, [[3, 40]]], "actual": [true, [[4, 1]]], "passed": false}
+{"id": "X10-invalid", "expected": [false, [[3, 40]]], "actual": [true, [[4, "nan"]]], "passed": false}
+{"id": "X10-badrev", "expected": [false, [[3, 40]]], "actual": [false, [[3, 40]]], "passed": true}
+{"id": "X10-type", "expected": [false, [[3, 40]]], "actual": {"exception": "TypeError", "detail": "'>=' not supported between instances of 'int' and 'str'"}, "passed": false}
+{"id": "X10-short", "expected": [false, [[3, 40]]], "actual": {"exception": "ValueError", "detail": "not enough values to unpack (expected 3, got 2)"}, "passed": false}
+{"id": "X10-lost-repair", "expected": false, "actual": false, "passed": true}
+{"id": "X10-reconnect", "expected": true, "actual": true, "passed": true}
+{"id": "X12-stale", "expected": false, "actual": false, "passed": true}
+{"id": "X12-revoked", "expected": false, "actual": false, "passed": true}
+{"id": "X12-tenant", "expected": false, "actual": false, "passed": true}
+{"id": "X12-expiry", "expected": false, "actual": false, "passed": true}
+{"id": "X12-invalid", "expected": false, "actual": true, "passed": false}
+{"id": "X12-bool", "expected": false, "actual": true, "passed": false}
+{"id": "X12-badgrant", "expected": false, "actual": true, "passed": false}
+{"id": "X12-missing", "expected": false, "actual": {"exception": "KeyError", "detail": "'tenant'"}, "passed": false}
+{"id": "X12-mode", "expected": false, "actual": true, "passed": false}
+{"id": "X12-conflict", "expected": [1, "a"], "actual": [1, "a"], "passed": true}
+{"id": "X13-invalid", "expected": "rejected", "actual": {"objects": [{"id": -1}], "rev": 0, "schema": 2}, "passed": false}
+{"id": "X13-swap-isolation-projection", "expected": [true, true, true], "actual": [true, true, true], "passed": true}
+{"id": "X14-version-json", "expected": ["version", "missing"], "actual": ["version", "missing"], "passed": true}
+{"id": "X14-version-sqlite", "expected": ["version", "missing"], "actual": ["version", "missing"], "passed": true}
+{"id": "X05-retain-json-0", "expected": true, "actual": true, "passed": true, "measurements": {"kind": "json", "trial": 0, "bytes": 98638, "save_ms": 4.580833, "read_all_ms": 2.855167, "exact": true}}
+{"id": "X05-retain-sqlite-0", "expected": true, "actual": true, "passed": true, "measurements": {"kind": "sqlite", "trial": 0, "bytes": 143360, "save_ms": 11.333542, "read_all_ms": 3.071458, "exact": true}}
+{"id": "X05-retain-log-0", "expected": true, "actual": true, "passed": true, "measurements": {"kind": "log", "trial": 0, "bytes": 3457, "save_ms": 0.246625, "read_all_ms": 1.074958, "exact": true}}
+{"id": "X05-retain-json-1", "expected": true, "actual": true, "passed": true, "measurements": {"kind": "json", "trial": 1, "bytes": 98638, "save_ms": 4.608208, "read_all_ms": 1.93875, "exact": true}}
+{"id": "X05-retain-sqlite-1", "expected": true, "actual": true, "passed": true, "measurements": {"kind": "sqlite", "trial": 1, "bytes": 143360, "save_ms": 9.897791, "read_all_ms": 3.166667, "exact": true}}
+{"id": "X05-retain-log-1", "expected": true, "actual": true, "passed": true, "measurements": {"kind": "log", "trial": 1, "bytes": 3457, "save_ms": 0.300042, "read_all_ms": 1.099167, "exact": true}}
+{"id": "X05-retain-json-2", "expected": true, "actual": true, "passed": true, "measurements": {"kind": "json", "trial": 2, "bytes": 98638, "save_ms": 4.664, "read_all_ms": 1.733667, "exact": true}}
+{"id": "X05-retain-sqlite-2", "expected": true, "actual": true, "passed": true, "measurements": {"kind": "sqlite", "trial": 2, "bytes": 143360, "save_ms": 10.737917, "read_all_ms": 3.012958, "exact": true}}
+{"id": "X05-retain-log-2", "expected": true, "actual": true, "passed": true, "measurements": {"kind": "log", "trial": 2, "bytes": 3457, "save_ms": 0.225, "read_all_ms": 1.14125, "exact": true}}
+{"id": "X05-retain-json-3", "expected": true, "actual": true, "passed": true, "measurements": {"kind": "json", "trial": 3, "bytes": 98638, "save_ms": 4.713208, "read_all_ms": 1.783084, "exact": true}}
+{"id": "X05-retain-sqlite-3", "expected": true, "actual": true, "passed": true, "measurements": {"kind": "sqlite", "trial": 3, "bytes": 143360, "save_ms": 9.715291, "read_all_ms": 3.079, "exact": true}}
+{"id": "X05-retain-log-3", "expected": true, "actual": true, "passed": true, "measurements": {"kind": "log", "trial": 3, "bytes": 3457, "save_ms": 0.232875, "read_all_ms": 1.108208, "exact": true}}
+{"id": "X05-retain-json-4", "expected": true, "actual": true, "passed": true, "measurements": {"kind": "json", "trial": 4, "bytes": 98638, "save_ms": 4.546291, "read_all_ms": 1.788542, "exact": true}}
+{"id": "X05-retain-sqlite-4", "expected": true, "actual": true, "passed": true, "measurements": {"kind": "sqlite", "trial": 4, "bytes": 143360, "save_ms": 10.7795, "read_all_ms": 3.035917, "exact": true}}
+{"id": "X05-retain-log-4", "expected": true, "actual": true, "passed": true, "measurements": {"kind": "log", "trial": 4, "bytes": 3457, "save_ms": 0.235875, "read_all_ms": 1.074625, "exact": true}}
+{"id": "X05-retain-json-5", "expected": true, "actual": true, "passed": true, "measurements": {"kind": "json", "trial": 5, "bytes": 98638, "save_ms": 4.995458, "read_all_ms": 1.870958, "exact": true}}
+{"id": "X05-retain-sqlite-5", "expected": true, "actual": true, "passed": true, "measurements": {"kind": "sqlite", "trial": 5, "bytes": 143360, "save_ms": 10.579792, "read_all_ms": 3.228792, "exact": true}}
+{"id": "X05-retain-log-5", "expected": true, "actual": true, "passed": true, "measurements": {"kind": "log", "trial": 5, "bytes": 3457, "save_ms": 0.23575, "read_all_ms": 1.067917, "exact": true}}

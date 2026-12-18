@@ -1,0 +1,340 @@
+diff --git b/research/00-program/decision-register.md a/research/00-program/decision-register.md
+index 4de5b9e..936c763 100644
+--- b/research/00-program/decision-register.md
++++ a/research/00-program/decision-register.md
+@@ -1,15 +1,3 @@
+-# Decision register · NEXUP-RD-009
+-
+-14 December 2026
+-
+-Preserve the two-layer vision. All three initial candidates remain provisional. No founder approval, provider, company form, price, licence, business model or capital allocation has been selected. [Consolidated open decisions](../15-final-research-consolidation/outstanding-decisions.md). Phase 09 and final research consolidation are complete for founder review. The authorized research-only program ends here. Phase 02B actual learning, Phase 06 approval, genuine developer and commercial evidence, independent technical and physical validation, proof, prototype, infrastructure, launch and commercialization remain separate and pending. Zero qualified responses. No new phase or execution authority.
+-
+-[Final library](../15-final-research-consolidation/README.md)
+-
+----
+-
+-## Historical record · earlier statements describe their own release
+-
+ # Decision register · NEXUP-RD-008
+ 
+ 14 December 2026
+diff --git b/research/00-program/master-roadmap.md a/research/00-program/master-roadmap.md
+index a19147c..6aa352b 100644
+--- b/research/00-program/master-roadmap.md
++++ a/research/00-program/master-roadmap.md
+@@ -5,15 +5,15 @@
+ | 00 | Foundational Research | Completed |
+ | 01 | Research Correction & Improvement | Completed |
+ | 02A | Educational Preparation | Completed |
+-| 02B | Founder Education | Actual learning pending |
++| 02B | Founder Education | Paused |
+ | 03 | Problem & Opportunity Discovery | Completed |
+ | 04 | Commercial Research & Strategic Reconciliation | Desk research completed |
+-| 05 | Experimental Research & Technical Validation | Authorized local research complete. Wider validation pending |
++| 05 | Experimental Research & Technical Validation | Local research and independent correction review accepted |
+ | 06 | Strategic direction | Strategic research complete for review. Understanding, approval and developer validation outstanding |
+ | 07 | MVP and developer platform research | Research complete for review. Prototype and proof of concept unstarted and unauthorized |
+ | 08 | Technology and infrastructure research | Authorized research complete for review. Infrastructure development unstarted and unauthorized |
+-| 09 | Business and ecosystem research | Desk research and final consolidation complete for review |
++| 09 | Business and ecosystem research | Pending subsequent authorization. No commercialization or ecosystem expansion authorized |
+ 
+-14 December 2026 · NEXUP-RD-009. Phase 09 and final research consolidation are complete for founder review. The authorized research-only program ends here. Phase 02B actual learning, Phase 06 approval, genuine developer and commercial evidence, independent technical and physical validation, proof, prototype, infrastructure, launch and commercialization remain separate and pending. Zero qualified responses. No new phase or execution authority.
++14 December 2026 · NEXUP-RD-008. Phase 08 technology and infrastructure research is complete for founder review. No infrastructure construction, product, proof, prototype or validation was authorized. Phase 02B remains paused. Phase 06 approval and genuine developer validation remain outstanding, with zero qualified responses. Phase 07 research is complete. Phase 09 business and ecosystem research is pending separate authorization.
+ 
+-The original implementation objectives remain open. Research completion does not settle investment, development or commercialization. [Decisions](../15-final-research-consolidation/outstanding-decisions.md) · [Evidence](../15-final-research-consolidation/outstanding-validation.md)
++Original implementation objectives remain open. Preserve founder understanding, recorded selection, independent technical evidence, primary commercial evidence and separate investment decisions. [Charter](../13-technology-infrastructure-research/assignment-charter.md) · [Founder decisions](../11-strategic-direction/selection/decision-status.md) · [Phase 09 questions](../13-technology-infrastructure-research/final-reports/phase-09-research-handoff.md)
+diff --git b/research/00-program/repository-consolidation.md a/research/00-program/repository-consolidation.md
+index 193ec5d..b74f1b0 100644
+--- b/research/00-program/repository-consolidation.md
++++ a/research/00-program/repository-consolidation.md
+@@ -1,19 +1,3 @@
+-# Repository consolidation · NEXUP-RD-009
+-
+-14 December 2026
+-
+-The incoming NEXUP-RD-008 archive matched all 540 parent files, including 338 Markdown documents, 97 CSV datasets and 274 registered sources. NEXUP-RD-009 contains 586 research files, 359 Markdown documents, 121 CSV datasets and 291 source records. There are 46 additions, ten modified records and zero deletions.
+-
+-530 parent files remain byte-identical. The [reverse patch](NEXUP-RD-008-reverse.patch) restores the other ten in a disposable extracted copy by applying it at the NexUP root with git apply. Compare all 540 parent paths. Git retains the exact earlier tree. The R1 inventory updates only eight administrative and source digests. No research program code was run. All earlier source rows, scores, trial logs and corrections are preserved. There are 280 measured runs, 6,560 recorded values, 105 corrected checks and zero qualified developer responses.
+-
+-Release criteria include local Markdown file targets, CSV row shape, new record identifiers and evidence codes, learning coverage, cost calculations, R1 digests, exact ZIP paths, CRC, byte comparison and parent reconstruction. External web verification is limited to the documented research scope. Replace the sole archive only after successful checks. No superseded folder was present. Git internals and Finder metadata are excluded.
+-
+-[Final library](../15-final-research-consolidation/README.md)
+-
+----
+-
+-## Historical record · earlier statements describe their own release
+-
+ # Repository consolidation · NEXUP-RD-008
+ 
+ 14 December 2026
+diff --git b/research/00-program/research-charter.md a/research/00-program/research-charter.md
+index 223c58f..d3aa139 100644
+--- b/research/00-program/research-charter.md
++++ a/research/00-program/research-charter.md
+@@ -1,15 +1,3 @@
+-# Research charter · NEXUP-RD-009
+-
+-14 December 2026
+-
+-The final authorized assignment covers desk research, business scenarios, learning materials and documentation only. Phase 09 and final research consolidation are complete for founder review. The authorized research-only program ends here. Phase 02B actual learning, Phase 06 approval, genuine developer and commercial evidence, independent technical and physical validation, proof, prototype, infrastructure, launch and commercialization remain separate and pending. Zero qualified responses. No new phase or execution authority.
+-
+-[Final library](../15-final-research-consolidation/README.md)
+-
+----
+-
+-## Historical record · earlier statements describe their own release
+-
+ # Research charter · NEXUP-RD-008
+ 
+ 14 December 2026
+diff --git b/research/00-program/research-status.md a/research/00-program/research-status.md
+index ee3a2c7..f25cac2 100644
+--- b/research/00-program/research-status.md
++++ a/research/00-program/research-status.md
+@@ -1,15 +1,3 @@
+-# Research status · NEXUP-RD-009
+-
+-14 December 2026
+-
+-Phase 09 and final research consolidation are complete for founder review. The authorized research-only program ends here. Phase 02B actual learning, Phase 06 approval, genuine developer and commercial evidence, independent technical and physical validation, proof, prototype, infrastructure, launch and commercialization remain separate and pending. Zero qualified responses. No new phase or execution authority.
+-
+-[Final library](../15-final-research-consolidation/README.md)
+-
+----
+-
+-## Historical record · earlier statements describe their own release
+-
+ # Research status · NEXUP-RD-008
+ 
+ 14 December 2026
+diff --git b/research/00-program/revision-changelog.md a/research/00-program/revision-changelog.md
+index 3d92569..a47b00a 100644
+--- b/research/00-program/revision-changelog.md
++++ a/research/00-program/revision-changelog.md
+@@ -1,15 +1,3 @@
+-# Revision changelog · NEXUP-RD-009
+-
+-14 December 2026
+-
+-Added 21 Markdown documents, 24 structured tables and one parent restoration patch. Added 17 source records. Revised the single 20-chapter guide, cumulative index, six program records, source register and R1 inventory. All earlier experimental and scoring data remain unchanged.
+-
+-[Final library](../15-final-research-consolidation/README.md)
+-
+----
+-
+-## Historical record · earlier statements describe their own release
+-
+ # Revision changelog · NEXUP-RD-008
+ 
+ 14 December 2026
+diff --git b/research/03-datasets/source-verification-register.csv a/research/03-datasets/source-verification-register.csv
+index fb4bb1a..3df2bcb 100644
+--- b/research/03-datasets/source-verification-register.csv
++++ a/research/03-datasets/source-verification-register.csv
+@@ -273,20 +273,3 @@ ND01,RoomPlan,Apple,Undated,2026-12-14,https://developer.apple.com/documentation
+ ND02,Digital twins and the twin graph,Microsoft,Undated,2026-12-14,https://learn.microsoft.com/en-us/azure/digital-twins/concepts-twins-graph,Architecture documentation,08D,Model instances connect through relationships. Processing and optional source timestamps have different meanings.,Provider semantics only. No synchronization guarantee.,,,,,,,2026-12-14,Guide updated 2025-01-27. Source time references API 2022-05-31,Primary documentation,Model instances connect through relationships. Processing and optional source timestamps have different meanings.,First party or standards body,Direct document review,High within scope,,,,,,
+ ND03,Interaction Model Concepts,Google,Undated,2026-12-14,https://developers.home.google.com/matter/primer/interaction-model,Architecture documentation,08D,The interaction model distinguishes reads from writes and invocations.,Historical primer only. No device support or authority inferred.,,,,,,,2026-12-14,Matter primer updated 2022-07-13,Primary documentation,The interaction model distinguishes reads from writes and invocations.,First party or standards body,Direct document review,High within scope,,,,,,
+ ND04,Digital Identity Guidelines Authentication and Authenticator Management,NIST,2025-07,2026-12-14,https://pages.nist.gov/800-63-4/sp800-63b.html,Architecture documentation,08D,Account recovery has dedicated procedures when normal authentication is unavailable.,Identity guidance only. No room authorization or legal determination.,,,,,,,2026-12-14,SP 800-63B-4 section 4.2,Primary documentation,Account recovery has dedicated procedures when normal authentication is unavailable.,First party or standards body,Direct document review,High within scope,,,,,,
+-BZ01,R2 pricing,Cloudflare,2026-12-08,2026-12-14,https://developers.cloudflare.com/r2/pricing/,Phase 09 desk research,09 · Global list,Storage transition and operation tiers,"Confirm start date, contract and bucket terms",,,,,,,2026-12-14,Standard PAYG,Publisher documentation,Storage transition and operation tiers,Publisher or text repository,Documentation reviewed,Scoped to cited text,,,,,,
+-BZ02,Workers pricing,Cloudflare,2026-12-08,2026-12-14,https://developers.cloudflare.com/workers/platform/pricing/,Phase 09 desk research,09 · Global list,Account minimum and included CPU and requests,Dynamic requests only in example,,,,,,,2026-12-14,Standard paid,Publisher documentation,Account minimum and included CPU and requests,Publisher or text repository,Documentation reviewed,Scoped to cited text,,,,,,
+-BZ03,Lambda pricing,AWS,Undated,2026-12-14,https://aws.amazon.com/lambda/pricing/,Phase 09 desk research,09 · US East N Virginia,Request and duration rates including stated allowances,Eligibility and other AWS services separate,,,,,,,2026-12-14,x86 example 1,Publisher documentation,Request and duration rates including stated allowances,Publisher or text repository,Documentation reviewed,Scoped to cited text,,,,,,
+-BZ04,What is intellectual property,WIPO,Undated,2026-12-14,https://www.wipo.int/en/web/about-ip,Phase 09 desk research,09 · International overview,Rights categories,No national rights analysis,,,,,,,2026-12-14,Web guide,Publisher documentation,Rights categories,Publisher or text repository,Documentation reviewed,Scoped to cited text,,,,,,
+-BZ05,Open Source Definition,OSI,Undated,2026-12-14,https://opensource.org/osd,Phase 09 desk research,09 · General,Redistribution and non-discrimination criteria,No approval of a specific distribution,,,,,,,2026-12-14,OSD,Publisher documentation,Redistribution and non-discrimination criteria,Publisher or text repository,Documentation reviewed,Scoped to cited text,,,,,,
+-BZ06,MIT,OSI,Undated,2026-12-14,https://opensource.org/license/mit,Phase 09 desk research,09 · License text,Notice retention,"Check actual package, exceptions and use with counsel",,,,,,,2026-12-14,MIT,Publisher documentation,Notice retention,Publisher or text repository,Documentation reviewed,Scoped to cited text,,,,,,
+-BZ07,BSD-3-Clause,OSI,Undated,2026-12-14,https://opensource.org/license/bsd-3-clause,Phase 09 desk research,09 · License text,Binary notices and non-endorsement,"Check actual package, exceptions and use with counsel",,,,,,,2026-12-14,3 clause,Publisher documentation,Binary notices and non-endorsement,Publisher or text repository,Documentation reviewed,Scoped to cited text,,,,,,
+-BZ08,Apache-2.0,Apache Software Foundation,2004-01,2026-12-14,https://www.apache.org/licenses/LICENSE-2.0,Phase 09 desk research,09 · License text,Modification notices and patent terms,"Check actual package, exceptions and use with counsel",,,,,,,2026-12-14,2.0,Publisher documentation,Modification notices and patent terms,Publisher or text repository,Documentation reviewed,Scoped to cited text,,,,,,
+-BZ09,GPL-3.0-only,SPDX,2007-06-29,2026-12-14,https://spdx.org/licenses/GPL-3.0-only.html,Phase 09 desk research,09 · License text,Covered object code source conditions,"Check actual package, exceptions and use with counsel",,,,,,,2026-12-14,3 §6,Licence text via SPDX,Covered object code source conditions,Publisher or text repository,Documentation reviewed,Scoped to cited text,,,,,,
+-BZ10,LGPL-3.0-only,SPDX,2007-06-29,2026-12-14,https://spdx.org/licenses/LGPL-3.0-only.html,Phase 09 desk research,09 · License text,Combined work conditions,"Check actual package, exceptions and use with counsel",,,,,,,2026-12-14,3 §4,Licence text via SPDX,Combined work conditions,Publisher or text repository,Documentation reviewed,Scoped to cited text,,,,,,
+-BZ11,AGPL-3.0-only,SPDX,2007-11-19,2026-12-14,https://spdx.org/licenses/AGPL-3.0-only.html,Phase 09 desk research,09 · License text,Modified remote interaction source offer,"Check actual package, exceptions and use with counsel",,,,,,,2026-12-14,3 §13,Licence text via SPDX,Modified remote interaction source offer,Publisher or text repository,Documentation reviewed,Scoped to cited text,,,,,,
+-BZ12,DPDP enforcement timeline,MeitY,2025-11-14,2026-12-14,https://www.meity.gov.in/documents/act-and-policies/enforcement-timeline-for-the-dpdp-act-2025-gDOxUjMtQWa?pageTitle=Enforcement-Timeline-for-the-DPDP-Act-2025.pdf,Phase 09 desk research,09 · India,Ministry lists a commencement timeline,Listing only. Verify operative notifications,,,,,,,2026-12-14,Official listing,Publisher documentation,Ministry lists a commencement timeline,Publisher or text repository,Official listing or excerpt,Scoped to cited text,,,,,,
+-BZ13,Application of the GDPR,European Commission,Undated,2026-12-14,https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/application-gdpr_en,Phase 09 desk research,09 · EU,Targeting and monitoring can bring entities outside EU within scope,"Check roles, transfers and particular facts",,,,,,,2026-12-14,Official guidance,Publisher documentation,Targeting and monitoring can bring entities outside EU within scope,Publisher or text repository,Official listing or excerpt,Scoped to cited text,,,,,,
+-BZ14,Export and Import of Goods and Services Regulations,RBI,2026-11-02 amendment shown,2026-12-14,https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13277,Phase 09 desk research,09 · India,Software and service export procedures require classification review,Confirm effective rules and bank procedures,,,,,,,2026-12-14,2026 listing,Publisher documentation,Software and service export procedures require classification review,Publisher or text repository,Official listing or excerpt,Scoped to cited text,,,,,,
+-BZ15,Publish games and places,Roblox,Undated,2026-12-14,https://create.roblox.com/docs/production/publishing/publish-games-and-places,Phase 09 desk research,09 · Provider,Platform publishing workflow,No retention inference,,,,,,,2026-12-14,Creator Hub,Publisher documentation,Platform publishing workflow,Publisher or text repository,Documentation reviewed,Scoped to cited text,,,,,,
+-BZ16,GitHub plans,GitHub,Undated,2026-12-14,https://docs.github.com/en/get-started/learning-about-github/githubs-plans,Phase 09 desk research,09 · Provider,"Individual and organization plans, community support",No conversion evidence,,,,,,,2026-12-14,Web plans,Publisher documentation,"Individual and organization plans, community support",Publisher or text repository,Documentation reviewed,Scoped to cited text,,,,,,
+-BZ17,Godot licence,Godot Engine,Undated,2026-12-14,https://godotengine.org/license/,Phase 09 desk research,09 · International,MIT and redistribution notices,Check build-specific dependencies,,,,,,,2026-12-14,Engine overview,Publisher documentation,MIT and redistribution notices,Publisher or text repository,Documentation reviewed,Scoped to cited text,,,,,,
+diff --git b/research/10-experimental-research/validation-r1/evidence-sha256.json a/research/10-experimental-research/validation-r1/evidence-sha256.json
+index a3bb688..4e6a5fd 100644
+--- b/research/10-experimental-research/validation-r1/evidence-sha256.json
++++ a/research/10-experimental-research/validation-r1/evidence-sha256.json
+@@ -1,13 +1,13 @@
+ {
+   "00-program/baseline.sha256": "0590669e28e30d58462ccfcc40af3fb211e715949e965400d80682554c7aa931",
+-  "00-program/decision-register.md": "c89f67dbfcb9d29f70651033d17a6b73936afe6c58bcbefa421106efad0fe386",
+-  "00-program/master-roadmap.md": "39191ac9ca60a81a18e6917f450fe836ca0431252564b3523ad428d4d2bc07bd",
+-  "00-program/repository-consolidation.md": "4d43155c2c49445966af9853812c8f22ac778f12cc69aab20c5d39f1246bccc4",
+-  "00-program/research-charter.md": "c1772eceb9cf9527cd4455c6fca6ea1d6421e5b638fc4641f366b52d1ab0066c",
++  "00-program/decision-register.md": "be80159c1e29eae88c392717b0577f44da5373e9d36506cf58b8fa967f04aa82",
++  "00-program/master-roadmap.md": "26c34dff31091361f5d09e43190657a2d46a6019b7ec3094f8919c672486a0b7",
++  "00-program/repository-consolidation.md": "b05a711aed3feb866a8f69a61c5b333e915af742b903b4aace38f9f8d7f89716",
++  "00-program/research-charter.md": "67083f236a252979066b505601309234962ce9b5d825cd54a9066876feff0d2e",
+   "00-program/research-methodology.md": "8eaed0905a1277ce9e21d2775bc6cb1175c467d52e8e4100544139a7938e0933",
+   "00-program/research-objectives.md": "2eb7950051638b0a638c3bffa830b0c82b0424620bc1b4a81658e1c0821edaf2",
+-  "00-program/research-status.md": "2bc03306f9eefb631d6e579ce0cc8672bce9dec541439051be67f31f6afe48e8",
+-  "00-program/revision-changelog.md": "5a41488bde989982e19ce42e0ba9ee98357b691fe4d362f23539a9619572a835",
++  "00-program/research-status.md": "d9c061d32ebe7edc5a740a6758fa96a610e509829fcf15a7d38c6181a8cb5603",
++  "00-program/revision-changelog.md": "3cc4c4d7361b022d9f0aad8110b188bd9ef1e14171417bc552a427e233c195e2",
+   "01-research-reports/R01-history-current-state.md": "c03a5464610cfccdfc2e50c4eb23bdf925b152c4eca5ec2e259b78d7aaf61eec",
+   "01-research-reports/R02-hardware-ecosystem.md": "9a723f17d73d28d235cfe9c773fe37baa2e6d4e824813fb01f193759314893cc",
+   "01-research-reports/R03-operating-systems-architecture.md": "d8d922f43582791ab4ba5c9ab23c66926f8333ab0bb7c369c18bad2eb3c42bd7",
+@@ -71,7 +71,7 @@
+   "03-datasets/research-gap-validation-matrix.csv": "620967d4e79b84a0b5d53fd6b6ff6243356011469f154e8c07595f6b0d64c390",
+   "03-datasets/resource-consumption-dataset.csv": "8997848fe07b0a00aaa061623ef6087f7a78b249bcb5f22e5badeb195ec553f6",
+   "03-datasets/risk-register.csv": "ae6959b570b0eb768242af9faed1d9c21b7f99fd0c4128cdec8dff205366945e",
+-  "03-datasets/source-verification-register.csv": "2cf933a2b813772e170ced70438504b496e1404aad854999e796f39b4fd277e1",
++  "03-datasets/source-verification-register.csv": "9d233ecff0c2eda361a9997a4241f910d8f2b33fc275eaa8602d83c310b75215",
+   "03-datasets/strategic-opportunity-mapping.csv": "6f9c6f299b20b4f01183f4855a1e4deda09ab8dfb69ad38d3874cfd66ff8cf0e",
+   "03-datasets/strategic-requirement-traceability.csv": "c1084cf2b9fa3828b3cd59fa32155ee6536729aeb18ea990f24df0bd55dc1da5",
+   "03-datasets/strategic-research-gaps.csv": "78db29147e0401ebc8c8ab9aad75f9bec8ce2f28cdea1e234e362e751017b15c",
+@@ -378,5 +378,5 @@
+   "10-experimental-research/validation-r1/trial/cases.jsonl": "3913588785e1cca75dbf821351c45eba91838fb3c1b23b5972988a4f5252c32e",
+   "10-experimental-research/validation-r1/trial/edge.json": "d922a2dc01422a375c4ba5c5c601f5481ddbe7e1ebc10ff841115e7309e88980",
+   "10-experimental-research/verify.py": "8206d3d8e2297e27eb524b23d2dc93c3133e2ca8b4e2c87477a9ea76e4cc49a6",
+-  "README.md": "1f3cdd8f9a1fe8d5578277f116786486c2f2d38835c39ef565ee670c026a2c1d"
++  "README.md": "8432bca3630403182b6544e3c8a6b88d34058ac2d4e2a14312b6d4eb7b69058f"
+ }
+diff --git b/research/13-technology-infrastructure-research/nexup-knowledge-guide/company.md a/research/13-technology-infrastructure-research/nexup-knowledge-guide/company.md
+index d182c58..ddf0f5e 100644
+--- b/research/13-technology-infrastructure-research/nexup-knowledge-guide/company.md
++++ a/research/13-technology-infrastructure-research/nexup-knowledge-guide/company.md
+@@ -6,118 +6,78 @@ This reading guide follows the [founder-confirmed strategic definition](../../09
+ 
+ Think of a laboratory used on a laptop today and a headset next week. Drawing a tray is one problem. Knowing which sample was accepted, what changed and who may still see it is another. NexUP is a proposed company investigating reusable technology for this broader class of spatial applications.
+ 
+-A useful way to read the [complete blueprint](../../15-final-research-consolidation/nexup-complete-research-and-company-blueprint.md) is to ask who creates the lesson, who decides a change counts and who pays when a delivery goes wrong.
+-
+ ## N02 · Vision and mission
+ 
+ The ambition is to help organizations create, operate and maintain spatial applications. The original vision includes computation, creation, persistent experiences and spatial living. A developer should be free to select a single useful function. An operating system metaphor does not commit the company to owning device drivers.
+ 
+-The long-term ambition can survive a decision to reject every current MVP. The company definition guides problem selection. It cannot supply demand.
+-
+ ## N03 · Problems
+ 
+ A valid model can lose a lesson instruction. A returning room can show an obsolete arrangement. Two users can believe they control the same object. A physically moved shelf can still have a plausible saved coordinate. The [problem investigations](../../08-problem-opportunity-discovery/README.md) document context. Frequency and willingness to change remain open.
+ 
+-Track a specific loss after the best existing remedy. A repeatable failure in another engine is a lead, not proof about the proposed reader pair.
+-
+ ## N04 · Two complementary layers
+ 
+ NexNodes and NexEngine would serve developers. NexWorld and NexHousing would serve people directly. Internal use might reveal technical issues but cannot establish independent demand. Each experience needs its own user benefit, support model and consent decisions.
+ 
+-A studio could buy a tool without entering a world. A workshop participant could use NexWorld without knowing which provider stores it. Evaluate those outcomes separately.
+-
+ ## N05 · NexNodes
+ 
+ Think of the question “Which change counted?” NexNodes might preserve an accepted revision, repair a disconnected client or assign an optional task to a suitable computer. A local database could be enough. A service would add responsibility for outages, access changes and recovery.
+ 
+-The [NexNodes proposal](../08A-nexnodes/nexnodes-blueprint.md) adds costs whenever it becomes the authority. Somebody must resolve conflicts, recover lost state and explain charges after a retry.
+-
+ ## N06 · NexEngine
+ 
+ Think of “What should happen when I select this?” NexEngine might interpret a rule or compare a declared property across readers. Existing engines could draw the result and perform physics. The ability to translate one action establishes little about a complete simulation.
+ 
+-The [NexEngine proposal](../08B-nexengine/nexengine-blueprint.md) could remain entirely local. Maintaining one adapter per supported version is a recurring cost even if developers make no network calls.
+-
+ ## N07 · NexWorld
+ 
+ A group could enter an immersive workshop, discuss a model, save work and return later. Reopening an arrangement and continuously running a world cost different amounts. The people operating the experience would also be responsible for acceptable behavior, accessible choices, reports and support.
+ 
+-The [NexWorld proposal](../08C-nexworld/nexworld-blueprint.md) needs a reason to return beyond attendance requirements. Include staff time for review, appeals and accessible participation in the cost per completed activity.
+-
+ ## N08 · NexHousing
+ 
+ A private arrangement could be a digital desk without cameras. A physical association adds mapping, confirmation, device dependence and privacy. The person may retain a private layout while losing access to a work object. A saved position cannot settle legal rights.
+ 
+-The [NexHousing proposal](../08D-nexhousing/nexhousing-blueprint.md) must distinguish a user’s own arrangement, employer material and physical evidence. Each can expire independently.
+-
+ ## N09 · Working together
+ 
+ A person requests a move. NexWorld or NexHousing interprets the user’s goal. NexEngine could translate it to an allowed action. NexNodes could preserve the result under current permissions. The requesting product displays only the permitted view. No direct sharing between products is necessary.
+ 
+-The [unified design](../08E-unified-infrastructure/unified-infrastructure-blueprint.md) lets a native app replace either infrastructure function. An incident should have one accountable owner even where several providers contribute.
+-
+ ## N10 · Existing foundations
+ 
+ Devices sense and display. Operating systems manage resources. Runtimes connect applications to input. Graphics engines draw. Databases remember. Networks carry messages. Identity providers establish actors. The important engineering work is defining what each participant may assume when another part fails.
+ 
+-Supplier choice affects cost through billing units, supported versions and withdrawal terms. A format alone cannot transfer private service state.
+-
+ ## N11 · Build versus integrate
+ 
+ Use an existing database before considering a custom store. Use native components before translating rules. A possible specialty is explaining where a required property changed or why a restoration should be refused. Even these candidates must outperform ordinary remedies at equal quality.
+ 
+-Before embedding code, identify the exact version and the intended delivery route. [Licence questions](../../14-business-ecosystem-research/ownership-and-licensing/review.md) differ between a downloadable package and a hosted service.
+-
+ ## N12 · Developer ecosystem
+ 
+-A useful developer relationship begins with a small documented task, a predictable error and an exit. Longer relationships require examples, compatibility policies, migration help and someone to answer questions. Responsibility for support and its funding must be explicit.
+-
+-Students need accessible examples. A studio needs predictable upgrades. An enterprise also needs reviewable controls and exit terms. [Developer routes](../../03-datasets/phase09-developer.csv) explain these differences.
++A useful developer relationship begins with a small documented task, a predictable error and an exit. Longer relationships require examples, compatibility policies, migration help and someone to answer questions. Phase 09 should investigate who provides and funds those obligations.
+ 
+ ## N13 · Workflows and use cases
+ 
+ An artist exports an object. A developer checks the receiving application. A reviewer approves delivery. Later, an instructor reopens the lesson under updated permissions. These are different customers of a workflow, potentially with different incentives. See the [six journeys](../integrated-use-cases/six-journeys.md).
+ 
+-One release can involve several decision makers. The person fixing the asset, the person accepting a delivery and the person paying for tools may each value different outcomes.
+-
+ ## N14 · Initial offering
+ 
+ The Asset Property Check remains the first problem question for founder review. A saved-environment capability and an interaction toolkit remain alternatives. If existing scripts perform equally well, the property question may close without a build. No fallback inherits approval.
+ 
+-The [existing selection study](../../11-strategic-direction/selection/developer-validation.md) is ready for a future decision. No outreach occurred. Missing evidence is inconclusive.
+-
+ ## N15 · Possible products and services
+ 
+ A downloadable checker, embedded library and managed room service have increasing operational obligations. A first-party experience adds content, accessibility and support. Operating one of them does not require selling all four technologies as a bundle.
+ 
+-The [portfolio](../../03-datasets/phase09-portfolio.csv) contains possibilities at different maturity levels. A studio could pay for a bounded review while declining a new platform.
+-
+ ## N16 · Business hypotheses
+ 
+-A team might pay for a bounded review, maintained tooling or supported infrastructure. An organization might instead fund an experience. Compare each against internal engineering and bundled competitors. [Earlier commercial work](../../09-commercial-validation/CV-06-Business-Models.md) is desk research. Distinguish purchaser, user, renewal reason and delivery cost.
+-
+-In the [illustrative model](../../14-business-ecosystem-research/financial-planning/economics.md), doubling support time erases the hosted base surplus. A revenue number without operating assumptions cannot support a commitment.
++A team might pay for a bounded review, maintained tooling or supported infrastructure. An organization might instead fund an experience. Compare each against internal engineering and bundled competitors. [Earlier commercial work](../../09-commercial-validation/CV-06-Business-Models.md) is desk research. Phase 09 must distinguish purchaser, user, renewal reason and delivery cost.
+ 
+ ## N17 · People
+ 
+ A tools engineer and technical artist could scope a local comparison. Service reliability needs operators, security review and recovery practice. Physical placement needs perception expertise and independent measurements. A founder should understand what evidence each role must supply before considering commitments.
+ 
+-A founder needs to understand tradeoffs, escalation and evidence. Specialist review remains necessary for licensing, security, physical accuracy and financial commitments.
+-
+ ## N18 · Conditional development
+ 
+ Understand the problem, preserve contrary evidence, compare substitutes, establish actual demand and seek a separate decision before implementation. Each new commitment needs its own justification. The [master roadmap](../../00-program/master-roadmap.md) remains the program authority.
+ 
+-Use the [open decisions](../../15-final-research-consolidation/outstanding-decisions.md) to distinguish reversible research choices from obligations to operators and customers.
+-
+ ## N19 · Findings and unknowns
+ 
+ Local checks identified introduced changes and recovered bounded state. Distribution did not help the small classifier. Simulation outcomes differed. A plausible stale physical reference still passed. No qualified developer responses exist. These findings limit the promises a responsible founder can make.
+ 
+-The research library is complete for review. [Outstanding validation](../../15-final-research-consolidation/outstanding-validation.md) identifies what still needs people, hardware, approvals and independent evidence.
+-
+ ## N20 · Complete technological vision
+ 
+-The long-term possibility is a family of independent tools and infrastructure capable of supporting meaningful spatial experiences. A good test of understanding is to explain which pieces the laboratory can omit, what it must retain, what rights can change and how a team could leave. The [original handoff](../final-reports/phase-09-research-handoff.md) is now historical.
+-
+-Compare the [business blueprint](../../14-business-ecosystem-research/final-reports/nexup-business-ecosystem-blueprint.md) with the [technical blueprint](../final-reports/nexup-master-technology-infrastructure-blueprint.md). A viable company needs a useful outcome and the resources to keep providing it.
++The long-term possibility is a family of independent tools and infrastructure capable of supporting meaningful spatial experiences. A good test of understanding is to explain which pieces the laboratory can omit, what it must retain, what rights can change and how a team could leave. The next proposed business research is [scoped here](../final-reports/phase-09-research-handoff.md).
+diff --git b/research/README.md a/research/README.md
+index 5b9fb70..51c1633 100644
+--- b/research/README.md
++++ a/research/README.md
+@@ -1,15 +1,3 @@
+-# NexUP research · NEXUP-RD-009
+-
+-14 December 2026
+-
+-Phase 09 and final research consolidation are complete for founder review. The authorized research-only program ends here. Phase 02B actual learning, Phase 06 approval, genuine developer and commercial evidence, independent technical and physical validation, proof, prototype, infrastructure, launch and commercialization remain separate and pending. Zero qualified responses. No new phase or execution authority.
+-
+-[Start reading](15-final-research-consolidation/founder-reading-guide.md) · [Complete blueprint](15-final-research-consolidation/nexup-complete-research-and-company-blueprint.md) · [Library](15-final-research-consolidation/master-knowledge-index.md) · [Phase 09](14-business-ecosystem-research/README.md) · [Master roadmap](00-program/master-roadmap.md) · [Verification](00-program/repository-consolidation.md)
+-
+----
+-
+-## Historical record · earlier statements describe their own release
+-
+ # NexUP research · NEXUP-RD-008
+ 
+ 14 December 2026

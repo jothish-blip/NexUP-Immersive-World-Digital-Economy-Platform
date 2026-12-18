@@ -1,0 +1,18 @@
+ID,capability,disposition,option_vs_alternative,own_if_needed,license_review,maintenance_portability,security,cost_and_staff,evidence
+BI01,Storage,Integrate,SQLite before private database,Revision schema,SQLite distribution notices,"Low, export portable",Backup and tenant separation,Local systems time,X05
+BI02,Event history,Integrate,Transactional log before custom journal,Accepted replay semantics,DB and library terms,"Medium, schema migration",Digest is not authentication,Systems and retention costs,V03
+BI03,Identity,Existing service later,Issuer before account system,Tenant mapping,Provider terms,"Medium, issuer coupling",Subject scope and recovery,Security review and active accounts,Q06
+BI04,Permissions,Integrate,Existing policy tools before ledger,Expiry and export decisions,Policy engine terms,"High, adapter tests",Recheck revocation,Security engineer and audit,X12
+BI05,Synchronization,Defer,Managed transport before custom merge,Domain conflict rule,Service limits,"High, provider events",Authenticated authority,Systems plus egress,X10
+BI06,Networking,Integrate later,Host transport before new protocol,Delivery budget,SDK terms,"Medium, host coupling",Retry limits,Network testing,Q12
+BI07,Compute orchestration,Defer,Local queue before fleet,Task privacy and deadlines,Cloud terms,"High, placement coupling",Stale context,Operations and compute hours,X07
+BI08,Graphics,Reject own engine now,Host before renderer,Observable outputs,Engine license,High across engines,Isolate untrusted content,Host specialist,R05
+BI09,Physics,Integrate later,Solver before custom engine,Tolerance specification,Solver terms,"High, solver dependent",Bound numeric input,Simulation specialist,X09
+BI10,Simulation,Research later,Analytic controls before new simulator,Divergence reporting,Test asset rights,"High, environment drift",Trusted truth,Domain expert,Q21
+BI11,Runtime integration,Extend open tools if needed,Public reader hooks before fork,Thin observation mapping,MIT and Apache notices,"Medium, pin versions",Bounded imports,Two adapters,X01
+BI12,Spatial behavior,Research later,Native handlers before shared runtime,Finite actions if reusable,Host and script terms,"High, semantic differences",Allowlisted operations,Author and host engineer,X08
+BI13,Asset management,Integrate,Existing pipeline before repository,Acceptance manifest only,Fixture and exporter rights,"Medium, file format drift",No asset upload,Artist and tools engineer,K02
+BI14,AI inference,Defer,Local model before distributed offload,Decision boundary,Model terms,"High, model dependency",No unauthorized action,ML and device budget,X07
+BI15,Observability,Use existing,Structured local logs before hosted analytics,Minimum diagnostic record,Logging library terms,"Low, plain export",Redaction and expiry,Local file handling,X02
+BI16,Physical references,Research later,Native SDK plus independent survey before mapping stack,Failure and rescan policy,Sensor and site terms,"High, hardware dependent",Consent and stale references,Lab and devices,X03 X11
+BI17,Developer interfaces,Specialized middleware if proven,Local declaration before proprietary service,"Observable semantics, compatibility and exit",Dependency and redistribution review,"Medium, keep plain data",Reject unknown versions,Documentation and support,X14

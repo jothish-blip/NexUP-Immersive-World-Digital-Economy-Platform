@@ -1,0 +1,23 @@
+layer,technology,developer_entry,existing_function,manual_responsibility,cost_or_access_boundary,source_ids,reviewed,device_or_integration_test
+tracking,ARKit,ARSession,peer world alignment,exchange collaboration data,configuration and platform,B28 B32,2026-12-13,Not performed
+tracking,ARCore,Cloud Anchor API,host and resolve,share IDs and manage expiry,quota and authorization,B07,2026-12-13,Not performed
+scene,RealityKit,Xcode and SwiftUI,3D scenes,interaction design,Apple target,B06,2026-12-13,Not performed
+framework,Android XR,Studio and Jetpack XR,spatial UI,device tests,module support,B19 B04,2026-12-13,Not performed
+tracking,Meta XR Core SDK,Unity OVRSpatialAnchor,save and share,network participants,device scope,B03,2026-12-13,Not performed
+interaction,Unity XR Interaction Toolkit,package and samples,interactors,input mapping,package version,B31 B14,2026-12-13,Not performed
+engine,Unreal Engine,OpenXR plugin,runtime integration,plugin selection,runtime installation,B15,2026-12-13,Not performed
+engine,Godot,XR export preset,Android XR packaging,Gradle and loaders,target configuration,B16,2026-12-13,Not performed
+runtime,OpenXR,loader and session,focus events,action gating,extensions vary,B17 B33,2026-12-13,Not performed
+browser,WebXR,navigator.xr,reference spaces,feature fallback,browser support,B20,2026-12-13,Not performed
+network,Photon Fusion,CCU plan,session connectivity,capacity planning,games-only free offer,B08,2026-12-13,Not performed
+hosting,PlayFab MPS,server allocation,managed capacity,standby sizing,core hours and egress,B09,2026-12-13,Not performed
+network,Normcore,RealtimeComponent,room ownership,application policy,lifetime configuration,B10,2026-12-13,Not performed
+backend,Firebase,console and SDKs,identity and diagnostics,consent and integration,plan and usage,B27,2026-12-13,Not performed
+testing,Firebase Test Lab,testing quota,device tests,physical XR coverage,plan quotas,B11,2026-12-13,Not performed
+backend,Supabase,Realtime,message transport,fan-out control,peak and messages,B12,2026-12-13,Not performed
+streaming,NVIDIA CloudXR,server and client,remote presentation,network qualification,bandwidth and GPU,B13,2026-12-13,Not performed
+pipeline,OpenUSD,layer stack,scene composition,edit conflict policy,TOST review,B23,2026-12-13,Not performed
+delivery,glTF,2.0 asset,portable runtime content,validate extensions,asset rights separate,B22,2026-12-13,Not performed
+database,Cloud Firestore,transaction,atomic document edits,handle retries and offline failure,client connectivity,T02,2026-12-13,Not performed
+collaboration,Cloud Firestore,snapshot listener,document change notifications,stale states and conflict policy,check read counts,T03,2026-12-13,Not performed
+assets,Cloud Storage for Firebase,security rules,per-path authorization,map roles and object paths,plan and traffic,T04,2026-12-13,Not performed
