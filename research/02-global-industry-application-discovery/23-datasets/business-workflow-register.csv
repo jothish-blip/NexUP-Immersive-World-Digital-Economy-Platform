@@ -1,0 +1,89 @@
+id,industry,decision,application,constraint
+WF01,IS01,Grower and extension adviser compare site plans before committing scarce land,AP10,Field observation and seasonal yield still decide. Compare a marked map and travel cost
+WF02,IS02,Forester and contractor align restoration zones across ownership boundaries,AP10,Seasonal imagery can miss recent loss. Verify stands locally before allocating crews
+WF03,IS03,Cooperative compares landing schedules with processing space,AP16,Real water conditions and catch quality require local checks
+WF05,IS05,Site manager briefs new personnel on approved visitor areas,AP05,Use controlled induction material. No operational model or substitute for supervision
+WF06,IS06,Operator reviews public infrastructure proposals with communities,AP10,Keep sensitive facility detail out. Consultation cannot establish physical performance
+WF07,IS07,Planner compares restoration plans at closure,AP10,A smooth landscape image can conceal contamination. Require independent site records
+WF08,IS08,Quarry supplier explains source and finish to a buyer,AP13,Samples determine texture and grade. Generic commodity orders gain little
+WF09,IS09,Service buyer scopes contractor work before mobilization,AP15,Remote planning cannot verify current site conditions
+WF10,IS10,Processor presents a batch to wholesale buyers and checks packaging constraints,AP13,Taste and freshness resist simulation. Test samples against display cost
+WF11,IS11,Producer compares a branded display with the distributor before print,AP14,Sensory judgment and age restrictions weaken consumer promotion
+WF12,IS12,Compliance manager reviews product records,AP07,Avoid promotional immersion and unnecessary exposure
+WF13,IS13,Mill and buyer inspect pattern alignment before cutting,AP13,Use a swatch for feel and colour. Repeated geometry may justify digital previews
+WF14,IS14,Tailor and customer choose alterations from a draft,AP13,Avoid retaining body scans. Verify fit at a physical fitting
+WF15,IS15,Designer compares accessories against use context,AP13,Durability and comfort require handling
+WF16,IS16,Joiner checks custom work with a builder before fabrication,AP01,Wrong measurements waste stock. Compare a dimensioned sketch and site survey
+WF17,IS17,Converter checks a package proof with the purchaser,AP13,Flat specifications suffice for commodity sheets
+WF18,IS18,Printer obtains approval before producing a run,AP09,A PDF proof covers flat media. Physical proof remains useful for color
+WF19,IS19,Buyer verifies contracted specifications at receipt,AP07,An environment does little for assay or reconciliation
+WF20,IS20,Supplier communicates approved product information to a buyer,AP13,Use official data sheets for specifications. No process advice
+WF21,IS21,Institution checks supplier documentation and packaging identity,AP07,Never infer efficacy from realistic rendering
+WF22,IS22,Engineer reviews component interfaces with a customer before tooling,AP02,Tolerance and material behavior require real tests
+WF23,IS23,Architect reviews material layout in a room,AP01,Light and scale may mislead. Confirm finish with a sample
+WF24,IS24,Foundry and designer examine proposed shape before sampling,AP02,Geometry review cannot certify metallurgy
+WF25,IS25,Fabricator aligns a contractor drawing with space constraints,AP02,No production instructions or safety certification. Check dimensions with qualified staff
+WF26,IS26,Integrator compares device placement and usability with procurement,AP02,A demonstration cannot verify accuracy or compatibility
+WF27,IS27,Facilities team checks equipment envelopes against available space,AP01,Electrical installation and inspection remain on site
+WF28,IS28,Equipment buyer reviews a proposed layout with maintenance staff,AP02,Buyer needs verified clearance and site survey. Compare supplier CAD before a hosted room
+WF29,IS29,Fleet buyer tests configuration against passengers and loads,AP02,Test drive and inspection determine physical acceptance
+WF30,IS30,Transport designer checks passenger movement in a mock-up,AP02,Certified engineering and physical testing remain separate
+WF31,IS31,Household and maker agree furniture size before cutting,AP13,Room measurements and comfortable seating need physical confirmation
+WF32,IS32,Specialist maker previews a commission with the customer,AP13,A shop can lose money modeling low-value one-off items
+WF33,IS33,Technician and client identify the equipment revision before dispatch,AP04,Remote orientation can reduce repeat visits. Never claim visual checks replace repair
+WF35,IS35,Utility discusses proposed public works with residents,AP10,Publish only approved public context. Actual supply depends on real assets
+WF36,IS36,Water authority explains service-area expansion in a meeting,AP10,Customer billing and water quality results need accessible records
+WF37,IS37,Municipality schedules disruption notices with affected households,AP10,An accessible street map can outperform a detailed model
+WF38,IS38,Collector coordinates pickup areas with property managers,AP16,Site signage and licensed treatment remain decisive
+WF39,IS39,Land steward shares before-and-after restoration proposals,AP10,Require measured outcomes before claims of recovery
+WF41,IS41,Builder and occupants walk proposed rooms before sign-off,AP01,BIM viewers already show geometry. Test whether non-experts catch costly late changes
+WF42,IS42,Public planner compares route impacts in consultation,AP10,Display uncertainties and preserve accessible written objections
+WF43,IS43,Trades coordinate interfaces during fit-out,AP01,Record changes after each trade. A stale model can cause rework
+WF45,IS45,Dealer and service team check vehicle choice or replacement item,AP04,Exact identification beats appearance. Compare a searchable parts list
+WF46,IS46,Distributor demonstrates a product range before a buyer places a bulk order,AP02,Repeat commodity purchases need stock and price first
+WF47,IS47,Household compares items with a companion before private checkout,AP14,Keep direct reorder and avoid leaking purchase history. Verify stock at source
+WF49,IS49,Passenger or dispatcher checks transfer constraints before travel,AP03,Live status and ticketing are more important during disruption
+WF50,IS50,Operator shows boarding or cargo constraints to a customer,AP16,Weather and actual terminal access need fresh updates
+WF51,IS51,Traveler previews an unfamiliar terminal or seat,AP03,Carrier controls actual assignment. Connection anxiety may be better served by directions
+WF52,IS52,Warehouse lead coordinates loading bays and transfer routes,AP16,Existing routing tools win for routine dispatch. Check clearance in person
+WF53,IS53,Customer specifies a handoff and follows delivery,AP07,Do not expose household locations or add steps to tracking
+WF55,IS55,Traveler checks a particular room type against mobility needs,AP03,An indicative model can misrepresent the assigned room. Require dated facts and direct booking
+WF56,IS56,Organizer confirms service space with a venue,AP01,Actual taste and availability need direct confirmation. Simple menus are cheaper
+WF58,IS58,Publisher commissions an interactive explanation for readers,AP09,Rights and editorial maintenance may cost more than the title earns
+WF59,IS59,Production crew rehearses camera and venue decisions with a client,AP09,Color and sound depend on equipment. Seat inventories belong to venues
+WF60,IS60,Producer tests participation in a live programme,AP12,Bandwidth and moderation complicate a broadcast that already reaches passive viewers
+WF61,IS61,Network operator prepares staff to recognize device locations,AP05,Keep private infrastructure confidential. Diagrams often suffice
+WF62,IS62,Development team reviews interactive behavior with a customer,AP09,Issue trackers and screen sharing outperform meetings for small changes
+WF63,IS63,Publisher or host syndicates a spatial exhibit,AP09,Indexing and general news rarely need a room. Verify rights and source integrity
+WF64,IS64,Account holder needs an accurate private record and accessible explanations,AP07,Immersive financial decisions raise privacy and distraction concerns. Preserve regulated channels
+WF65,IS65,Policyholder documents a damage claim for an assessor,AP11,Staged imagery can mislead. Preserve independent verification and accessible forms
+WF66,IS66,Intermediary organizes evidence for regulated counterparties,AP11,Sensitive decisions need auditable records. A scene can help locate disputed damage only
+WF68,IS68,Agent and tenant eliminate unsuitable sites before travel,AP03,Actual dimensions and legal rights require independent checks
+WF69,IS69,Adviser reviews confidential records with a client,AP11,Secure document exchange is faster and easier to audit than an avatar meeting
+WF70,IS70,Manager coordinates a distributed review of organizational change,AP11,A room may distract from agreements that need a written owner
+WF71,IS71,Architect and client resolve access conflicts before approval,AP01,A signed survey remains necessary. Compare an existing model viewer with joint markup
+WF72,IS72,Researchers explain models to collaborators across institutions,AP17,Visual persuasion can exceed supporting evidence. Preserve assumptions and consent
+WF73,IS73,Agency tests proposed store layouts with participants,AP14,A virtual study may recruit a biased sample and overstate real behavior
+WF74,IS74,Designer presents alternatives before undertaking custom production,AP13,Signed briefs and samples still govern. Test revision time rather than likes
+WF75,IS75,Clinic explains an approved care concept to owners,AP06,Do not substitute simulated observation for examination
+WF77,IS77,Renter compares equipment or venue needs against a catalogue,AP02,Current availability and damage terms matter more than presentation for standard items
+WF78,IS78,Employer shows workplace tasks before candidates apply,AP15,Avoid automated selection and expensive hardware gates. Verify actual working conditions
+WF79,IS79,Agent coordinates a group itinerary with travelers of different mobility,AP03,Booking errors and current restrictions require direct provider checks
+WF80,IS80,Facility manager reviews public visitor orientation with contractors,AP15,Avoid operational exposure. Limit study to public information or administrative work
+WF81,IS81,Site manager and contractor scope work before a visit,AP01,A tour may reduce quoting trips but cannot certify conditions
+WF82,IS82,Service team handles administrative tasks or prepares a live exhibition,AP12,Only exceptions with spatial ambiguity may warrant a scene. Protect private records
+WF84,IS84,Public body invites comment on public proposals with accessible alternatives,AP10,Do not require an avatar for benefits. Validate representation across languages
+WF85,IS85,Teacher checks independent understanding after a demonstration,AP05,Protect minors and measure transfer after novelty. Some exercises need supervised equipment
+WF86,IS86,Institution commissions supervised staff communication practice,AP05,No diagnosis or treatment in simulation. Compare clinical education outcomes separately
+WF87,IS87,Family and provider compare accommodation or visit options,AP03,Resident privacy and safeguarding outweigh marketing reach. Care stays physical
+WF88,IS88,Support organization schedules a private appointment with a client,AP11,No exposure of sensitive identities. Accessible phone or in-person support may win
+WF90,IS90,Performer and audience share a live performance,AP12,"Rights, audio delay and moderation matter. Compare with streaming and attendance"
+WF91,IS91,Curator opens fragile collections to distant visitors,AP17,Digital access may miss material detail. Record provenance and accessibility
+WF92,IS92,Operator manages exclusion requests,AP07,Do not intensify gambling or use immersive engagement incentives
+WF93,IS93,Venue and visitors prepare for group recreation,AP03,Training skill and actual attendance are separate outcomes. Preserve physical access
+WF94,IS94,Association convenes members across locations,AP08,Text and voice meetings avoid exposure of sensitive affiliations. Preserve voluntary anonymity
+WF95,IS95,Repair shop triages faults before requesting a visit,AP04,A model may identify an item but handling confirms the defect. Compare ordinary photos
+WF96,IS96,Local service business helps a customer communicate a preference,AP13,Repeat bookings need speed. Sensitive rituals and body data require participant control
+WF97,IS97,Household arranges domestic help through trusted contacts,AP07,Giving strangers a home model is disproportionate to scheduling needs
+WF98,IS98,Household shares a repair or care skill among relatives,AP08,A service may have social value without a plausible payer. Preserve offline practice
+WF99,IS99,International institution facilitates multilingual consultation,AP10,"Time zones, interpretation, safety and institutional mandates may favor asynchronous submissions"

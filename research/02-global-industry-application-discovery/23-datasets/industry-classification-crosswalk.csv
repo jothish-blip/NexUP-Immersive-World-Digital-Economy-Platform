@@ -1,0 +1,1656 @@
+id,naics2017,title,naics_part,industry,isic_part,scope,source
+XW2,0,Multiple NAICS industries,whole,IS9810,whole,one to many links for ISIC 9810 to all of NAICS based on the goods,US1
+XW3,0,Multiple NAICS industries,whole,IS9820,whole,one to many links for ISIC 9820 to all of NAICS based on the services,US1
+XW4,111110,Soybean Farming,whole,IS0111,*,Full NAICS definition,US1
+XW5,111120,Oilseed (except Soybean) Farming,whole,IS0111,*,Full NAICS definition,US1
+XW6,111130,Dry Pea and Bean Farming,whole,IS0111,*,Full NAICS definition,US1
+XW7,111140,Wheat Farming,whole,IS0111,*,Full NAICS definition,US1
+XW8,111150,Corn Farming,whole,IS0111,*,Full NAICS definition,US1
+XW9,111160,Rice Farming,whole,IS0112,whole,Full NAICS definition,US1
+XW10,111191,Oilseed and Grain Combination Farming,whole,IS0111,*,Full NAICS definition,US1
+XW11,111199,All Other Grain Farming,whole,IS0111,*,Full NAICS definition,US1
+XW12,111211,Potato Farming,whole,IS0113,*,Full NAICS definition,US1
+XW13,111219,Other Vegetable (except Potato) and Melon Farming,*,IS0113,*,"except kale, mangold wurzel, and pepper farming",US1
+XW14,111219,Other Vegetable (except Potato) and Melon Farming,*,IS0119,*,"kale, mangold wurzel, etc. farming",US1
+XW15,111219,Other Vegetable (except Potato) and Melon Farming,*,IS0128,*,"pepper farming (e.g., bell, chili, red, green)",US1
+XW16,111310,Orange Groves,whole,IS0123,*,Full NAICS definition,US1
+XW17,111320,Citrus (except Orange) Groves,whole,IS0123,*,Full NAICS definition,US1
+XW18,111331,Apple Orchards,whole,IS0124,*,Full NAICS definition,US1
+XW19,111332,Grape Vineyards,whole,IS0121,whole,Full NAICS definition,US1
+XW20,111333,Strawberry Farming,whole,IS0125,*,Full NAICS definition,US1
+XW21,111334,Berry (except Strawberry) Farming,whole,IS0125,*,Full NAICS definition,US1
+XW22,111335,Tree Nut Farming,*,IS0125,*,except nuts used chiefly for oil extraction,US1
+XW23,111335,Tree Nut Farming,*,IS0126,*,nuts used chiefly for oil extraction including tung nuts,US1
+XW24,111336,Fruit and Tree Nut Combination Farming,whole,IS012,*,ISIC group level link - combination fruit and tree nut farming,US1
+XW25,111339,Other Noncitrus Fruit Farming,*,IS0122,*,banana and other tropical or subtropical fruit farming,US1
+XW26,111339,Other Noncitrus Fruit Farming,*,IS0124,*,"growing of apricots, peaches, cherries and other stone or pome fruits",US1
+XW27,111339,Other Noncitrus Fruit Farming,*,IS0125,*,other noncitrus fruit seed growing,US1
+XW28,111339,Other Noncitrus Fruit Farming,*,IS0126,*,growing of olives and coconuts and other oleaginous fruits,US1
+XW29,111339,Other Noncitrus Fruit Farming,*,IS0127,*,growing coffee,US1
+XW30,111411,Mushroom Production,whole,IS0113,*,Full NAICS definition,US1
+XW31,111419,Other Food Crops Grown Under Cover,*,IS0113,*,"growing melons, vegetables, etc. under cover",US1
+XW32,111419,Other Food Crops Grown Under Cover,*,IS0122,*,tropical and subtropical fruit grown under cover,US1
+XW33,111419,Other Food Crops Grown Under Cover,*,IS0128,*,herbs and ginseng grown under cover,US1
+XW34,111419,Other Food Crops Grown Under Cover,*,IS0322,*,seaweed grown under cover,US1
+XW35,111421,Nursery and Tree Production,*,IS0129,*,short rotation tree farming (such as Christmas trees),US1
+XW36,111421,Nursery and Tree Production,*,IS0130,whole,except short rotation tree farming (such as Christmas tree farms),US1
+XW37,111422,Floriculture Production,whole,IS0119,*,Full NAICS definition,US1
+XW38,111910,Tobacco Farming,whole,IS0115,whole,Full NAICS definition,US1
+XW39,111920,Cotton Farming,whole,IS0116,*,Full NAICS definition,US1
+XW40,111930,Sugarcane Farming,whole,IS0114,whole,Full NAICS definition,US1
+XW41,111940,Hay Farming,whole,IS0119,*,Full NAICS definition,US1
+XW42,111991,Sugar Beet Farming,whole,IS0113,*,Full NAICS definition,US1
+XW43,111992,Peanut Farming,whole,IS0111,*,Full NAICS definition,US1
+XW44,111998,All Other Miscellaneous Crop Farming,*,IS0111,*,"field crops, n.e.c.; and combinations of grains, cereal crops, and other similar crops",US1
+XW45,111998,All Other Miscellaneous Crop Farming,*,IS0116,*,"sisal, abaca, and other textile fibers",US1
+XW46,111998,All Other Miscellaneous Crop Farming,*,IS012,*,"ISIC group level link - combinations of fruit, nut, beverage and spice crops, based on primary",US1
+XW47,111998,All Other Miscellaneous Crop Farming,*,IS0127,*,tea and mate growing,US1
+XW48,111998,All Other Miscellaneous Crop Farming,*,IS0128,*,spice crop production,US1
+XW49,111998,All Other Miscellaneous Crop Farming,*,IS0129,*,natural rubber latex; growing maple trees for the harvest of maple sap,US1
+XW50,111998,All Other Miscellaneous Crop Farming,*,IS0150,*,"combinations of crops, livestock, and animal specialties (primarily but less than 66% crops)",US1
+XW51,111998,All Other Miscellaneous Crop Farming,*,IS0230,*,gathering maple sap in the wild,US1
+XW52,111998,All Other Miscellaneous Crop Farming,*,IS1072,*,maple sugars and syrups produced in a separate central facility,US1
+XW53,112111,Beef Cattle Ranching and Farming,whole,IS0141,*,Full NAICS definition,US1
+XW54,112112,Cattle Feedlots,whole,IS0141,*,Full NAICS definition,US1
+XW55,112120,Dairy Cattle and Milk Production,whole,IS0141,*,Full NAICS definition,US1
+XW56,112130,Dual-Purpose Cattle Ranching and Farming,whole,IS0141,*,null set for U.S.,US1
+XW57,112210,Hog and Pig Farming,whole,IS0145,whole,Full NAICS definition,US1
+XW58,112310,Chicken Egg Production,whole,IS0146,*,Full NAICS definition,US1
+XW59,112320,Broilers and Other Meat Type Chicken Production,whole,IS0146,*,Full NAICS definition,US1
+XW60,112330,Turkey Production,whole,IS0146,*,Full NAICS definition,US1
+XW61,112340,Poultry Hatcheries,whole,IS0146,*,Full NAICS definition,US1
+XW62,112390,Other Poultry Production,*,IS0146,*,"except emu, ostriches",US1
+XW63,112390,Other Poultry Production,*,IS0149,*,"emu, ostriches",US1
+XW64,112410,Sheep Farming,whole,IS0144,*,Full NAICS definition,US1
+XW65,112420,Goat Farming,whole,IS0144,*,Full NAICS definition,US1
+XW66,112511,Finfish Farming and Fish Hatcheries,*,IS0321,*,saltwater finfish farming and hatcheries,US1
+XW67,112511,Finfish Farming and Fish Hatcheries,*,IS0322,*,freshwater finfish farming and hatcheries,US1
+XW68,112512,Shellfish Farming,*,IS0321,*,saltwater shellfish farming including production of cultured pearls,US1
+XW69,112512,Shellfish Farming,*,IS0322,*,freshwater shellfish farming,US1
+XW70,112519,Other Aquaculture,*,IS0321,*,"saltwater alligator, frog, algae, seaweed, turtle, worm, snake, and other animal aquaculture n.e.c.",US1
+XW71,112519,Other Aquaculture,*,IS0322,*,"freshwater alligator, frog, algae, seaweed, turtle, worm, snake and other animal aquaculture n.e.c.",US1
+XW72,112910,Apiculture,whole,IS0149,*,Full NAICS definition,US1
+XW73,112920,Horses and Other Equine Production,whole,IS0142,whole,Full NAICS definition,US1
+XW74,112930,Fur-Bearing Animal and Rabbit Production,whole,IS0149,*,Full NAICS definition,US1
+XW75,112990,All Other Animal Production,*,IS014,whole,"ISIC group level link - other general livestock farms including combinations of animals, such as horses, asses, mules, cattle, sheep and goats",US1
+XW76,112990,All Other Animal Production,*,IS0143,whole,camels and camelids,US1
+XW77,112990,All Other Animal Production,*,IS0149,*,"other animal farms including cats, crickets and other insects, dogs, pet birds",US1
+XW78,112990,All Other Animal Production,*,IS0150,*,"combinations of crops, livestock, and animal specialties (primarily but less than 66% livestock)",US1
+XW79,113110,Timber Tract Operations,whole,IS0210,*,Full NAICS definition,US1
+XW80,113210,Forest Nurseries and Gathering of Forest Products,*,IS0210,*,except gathering forest products in the wild,US1
+XW81,113210,Forest Nurseries and Gathering of Forest Products,*,IS0230,*,gathering forest products in the wild,US1
+XW82,113310,Logging,*,IS0220,whole,except separate log hauling in the forest and production of wood chips in the forest,US1
+XW83,113310,Logging,*,IS0240,*,separate log hauling in the forest without logging,US1
+XW84,113310,Logging,*,IS1610,*,"production of wood chips in the forest, portable chipper mills",US1
+XW85,114111,Finfish Fishing,*,IS0311,*,marine finfish fishing,US1
+XW86,114111,Finfish Fishing,*,IS0312,*,freshwater finfish fishing,US1
+XW87,114112,Shellfish Fishing,*,IS0311,*,marine shellfish fishing,US1
+XW88,114112,Shellfish Fishing,*,IS0312,*,freshwater shellfish fishing,US1
+XW89,114119,Other Marine Fishing,*,IS0311,*,"saltwater seaweed gathering, sponge gathering, and catching turtles and frogs in the wild",US1
+XW90,114119,Other Marine Fishing,*,IS0312,*,"freshwater seaweed gathering, sponge gathering, and catching turtles and frogs in the wild",US1
+XW91,114210,Hunting and Trapping,whole,IS0170,whole,Full NAICS definition,US1
+XW92,115111,Cotton Ginning,whole,IS0163,*,Full NAICS definition,US1
+XW93,115112,"Soil Preparation, Planting, and Cultivating",whole,IS0161,*,Full NAICS definition,US1
+XW94,115113,"Crop Harvesting, Primarily by Machine",whole,IS0161,*,Full NAICS definition,US1
+XW95,115114,Postharvest Crop Activities (except Cotton Ginning),*,IS0163,*,except seed processing,US1
+XW96,115114,Postharvest Crop Activities (except Cotton Ginning),*,IS0164,whole,seed processing,US1
+XW97,115115,Farm Labor Contractors and Crew Leaders,whole,IS0161,*,Full NAICS definition,US1
+XW98,115116,Farm Management Services,*,IS0161,*,crop farm management services - running a farm on a contract or fee basis,US1
+XW99,115116,Farm Management Services,*,IS0162,*,animal farm management services - running a farm on a contract or fee basis,US1
+XW100,115210,Support Activities for Animal Production,*,IS0162,*,except vaccinating livestock not performed by veterinarians,US1
+XW101,115210,Support Activities for Animal Production,*,IS7500,*,vaccinating livestock not performed by veterinarians,US1
+XW102,115310,Support Activities for Forestry,whole,IS0240,*,Full NAICS definition,US1
+XW103,211120,Crude Petroleum Extraction,whole,IS0610,whole,Full NAICS definition,US1
+XW104,211130,Natural Gas Extraction,*,IS0510,*,liquefying and extracting coal,US1
+XW105,211130,Natural Gas Extraction,*,IS0620,whole,extraction of natural gas and natural gas liquids,US1
+XW106,212111,Bituminous Coal and Lignite Surface Mining,whole,IS0520,*,Full NAICS definition,US1
+XW107,212112,Bituminous Coal Underground Mining,whole,IS0520,*,Full NAICS definition,US1
+XW108,212113,Anthracite Mining,whole,IS0510,*,Full NAICS definition,US1
+XW109,212210,Iron Ore Mining,whole,IS0710,whole,Full NAICS definition,US1
+XW110,212221,Gold Ore Mining,whole,IS0729,*,Full NAICS definition,US1
+XW111,212222,Silver Ore Mining,whole,IS0729,*,Full NAICS definition,US1
+XW112,212230,"Copper, Nickel, Lead, and Zinc Mining",whole,IS0729,*,Full NAICS definition,US1
+XW113,212291,Uranium-Radium-Vanadium Ore Mining,*,IS0721,*,uranium and radium mining and/or beneficiating,US1
+XW114,212291,Uranium-Radium-Vanadium Ore Mining,*,IS0729,*,vanadium mining and/or beneficiating,US1
+XW115,212299,All Other Metal Ore Mining,*,IS0721,*,thorium mining and/or beneficiating,US1
+XW116,212299,All Other Metal Ore Mining,*,IS0729,*,except thorium mining and/or beneficiating,US1
+XW117,212311,Dimension Stone Mining and Quarrying,whole,IS0810,*,Full NAICS definition,US1
+XW118,212312,Crushed and Broken Limestone Mining and Quarrying,*,IS0810,*,except quarrying or mining marl,US1
+XW119,212312,Crushed and Broken Limestone Mining and Quarrying,*,IS0891,*,quarrying or mining marl,US1
+XW120,212313,Crushed and Broken Granite Mining and Quarrying,whole,IS0810,*,Full NAICS definition,US1
+XW121,212319,Other Crushed and Broken Stone Mining and Quarrying,whole,IS0810,*,Full NAICS definition,US1
+XW122,212321,Construction Sand and Gravel Mining,whole,IS0810,*,Full NAICS definition,US1
+XW123,212322,Industrial Sand Mining,whole,IS0810,*,Full NAICS definition,US1
+XW124,212324,Kaolin and Ball Clay Mining,whole,IS0810,*,Full NAICS definition,US1
+XW125,212325,Clay and Ceramic and Refractory Minerals Mining,*,IS0810,*,except non-clay ceramic and refractory minerals,US1
+XW126,212325,Clay and Ceramic and Refractory Minerals Mining,*,IS0899,*,"ceramic and refractory minerals except clays and bentonite (for example fullers earth, feldspar, and magnesite)",US1
+XW127,212391,"Potash, Soda, and Borate Mineral Mining",whole,IS0891,*,Full NAICS definition,US1
+XW128,212392,Phosphate Rock Mining,whole,IS0891,*,Full NAICS definition,US1
+XW129,212393,Other Chemical and Fertilizer Mineral Mining,*,IS0891,*,except salt extraction or evaporation of brine to obtain salt,US1
+XW130,212393,Other Chemical and Fertilizer Mineral Mining,*,IS0893,*,salt extraction or evaporation of brine to obtain salt,US1
+XW131,212399,All Other Nonmetallic Mineral Mining,*,IS0810,*,"other crushed stone including anhydrite, pulpstone, millstone, grindstone, gypsum, alabaster and pulpstone",US1
+XW132,212399,All Other Nonmetallic Mineral Mining,*,IS0892,whole,"peat mining, digging or beneficiating in combination with mining",US1
+XW133,212399,All Other Nonmetallic Mineral Mining,*,IS0899,*,"quarrying or mining abrasives, bitumins, natural asphalt, gem stones, mica, graphite, and other nonmetallic minerals n.e.c.",US1
+XW134,213111,Drilling Oil and Gas Wells,whole,IS0910,*,Full NAICS definition,US1
+XW135,213112,Support Activities for Oil and Gas Operations,whole,IS0910,*,Full NAICS definition,US1
+XW136,213113,Support Activities for Coal Mining,*,IS0990,*,except overburden removal for coal mining,US1
+XW137,213113,Support Activities for Coal Mining,*,IS4312,*,"overburden removal for coal mining, performed on a contract or fee basis",US1
+XW138,213114,Support Activities for Metal Mining,*,IS0990,*,except overburden removal for metal mining,US1
+XW139,213114,Support Activities for Metal Mining,*,IS4312,*,"overburden removal for ferrous metal mining, performed on a contract or fee basis",US1
+XW140,213115,Support Activities for Nonmetallic Minerals (except Fuels) Mining,*,IS0990,*,except overburden removal for nonmetallic mineral mining,US1
+XW141,213115,Support Activities for Nonmetallic Minerals (except Fuels) Mining,*,IS4312,*,"overburden removal for nonmetallic mining, performed on a contract or fee basis",US1
+XW142,221111,Hydroelectric Power Generation,whole,IS3510,*,Full NAICS definition,US1
+XW143,221112,Fossil Fuel Electric Power Generation,whole,IS3510,*,Full NAICS definition,US1
+XW144,221113,Nuclear Electric Power Generation,whole,IS3510,*,Full NAICS definition,US1
+XW145,221114,Solar Electric Power Generation,whole,IS3510,*,Full NAICS definition,US1
+XW146,221115,Wind Electric Power Generation,whole,IS3510,*,Full NAICS definition,US1
+XW147,221116,Geothermal Electric Power Generation,whole,IS3510,*,Full NAICS definition,US1
+XW148,221117,Biomass Electric Power Generation,whole,IS3510,*,Full NAICS definition,US1
+XW149,221118,Other Electric Power Generation,whole,IS3510,*,Full NAICS definition,US1
+XW150,221121,Electric Bulk Power Transmission and Control,whole,IS3510,*,Full NAICS definition,US1
+XW151,221122,Electric Power Distribution,whole,IS3510,*,Full NAICS definition,US1
+XW152,221210,Natural Gas Distribution,whole,IS3520,whole,Full NAICS definition,US1
+XW153,221310,Water Supply and Irrigation Systems,*,IS3600,whole,except long distance water pipelines,US1
+XW154,221310,Water Supply and Irrigation Systems,*,IS4930,*,water pipelines (long distance),US1
+XW155,221320,Sewage Treatment Facilities,whole,IS3700,*,Full NAICS definition,US1
+XW156,221330,Steam and Air-Conditioning Supply,whole,IS3530,*,Full NAICS definition,US1
+XW157,236115,New Single-Family Housing Construction (except For-Sale Builders),whole,IS4100,*,Full NAICS definition,US1
+XW158,236116,New Multifamily Housing Construction (except For-Sale Builders),whole,IS4100,*,Full NAICS definition,US1
+XW159,236117,New Housing For-Sale Builders,whole,IS4100,*,Full NAICS definition,US1
+XW160,236118,Residential Remodelers,whole,IS4100,*,Full NAICS definition,US1
+XW161,236210,Industrial Building Construction,*,IS4100,*,except chemical plant and industrial oven construction,US1
+XW162,236210,Industrial Building Construction,*,IS4290,*,chemical plant construction,US1
+XW163,236210,Industrial Building Construction,*,IS4390,*,industrial oven construction,US1
+XW164,236220,Commercial and Institutional Building Construction,*,IS4100,*,except stadium construction,US1
+XW165,236220,Commercial and Institutional Building Construction,*,IS4290,*,stadium construction,US1
+XW166,237110,Water and Sewer Line and Related Structures Construction,whole,IS4220,*,Full NAICS definition,US1
+XW167,237120,Oil and Gas Pipeline and Related Structures Construction,*,IS4220,*,except refinery construction,US1
+XW168,237120,Oil and Gas Pipeline and Related Structures Construction,*,IS4290,*,refinery construction,US1
+XW169,237130,Power and Communication Line and Related Structures Construction,whole,IS4220,*,Full NAICS definition,US1
+XW170,237210,Land Subdivision ,whole,IS4290,*,Full NAICS definition,US1
+XW171,237310,"Highway, Street, and Bridge Construction",*,IS4210,*,except traffic signaling and highway lighting installation contractors,US1
+XW172,237310,"Highway, Street, and Bridge Construction",*,IS4321,*,traffic signaling and lighting installation contractors (if they are specialized in this activity only),US1
+XW173,237990,Other Heavy and Civil Engineering Construction,*,IS4210,*,"construction of tunnels, subways, and railroads",US1
+XW174,237990,Other Heavy and Civil Engineering Construction,*,IS4220,*,construction of hydroelectric generating facilities,US1
+XW175,237990,Other Heavy and Civil Engineering Construction,*,IS4290,*,"marine construction projects, ski lift construction, outdoor recreational facility construction including athletic fields, golf courses, playgrounds, tennis courts, and similar",US1
+XW176,237990,Other Heavy and Civil Engineering Construction,*,IS4312,*,"microtunneling (horizontal drilling to install cables, conduit, drains, and similar), drainage projects (such as urban storm water runoff control systems), soil stabilization using anchored earth procedures",US1
+XW177,238110,Poured Concrete Foundation and Structure Contractors,whole,IS4390,*,Full NAICS definition,US1
+XW178,238120,Structural Steel and Precast Concrete Contractors,whole,IS4390,*,Full NAICS definition,US1
+XW179,238130,Framing Contractors,whole,IS4390,*,Full NAICS definition,US1
+XW180,238140,Masonry Contractors,*,IS4330,*,glass block and stucco installation contractors,US1
+XW181,238140,Masonry Contractors,*,IS4390,*,except glass block and stucco installation contractors,US1
+XW182,238150,Glass and Glazing Contractors,whole,IS4330,*,Full NAICS definition,US1
+XW183,238160,Roofing Contractors,whole,IS4390,*,Full NAICS definition,US1
+XW184,238170,Siding Contractors,whole,IS4390,*,Full NAICS definition,US1
+XW185,238190,"Other Foundation, Structure, and Building Exterior Contractors",whole,IS4390,*,Full NAICS definition,US1
+XW186,238210,Electrical Contractors and Other Wiring Installation Contractors,whole,IS4321,*,Full NAICS definition,US1
+XW187,238220,"Plumbing, Heating, and Air-Conditioning Contractors",*,IS3320,*,industrial furnace and power boiler installation,US1
+XW188,238220,"Plumbing, Heating, and Air-Conditioning Contractors",*,IS4322,whole,"except boiler chipping, cleaning, and scaling; industrial furnace and power boiler installation; chimney liner installation",US1
+XW189,238220,"Plumbing, Heating, and Air-Conditioning Contractors",*,IS4390,*,chimney liner installation,US1
+XW190,238220,"Plumbing, Heating, and Air-Conditioning Contractors",*,IS8129,*,"boiler chipping, cleaning, and scaling",US1
+XW191,238290,Other Building Equipment Contractors,*,IS331,whole,"ISIC group level link - servicing, repair and maintenance of miscellaneous building equipment performed by millwrights and machine rigging contractors",US1
+XW192,238290,Other Building Equipment Contractors,*,IS3320,*,installation of industrial machinery and equipment by specialty contractors,US1
+XW193,238290,Other Building Equipment Contractors,*,IS4321,*,installation of residential satellite dishes,US1
+XW194,238290,Other Building Equipment Contractors,*,IS4329,*,"except repair and maintenance of miscellaneous building equipment, installation of industrial machinery and equipment by specialty contractors, and installation of satellite dishes",US1
+XW195,238310,Drywall and Insulation Contractors,*,IS4329,*,"soundproofing and building insulation contractors (wall cavity, attic, for example)",US1
+XW196,238310,Drywall and Insulation Contractors,*,IS4330,*,fireproof flooring construction contractors; except soundproofing and building insulation contractors,US1
+XW197,238310,Drywall and Insulation Contractors,*,IS4390,*,building fireproofing contractors,US1
+XW198,238320,Painting and Wall Covering Contractors,whole,IS4330,*,Full NAICS definition,US1
+XW199,238330,Flooring Contractors,whole,IS4330,*,Full NAICS definition,US1
+XW200,238340,Tile and Terrazzo Contractors,whole,IS4330,*,Full NAICS definition,US1
+XW201,238350,Finish Carpentry Contractors,whole,IS4330,*,Full NAICS definition,US1
+XW202,238390,Other Building Finishing Contractors,*,IS4330,*,"except waterproofing, damp proofing, bathtub refinishing and installation of custom sheet metal work fabricated on site",US1
+XW203,238390,Other Building Finishing Contractors,*,IS4390,*,"waterproofing, damp proofing, bathtub refinishing and installation of custom sheet metal work fabricated on site",US1
+XW204,238910,Site Preparation Contractors,*,IS4311,whole,demolition of buildings and other structures,US1
+XW205,238910,Site Preparation Contractors,*,IS4312,*,"except demolition, septic and cess pool installation, pile driving and rental of construction equipment (except bulldozers) with operator",US1
+XW206,238910,Site Preparation Contractors,*,IS4390,*,"septic tank and cess pool installation, pile driving, rental of construction equipment (except bulldozers) with operator",US1
+XW207,238990,All Other Specialty Trade Contractors,*,IS4210,*,"interlocking block walkways, driveways, patios, etc.",US1
+XW208,238990,All Other Specialty Trade Contractors,*,IS4390,*,"except interlocking block walkways, driveways, patios, etc.",US1
+XW209,311111,Dog and Cat Food Manufacturing,whole,IS1080,*,Full NAICS definition,US1
+XW210,311119,Other Animal Food Manufacturing,whole,IS1080,*,Full NAICS definition,US1
+XW211,311211,Flour Milling,*,IS1030,*,potato flour,US1
+XW212,311211,Flour Milling,*,IS1061,*,except potato flour,US1
+XW213,311212,Rice Milling,whole,IS1061,*,Full NAICS definition,US1
+XW214,311213,Malt Manufacturing,whole,IS1103,*,Full NAICS definition,US1
+XW215,311221,Wet Corn Milling,*,IS1040,*,"vegetable oils (except corn), margarine, and other edible and inedible oils produced by wet milling",US1
+XW216,311221,Wet Corn Milling,*,IS1062,*,wet corn milling and starches and starch products,US1
+XW217,311224,Soybean and Other Oilseed Processing,whole,IS1040,*,Full NAICS definition,US1
+XW218,311225,Fats and Oils Refining and Blending,*,IS1040,*,except corn oil made from purchased oil,US1
+XW219,311225,Fats and Oils Refining and Blending,*,IS1062,*,corn oil made from purchased oil,US1
+XW220,311230,Breakfast Cereal Manufacturing,whole,IS1061,*,Full NAICS definition,US1
+XW221,311313,Beet Sugar Manufacturing,whole,IS1072,*,Full NAICS definition,US1
+XW222,311314,Cane Sugar Manufacturing,whole,IS1072,*,Full NAICS definition,US1
+XW223,311340,Nonchocolate Confectionery Manufacturing,whole,IS1073,*,Full NAICS definition,US1
+XW224,311351,Chocolate and Confectionery Manufacturing from Cacao Beans,whole,IS1073,*,Full NAICS definition,US1
+XW225,311352,Confectionery Manufacturing from Purchased Chocolate,whole,IS1073,*,Full NAICS definition,US1
+XW226,311411,"Frozen Fruit, Juice, and Vegetable Manufacturing",whole,IS1030,*,Full NAICS definition,US1
+XW227,311412,Frozen Specialty Food Manufacturing,*,IS1010,*,frozen meat entrees - prepared,US1
+XW228,311412,Frozen Specialty Food Manufacturing,*,IS1071,*,"frozen french toast, waffles, and pancakes",US1
+XW229,311412,Frozen Specialty Food Manufacturing,*,IS1074,*,frozen pasta (plain),US1
+XW230,311412,Frozen Specialty Food Manufacturing,*,IS1075,*,"except frozen meat entrees, frozen french toast and waffles, frozen soup, and frozen nondairy whipped toppings",US1
+XW231,311412,Frozen Specialty Food Manufacturing,*,IS1079,*,"frozen soup, frozen nondairy whipped topping",US1
+XW232,311421,Fruit and Vegetable Canning,*,IS1030,*,except catsup and similar tomato sauces,US1
+XW233,311421,Fruit and Vegetable Canning,*,IS1079,*,catsup and similar tomato sauces,US1
+XW234,311422,Specialty Canning,*,IS1074,*,canned pasta (plain),US1
+XW235,311422,Specialty Canning,*,IS1075,*,"except canned pasta, canned soups, and canned baby foods",US1
+XW236,311422,Specialty Canning,*,IS1079,*,"canned soups, canned baby foods",US1
+XW237,311423,Dried and Dehydrated Food Manufacturing,*,IS1030,*,except soup mixes,US1
+XW238,311423,Dried and Dehydrated Food Manufacturing,*,IS1079,*,soup mixes,US1
+XW239,311511,Fluid Milk Manufacturing,*,IS1050,*,except nondairy milk substitutes,US1
+XW240,311511,Fluid Milk Manufacturing,*,IS1079,*,nondairy milk substitutes,US1
+XW241,311512,Creamery Butter Manufacturing,whole,IS1050,*,Full NAICS definition,US1
+XW242,311513,Cheese Manufacturing,*,IS1050,*,except imitation or substitute cheese products,US1
+XW243,311513,Cheese Manufacturing,*,IS1079,*,imitation or substitute cheese products,US1
+XW244,311514,"Dry, Condensed, and Evaporated Dairy Product Manufacturing",*,IS1050,*,except infant formula and dietary drinks (dairy and nondairy),US1
+XW245,311514,"Dry, Condensed, and Evaporated Dairy Product Manufacturing",*,IS1079,*,"infant formula, dietary drinks (dairy and nondairy)",US1
+XW246,311520,Ice Cream and Frozen Dessert Manufacturing,whole,IS1050,*,Full NAICS definition,US1
+XW247,311611,Animal (except Poultry) Slaughtering,whole,IS1010,*,Full NAICS definition,US1
+XW248,311612,Meat Processed From Carcasses,*,IS1010,*,except meat extracts made from purchased carcasses,US1
+XW249,311612,Meat Processed From Carcasses,*,IS1079,*,meat extracts made from purchased carcasses,US1
+XW250,311613,Rendering and Meat Byproduct Processing,whole,IS1010,*,Full NAICS definition,US1
+XW251,311615,Poultry Processing,whole,IS1010,*,Full NAICS definition,US1
+XW252,311710,Seafood Product Preparation and Packaging,*,IS0311,*,"gathering & processing of seafood into fresh, frozen, or canned seafood in factory ships (i.e. factory ships that also fish)",US1
+XW253,311710,Seafood Product Preparation and Packaging,*,IS1010,*,whale slaughtering,US1
+XW254,311710,Seafood Product Preparation and Packaging,*,IS1020,whole,"except soups, chowders, stews, broth, fish oils, whale slaughtering, or the combined gathering and processing of seafood",US1
+XW255,311710,Seafood Product Preparation and Packaging,*,IS1040,*,frozen or canned fish oils,US1
+XW256,311710,Seafood Product Preparation and Packaging,*,IS1075,*,"seafood dinners and stews - canned, or prepared and packaged",US1
+XW257,311710,Seafood Product Preparation and Packaging,*,IS1079,*,"soups, chowders, and broth",US1
+XW258,311811,Retail Bakeries,whole,IS1071,*,Full NAICS definition,US1
+XW259,311812,Commercial Bakeries,whole,IS1071,*,Full NAICS definition,US1
+XW260,311813,"Frozen Cakes, Pies, and Other Pastries Manufacturing",whole,IS1071,*,Full NAICS definition,US1
+XW261,311821,Cookie and Cracker Manufacturing,whole,IS1071,*,Full NAICS definition,US1
+XW262,311824,"Dry Pasta, Dough, and Flour Mixes Manufacturing from Purchased Flour",*,IS1061,*,except plain dry pasta and dried pasta mixed with other ingredients to make a dish when the pasta is made in the same establishment,US1
+XW263,311824,"Dry Pasta, Dough, and Flour Mixes Manufacturing from Purchased Flour",*,IS1074,*,plain dry pasta,US1
+XW264,311824,"Dry Pasta, Dough, and Flour Mixes Manufacturing from Purchased Flour",*,IS1075,*,dried pasta mixed with other ingredients to make a dish when the pasta is made in the same establishment,US1
+XW265,311830,Tortilla Manufacturing,whole,IS1071,*,Full NAICS definition,US1
+XW266,311911,Roasted Nuts and Peanut Butter Manufacturing,whole,IS1030,*,Full NAICS definition,US1
+XW267,311919,Other Snack Food Manufacturing,*,IS1030,*,potato chips and potato snacks,US1
+XW268,311919,Other Snack Food Manufacturing,*,IS1071,*,except potato chips and potato snacks,US1
+XW269,311920,Coffee and Tea Manufacturing,whole,IS1079,*,Full NAICS definition,US1
+XW270,311930,Flavoring Syrup and Concentrate Manufacturing,*,IS1030,*,fruit juice based flavoring syrups and concentrates,US1
+XW271,311930,Flavoring Syrup and Concentrate Manufacturing,*,IS1079,*,except fruit juice based flavoring syrups and concentrates,US1
+XW272,311941,"Mayonnaise, Dressing, and Other Prepared Sauce Manufacturing",*,IS1030,*,"apple cider, non-alcoholic",US1
+XW273,311941,"Mayonnaise, Dressing, and Other Prepared Sauce Manufacturing",*,IS1079,*,except non-alcoholic apple cider,US1
+XW274,311942,Spice and Extract Manufacturing,*,IS0893,*,mining and processing of table salt,US1
+XW275,311942,Spice and Extract Manufacturing,*,IS1030,*,fruit and fruit juice extracts,US1
+XW276,311942,Spice and Extract Manufacturing,*,IS1079,*,"except the combined mining and processing of table salt, fruit and fruit juice extracts",US1
+XW277,311991,Perishable Prepared Food Manufacturing,*,IS1030,*,"cole slaw, fresh cut or peeled potatoes and tofu",US1
+XW278,311991,Perishable Prepared Food Manufacturing,*,IS1074,*,fresh pasta,US1
+XW279,311991,Perishable Prepared Food Manufacturing,*,IS1079,*,"except cole slaw, fresh cut or peeled potatoes, tofu, and fresh pasta",US1
+XW280,311999,All Other Miscellaneous Food Manufacturing,*,IS1030,*,fresh cut or peeled fruits and vegetables,US1
+XW281,311999,All Other Miscellaneous Food Manufacturing,*,IS1075,*,fried noodles and dried pasta dish mixes made entirely of purchased dried ingredients,US1
+XW282,311999,All Other Miscellaneous Food Manufacturing,*,IS1079,*,"except fresh cut or peeled fruits and vegetables, fried noodles, and dried pasta dish mixes made entirely from purchased dried ingredients",US1
+XW283,312111,Soft Drink Manufacturing,whole,IS1104,*,Full NAICS definition,US1
+XW284,312112,Bottled Water Manufacturing,whole,IS1104,*,Full NAICS definition,US1
+XW285,312113,Ice Manufacturing,whole,IS3530,*,Full NAICS definition,US1
+XW286,312120,Breweries,whole,IS1103,*,Full NAICS definition,US1
+XW287,312130,Wineries,*,IS1101,*,brandies and fruit spirits,US1
+XW288,312130,Wineries,*,IS1102,whole,except brandies and fruit spirits,US1
+XW289,312140,Distilleries,*,IS1101,*,except potable ethyl alcohol,US1
+XW290,312140,Distilleries,*,IS2011,*,potable ethyl alcohol,US1
+XW291,312230,Tobacco Manufacturing,whole,IS1200,whole,Full NAICS definition,US1
+XW292,313110,"Fiber, Yarn, and Thread Mills",whole,IS1311,*,Full NAICS definition,US1
+XW293,313210,Broadwoven Fabric Mills,*,IS1312,whole,except artificial fur on woven base,US1
+XW294,313210,Broadwoven Fabric Mills,*,IS1420,*,artificial fur on woven base,US1
+XW295,313220,Narrow Fabric Mills and Schiffli Machine Embroidery,whole,IS1399,*,Full NAICS definition,US1
+XW296,313230,Nonwoven Fabric Mills,whole,IS1399,*,Full NAICS definition,US1
+XW297,313240,Knit Fabric Mills,*,IS1391,whole,"knitted and crocheted fabrics and knit lace, except finishing",US1
+XW298,313240,Knit Fabric Mills,*,IS1399,*,"lace and lace products except knit lace, except finishing",US1
+XW299,313240,Knit Fabric Mills,*,IS1420,*,artificial fur on knit base,US1
+XW300,313310,Textile and Fabric Finishing Mills,*,IS1311,*,preparation of fibers,US1
+XW301,313310,Textile and Fabric Finishing Mills,*,IS1313,*,except preparation of fibers,US1
+XW302,313320,Fabric Coating Mills,*,IS1313,*,except rubberizing fabric,US1
+XW303,313320,Fabric Coating Mills,*,IS2219,*,rubberized fabric,US1
+XW304,314110,Carpet and Rug Mills,whole,IS1393,*,Full NAICS definition,US1
+XW305,314120,Curtain and Linen Mills,*,IS1392,*,except plastics shower curtains and table cloths made from purchased materials,US1
+XW306,314120,Curtain and Linen Mills,*,IS2220,*,plastics shower curtains and table cloths made from purchased materials,US1
+XW307,314910,Textile Bag and Canvas Mills,*,IS1392,*,except plastics blanket bags,US1
+XW308,314910,Textile Bag and Canvas Mills,*,IS1512,*,plastics blanket bags - sewn,US1
+XW309,314910,Textile Bag and Canvas Mills,*,IS2220,*,plastics blanket bags - heat seamed,US1
+XW310,314994,"Rope, Cordage, Twine, Tire Cord, and Tire Fabric Mills",*,IS1394,*,except tire cord and tire fabric,US1
+XW311,314994,"Rope, Cordage, Twine, Tire Cord, and Tire Fabric Mills",*,IS1399,*,tire cord and tire fabric,US1
+XW312,314999,All Other Miscellaneous Textile Product Mills,*,IS1311,*,processing textile mill waste,US1
+XW313,314999,All Other Miscellaneous Textile Product Mills,*,IS1313,*,"embroidery, decorative stitching, dyeing, etc. on textile articles and apparel",US1
+XW314,314999,All Other Miscellaneous Textile Product Mills,*,IS1392,*,"miscellaneous textile products, such as dust cloths, sleeping bags, etc.",US1
+XW315,314999,All Other Miscellaneous Textile Product Mills,*,IS1393,*,"rug binding for the trade and carpet cutting, carpets made from purchased fabric",US1
+XW316,314999,All Other Miscellaneous Textile Product Mills,*,IS1394,*,knotted rope net products made from purchased rope,US1
+XW317,314999,All Other Miscellaneous Textile Product Mills,*,IS1399,*,"bats, batting, upholstery filling, textile fire hose, and similar industrial textile products; powder puffs and mitts",US1
+XW318,314999,All Other Miscellaneous Textile Product Mills,*,IS1410,*,cloth diapers,US1
+XW319,315110,Hosiery and Sock Mills,whole,IS1430,*,Full NAICS definition,US1
+XW320,315190,Other Apparel Knitting Mills,whole,IS1430,*,Full NAICS definition,US1
+XW321,315210,Cut and Sew Apparel Contractors,*,IS1410,*,cutting and sewing contractors except for fur apparel,US1
+XW322,315210,Cut and Sew Apparel Contractors,*,IS1420,*,cutting and sewing contractors for fur apparel,US1
+XW323,315220,Men's and Boys' Cut and Sew Apparel Manufacturing,whole,IS1410,*,Full NAICS definition,US1
+XW324,315240,"Women's, Girls', and Infants' Cut and Sew Apparel Manufacturing",*,IS1410,*,except artificial fur coats,US1
+XW325,315240,"Women's, Girls', and Infants' Cut and Sew Apparel Manufacturing",*,IS1420,*,cut and sew artificial fur coats,US1
+XW326,315280,Other Cut and Sew Apparel Manufacturing,*,IS1410,*,except fur apparel,US1
+XW327,315280,Other Cut and Sew Apparel Manufacturing,*,IS1420,*,fur apparel (except hats),US1
+XW328,315990,Apparel Accessories and Other Apparel Manufacturing,*,IS1399,*,"hat, cap, apparel, umbrella, and similar trimmings made from purchased fabrics",US1
+XW329,315990,Apparel Accessories and Other Apparel Manufacturing,*,IS1410,*,"except fur gloves and mittens; rubber bathing caps and aprons; and hat, cap, umbrella, and similar trimmings made from purchased fabrics",US1
+XW330,315990,Apparel Accessories and Other Apparel Manufacturing,*,IS1420,*,fur gloves and mittens,US1
+XW331,315990,Apparel Accessories and Other Apparel Manufacturing,*,IS2219,*,rubber bathing caps and aprons,US1
+XW332,316110,Leather and Hide Tanning and Finishing,whole,IS1511,whole,Full NAICS definition,US1
+XW333,316210,Footwear Manufacturing,whole,IS1520,*,Full NAICS definition,US1
+XW334,316992,Women's Handbag and Purse Manufacturing,whole,IS1512,*,Full NAICS definition,US1
+XW335,316998,All Other Leather Good and Allied Product Manufacturing ,*,IS1410,*,leather industrial work accessories; protective leather garments,US1
+XW336,316998,All Other Leather Good and Allied Product Manufacturing ,*,IS1512,*,"except leather garments and leather footwear cut stock (uppers, soles, etc.)",US1
+XW337,316998,All Other Leather Good and Allied Product Manufacturing ,*,IS1520,*,"footwear cut stock (uppers, soles, etc.)",US1
+XW338,321113,Sawmills,*,IS1610,*,except shingles and shakes made in sawmills,US1
+XW339,321113,Sawmills,*,IS1622,*,shingles and shakes made in sawmills,US1
+XW340,321114,Wood Preservation,whole,IS1610,*,Full NAICS definition,US1
+XW341,321211,Hardwood Veneer and Plywood Manufacturing,whole,IS1621,*,Full NAICS definition,US1
+XW342,321212,Softwood Veneer and Plywood Manufacturing,whole,IS1621,*,Full NAICS definition,US1
+XW343,321213,Engineered Wood Member (except Truss) Manufacturing,*,IS1621,*,LVL (laminated veneer lumber) and similar,US1
+XW344,321213,Engineered Wood Member (except Truss) Manufacturing,*,IS1622,*,"fabricated wood I-joists, and similar fabricated engineered wood members",US1
+XW345,321214,Truss Manufacturing,whole,IS1622,*,Full NAICS definition,US1
+XW346,321219,Reconstituted Wood Product Manufacturing,whole,IS1621,*,Full NAICS definition,US1
+XW347,321911,Wood Window and Door Manufacturing,whole,IS1622,*,Full NAICS definition,US1
+XW348,321912,"Cut Stock, Resawing Lumber, and Planing",*,IS1610,*,"cutting, resawing, or planing lumber initially cut in other locations",US1
+XW349,321912,"Cut Stock, Resawing Lumber, and Planing",*,IS1622,*,"dimension lumber (i.e. building lumber or solid wood structural members) made by cutting, resawing, or planing purchased rough lumber",US1
+XW350,321912,"Cut Stock, Resawing Lumber, and Planing",*,IS1629,*,blocks for the manufacture of smoking pipes,US1
+XW351,321918,Other Millwork (including Flooring),*,IS1610,*,"wood flooring, strip",US1
+XW352,321918,Other Millwork (including Flooring),*,IS1622,*,except strip wood flooring,US1
+XW353,321920,Wood Container and Pallet Manufacturing,*,IS1623,*,except wooden jewelry boxes,US1
+XW354,321920,Wood Container and Pallet Manufacturing,*,IS1629,*,"jewelry boxes, wood or part wood",US1
+XW355,321991,Manufactured Home (Mobile Home) Manufacturing,whole,IS1622,*,Full NAICS definition,US1
+XW356,321992,Prefabricated Wood Building Manufacturing,whole,IS1622,*,Full NAICS definition,US1
+XW357,321999,All Other Miscellaneous Wood Product Manufacturing,*,IS1610,*,"excelsior, wood wool, kiln drying of lumber",US1
+XW358,321999,All Other Miscellaneous Wood Product Manufacturing,*,IS1623,*,wooden cable reels (cable drums),US1
+XW359,321999,All Other Miscellaneous Wood Product Manufacturing,*,IS1629,*,"except excelsior, wood wool, kiln drying of lumber, cable drums, plastic shoe lasts, and furniture",US1
+XW360,321999,All Other Miscellaneous Wood Product Manufacturing,*,IS2220,*,plastic shoe lasts,US1
+XW361,321999,All Other Miscellaneous Wood Product Manufacturing,*,IS3100,*,"wood television, radio, and sewing machine cabinets",US1
+XW362,322110,Pulp Mills,whole,IS1701,*,Full NAICS definition,US1
+XW363,322121,Paper (except Newsprint) Mills,*,IS1701,*,paper mills,US1
+XW364,322121,Paper (except Newsprint) Mills,*,IS1702,*,corrugated paper or paperboard or containers made in paper mills,US1
+XW365,322121,Paper (except Newsprint) Mills,*,IS1709,*,other articles of paper made in paper mills,US1
+XW366,322121,Paper (except Newsprint) Mills,*,IS2399,*,tar paper made in paper mills,US1
+XW367,322122,Newsprint Mills,whole,IS1701,*,Full NAICS definition,US1
+XW368,322130,Paperboard Mills,*,IS1701,*,paperboard,US1
+XW369,322130,Paperboard Mills,*,IS1702,*,corrugated paperboard or containers made in paperboard mills,US1
+XW370,322130,Paperboard Mills,*,IS1709,*,other articles of paper made in paperboard mills,US1
+XW371,322211,Corrugated and Solid Fiber Box Manufacturing,whole,IS1702,*,Full NAICS definition,US1
+XW372,322212,Folding Paperboard Box Manufacturing,whole,IS1702,*,Full NAICS definition,US1
+XW373,322219,Other Paperboard Container Manufacturing ,*,IS1702,*,"except cones, bobbins, spools, paper cups, dishes, straws, etc. made from purchased paper or paperboard",US1
+XW374,322219,Other Paperboard Container Manufacturing ,*,IS1709,*,"cones, bobbins, spools, paper cups, dishes, straws, etc. made from purchased paper or paperboard",US1
+XW375,322220,Paper Bag and Coated and Treated Paper Manufacturing,*,IS1399,*,pressure-sensitive cloth tape,US1
+XW376,322220,Paper Bag and Coated and Treated Paper Manufacturing,*,IS1701,*,"laminating purchased foil and purchased paper, paper as primary component; coating and laminating paper for other than packaging uses; coating purchased paperboard",US1
+XW377,322220,Paper Bag and Coated and Treated Paper Manufacturing,*,IS1702,*,except foil bags,US1
+XW378,322220,Paper Bag and Coated and Treated Paper Manufacturing,*,IS1709,*,"labels, gummed stock (including printing done at the same establishment), wallpaper, paper pressure sensitive tape, and chipboard, coated or laminated, made from purchased paperboard",US1
+XW379,322220,Paper Bag and Coated and Treated Paper Manufacturing,*,IS2220,*,"vinyl wallpaper, plastic wallpaper, plastics self-adhesive tape",US1
+XW380,322220,Paper Bag and Coated and Treated Paper Manufacturing,*,IS2420,*,"aluminum foil laminates made from purchased aluminum, foil as primary component; precious metal foil laminates made from purchased foil; laminating purchased foil and paper for packaging uses, foil as primary component",US1
+XW381,322220,Paper Bag and Coated and Treated Paper Manufacturing,*,IS2599,*,foil bags,US1
+XW382,322230,Stationery Product Manufacturing,whole,IS1709,*,Full NAICS definition,US1
+XW383,322291,Sanitary Paper Product Manufacturing,whole,IS1709,*,Full NAICS definition,US1
+XW384,322299,All Other Converted Paper Product Manufacturing,*,IS1701,*,crepe paper (or crinkling paper) made from purchased paper,US1
+XW385,322299,All Other Converted Paper Product Manufacturing,*,IS1702,*,die-cut paper products (except office use) made from purchased paper or paperboard,US1
+XW386,322299,All Other Converted Paper Product Manufacturing,*,IS1709,*,except crepe paper and die-cut paper products (except office use) made from purchased paper,US1
+XW387,323111,Commercial Printing (except Screen and Books),*,IS1709,*,except printing only of looseleaf fillers and looseleaf binding fittings,US1
+XW388,323111,Commercial Printing (except Screen and Books),*,IS1811,*,"lithographic, gravure, flexographic, digital, quick, and other commercial printing, except screen and books; printing manifold business forms and looseleaf fillers",US1
+XW389,323111,Commercial Printing (except Screen and Books),*,IS2599,*,looseleaf binding fittings,US1
+XW390,323111,Commercial Printing (except Screen and Books),*,IS8219,*,"quick printing combined with photocopy services, photocopy primary",US1
+XW391,323113,Commercial Screen Printing,*,IS1313,*,"screen printing on made up textile products, including apparel",US1
+XW392,323113,Commercial Screen Printing,*,IS1811,*,except screen printing on made up textile products and apparel,US1
+XW393,323117,Books Printing,whole,IS1811,*,Full NAICS definition,US1
+XW394,323120,Support Activities for Printing,whole,IS1812,whole,Full NAICS definition,US1
+XW395,324110,Petroleum Refineries,whole,IS1920,*,Full NAICS definition,US1
+XW396,324121,Asphalt Paving Mixture and Block Manufacturing,whole,IS2399,*,Full NAICS definition,US1
+XW397,324122,Asphalt Shingle and Coating Materials Manufacturing,whole,IS2399,*,Full NAICS definition,US1
+XW398,324191,Petroleum Lubricating Oil and Grease Manufacturing,whole,IS1920,*,Full NAICS definition,US1
+XW399,324199,All Other Petroleum and Coal Products Manufacturing,*,IS1629,*,fire logs made of pressed wood and purchased refined petroleum binders,US1
+XW400,324199,All Other Petroleum and Coal Products Manufacturing,*,IS1910,*,"coke oven products, such as coke, gasses, tar",US1
+XW401,324199,All Other Petroleum and Coal Products Manufacturing,*,IS1920,*,except coke oven products and fire logs made of pressed wood with purchased petroleum binders,US1
+XW402,325110,Petrochemical Manufacturing,*,IS1920,*,manufacture of paraffin and similar from purchased refined petroleum in petrochemical plants,US1
+XW403,325110,Petrochemical Manufacturing,*,IS2011,*,except manufacture of paraffin and similar from purchased refined petroleum in petrochemical plants,US1
+XW404,325120,Industrial Gas Manufacturing,whole,IS2011,*,Full NAICS definition,US1
+XW405,325130,Synthetic Dye and Pigment Manufacturing,whole,IS2011,*,Full NAICS definition,US1
+XW406,325180,Other Basic Inorganic Chemical Manufacturing,*,IS2011,*,"except ammonium chloride and other ammonium compounds not specified elsewhere, potassium nitrate, etc.",US1
+XW407,325180,Other Basic Inorganic Chemical Manufacturing,*,IS2012,*,"ammonium chloride and other ammonium compounds not specified elsewhere, potassium nitrate, etc.",US1
+XW408,325193,Ethyl Alcohol Manufacturing,whole,IS2011,*,Full NAICS definition,US1
+XW409,325194,"Cyclic Crude, Intermediate, and Gum and Wood Chemical Manufacturing",*,IS1910,*,coal tar distillates,US1
+XW410,325194,"Cyclic Crude, Intermediate, and Gum and Wood Chemical Manufacturing",*,IS2011,*,except prepared water pigments for finishing leather and coal tar distillates,US1
+XW411,325194,"Cyclic Crude, Intermediate, and Gum and Wood Chemical Manufacturing",*,IS2022,*,prepared water pigments for finishing leather,US1
+XW412,325199,All Other Basic Organic Chemical Manufacturing,*,IS2011,*,"except synthetic plasticizer compounds, synthetic accelerators, synthetic essential oils, naphthenic acid soaps, and salicylic acid (nonmedicinal)",US1
+XW413,325199,All Other Basic Organic Chemical Manufacturing,*,IS2029,*,"synthetic plasticizer compounds, synthetic accelerators, synthetic essential oils, naphthenic acid soaps",US1
+XW414,325199,All Other Basic Organic Chemical Manufacturing,*,IS2100,*,salicylic acid (nonmedicinal),US1
+XW415,325211,Plastics Material and Resin Manufacturing,whole,IS2013,*,Full NAICS definition,US1
+XW416,325212,Synthetic Rubber Manufacturing,whole,IS2013,*,Full NAICS definition,US1
+XW417,325220,Artificial and Synthetic Fibers and Filaments Manufacturing,*,IS2030,whole,except cellophane film or sheet,US1
+XW418,325220,Artificial and Synthetic Fibers and Filaments Manufacturing,*,IS2220,*,cellophane film or sheet,US1
+XW419,325311,Nitrogenous Fertilizer Manufacturing,whole,IS2012,*,Full NAICS definition,US1
+XW420,325312,Phosphatic Fertilizer Manufacturing,*,IS2011,*,phosphoric acid,US1
+XW421,325312,Phosphatic Fertilizer Manufacturing,*,IS2012,*,except phosphoric acid,US1
+XW422,325314,Fertilizer (Mixing Only) Manufacturing,whole,IS2012,*,Full NAICS definition,US1
+XW423,325320,Pesticide and Other Agricultural Chemical Manufacturing,whole,IS2021,*,Full NAICS definition,US1
+XW424,325411,Medicinal and Botanical Manufacturing,whole,IS2100,*,Full NAICS definition,US1
+XW425,325412,Pharmaceutical Preparation Manufacturing,whole,IS2100,*,Full NAICS definition,US1
+XW426,325413,In-Vitro Diagnostic Substance Manufacturing,*,IS2029,*,diagnostic reagents,US1
+XW427,325413,In-Vitro Diagnostic Substance Manufacturing,*,IS2100,*,except diagnostic reagents,US1
+XW428,325414,Biological Product (except Diagnostic) Manufacturing,whole,IS2100,*,Full NAICS definition,US1
+XW429,325510,Paint and Coating Manufacturing,whole,IS2022,*,Full NAICS definition,US1
+XW430,325520,Adhesive Manufacturing,*,IS2022,*,except glues,US1
+XW431,325520,Adhesive Manufacturing,*,IS2029,*,glues,US1
+XW432,325611,Soap and Other Detergent Manufacturing,whole,IS2023,*,Full NAICS definition,US1
+XW433,325612,Polish and Other Sanitation Good Manufacturing,*,IS2011,*,household lye,US1
+XW434,325612,Polish and Other Sanitation Good Manufacturing,*,IS2021,*,household and industrial disinfectants,US1
+XW435,325612,Polish and Other Sanitation Good Manufacturing,*,IS2023,*,"except household and industrial disinfectants, household lye, and laundry starch",US1
+XW436,325612,Polish and Other Sanitation Good Manufacturing,*,IS2029,*,laundry starch,US1
+XW437,325613,Surface Active Agent Manufacturing,*,IS2023,*,"except leather and textile finishing agents, mordants",US1
+XW438,325613,Surface Active Agent Manufacturing,*,IS2029,*,"leather and textile finishing agents, mordants",US1
+XW439,325620,Toilet Preparation Manufacturing,whole,IS2023,*,Full NAICS definition,US1
+XW440,325910,Printing Ink Manufacturing,whole,IS2022,*,Full NAICS definition,US1
+XW441,325920,Explosives Manufacturing,whole,IS2029,*,Full NAICS definition,US1
+XW442,325991,Custom Compounding of Purchased Resins,whole,IS2013,*,Full NAICS definition,US1
+XW443,325992,"Photographic Film, Paper, Plate, and Chemical Manufacturing",*,IS2029,*,except toner cartridges,US1
+XW444,325992,"Photographic Film, Paper, Plate, and Chemical Manufacturing",*,IS2817,*,toner cartridges,US1
+XW445,325998,All Other Miscellaneous Chemical Product and Preparation Manufacturing,*,IS2011,*,distilled water,US1
+XW446,325998,All Other Miscellaneous Chemical Product and Preparation Manufacturing,*,IS2022,*,textile dye preparations and other household dye or tinting preparations (except hair),US1
+XW447,325998,All Other Miscellaneous Chemical Product and Preparation Manufacturing,*,IS2023,*,incense and engine degreasers,US1
+XW448,325998,All Other Miscellaneous Chemical Product and Preparation Manufacturing,*,IS2029,*,"except distilled water, textile dye preparations, household dye (except hair) drilling mud compounds, and aerosol packaging",US1
+XW449,325998,All Other Miscellaneous Chemical Product and Preparation Manufacturing,*,IS2399,*,drilling mud compounds,US1
+XW450,325998,All Other Miscellaneous Chemical Product and Preparation Manufacturing,*,IS8292,*,aerosol packaging,US1
+XW451,326111,Plastics Bag and Pouch Manufacturing ,whole,IS2220,*,Full NAICS definition,US1
+XW452,326112,Plastics Packaging Film and Sheet (including Laminated) Manufacturing,whole,IS2220,*,Full NAICS definition,US1
+XW453,326113,Unlaminated Plastics Film and Sheet (except Packaging) Manufacturing,whole,IS2220,*,Full NAICS definition,US1
+XW454,326121,Unlaminated Plastics Profile Shape Manufacturing,whole,IS2220,*,Full NAICS definition,US1
+XW455,326122,Plastics Pipe and Pipe Fitting Manufacturing,whole,IS2220,*,Full NAICS definition,US1
+XW456,326130,"Laminated Plastics Plate, Sheet (except Packaging), and Shape Manufacturing",whole,IS2220,*,Full NAICS definition,US1
+XW457,326140,Polystyrene Foam Product Manufacturing,whole,IS2220,*,Full NAICS definition,US1
+XW458,326150,Urethane and Other Foam Product (except Polystyrene) Manufacturing,whole,IS2220,*,Full NAICS definition,US1
+XW459,326160,Plastics Bottle Manufacturing,whole,IS2220,*,Full NAICS definition,US1
+XW460,326191,Plastics Plumbing Fixture Manufacturing,whole,IS2220,*,Full NAICS definition,US1
+XW461,326199,All Other Plastics Product Manufacturing,*,IS2220,*,"except plastics battery separators, plastics air cargo containers, and plastics counter tops not fabricated at the site of construction",US1
+XW462,326199,All Other Plastics Product Manufacturing,*,IS2720,*,plastics battery separators,US1
+XW463,326199,All Other Plastics Product Manufacturing,*,IS2920,*,plastics air cargo containers,US1
+XW464,326199,All Other Plastics Product Manufacturing,*,IS3100,*,"plastics counter tops, not fabricated at the construction site",US1
+XW465,326211,Tire Manufacturing (except Retreading),*,IS2211,*,except rubber tire repair materials,US1
+XW466,326211,Tire Manufacturing (except Retreading),*,IS2219,*,rubber tire repair materials,US1
+XW467,326212,Tire Retreading,whole,IS2211,*,Full NAICS definition,US1
+XW468,326220,Rubber and Plastics Hoses and Belting Manufacturing,*,IS2219,*,except plastics hose and belting,US1
+XW469,326220,Rubber and Plastics Hoses and Belting Manufacturing,*,IS2220,*,plastics (reinforced) hose and belting,US1
+XW470,326291,Rubber Product Manufacturing for Mechanical Use,whole,IS2219,*,Full NAICS definition,US1
+XW471,326299,All Other Rubber Product Manufacturing,*,IS2219,*,except rubber battery separators,US1
+XW472,326299,All Other Rubber Product Manufacturing,*,IS2720,*,rubber battery separators,US1
+XW473,327110,"Pottery, Ceramics, and Plumbing Fixture Manufacturing ",*,IS2392,*,ceramic plumbing fixtures,US1
+XW474,327110,"Pottery, Ceramics, and Plumbing Fixture Manufacturing ",*,IS2393,whole,except ceramic plumbing fixtures,US1
+XW475,327120,Clay Building Material and Refractories Manufacturing ,*,IS2391,whole,refractory ceramic products,US1
+XW476,327120,Clay Building Material and Refractories Manufacturing ,*,IS2392,*,"except refractory ceramic products, adobe bricks and similar articles of fibre cement",US1
+XW477,327120,Clay Building Material and Refractories Manufacturing ,*,IS2395,*,adobe bricks and similar articles of fibre cement,US1
+XW478,327211,Flat Glass Manufacturing,whole,IS2310,*,Full NAICS definition,US1
+XW479,327212,Other Pressed and Blown Glass and Glassware Manufacturing,whole,IS2310,*,Full NAICS definition,US1
+XW480,327213,Glass Container Manufacturing,whole,IS2310,*,Full NAICS definition,US1
+XW481,327215,Glass Product Manufacturing Made of Purchased Glass,whole,IS2310,*,Full NAICS definition,US1
+XW482,327310,Cement Manufacturing,whole,IS2394,*,Full NAICS definition,US1
+XW483,327320,Ready-Mix Concrete Manufacturing,whole,IS2395,*,Full NAICS definition,US1
+XW484,327331,Concrete Block and Brick Manufacturing,whole,IS2395,*,Full NAICS definition,US1
+XW485,327332,Concrete Pipe Manufacturing,whole,IS2395,*,Full NAICS definition,US1
+XW486,327390,Other Concrete Product Manufacturing,whole,IS2395,*,Full NAICS definition,US1
+XW487,327410,Lime Manufacturing,whole,IS2394,*,Full NAICS definition,US1
+XW488,327420,Gypsum Product Manufacturing,*,IS2394,*,gypsum plaster,US1
+XW489,327420,Gypsum Product Manufacturing,*,IS2395,*,except gypsum plaster,US1
+XW490,327910,Abrasive Product Manufacturing,whole,IS2399,*,Full NAICS definition,US1
+XW491,327991,Cut Stone and Stone Product Manufacturing,whole,IS2396,*,Full NAICS definition,US1
+XW492,327992,Ground or Treated Mineral and Earth Manufacturing,whole,IS2399,*,Full NAICS definition,US1
+XW493,327993,Mineral Wool Manufacturing,*,IS2310,*,fiberglass insulation products,US1
+XW494,327993,Mineral Wool Manufacturing,*,IS2399,*,except fiberglass insulation products,US1
+XW495,327999,All Other Miscellaneous Nonmetallic Mineral Product Manufacturing,*,IS2395,*,"dry mix mortar, dry mix concrete, stucco, and asbestos cement products",US1
+XW496,327999,All Other Miscellaneous Nonmetallic Mineral Product Manufacturing,*,IS2399,*,"except dry mix mortar, dry mix concrete, stucco, asbestos cement products, and manufacturing/working but not setting synthetic precious or semiprecious stones for jewelry uses",US1
+XW497,327999,All Other Miscellaneous Nonmetallic Mineral Product Manufacturing,*,IS3211,*,manufacturing and working but not setting synthetic precious or semiprecious stones for jewelry uses,US1
+XW498,331110,Iron and Steel Mills and Ferroalloy Manufacturing ,whole,IS2410,*,Full NAICS definition,US1
+XW499,331210,Iron and Steel Pipe and Tube Manufacturing from Purchased Steel,whole,IS2431,*,Full NAICS definition,US1
+XW500,331221,Rolled Steel Shape Manufacturing,whole,IS2410,*,Full NAICS definition,US1
+XW501,331222,Steel Wire Drawing,*,IS2410,*,drawing steel wire from purchased steel,US1
+XW502,331222,Steel Wire Drawing,*,IS2599,*,"wire products except steel wire, steel wire shopping carts made in drawing plants, and insulated steel wire to be used as a conductor",US1
+XW503,331222,Steel Wire Drawing,*,IS2732,*,"insulated steel cable capable of being used as a conductor, made in steel wire drawing plants",US1
+XW504,331222,Steel Wire Drawing,*,IS3099,*,shopping carts made in wire drawing plants,US1
+XW505,331313,Alumina Refining and Primary Aluminum Production ,whole,IS2420,*,Full NAICS definition,US1
+XW506,331314,Secondary Smelting and Alloying of Aluminum,whole,IS2420,*,Full NAICS definition,US1
+XW507,331315,"Aluminum Sheet, Plate, and Foil Manufacturing",whole,IS2420,*,Full NAICS definition,US1
+XW508,331318,"Other Aluminum Rolling, Drawing, and Extruding ",*,IS2420,*,"except aluminum wire products made in drawing plants and insulated aluminum wire capable of being used as a conductor, made in drawing plants",US1
+XW509,331318,"Other Aluminum Rolling, Drawing, and Extruding ",*,IS2599,*,"aluminum wire products, made in drawing plants",US1
+XW510,331318,"Other Aluminum Rolling, Drawing, and Extruding ",*,IS2732,*,"insulated aluminum wire capable of being used as a conductor, made in wire drawing plants",US1
+XW511,331410,Nonferrous Metal (except Aluminum) Smelting and Refining,whole,IS2420,*,Full NAICS definition,US1
+XW512,331420,"Copper Rolling, Drawing, Extruding, and Alloying",*,IS2420,*,"drawing copper wire from purchased wire, except copper mechanical wire products made in drawing mills",US1
+XW513,331420,"Copper Rolling, Drawing, Extruding, and Alloying",*,IS2599,*,"copper mechanical wire products made in drawing mills, except drawing copper wire from purchased wire and drawing and insulating copper wire capable of being used as a conductor",US1
+XW514,331420,"Copper Rolling, Drawing, Extruding, and Alloying",*,IS2732,*,insulated copper wire made in integrated secondary smelting and drawing plants or made from purchased copper in drawing plants,US1
+XW515,331491,"Nonferrous Metal (except Copper and Aluminum) Rolling, Drawing, and Extruding",*,IS2420,*,except other nonferrous wire products made in drawing plants,US1
+XW516,331491,"Nonferrous Metal (except Copper and Aluminum) Rolling, Drawing, and Extruding",*,IS2599,*,other nonferrous wire products made in drawing plants,US1
+XW517,331492,"Secondary Smelting, Refining, and Alloying of Nonferrous Metal (except Copper and Aluminum)",whole,IS2420,*,Full NAICS definition,US1
+XW518,331511,Iron Foundries,*,IS2431,*,except iron rolling mill rolls and steel ingot molds,US1
+XW519,331511,Iron Foundries,*,IS2823,*,iron rolling mill rolls and steel ingot molds,US1
+XW520,331512,Steel Investment Foundries,whole,IS2431,*,Full NAICS definition,US1
+XW521,331513,Steel Foundries (except Investment),whole,IS2431,*,Full NAICS definition,US1
+XW522,331523,Nonferrous Metal Die-Casting Foundries ,whole,IS2432,*,Full NAICS definition,US1
+XW523,331524,Aluminum Foundries (except Die-Casting),whole,IS2432,*,Full NAICS definition,US1
+XW524,331529,Other Nonferrous Metal Foundries (except Die-Casting),whole,IS2432,*,Full NAICS definition,US1
+XW525,332111,Iron and Steel Forging,whole,IS2591,*,Full NAICS definition,US1
+XW526,332112,Nonferrous Forging,whole,IS2591,*,Full NAICS definition,US1
+XW527,332114,Custom Roll Forming,whole,IS2591,*,Full NAICS definition,US1
+XW528,332117,Powder Metallurgy Part Manufacturing,whole,IS2591,*,Full NAICS definition,US1
+XW529,332119,"Metal Crown, Closure, and Other Metal Stamping (except Automotive) ",*,IS2591,*,metal stamping,US1
+XW530,332119,"Metal Crown, Closure, and Other Metal Stamping (except Automotive) ",*,IS2599,*,except metal stamping,US1
+XW531,332215,"Metal Kitchen Cookware, Utensil, Cutlery, and Flatware (except Precious) Manufacturing ",*,IS2593,*,metal kitchen cutlery,US1
+XW532,332215,"Metal Kitchen Cookware, Utensil, Cutlery, and Flatware (except Precious) Manufacturing ",*,IS2599,*,except kitchen cutlery and hand sieves,US1
+XW533,332215,"Metal Kitchen Cookware, Utensil, Cutlery, and Flatware (except Precious) Manufacturing ",*,IS3290,*,kitchen hand sieves,US1
+XW534,332216,Saw Blade and Handtool Manufacturing ,*,IS2593,*,"except electric soldering irons, mechanical jacks, machinists' precision tools, and non-powered lawn mowers",US1
+XW535,332216,Saw Blade and Handtool Manufacturing ,*,IS2790,*,electric hand held soldering irons and soldering guns,US1
+XW536,332216,Saw Blade and Handtool Manufacturing ,*,IS2816,*,jacks (except hydraulic and pneumatic),US1
+XW537,332216,Saw Blade and Handtool Manufacturing ,*,IS2819,*,"levels, tape measures and similar hand tools, machinists' precision tools (except optical)",US1
+XW538,332216,Saw Blade and Handtool Manufacturing ,*,IS2821,*,"non-powered lawn mowers (e.g., rotary push mowers)",US1
+XW539,332311,Prefabricated Metal Building and Component Manufacturing,whole,IS2511,*,Full NAICS definition,US1
+XW540,332312,Fabricated Structural Metal Manufacturing,*,IS2511,*,except prefabricated ship and boat sections,US1
+XW541,332312,Fabricated Structural Metal Manufacturing,*,IS3011,*,prefabricated ship and barge sections,US1
+XW542,332312,Fabricated Structural Metal Manufacturing,*,IS3012,*,prefabricated boat sections,US1
+XW543,332313,Plate Work Manufacturing,*,IS2511,*,"except platework containers, such as hoppers over 300 liters, reactor containment vessels, laminated crane hooks, ladle bails, and metal plate buoys",US1
+XW544,332313,Plate Work Manufacturing,*,IS2512,*,"metal platework containers over 300 liters, such as hoppers",US1
+XW545,332313,Plate Work Manufacturing,*,IS2513,*,"platework for nuclear reactors, such as reactor containment vessels",US1
+XW546,332313,Plate Work Manufacturing,*,IS2816,*,laminated crane hooks,US1
+XW547,332313,Plate Work Manufacturing,*,IS2823,*,ladle bails,US1
+XW548,332313,Plate Work Manufacturing,*,IS3011,*,fabricated metal plate buoys,US1
+XW549,332321,Metal Window and Door Manufacturing,whole,IS2511,*,Full NAICS definition,US1
+XW550,332322,Sheet Metal Work Manufacturing,*,IS2511,*,except sheet metal countertops not fabricated at the site of construction,US1
+XW551,332322,Sheet Metal Work Manufacturing,*,IS2599,*,sheet metal countertops not fabricated at the site of construction,US1
+XW552,332323,Ornamental and Architectural Metal Work Manufacturing,*,IS2511,*,except chain ladders,US1
+XW553,332323,Ornamental and Architectural Metal Work Manufacturing,*,IS2599,*,chain ladders,US1
+XW554,332410,Power Boiler and Heat Exchanger Manufacturing,*,IS2513,*,except heat exchangers,US1
+XW555,332410,Power Boiler and Heat Exchanger Manufacturing,*,IS2819,*,heat exchangers,US1
+XW556,332420,Metal Tank (Heavy Gauge) Manufacturing,*,IS2512,*,"except autoclaves, fractioning columns, gas absorbers, ladles, annealing pots, smelting pots, retorts, and metal containers for one or more modes of transportation",US1
+XW557,332420,Metal Tank (Heavy Gauge) Manufacturing,*,IS2819,*,"industrial autoclaves, fractioning columns, gas absorbers",US1
+XW558,332420,Metal Tank (Heavy Gauge) Manufacturing,*,IS2823,*,"ladles, annealing pots, smelting pots, retorts, etc. for metallurgy",US1
+XW559,332420,Metal Tank (Heavy Gauge) Manufacturing,*,IS2920,*,heavy gauge containers for one or more modes of transportation including tanks for tanker trailers,US1
+XW560,332431,Metal Can Manufacturing,whole,IS2599,*,Full NAICS definition,US1
+XW561,332439,Other Metal Container Manufacturing,*,IS2512,*,"light gauge containers over 300 liters, such as hoppers and bins",US1
+XW562,332439,Other Metal Container Manufacturing,*,IS2599,*,except light gauge containers over 300 liters and light gauge metal air cargo containers,US1
+XW563,332439,Other Metal Container Manufacturing,*,IS2920,*,"air cargo containers, light gauge metal",US1
+XW564,332510,Hardware Manufacturing,whole,IS2593,*,Full NAICS definition,US1
+XW565,332613,Spring Manufacturing,whole,IS2599,*,Full NAICS definition,US1
+XW566,332618,Other Fabricated Wire Product Manufacturing,*,IS2599,*,except hand sieves,US1
+XW567,332618,Other Fabricated Wire Product Manufacturing,*,IS3290,*,"hand sieves, except kitchen",US1
+XW568,332710,Machine Shops,whole,IS2592,*,Full NAICS definition,US1
+XW569,332721,Precision Turned Product Manufacturing,whole,IS2599,*,Full NAICS definition,US1
+XW570,332722,"Bolt, Nut, Screw, Rivet, and Washer Manufacturing",whole,IS2599,*,Full NAICS definition,US1
+XW571,332811,Metal Heat Treating,whole,IS2592,*,Full NAICS definition,US1
+XW572,332812,"Metal Coating, Engraving (except Jewelry and Silverware), and Allied Services to Manufacturers",whole,IS2592,*,Full NAICS definition,US1
+XW573,332813,"Electroplating, Plating, Polishing, Anodizing, and Coloring",whole,IS2592,*,Full NAICS definition,US1
+XW574,332911,Industrial Valve Manufacturing,whole,IS2813,*,Full NAICS definition,US1
+XW575,332912,Fluid Power Valve and Hose Fitting Manufacturing,*,IS2410,*,ferrous fluid power hose fittings made from purchased ferrous materials,US1
+XW576,332912,Fluid Power Valve and Hose Fitting Manufacturing,*,IS2420,*,fluid power hose fittings made from purchased nonferrous metal,US1
+XW577,332912,Fluid Power Valve and Hose Fitting Manufacturing,*,IS2812,*,except ferrous and nonferrous fluid power hose fittings,US1
+XW578,332913,Plumbing Fixture Fitting and Trim Manufacturing,*,IS2220,*,plastics plumbing fixture fittings and trim,US1
+XW579,332913,Plumbing Fixture Fitting and Trim Manufacturing,*,IS2420,*,"copper pipe fittings (such as copper elbows, unions, and compression fittings)",US1
+XW580,332913,Plumbing Fixture Fitting and Trim Manufacturing,*,IS2813,*,except plastics plumbing fixture fittings and trim and copper pipe fittings,US1
+XW581,332919,Other Metal Valve and Pipe Fitting Manufacturing,*,IS2410,*,"flanges, unions, and other pipe fittings made from purchased pipe",US1
+XW582,332919,Other Metal Valve and Pipe Fitting Manufacturing,*,IS2813,*,"aerosol valves, hose nozzles (fire and garden), inline plumbing and heating valves (stops, cut-off etc.)",US1
+XW583,332919,Other Metal Valve and Pipe Fitting Manufacturing,*,IS2819,*,lawn sprinklers,US1
+XW584,332991,Ball and Roller Bearing Manufacturing,whole,IS2814,*,Full NAICS definition,US1
+XW585,332992,Small Arms Ammunition Manufacturing,*,IS1709,*,ammunition wads,US1
+XW586,332992,Small Arms Ammunition Manufacturing,*,IS2029,*,small arms percussion caps and primers,US1
+XW587,332992,Small Arms Ammunition Manufacturing,*,IS2520,*,"except ammunition wads, percussion caps and primers",US1
+XW588,332993,Ammunition (except Small Arms) Manufacturing,*,IS2029,*,"detonators, fuses, and primers for ammunition",US1
+XW589,332993,Ammunition (except Small Arms) Manufacturing,*,IS2520,*,"except detonators, fuses and primers",US1
+XW590,332994,"Small Arms, Ordnance, and Ordnance Accessories Manufacturing ",whole,IS2520,*,Full NAICS definition,US1
+XW591,332996,Fabricated Pipe and Pipe Fitting Manufacturing,*,IS2410,*,"fabricated metal pipe fittings made from purchased pipe, steel",US1
+XW592,332996,Fabricated Pipe and Pipe Fitting Manufacturing,*,IS2420,*,pipe and pipe fittings made from purchased other nonferrous metal pipe,US1
+XW593,332999,All Other Miscellaneous Fabricated Metal Product Manufacturing ,*,IS2023,*,soap impregnated metal scouring pads,US1
+XW594,332999,All Other Miscellaneous Fabricated Metal Product Manufacturing ,*,IS2420,*,miscellaneous nonferrous metal foil made from purchased foil,US1
+XW595,332999,All Other Miscellaneous Fabricated Metal Product Manufacturing ,*,IS2593,*,"saddlery parts, horse bits, shower rods, metal car seals and hand bellows",US1
+XW596,332999,All Other Miscellaneous Fabricated Metal Product Manufacturing ,*,IS2599,*,"except soap impregnated scouring pads, nonferrous metal foils, precious metal foils, hand bellows, horse bits, saddlery parts, and shower rods",US1
+XW597,333111,Farm Machinery and Equipment Manufacturing,*,IS2813,*,farm type windmills,US1
+XW598,333111,Farm Machinery and Equipment Manufacturing,*,IS2818,*,electric hand held animal hair clippers,US1
+XW599,333111,Farm Machinery and Equipment Manufacturing,*,IS2821,*,"except cotton ginning machinery, farm type windmills, electric hand held animal hair clippers, and crop dryers, cream separators and similar of the type used on farms",US1
+XW600,333111,Farm Machinery and Equipment Manufacturing,*,IS2825,*,"crop dryers, cream separators, etc. of the type used on farms (not the type used in food processing factories)",US1
+XW601,333111,Farm Machinery and Equipment Manufacturing,*,IS2826,*,cotton ginning machinery,US1
+XW602,333112,Lawn and Garden Tractor and Home Lawn and Garden Equipment Manufacturing,*,IS2818,*,"powered hand tools for lawn and garden use, such as hedge trimmers and blowers",US1
+XW603,333112,Lawn and Garden Tractor and Home Lawn and Garden Equipment Manufacturing,*,IS2821,*,except powered hand tools for lawn and garden use and garden wagons,US1
+XW604,333112,Lawn and Garden Tractor and Home Lawn and Garden Equipment Manufacturing,*,IS3099,*,garden wagons,US1
+XW605,333120,Construction Machinery Manufacturing,*,IS2593,*,construction and surface mining drill bits,US1
+XW606,333120,Construction Machinery Manufacturing,*,IS2816,*,construction cranes,US1
+XW607,333120,Construction Machinery Manufacturing,*,IS2818,*,hand held construction drilling equipment,US1
+XW608,333120,Construction Machinery Manufacturing,*,IS2819,*,highway line painting equipment (spraying equipment),US1
+XW609,333120,Construction Machinery Manufacturing,*,IS2821,*,logging machinery,US1
+XW610,333120,Construction Machinery Manufacturing,*,IS2824,*,"except logging machinery, highway lane painting equipment, hand held construction drills, construction cranes, and bits for construction and surface mining drills",US1
+XW611,333131,Mining Machinery and Equipment Manufacturing,*,IS2593,*,underground mining drill bits,US1
+XW612,333131,Mining Machinery and Equipment Manufacturing,*,IS2816,*,rotary rail car dumpers,US1
+XW613,333131,Mining Machinery and Equipment Manufacturing,*,IS2818,*,hand held portable rock drills,US1
+XW614,333131,Mining Machinery and Equipment Manufacturing,*,IS2824,*,"except mining rail cars, portable rock drills, rotary rail car dumpers, and underground mining drill bits",US1
+XW615,333131,Mining Machinery and Equipment Manufacturing,*,IS3020,*,mining rail cars,US1
+XW616,333132,Oil and Gas Field Machinery and Equipment Manufacturing,whole,IS2824,*,Full NAICS definition,US1
+XW617,333241,Food Product Machinery Manufacturing ,*,IS2819,*,beverage distilling machinery,US1
+XW618,333241,Food Product Machinery Manufacturing ,*,IS2825,*,except beverage distilling machinery,US1
+XW619,333242,Semiconductor Machinery Manufacturing ,whole,IS2829,*,Full NAICS definition,US1
+XW620,333243,"Sawmill, Woodworking, and Paper Machinery Manufacturing ",*,IS2821,*,"log debarking machinery, log splitters, and similar",US1
+XW621,333243,"Sawmill, Woodworking, and Paper Machinery Manufacturing ",*,IS2822,*,woodworking machinery and machine tools,US1
+XW622,333243,"Sawmill, Woodworking, and Paper Machinery Manufacturing ",*,IS2829,*,"except log debarking machinery, log splitters, and woodworking machinery and machine tools",US1
+XW623,333244,Printing Machinery and Equipment Manufacturing ,whole,IS2829,*,Full NAICS definition,US1
+XW624,333249,Other Industrial Machinery Manufacturing ,*,IS2815,*,cement kilns and chemical kilns,US1
+XW625,333249,Other Industrial Machinery Manufacturing ,*,IS2819,*,"calendering machinery for textiles; distilling equipment, except beverage and laboratory types",US1
+XW626,333249,Other Industrial Machinery Manufacturing ,*,IS2822,*,"hard plastic and hard rubber working machinery; electroplating machinery; other tools for working stone, glass etc.",US1
+XW627,333249,Other Industrial Machinery Manufacturing ,*,IS2823,*,metal casting machinery (except die-casting),US1
+XW628,333249,Other Industrial Machinery Manufacturing ,*,IS2825,*,tobacco processing machinery including cigarette making machines,US1
+XW629,333249,Other Industrial Machinery Manufacturing ,*,IS2826,*,"sewing machines, domestic and industrial types, leather working machinery; except calendering machinery for textiles",US1
+XW630,333249,Other Industrial Machinery Manufacturing ,*,IS2829,*,"except hard plastic and hard rubber working machinery; except industrial sewing machines, tobacco processing machinery, metal casting machinery, electroplating machinery, cement and chemical kilns, and distilling apparatus, except beverage and laboratory types",US1
+XW631,333249,Other Industrial Machinery Manufacturing ,*,IS3250,*,laboratory distilling apparatus,US1
+XW632,333314,Optical Instrument and Lens Manufacturing,whole,IS2670,*,Full NAICS definition,US1
+XW633,333316,Photographic and Photocopying Equipment Manufacturing ,*,IS2670,*,except blueprinting and photocopying equipment,US1
+XW634,333316,Photographic and Photocopying Equipment Manufacturing ,*,IS2817,*,blueprinting and photocopying equipment,US1
+XW635,333318,Other Commercial and Service Industry Machinery Manufacturing ,*,IS2790,*,electrical teaching machines (except flight simulators),US1
+XW636,333318,Other Commercial and Service Industry Machinery Manufacturing ,*,IS2817,*,"office machinery, except photocopying equipment",US1
+XW637,333318,Other Commercial and Service Industry Machinery Manufacturing ,*,IS2819,*,"except electrical teaching machines, office machinery, brake service machinery, commercial floor sanding machines, commercial food service equipment, commercial laundry machinery, car washing machinery, wheel alignment and tire balancing equipment, carnival and amusement rides, type specific flight simulators and mechanical carpet sweepers",US1
+XW638,333318,Other Commercial and Service Industry Machinery Manufacturing ,*,IS2822,*,"brake service machinery, such as drum or disc turning machines, and commercial floor sanding machines (except hand-held)",US1
+XW639,333318,Other Commercial and Service Industry Machinery Manufacturing ,*,IS2825,*,"commercial and service industry food processing equipment (restaurant, hotel, or catering type)",US1
+XW640,333318,Other Commercial and Service Industry Machinery Manufacturing ,*,IS2826,*,commercial laundry machinery,US1
+XW641,333318,Other Commercial and Service Industry Machinery Manufacturing ,*,IS2829,*,"car washing machinery, wheel alignment and tire balancing equipment, carnival and amusement park rides, shooting galleries, roundabouts, commercial and industrial floor and carpet cleaning machines",US1
+XW642,333318,Other Commercial and Service Industry Machinery Manufacturing ,*,IS3030,*,flight simulators - type specific,US1
+XW643,333318,Other Commercial and Service Industry Machinery Manufacturing ,*,IS3290,*,mechanical carpet sweepers,US1
+XW644,333413,Industrial and Commercial Fan and Blower and Air Purification Equipment Manufacturing ,whole,IS2819,*,Full NAICS definition,US1
+XW645,333414,Heating Equipment (except Warm Air Furnaces) Manufacturing,*,IS2512,*,central heating boilers and radiators,US1
+XW646,333414,Heating Equipment (except Warm Air Furnaces) Manufacturing,*,IS2815,*,except central heating boilers and radiators,US1
+XW647,333415,Air-Conditioning and Warm Air Heating Equipment and Commercial and Industrial Refrigeration Equipment Manufacturing,*,IS2813,*,air-conditioning compressors,US1
+XW648,333415,Air-Conditioning and Warm Air Heating Equipment and Commercial and Industrial Refrigeration Equipment Manufacturing,*,IS2815,*,forced air heating furnaces and heat pumps,US1
+XW649,333415,Air-Conditioning and Warm Air Heating Equipment and Commercial and Industrial Refrigeration Equipment Manufacturing,*,IS2819,*,except separate air-conditioning compressors and forced air heating furnaces,US1
+XW650,333511,Industrial Mold Manufacturing,whole,IS2593,*,Full NAICS definition,US1
+XW651,333514,"Special Die and Tool, Die Set, Jig, and Fixture Manufacturing",*,IS2593,*,"except jigs, fixtures, and similar noncutting machine tool accessories",US1
+XW652,333514,"Special Die and Tool, Die Set, Jig, and Fixture Manufacturing",*,IS2822,*,"jigs, fixtures, and similar machine tool accessories (noncutting)",US1
+XW653,333515,Cutting Tool and Machine Tool Accessory Manufacturing,*,IS2593,*,"except noncutting accessories, such as work holders, dividing heads, and other special attachments for machine tools",US1
+XW654,333515,Cutting Tool and Machine Tool Accessory Manufacturing,*,IS2822,*,"parts and accessories for the machine tools: work holders, dividing heads and other special attachments for machine tools",US1
+XW655,333517,Machine Tool Manufacturing ,*,IS2822,*,except die-casting machinery,US1
+XW656,333517,Machine Tool Manufacturing ,*,IS2823,*,die-casting machinery,US1
+XW657,333519,Rolling Mill and Other Metalworking Machinery Manufacturing ,*,IS2822,*,except metalworking rolling mill and roll machinery,US1
+XW658,333519,Rolling Mill and Other Metalworking Machinery Manufacturing ,*,IS2823,*,metalworking rolling mill and roll machinery,US1
+XW659,333611,Turbine and Turbine Generator Set Units Manufacturing,whole,IS2811,*,Full NAICS definition,US1
+XW660,333612,"Speed Changer, Industrial High-Speed Drive, and Gear Manufacturing",whole,IS2814,*,Full NAICS definition,US1
+XW661,333613,Mechanical Power Transmission Equipment Manufacturing,whole,IS2814,*,Full NAICS definition,US1
+XW662,333618,Other Engine Equipment Manufacturing,*,IS2790,*,electric outboard motors,US1
+XW663,333618,Other Engine Equipment Manufacturing,*,IS2811,*,"except automotive diesel engines, motorcycle engines and electric outboard boat motors",US1
+XW664,333618,Other Engine Equipment Manufacturing,*,IS2910,*,automotive diesel engines,US1
+XW665,333618,Other Engine Equipment Manufacturing,*,IS3091,*,motorcycle engines,US1
+XW666,333912,Air and Gas Compressor Manufacturing,*,IS2813,*,"except airless paint spraying systems, manual pump sprayers",US1
+XW667,333912,Air and Gas Compressor Manufacturing,*,IS2819,*,"airless paint spraying systems, manual pump sprayers",US1
+XW668,333914,"Measuring, Dispensing, and Other Pumping Equipment Manufacturing",whole,IS2813,*,Full NAICS definition,US1
+XW669,333921,Elevator and Moving Stairway Manufacturing,whole,IS2816,*,Full NAICS definition,US1
+XW670,333922,Conveyor and Conveying Equipment Manufacturing,*,IS2816,*,except mining conveyors,US1
+XW671,333922,Conveyor and Conveying Equipment Manufacturing,*,IS2824,*,mining conveyors,US1
+XW672,333923,"Overhead Traveling Crane, Hoist, and Monorail System Manufacturing",*,IS2816,*,except locomotive cranes,US1
+XW673,333923,"Overhead Traveling Crane, Hoist, and Monorail System Manufacturing",*,IS3020,*,locomotive cranes,US1
+XW674,333924,"Industrial Truck, Tractor, Trailer, and Stacker Machinery Manufacturing",*,IS2816,*,except grocery carts made from purchased wire,US1
+XW675,333924,"Industrial Truck, Tractor, Trailer, and Stacker Machinery Manufacturing",*,IS3099,*,"grocery carts made from purchased wire, and similar",US1
+XW676,333991,Power-Driven Handtool Manufacturing,*,IS2818,*,except pneumatic spray guns,US1
+XW677,333991,Power-Driven Handtool Manufacturing,*,IS2819,*,"spray guns, pneumatic",US1
+XW678,333992,Welding and Soldering Equipment Manufacturing,*,IS2599,*,welding rods and electrodes,US1
+XW679,333992,Welding and Soldering Equipment Manufacturing,*,IS2710,*,arc welding transformers,US1
+XW680,333992,Welding and Soldering Equipment Manufacturing,*,IS2790,*,"welding, soldering, and brazing equipment, electrical",US1
+XW681,333992,Welding and Soldering Equipment Manufacturing,*,IS2819,*,"except electrical welding and soldering equipment, welding rods and electrodes, and arc welding transformers",US1
+XW682,333993,Packaging Machinery Manufacturing,whole,IS2819,*,Full NAICS definition,US1
+XW683,333994,Industrial Process Furnace and Oven Manufacturing,whole,IS2815,*,Full NAICS definition,US1
+XW684,333995,Fluid Power Cylinder and Actuator Manufacturing,whole,IS2812,*,Full NAICS definition,US1
+XW685,333996,Fluid Power Pump and Motor Manufacturing,whole,IS2812,*,Full NAICS definition,US1
+XW686,333997,Scale and Balance Manufacturing,*,IS2651,*,"laboratory scales and balances, incubators, and miscellaneous measuring devices for laboratories",US1
+XW687,333997,Scale and Balance Manufacturing,*,IS2819,*,"except laboratory scales and balances, incubators, and miscellaneous measuring devices for laboratories",US1
+XW688,333999,All Other Miscellaneous General Purpose Machinery Manufacturing,*,IS2599,*,"industrial bellows, weather vanes",US1
+XW689,333999,All Other Miscellaneous General Purpose Machinery Manufacturing,*,IS2815,*,cremating ovens,US1
+XW690,333999,All Other Miscellaneous General Purpose Machinery Manufacturing,*,IS2816,*,"hydraulic and pneumatic jacks, bridge and gate lifting machinery",US1
+XW691,333999,All Other Miscellaneous General Purpose Machinery Manufacturing,*,IS2819,*,"except industrial bellows, cremating ovens, balancing equipment (except wheel balancing equipment), aircraft carrier catapults, and laboratory centrifuges",US1
+XW692,333999,All Other Miscellaneous General Purpose Machinery Manufacturing,*,IS2829,*,balancing equipment (except wheel balancing) and aircraft carrier catapults,US1
+XW693,333999,All Other Miscellaneous General Purpose Machinery Manufacturing,*,IS3250,*,laboratory centrifuges,US1
+XW694,334111,Electronic Computer Manufacturing,whole,IS2620,*,Full NAICS definition,US1
+XW695,334112,Computer Storage Device Manufacturing,whole,IS2620,*,Full NAICS definition,US1
+XW696,334118,Computer Terminal and Other Computer Peripheral Equipment Manufacturing ,whole,IS2620,*,Full NAICS definition,US1
+XW697,334210,Telephone Apparatus Manufacturing,whole,IS2630,*,Full NAICS definition,US1
+XW698,334220,Radio and Television Broadcasting and Wireless Communications Equipment Manufacturing,*,IS2630,*,except GPS equipment and satellite manufacturing,US1
+XW699,334220,Radio and Television Broadcasting and Wireless Communications Equipment Manufacturing,*,IS2651,*,GPS equipment manufacturing,US1
+XW700,334220,Radio and Television Broadcasting and Wireless Communications Equipment Manufacturing,*,IS3030,*,satellites,US1
+XW701,334290,Other Communications Equipment Manufacturing,*,IS2630,*,"except motion detectors, traffic and pedestrian signaling equipment, and electromechanical safety and traffic control equipment",US1
+XW702,334290,Other Communications Equipment Manufacturing,*,IS2651,*,motion detectors,US1
+XW703,334290,Other Communications Equipment Manufacturing,*,IS2790,*,"signaling equipment, such as traffic and pedestrian signaling equipment, sirens",US1
+XW704,334290,Other Communications Equipment Manufacturing,*,IS3020,*,"electromechanical signaling, safety, and traffic control equipment (such as railroad crossing equipment)",US1
+XW705,334310,Audio and Video Equipment Manufacturing,whole,IS2640,*,Full NAICS definition,US1
+XW706,334412,Bare Printed Circuit Board Manufacturing,whole,IS2610,*,Full NAICS definition,US1
+XW707,334413,Semiconductor and Related Device Manufacturing,whole,IS2610,*,Full NAICS definition,US1
+XW708,334416,"Capacitor, Resistor, Coil, Transformer, and Other Inductor Manufacturing ",whole,IS2610,*,Full NAICS definition,US1
+XW709,334417,Electronic Connector Manufacturing,whole,IS2610,*,Full NAICS definition,US1
+XW710,334418,Printed Circuit Assembly (Electronic Assembly) Manufacturing,whole,IS2610,*,Full NAICS definition,US1
+XW711,334419,Other Electronic Component Manufacturing ,whole,IS2610,*,Full NAICS definition,US1
+XW712,334510,Electromedical and Electrotherapeutic Apparatus Manufacturing,whole,IS2660,*,Full NAICS definition,US1
+XW713,334511,"Search, Detection, Navigation, Guidance, Aeronautical, and Nautical System and Instrument Manufacturing",whole,IS2651,*,Full NAICS definition,US1
+XW714,334512,"Automatic Environmental Control Manufacturing for Residential, Commercial, and Appliance Use",whole,IS2651,*,Full NAICS definition,US1
+XW715,334513,"Instruments and Related Products Manufacturing for Measuring, Displaying, and Controlling Industrial Process Variables",whole,IS2651,*,Full NAICS definition,US1
+XW716,334514,Totalizing Fluid Meter and Counting Device Manufacturing,*,IS2651,*,except parking meters,US1
+XW717,334514,Totalizing Fluid Meter and Counting Device Manufacturing,*,IS2652,*,parking meters,US1
+XW718,334515,Instrument Manufacturing for Measuring and Testing Electricity and Electrical Signals,whole,IS2651,*,Full NAICS definition,US1
+XW719,334516,Analytical Laboratory Instrument Manufacturing,whole,IS2651,*,Full NAICS definition,US1
+XW720,334517,Irradiation Apparatus Manufacturing,whole,IS2660,*,Full NAICS definition,US1
+XW721,334519,Other Measuring and Controlling Device Manufacturing ,*,IS2651,*,except watches and clocks,US1
+XW722,334519,Other Measuring and Controlling Device Manufacturing ,*,IS2652,*,watches and clocks,US1
+XW723,334613,Blank Magnetic and Optical Recording Media Manufacturing ,whole,IS2680,whole,Full NAICS definition,US1
+XW724,334614,"Software and Other Prerecorded Compact Disc, Tape, and Record Reproducing",whole,IS1820,whole,Full NAICS definition,US1
+XW725,335110,Electric Lamp Bulb and Part Manufacturing,whole,IS2740,*,Full NAICS definition,US1
+XW726,335121,Residential Electric Lighting Fixture Manufacturing,whole,IS2740,*,Full NAICS definition,US1
+XW727,335122,"Commercial, Industrial, and Institutional Electric Lighting Fixture Manufacturing",whole,IS2740,*,Full NAICS definition,US1
+XW728,335129,Other Lighting Equipment Manufacturing,*,IS1399,*,incandescent mantles,US1
+XW729,335129,Other Lighting Equipment Manufacturing,*,IS2740,*,except incandescent mantles and bug zappers without light,US1
+XW730,335129,Other Lighting Equipment Manufacturing,*,IS2790,*,bug zappers without light,US1
+XW731,335210,Small Electrical Appliance Manufacturing,whole,IS2750,*,Full NAICS definition,US1
+XW732,335220,Major Household Appliance Manufacturing,whole,IS2750,*,Full NAICS definition,US1
+XW733,335311,"Power, Distribution, and Specialty Transformer Manufacturing",whole,IS2710,*,Full NAICS definition,US1
+XW734,335312,Motor and Generator Manufacturing,whole,IS2710,*,Full NAICS definition,US1
+XW735,335313,Switchgear and Switchboard Apparatus Manufacturing,whole,IS2710,*,Full NAICS definition,US1
+XW736,335314,Relay and Industrial Control Manufacturing,*,IS2710,*,except electromagnetic brakes and clutches,US1
+XW737,335314,Relay and Industrial Control Manufacturing,*,IS2790,*,electromagnetic brakes and clutches,US1
+XW738,335911,Storage Battery Manufacturing,whole,IS2720,*,Full NAICS definition,US1
+XW739,335912,Primary Battery Manufacturing,whole,IS2720,*,Full NAICS definition,US1
+XW740,335921,Fiber Optic Cable Manufacturing,whole,IS2731,whole,Full NAICS definition,US1
+XW741,335929,Other Communication and Energy Wire Manufacturing,whole,IS2732,*,Full NAICS definition,US1
+XW742,335931,Current-Carrying Wiring Device Manufacturing,whole,IS2733,*,Full NAICS definition,US1
+XW743,335932,Noncurrent-Carrying Wiring Device Manufacturing,whole,IS2733,*,Full NAICS definition,US1
+XW744,335991,Carbon and Graphite Product Manufacturing,*,IS2399,*,carbon and graphite fibers and products (except electrodes and electrical applications),US1
+XW745,335991,Carbon and Graphite Product Manufacturing,*,IS2790,*,except carbon and graphite fibers,US1
+XW746,335999,All Other Miscellaneous Electrical Equipment and Component Manufacturing,whole,IS2790,*,Full NAICS definition,US1
+XW747,336111,Automobile Manufacturing,whole,IS2910,*,Full NAICS definition,US1
+XW748,336112,Light Truck and Utility Vehicle Manufacturing,whole,IS2910,*,Full NAICS definition,US1
+XW749,336120,Heavy Duty Truck Manufacturing,whole,IS2910,*,Full NAICS definition,US1
+XW750,336211,Motor Vehicle Body Manufacturing,*,IS2816,*,dump truck lifting mechanisms and tail gate loaders,US1
+XW751,336211,Motor Vehicle Body Manufacturing,*,IS2910,*,assembly of completed vehicles on purchased chassis (upfitters),US1
+XW752,336211,Motor Vehicle Body Manufacturing,*,IS2920,*,"except assembly of completed vehicles on purchased chassis, dump truck lifting mechanisms, and fifth wheel assemblies",US1
+XW753,336211,Motor Vehicle Body Manufacturing,*,IS2930,*,fifth wheel assemblies,US1
+XW754,336212,Truck Trailer Manufacturing,whole,IS2920,*,Full NAICS definition,US1
+XW755,336213,Motor Home Manufacturing,whole,IS2910,*,Full NAICS definition,US1
+XW756,336214,Travel Trailer and Camper Manufacturing,whole,IS2920,*,Full NAICS definition,US1
+XW757,336310,Motor Vehicle Gasoline Engine and Engine Parts Manufacturing,*,IS2811,*,"intake and exhaust valves, pistons, and piston rings",US1
+XW758,336310,Motor Vehicle Gasoline Engine and Engine Parts Manufacturing,*,IS2813,*,pumps for mounting on internal combustion engines,US1
+XW759,336310,Motor Vehicle Gasoline Engine and Engine Parts Manufacturing,*,IS2910,*,"motor vehicle engines, gasoline, new; factory rebuilding of automotive engines",US1
+XW760,336310,Motor Vehicle Gasoline Engine and Engine Parts Manufacturing,*,IS2930,*,"except intake and exhaust valves, pistons, piston rings, complete motor vehicle gasoline engines, and pumps for internal combustion engines",US1
+XW761,336320,Motor Vehicle Electrical and Electronic Equipment Manufacturing,*,IS2740,*,vehicular lighting fixtures,US1
+XW762,336320,Motor Vehicle Electrical and Electronic Equipment Manufacturing,*,IS2813,*,electric fuel pumps,US1
+XW763,336320,Motor Vehicle Electrical and Electronic Equipment Manufacturing,*,IS2930,*,except vehicular lighting fixtures and electric fuel pumps,US1
+XW764,336330,Motor Vehicle Steering and Suspension Components (except Spring) Manufacturing,*,IS2813,*,power steering pumps,US1
+XW765,336330,Motor Vehicle Steering and Suspension Components (except Spring) Manufacturing,*,IS2930,*,except power steering pumps,US1
+XW766,336340,Motor Vehicle Brake System Manufacturing,*,IS2399,*,asbestos based brake linings,US1
+XW767,336340,Motor Vehicle Brake System Manufacturing,*,IS2813,*,brake master cylinders - hydraulic pumps,US1
+XW768,336340,Motor Vehicle Brake System Manufacturing,*,IS2930,*,except asbestos based brake linings and brake master cylinders - hydraulic pumps,US1
+XW769,336350,Motor Vehicle Transmission and Power Train Parts Manufacturing,*,IS2399,*,asbestos based clutch facings,US1
+XW770,336350,Motor Vehicle Transmission and Power Train Parts Manufacturing,*,IS2930,*,except asbestos based clutch facings,US1
+XW771,336360,Motor Vehicle Seating and Interior Trim Manufacturing,*,IS1392,*,"automobile motor vehicle interior systems (headliners, panels), seat belts, tire covers and seat covers made from purchased fabrics",US1
+XW772,336360,Motor Vehicle Seating and Interior Trim Manufacturing,*,IS1399,*,automotive trimmings,US1
+XW773,336360,Motor Vehicle Seating and Interior Trim Manufacturing,*,IS2220,*,plastic motor vehicle interior panels and trim,US1
+XW774,336360,Motor Vehicle Seating and Interior Trim Manufacturing,*,IS2930,*,motor vehicle seats,US1
+XW775,336360,Motor Vehicle Seating and Interior Trim Manufacturing,*,IS3011,*,ship and floating structure seats,US1
+XW776,336360,Motor Vehicle Seating and Interior Trim Manufacturing,*,IS3020,*,railway equipment seats,US1
+XW777,336360,Motor Vehicle Seating and Interior Trim Manufacturing,*,IS3030,*,aircraft seats,US1
+XW778,336370,Motor Vehicle Metal Stamping,whole,IS2591,*,Full NAICS definition,US1
+XW779,336390,Other Motor Vehicle Parts Manufacturing,*,IS2813,*,motor vehicle air-conditioning compressors,US1
+XW780,336390,Other Motor Vehicle Parts Manufacturing,*,IS2819,*,"filters, automotive type including fuel, oil, air, etc.; except individual air-conditioning compressors",US1
+XW781,336390,Other Motor Vehicle Parts Manufacturing,*,IS2930,*,except motor vehicle filters,US1
+XW782,336411,Aircraft Manufacturing,whole,IS3030,*,Full NAICS definition,US1
+XW783,336412,Aircraft Engine and Engine Parts Manufacturing,*,IS2813,*,pumps used on aircraft engines,US1
+XW784,336412,Aircraft Engine and Engine Parts Manufacturing,*,IS3030,*,except pumps used on aircraft engines,US1
+XW785,336413,Other Aircraft Part and Auxiliary Equipment Manufacturing,whole,IS3030,*,Full NAICS definition,US1
+XW786,336414,Guided Missile and Space Vehicle Manufacturing,whole,IS3030,*,Full NAICS definition,US1
+XW787,336415,Guided Missile and Space Vehicle Propulsion Unit and Propulsion Unit Parts Manufacturing,whole,IS3030,*,Full NAICS definition,US1
+XW788,336419,Other Guided Missile and Space Vehicle Parts and Auxiliary Equipment Manufacturing,whole,IS3030,*,Full NAICS definition,US1
+XW789,336510,Railroad Rolling Stock Manufacturing,*,IS2910,*,trackless trolley buses (electric power from overhead or underground wires),US1
+XW790,336510,Railroad Rolling Stock Manufacturing,*,IS3020,*,except trackless trolley buses,US1
+XW791,336611,Ship Building and Repairing,*,IS3011,*,except repairs performed in a shipyard,US1
+XW792,336611,Ship Building and Repairing,*,IS3315,*,repair and maintenance performed in a shipyard,US1
+XW793,336612,Boat Building,whole,IS3012,*,Full NAICS definition,US1
+XW794,336991,"Motorcycle, Bicycle, and Parts Manufacturing",*,IS3091,*,"except bicycles and parts, metal tricycles",US1
+XW795,336991,"Motorcycle, Bicycle, and Parts Manufacturing",*,IS3092,*,"bicycles and bicycle parts, children's metal tricycles",US1
+XW796,336992,"Military Armored Vehicle, Tank, and Tank Component Manufacturing",whole,IS3040,whole,Full NAICS definition,US1
+XW797,336999,All Other Transportation Equipment Manufacturing,*,IS2910,*,"except ATV, snowmobile, and golf cart parts; personal watercraft, and animal drawn vehicles",US1
+XW798,336999,All Other Transportation Equipment Manufacturing,*,IS2930,*,"ATV, snowmobile, and golf cart parts",US1
+XW799,336999,All Other Transportation Equipment Manufacturing,*,IS3012,*,personal watercraft,US1
+XW800,336999,All Other Transportation Equipment Manufacturing,*,IS3099,*,"animal drawn wagons and buggies, vendor carts and similar",US1
+XW801,337110,Wood Kitchen Cabinet and Countertop Manufacturing,whole,IS3100,*,Full NAICS definition,US1
+XW802,337121,Upholstered Household Furniture Manufacturing,whole,IS3100,*,Full NAICS definition,US1
+XW803,337122,Nonupholstered Wood Household Furniture Manufacturing,whole,IS3100,*,Full NAICS definition,US1
+XW804,337124,Metal Household Furniture Manufacturing,whole,IS3100,*,Full NAICS definition,US1
+XW805,337125,Household Furniture (except Wood and Metal) Manufacturing,whole,IS3100,*,Full NAICS definition,US1
+XW806,337127,Institutional Furniture Manufacturing,*,IS3100,*,except hydraulic beauty and barber chairs,US1
+XW807,337127,Institutional Furniture Manufacturing,*,IS3250,*,hydraulic type beauty and barber chairs,US1
+XW808,337211,Wood Office Furniture Manufacturing,whole,IS3100,*,Full NAICS definition,US1
+XW809,337212,Custom Architectural Woodwork and Millwork Manufacturing,whole,IS3100,*,Full NAICS definition,US1
+XW810,337214,Office Furniture (except Wood) Manufacturing,whole,IS3100,*,Full NAICS definition,US1
+XW811,337215,"Showcase, Partition, Shelving, and Locker Manufacturing",*,IS1622,*,wood partitions (except free standing),US1
+XW812,337215,"Showcase, Partition, Shelving, and Locker Manufacturing",*,IS2220,*,"finished plastic furniture parts (e.g., frames)",US1
+XW813,337215,"Showcase, Partition, Shelving, and Locker Manufacturing",*,IS2511,*,"room partitions for floor attachment, metal",US1
+XW814,337215,"Showcase, Partition, Shelving, and Locker Manufacturing",*,IS3100,*,"except wood partitions, finished plastics furniture parts, and metal room partitions",US1
+XW815,337910,Mattress Manufacturing,*,IS2219,*,rubber waterbed mattresses,US1
+XW816,337910,Mattress Manufacturing,*,IS2220,*,plastic waterbed mattresses,US1
+XW817,337910,Mattress Manufacturing,*,IS3100,*,except rubber and plastic waterbed mattresses,US1
+XW818,337920,Blind and Shade Manufacturing,*,IS1392,*,"except wooden blinds and drapery rods, plastics shades and drapery rods, metal drapery rods, and metal shades and blinds",US1
+XW819,337920,Blind and Shade Manufacturing,*,IS1629,*,wooden window blinds and curtain and drapery rods and fixtures,US1
+XW820,337920,Blind and Shade Manufacturing,*,IS2220,*,"plastic shades, blinds (e.g., miniblinds), and plastics hardware for hanging shades, blinds, and drapery",US1
+XW821,337920,Blind and Shade Manufacturing,*,IS2593,*,drapery and curtain rods and hardware,US1
+XW822,337920,Blind and Shade Manufacturing,*,IS2599,*,metal blinds,US1
+XW823,339112,Surgical and Medical Instrument Manufacturing,whole,IS3250,*,Full NAICS definition,US1
+XW824,339113,Surgical Appliance and Supplies Manufacturing,*,IS2100,*,"surgical dressings, surgical sutures, etc., medicated",US1
+XW825,339113,Surgical Appliance and Supplies Manufacturing,*,IS2813,*,laboratory pumps (vacuum pumps and similar),US1
+XW826,339113,Surgical Appliance and Supplies Manufacturing,*,IS3092,*,wheel chairs,US1
+XW827,339113,Surgical Appliance and Supplies Manufacturing,*,IS3250,*,"except medicated surgical dressings, laboratory pumps, wheel chairs, and personal safety devices",US1
+XW828,339113,Surgical Appliance and Supplies Manufacturing,*,IS3290,*,personal safety devices,US1
+XW829,339114,Dental Equipment and Supplies Manufacturing,whole,IS3250,*,Full NAICS definition,US1
+XW830,339115,Ophthalmic Goods Manufacturing,whole,IS3250,*,Full NAICS definition,US1
+XW831,339116,Dental Laboratories,whole,IS3250,*,Full NAICS definition,US1
+XW832,339910,Jewelry and Silverware Manufacturing ,*,IS2592,*,"industrial engraving on precious metal; engraving (including laser) and etching precious jewelry; engraving (including laser), etching or chasing precious or precious clad hollowware and silverware",US1
+XW833,339910,Jewelry and Silverware Manufacturing ,*,IS2599,*,"personal goods (cigar and cigarette cases, coin purses, compacts, etc.) of base metal and of base metal plated with precious metal",US1
+XW834,339910,Jewelry and Silverware Manufacturing ,*,IS3211,*,"except engraving, chasing, or etching on precious jewelry, metal, or clad hollowware and silverware",US1
+XW835,339910,Jewelry and Silverware Manufacturing ,*,IS3212,whole,except personal goods of base metal or base metal plated with precious metal,US1
+XW836,339920,Sporting and Athletic Goods Manufacturing,*,IS2219,*,rubber wet suits and diving suits,US1
+XW837,339920,Sporting and Athletic Goods Manufacturing,*,IS2829,*,bowling alley equipment (pin setters and ball return equipment),US1
+XW838,339920,Sporting and Athletic Goods Manufacturing,*,IS3220,*,game calls (mouth blown signaling instruments),US1
+XW839,339920,Sporting and Athletic Goods Manufacturing,*,IS3230,*,"except game calls, wet suits, bowling alley equipment, and pool tables and related equipment",US1
+XW840,339920,Sporting and Athletic Goods Manufacturing,*,IS3240,*,billiard and pool tables and equipment,US1
+XW841,339930,"Doll, Toy, and Game Manufacturing",*,IS2640,*,video game consoles (dedicated games),US1
+XW842,339930,"Doll, Toy, and Game Manufacturing",*,IS3092,*,baby carriages and strollers,US1
+XW843,339930,"Doll, Toy, and Game Manufacturing",*,IS3230,*,"miscellaneous sporting toys (wiffle ball bats, other)",US1
+XW844,339930,"Doll, Toy, and Game Manufacturing",*,IS3240,*,"except sporting toys, baby carriages, strollers, and dedicated video game consoles",US1
+XW845,339940,Office Supplies (except Paper) Manufacturing,*,IS1399,*,artists' canvas boards and tracing cloth,US1
+XW846,339940,Office Supplies (except Paper) Manufacturing,*,IS1629,*,frames for artists' canvases,US1
+XW847,339940,Office Supplies (except Paper) Manufacturing,*,IS1701,*,bulk carbon paper or stencil paper in rolls or large sheets,US1
+XW848,339940,Office Supplies (except Paper) Manufacturing,*,IS1709,*,"ready to use carbon paper, duplicator stencils, etc.",US1
+XW849,339940,Office Supplies (except Paper) Manufacturing,*,IS2022,*,artists' paints and colors,US1
+XW850,339940,Office Supplies (except Paper) Manufacturing,*,IS2817,*,"staplers, hand-held punches, labelers, and similar office machinery, blackboards, whiteboards",US1
+XW851,339940,Office Supplies (except Paper) Manufacturing,*,IS2819,*,artists' air brushes,US1
+XW852,339940,Office Supplies (except Paper) Manufacturing,*,IS3290,*,"except artists' canvas boards, canvas frames, hand-held office machines, artists' air brushes, and carbon paper",US1
+XW853,339950,Sign Manufacturing,*,IS1629,*,wooden signs,US1
+XW854,339950,Sign Manufacturing,*,IS1811,*,"printing plastic, wood, glass, etc. signs",US1
+XW855,339950,Sign Manufacturing,*,IS2220,*,"blanks for plastic name plates, plastic letters for signs",US1
+XW856,339950,Sign Manufacturing,*,IS2599,*,metal signs and metal sign letters,US1
+XW857,339950,Sign Manufacturing,*,IS2790,*,"except wooden, plastic, and metal nonelectric signs",US1
+XW858,339991,"Gasket, Packing, and Sealing Device Manufacturing",*,IS1399,*,textile gaskets,US1
+XW859,339991,"Gasket, Packing, and Sealing Device Manufacturing",*,IS1512,*,leather gaskets,US1
+XW860,339991,"Gasket, Packing, and Sealing Device Manufacturing",*,IS1629,*,cork gaskets,US1
+XW861,339991,"Gasket, Packing, and Sealing Device Manufacturing",*,IS1709,*,paper or paperboard gaskets made from purchased paper,US1
+XW862,339991,"Gasket, Packing, and Sealing Device Manufacturing",*,IS2219,*,"except textile, leather, cork, paper, plastic, nonmetallic mineral and multimaterial laminated gaskets",US1
+XW863,339991,"Gasket, Packing, and Sealing Device Manufacturing",*,IS2220,*,plastic gaskets,US1
+XW864,339991,"Gasket, Packing, and Sealing Device Manufacturing",*,IS2399,*,nonmetallic mineral gaskets,US1
+XW865,339991,"Gasket, Packing, and Sealing Device Manufacturing",*,IS2819,*,gaskets and sealing devices of a combination of materials or laminates of the same material,US1
+XW866,339992,Musical Instrument Manufacturing,whole,IS3220,*,Full NAICS definition,US1
+XW867,339993,"Fastener, Button, Needle, and Pin Manufacturing",*,IS2599,*,"buckles, hooks, clasps, and similar",US1
+XW868,339993,"Fastener, Button, Needle, and Pin Manufacturing",*,IS2826,*,"sewing needles, household or commercial",US1
+XW869,339993,"Fastener, Button, Needle, and Pin Manufacturing",*,IS3290,*,"except metal buckles, hooks, and similar, and sewing needles",US1
+XW870,339994,"Broom, Brush, and Mop Manufacturing",whole,IS3290,*,Full NAICS definition,US1
+XW871,339995,Burial Casket Manufacturing,whole,IS3290,*,Full NAICS definition,US1
+XW872,339999,All Other Miscellaneous Manufacturing,*,IS1410,*,hair nets,US1
+XW873,339999,All Other Miscellaneous Manufacturing,*,IS1629,*,wooden mirror and picture frames,US1
+XW874,339999,All Other Miscellaneous Manufacturing,*,IS2023,*,potpourri,US1
+XW875,339999,All Other Miscellaneous Manufacturing,*,IS2220,*,miscellaneous plastic items,US1
+XW876,339999,All Other Miscellaneous Manufacturing,*,IS2599,*,metal picture frames,US1
+XW877,339999,All Other Miscellaneous Manufacturing,*,IS2819,*,fire extinguishers,US1
+XW878,339999,All Other Miscellaneous Manufacturing,*,IS3220,*,music boxes and whistles,US1
+XW879,339999,All Other Miscellaneous Manufacturing,*,IS3240,*,"coin operated game machines, puppets, slot machines",US1
+XW880,339999,All Other Miscellaneous Manufacturing,*,IS3290,*,"except coin operated game machines, puppets, slot machines, music boxes, whistles, fire extinguishers, picture frames, hair nets, potpourri, and miscellaneous plastics items",US1
+XW881,423110,Automobile and Other Motor Vehicle Merchant Wholesalers,*,IS4510,*,except motor vehicle bodies and motorcycles,US1
+XW882,423110,Automobile and Other Motor Vehicle Merchant Wholesalers,*,IS4530,*,motor vehicle bodies,US1
+XW883,423110,Automobile and Other Motor Vehicle Merchant Wholesalers,*,IS4540,*,motorcycles,US1
+XW884,423120,Motor Vehicle Supplies and New Parts Merchant Wholesalers,*,IS4530,*,"except new motorcycle parts, engine testing equipment, and mechanics' hand tools",US1
+XW885,423120,Motor Vehicle Supplies and New Parts Merchant Wholesalers,*,IS4540,*,new motorcycle parts,US1
+XW886,423120,Motor Vehicle Supplies and New Parts Merchant Wholesalers ,*,IS4659,*,engine testing equipment,US1
+XW887,423120,Motor Vehicle Supplies and New Parts Merchant Wholesalers ,*,IS4663,*,mechanics' hand tools,US1
+XW888,423130,Tire and Tube Merchant Wholesalers ,*,IS4530,*,except motorcycle tires and tubes,US1
+XW889,423130,Tire and Tube Merchant Wholesalers ,*,IS4540,*,motorcycle tires and tubes,US1
+XW890,423140,Motor Vehicle Parts (Used) Merchant Wholesalers ,*,IS4530,*,except used motorcycle parts,US1
+XW891,423140,Motor Vehicle Parts (Used) Merchant Wholesalers ,*,IS4540,*,used motorcycle parts,US1
+XW892,423210,Furniture Merchant Wholesalers,*,IS4649,*,household furniture,US1
+XW893,423210,Furniture Merchant Wholesalers,*,IS4659,*,except household furniture,US1
+XW894,423220,Home Furnishing Merchant Wholesalers ,*,IS4641,*,"linens (bed, bath, table, etc.)",US1
+XW895,423220,Home Furnishing Merchant Wholesalers,*,IS4649,*,except linens and floor coverings,US1
+XW896,423220,Home Furnishing Merchant Wholesalers,*,IS4663,*,floor coverings,US1
+XW897,423310,"Lumber, Plywood, Millwork, and Wood Panel Merchant Wholesalers",*,IS4649,*,kitchen cabinets,US1
+XW898,423310,"Lumber, Plywood, Millwork, and Wood Panel Merchant Wholesalers",*,IS4663,*,except kitchen cabinets,US1
+XW899,423320,"Brick, Stone, and Related Construction Material Merchant Wholesalers",whole,IS4663,*,Full NAICS definition,US1
+XW900,423330,"Roofing, Siding, and Insulation Material Merchant Wholesalers",whole,IS4663,*,Full NAICS definition,US1
+XW901,423390,Other Construction Material Merchant Wholesalers ,whole,IS4663,*,Full NAICS definition,US1
+XW902,423410,Photographic Equipment and Supplies Merchant Wholesalers,*,IS4649,*,"except motion picture and theater projection equipment, commercial video equipment, and television cameras",US1
+XW903,423410,Photographic Equipment and Supplies Merchant Wholesalers,*,IS4659,*,"motion picture and theater projection equipment, commercial video equipment, and television cameras",US1
+XW904,423420,Office Equipment Merchant Wholesalers,whole,IS4659,*,Full NAICS definition,US1
+XW905,423430,Computer and Computer Peripheral Equipment and Software Merchant Wholesalers,whole,IS4651,whole,Full NAICS definition,US1
+XW906,423440,Other Commercial Equipment Merchant Wholesalers,whole,IS4659,*,Full NAICS definition,US1
+XW907,423450,"Medical, Dental, and Hospital Equipment and Supplies Merchant Wholesalers",*,IS4649,*,medical instruments and orthopedic devices,US1
+XW908,423450,"Medical, Dental, and Hospital Equipment and Supplies Merchant Wholesalers",*,IS4659,*,except household medical instruments and orthopedic devices,US1
+XW909,423460,Ophthalmic Goods Merchant Wholesalers,whole,IS4649,*,Full NAICS definition,US1
+XW910,423490,Other Professional Equipment and Supplies Merchant Wholesalers ,whole,IS4659,*,Full NAICS definition,US1
+XW911,423510,Metal Service Centers and Other Metal Merchant Wholesalers,whole,IS4662,*,Full NAICS definition,US1
+XW912,423520,Coal and Other Mineral and Ore Merchant Wholesalers ,*,IS4661,*,except metal ores,US1
+XW913,423520,Coal and Other Mineral and Ore Merchant Wholesalers ,*,IS4662,*,metal ores,US1
+XW914,423610,"Electrical Apparatus and Equipment, Wiring Supplies, and Related Equipment Merchant Wholesalers",*,IS4649,*,lighting equipment and light bulbs,US1
+XW915,423610,"Electrical Apparatus and Equipment, Wiring Supplies, and Related Equipment Merchant Wholesalers",*,IS4652,*,security systems,US1
+XW916,423610,"Electrical Apparatus and Equipment, Wiring Supplies, and Related Equipment Merchant Wholesalers",*,IS4659,*,"except lighting equipment, light bulbs, and security systems",US1
+XW917,423620,"Household Appliances, Electric Housewares, and Consumer Electronics Merchant Wholesalers ",whole,IS4649,*,Full NAICS definition,US1
+XW918,423690,Other Electronic Parts and Equipment Merchant Wholesalers,*,IS4652,*,except sonar and radar equipment,US1
+XW919,423690,Other Electronic Parts and Equipment Merchant Wholesalers,*,IS4659,*,sonar and radar equipment,US1
+XW920,423710,Hardware Merchant Wholesalers,whole,IS4663,*,Full NAICS definition,US1
+XW921,423720,Plumbing and Heating Equipment and Supplies (Hydronics) Merchant Wholesalers ,*,IS4659,*,power boilers,US1
+XW922,423720,Plumbing and Heating Equipment and Supplies (Hydronics) Merchant Wholesalers ,*,IS4663,*,except power boilers,US1
+XW923,423730,Warm Air Heating and Air-Conditioning Equipment and Supplies Merchant Wholesalers,*,IS4530,*,automotive air-conditioners,US1
+XW924,423730,Warm Air Heating and Air-Conditioning Equipment and Supplies Merchant Wholesalers,*,IS4663,*,except automotive air-conditioners,US1
+XW925,423740,Refrigeration Equipment and Supplies Merchant Wholesalers,whole,IS4659,*,Full NAICS definition,US1
+XW926,423810,Construction and Mining (except Oil Well) Machinery and Equipment Merchant Wholesalers,whole,IS4659,*,Full NAICS definition,US1
+XW927,423820,Farm and Garden Machinery and Equipment Merchant Wholesalers,whole,IS4653,whole,Full NAICS definition,US1
+XW928,423830,Industrial Machinery and Equipment Merchant Wholesalers,*,IS4659,*,"except chainsaws, ladders, and welding supplies and consumables",US1
+XW929,423830,Industrial Machinery and Equipment Merchant Wholesalers,*,IS4663,*,"chainsaws, ladders, and welding supplies and consumables",US1
+XW930,423840,Industrial Supplies Merchant Wholesalers ,*,IS4659,*,except printing inks,US1
+XW931,423840,Industrial Supplies Merchant Wholesalers ,*,IS4669,*,printing inks,US1
+XW932,423850,Service Establishment Equipment and Supplies Merchant Wholesalers ,*,IS4649,*,janitorial supplies,US1
+XW933,423850,Service Establishment Equipment and Supplies Merchant Wholesalers,*,IS4659,*,except janitorial supplies,US1
+XW934,423860,Transportation Equipment and Supplies (except Motor Vehicle) Merchant Wholesalers ,whole,IS4659,*,Full NAICS definition,US1
+XW935,423910,Sporting and Recreational Goods and Supplies Merchant Wholesalers,*,IS4510,*,go-carts,US1
+XW936,423910,Sporting and Recreational Goods and Supplies Merchant Wholesalers,*,IS4649,*,except go-carts and hot tubs,US1
+XW937,423910,Sporting and Recreational Goods and Supplies Merchant Wholesalers,*,IS4663,*,hot tubs,US1
+XW938,423920,Toy and Hobby Goods and Supplies Merchant Wholesalers,whole,IS4649,*,Full NAICS definition,US1
+XW939,423930,Recyclable Material Merchant Wholesalers,whole,IS4669,*,Full NAICS definition,US1
+XW940,423940,"Jewelry, Watch, Precious Stone, and Precious Metal Merchant Wholesalers",*,IS4649,*,except precious stones,US1
+XW941,423940,"Jewelry, Watch, Precious Stone, and Precious Metal Merchant Wholesalers ",*,IS4669,*,precious stones,US1
+XW942,423990,Other Miscellaneous Durable Goods Merchant Wholesalers,*,IS4649,*,"pre-recorded audio and video tapes, CDs, records, and similar; luggage, and musical instruments",US1
+XW943,423990,Other Miscellaneous Durable Goods Merchant Wholesalers ,*,IS4659,*,coin-operated games and amusement devices,US1
+XW944,423990,Other Miscellaneous Durable Goods Merchant Wholesalers,*,IS4661,*,firewood,US1
+XW945,423990,Other Miscellaneous Durable Goods Merchant Wholesalers,*,IS4663,*,"ties, poles, wood chips and shavings",US1
+XW946,423990,Other Miscellaneous Durable Goods Merchant Wholesalers,*,IS4690,*,"except ties, poles, wood chips, firewood, coin-operated games, prerecorded audio and video tapes, luggage, and musical instruments",US1
+XW947,424110,Printing and Writing Paper Merchant Wholesalers ,whole,IS4669,*,Full NAICS definition,US1
+XW948,424120,Stationery and Office Supplies Merchant Wholesalers ,whole,IS4649,*,Full NAICS definition,US1
+XW949,424130,Industrial and Personal Service Paper Merchant Wholesalers,*,IS4649,*,"disposable cups, dishes, flatware, etc.",US1
+XW950,424130,Industrial and Personal Service Paper Merchant Wholesalers,*,IS4669,*,"except disposable cups, dishes, flatware, etc.",US1
+XW951,424210,Drugs and Druggists' Sundries Merchant Wholesalers ,whole,IS4649,*,Full NAICS definition,US1
+XW952,424310,"Piece Goods, Notions, and Other Dry Goods Merchant Wholesalers",whole,IS4641,*,Full NAICS definition,US1
+XW953,424320,Men's and Boys' Clothing and Furnishings Merchant Wholesalers,whole,IS4641,*,Full NAICS definition,US1
+XW954,424330,"Women's, Children's, and Infants' Clothing and Accessories Merchant Wholesalers ",whole,IS4641,*,Full NAICS definition,US1
+XW955,424340,Footwear Merchant Wholesalers,whole,IS4641,*,Full NAICS definition,US1
+XW956,424410,General Line Grocery Merchant Wholesalers,whole,IS4630,*,Full NAICS definition,US1
+XW957,424420,Packaged Frozen Food Merchant Wholesalers,whole,IS4630,*,Full NAICS definition,US1
+XW958,424430,Dairy Product (except Dried or Canned) Merchant Wholesalers,whole,IS4630,*,Full NAICS definition,US1
+XW959,424440,Poultry and Poultry Product Merchant Wholesalers,*,IS4620,*,live poultry,US1
+XW960,424440,Poultry and Poultry Product Merchant Wholesalers,*,IS4630,*,except live poultry,US1
+XW961,424450,Confectionery Merchant Wholesalers,whole,IS4630,*,Full NAICS definition,US1
+XW962,424460,Fish and Seafood Merchant Wholesalers,whole,IS4630,*,Full NAICS definition,US1
+XW963,424470,Meat and Meat Product Merchant Wholesalers ,whole,IS4630,*,Full NAICS definition,US1
+XW964,424480,Fresh Fruit and Vegetable Merchant Wholesalers,whole,IS4630,*,Full NAICS definition,US1
+XW965,424490,Other Grocery and Related Products Merchant Wholesalers,*,IS4630,*,except flavoring extracts,US1
+XW966,424490,Other Grocery and Related Products Merchant Wholesalers ,*,IS4669,*,flavoring extracts,US1
+XW967,424510,Grain and Field Bean Merchant Wholesalers,whole,IS4620,*,Full NAICS definition,US1
+XW968,424520,Livestock Merchant Wholesalers,whole,IS4620,*,Full NAICS definition,US1
+XW969,424590,Other Farm Product Raw Material Merchant Wholesalers ,*,IS4620,*,"except cacao beans and raw, unrefined sugar",US1
+XW970,424590,Other Farm Product Raw Material Merchant Wholesalers,*,IS4630,*,"cacao beans and raw, unrefined sugar",US1
+XW971,424610,Plastics Materials and Basic Forms and Shapes Merchant Wholesalers,whole,IS4669,*,Full NAICS definition,US1
+XW972,424690,Other Chemical and Allied Products Merchant Wholesalers ,*,IS4649,*,cleaning and polishing preparations,US1
+XW973,424690,Other Chemical and Allied Products Merchant Wholesalers ,*,IS4663,*,turpentine,US1
+XW974,424690,Other Chemical and Allied Products Merchant Wholesalers ,*,IS4669,*,except cleaning and polishing preparations and turpentine,US1
+XW975,424710,Petroleum Bulk Stations and Terminals,whole,IS4661,*,Full NAICS definition,US1
+XW976,424720,Petroleum and Petroleum Products Merchant Wholesalers (except Bulk Stations and Terminals),whole,IS4661,*,Full NAICS definition,US1
+XW977,424810,Beer and Ale Merchant Wholesalers,whole,IS4630,*,Full NAICS definition,US1
+XW978,424820,Wine and Distilled Alcoholic Beverage Merchant Wholesalers,whole,IS4630,*,Full NAICS definition,US1
+XW979,424910,Farm Supplies Merchant Wholesalers ,*,IS4620,*,"except fertilizers, pesticides and agricultural chemicals",US1
+XW980,424910,Farm Supplies Merchant Wholesalers ,*,IS4669,*,"fertilizers, pesticides, agricultural chemicals",US1
+XW981,424920,"Book, Periodical, and Newspaper Merchant Wholesalers",whole,IS4649,*,Full NAICS definition,US1
+XW982,424930,"Flower, Nursery Stock, and Florists' Supplies Merchant Wholesalers",whole,IS4620,*,Full NAICS definition,US1
+XW983,424940,Tobacco and Tobacco Product Merchant Wholesalers,whole,IS4630,*,Full NAICS definition,US1
+XW984,424950,"Paint, Varnish, and Supplies Merchant Wholesalers ",*,IS4663,*,except pigments for paint,US1
+XW985,424950,"Paint, Varnish, and Supplies Merchant Wholesalers",*,IS4669,*,pigments for paint,US1
+XW986,424990,Other Miscellaneous Nondurable Goods Merchant Wholesalers,*,IS4620,*,"dressed furs and skins, pet animals, bait, artificial and live Christmas trees, and oilseed cake",US1
+XW987,424990,Other Miscellaneous Nondurable Goods Merchant Wholesalers,*,IS4630,*,ice for food purposes,US1
+XW988,424990,Other Miscellaneous Nondurable Goods Merchant Wholesalers,*,IS4641,*,"yarn, textile bags, and felt",US1
+XW989,424990,Other Miscellaneous Nondurable Goods Merchant Wholesalers,*,IS4649,*,"leather goods (except belting, gloves, handbags, travel bags, and footwear)",US1
+XW990,424990,Other Miscellaneous Nondurable Goods Merchant Wholesalers,*,IS4661,*,charcoal,US1
+XW991,424990,Other Miscellaneous Nondurable Goods Merchant Wholesalers,*,IS4669,*,"crude rubber, plastics foam, inedible animal and vegetable oils, plant food, etc.; sawdust and wood pulp",US1
+XW992,424990,Other Miscellaneous Nondurable Goods Merchant Wholesalers,*,IS4690,*,"general merchandise, nondurable",US1
+XW993,425110,Business to Business Electronic Markets,*,IS4510,*,motor vehicle B2B,US1
+XW994,425110,Business to Business Electronic Markets,*,IS4530,*,parts B2B markets,US1
+XW995,425110,Business to Business Electronic Markets,*,IS4540,*,motorcycle and parts B2B markets,US1
+XW996,425110,Business to Business Electronic Markets,*,IS4610,*,"except B2B of motor vehicles, motorcycles, and parts",US1
+XW997,425120,Wholesale Trade Agents and Brokers,*,IS4510,*,motor vehicle agents and brokers,US1
+XW998,425120,Wholesale Trade Agents and Brokers,*,IS4530,*,parts agents and brokers,US1
+XW999,425120,Wholesale Trade Agents and Brokers,*,IS4540,*,motorcycle agents and brokers,US1
+XW1000,425120,Wholesale Trade Agents and Brokers,*,IS4610,*,"except agents and brokers for motor vehicles, motorcycles, and parts",US1
+XW1001,441110,New Car Dealers,whole,IS4510,*,Full NAICS definition,US1
+XW1002,441120,Used Car Dealers,whole,IS4510,*,Full NAICS definition,US1
+XW1003,441210,Recreational Vehicle Dealers,*,IS4510,*,except RV parts and accessories dealers,US1
+XW1004,441210,Recreational Vehicle Dealers,*,IS4530,*,RV parts and accessories dealers,US1
+XW1005,441222,Boat Dealers,*,IS3315,*,"retail and repair of new boats, primarily repair",US1
+XW1006,441222,Boat Dealers ,*,IS4763,*,except boat dealers with primary repair receipts,US1
+XW1007,441228,"Motorcycle, ATV, and All Other Motor Vehicle Dealers ",*,IS4510,*,except retail aircraft and motorcycle dealers,US1
+XW1008,441228,"Motorcycle, ATV, and All Other Motor Vehicle Dealers ",*,IS4540,*,retail motorcycle dealers,US1
+XW1009,441228,"Motorcycle, ATV, and All Other Motor Vehicle Dealers ",*,IS4773,*,retail aircraft dealers,US1
+XW1010,441310,Automotive Parts and Accessories Stores,*,IS4530,*,except auto audio stores,US1
+XW1011,441310,Automotive Parts and Accessories Stores ,*,IS4742,*,auto audio equipment stores (car stereo stores),US1
+XW1012,441320,Tire Dealers,*,IS4530,*,"except motorcycle tire dealers, new and used",US1
+XW1013,441320,Tire Dealers,*,IS4540,*,"motorcycle tire dealers, new and used",US1
+XW1014,442110,Furniture Stores,whole,IS4759,*,Full NAICS definition,US1
+XW1015,442210,Floor Covering Stores,whole,IS4753,*,Full NAICS definition,US1
+XW1016,442291,Window Treatment Stores,*,IS4753,*,except blind and shade stores with primary repair receipts,US1
+XW1017,442291,Window Treatment Stores ,*,IS9524,*,"retailing new blinds and shades in combination with repair, repair as primary source of receipts",US1
+XW1018,442299,All Other Home Furnishings Stores,*,IS4759,*,except custom picture framing shops,US1
+XW1019,442299,All Other Home Furnishings Stores ,*,IS4773,*,custom picture framing shops,US1
+XW1020,443141,Household Appliance Stores ,*,IS4759,*,except retail stores for appliances with primary repair receipts,US1
+XW1021,443141,Household Appliance Stores ,*,IS9522,*,"retailing new electrical appliances combined with repair services, repair as primary source of receipts",US1
+XW1022,443142,Electronics Stores ,*,IS3313,*,"retail and repair of cameras combined, repair as primary source of receipts",US1
+XW1023,443142,Electronics Stores ,*,IS4741,whole,"computer, software, and telecommunications equipment stores",US1
+XW1024,443142,Electronics Stores ,*,IS4742,*,"except computer, software, and telecommunications equipment stores, prerecorded tape, compact disc, and record stores, camera and photographic supplies stores, and consumer electronics stores with primary repair receipts",US1
+XW1025,443142,Electronics Stores ,*,IS4762,whole,"prerecorded tape, compact disc, and record stores",US1
+XW1026,443142,Electronics Stores ,*,IS4773,*,"camera and photographic supplies stores, except camera stores with primary repair receipts",US1
+XW1027,443142,Electronics Stores ,*,IS9521,*,retailing new and repairing consumer electronics with repair as primary source of receipts,US1
+XW1028,444110,Home Centers,whole,IS4752,*,Full NAICS definition,US1
+XW1029,444120,Paint and Wallpaper Stores,*,IS4752,*,except wallpaper stores,US1
+XW1030,444120,Paint and Wallpaper Stores,*,IS4753,*,wallpaper stores,US1
+XW1031,444130,Hardware Stores,whole,IS4752,*,Full NAICS definition,US1
+XW1032,444190,Other Building Material Dealers,*,IS4752,*,except lighting fixture stores,US1
+XW1033,444190,Other Building Material Dealers,*,IS4759,*,lighting fixture stores,US1
+XW1034,444210,Outdoor Power Equipment Stores,*,IS4752,*,except outdoor equipment stores with primary repair receipts,US1
+XW1035,444210,Outdoor Power Equipment Stores,*,IS9522,*,"retailing new outdoor power equipment in combination with repair, repair as primary source of receipts",US1
+XW1036,444220,"Nursery, Garden Center, and Farm Supply Stores",whole,IS4773,*,Full NAICS definition,US1
+XW1037,445110,Supermarkets and Other Grocery (except Convenience) Stores,whole,IS4711,*,Full NAICS definition,US1
+XW1038,445120,Convenience Stores,whole,IS4711,*,Full NAICS definition,US1
+XW1039,445210,Meat Markets,whole,IS4721,*,Full NAICS definition,US1
+XW1040,445220,Fish and Seafood Markets,whole,IS4721,*,Full NAICS definition,US1
+XW1041,445230,Fruit and Vegetable Markets,*,IS4721,*,except fruit and vegetable stands,US1
+XW1042,445230,Fruit and Vegetable Markets ,*,IS4781,*,fruit and vegetable stands (market type),US1
+XW1043,445291,Baked Goods Stores,whole,IS4721,*,Full NAICS definition,US1
+XW1044,445292,Confectionery and Nut Stores ,whole,IS4721,*,Full NAICS definition,US1
+XW1045,445299,All Other Specialty Food Stores,*,IS4721,*,except bottled water and soft drink stores,US1
+XW1046,445299,All Other Specialty Food Stores,*,IS4722,*,bottled water and bottled soft drink stores,US1
+XW1047,445310,"Beer, Wine, and Liquor Stores",whole,IS4722,*,Full NAICS definition,US1
+XW1048,446110,Pharmacies and Drug Stores,whole,IS4772,*,Full NAICS definition,US1
+XW1049,446120,"Cosmetics, Beauty Supplies, and Perfume Stores ",whole,IS4772,*,Full NAICS definition,US1
+XW1050,446130,Optical Goods Stores,whole,IS4773,*,Full NAICS definition,US1
+XW1051,446191,Food (Health) Supplement Stores ,whole,IS4721,*,Full NAICS definition,US1
+XW1052,446199,All Other Health and Personal Care Stores,whole,IS4772,*,Full NAICS definition,US1
+XW1053,447110,Gasoline Stations with Convenience Stores,*,IS4711,*,"gas stations with convenience stores, primarily selling food or beverages",US1
+XW1054,447110,Gasoline Stations with Convenience Stores,*,IS4730,*,except gas stations with convenience stores primarily selling goods other than fuels,US1
+XW1055,447190,Other Gasoline Stations,whole,IS4730,*,Full NAICS definition,US1
+XW1056,448110,Men's Clothing Stores,whole,IS4771,*,Full NAICS definition,US1
+XW1057,448120,Women's Clothing Stores,whole,IS4771,*,Full NAICS definition,US1
+XW1058,448130,Children's and Infants' Clothing Stores,whole,IS4771,*,Full NAICS definition,US1
+XW1059,448140,Family Clothing Stores,whole,IS4771,*,Full NAICS definition,US1
+XW1060,448150,Clothing Accessories Stores,*,IS4771,*,except wig and hairpiece stores,US1
+XW1061,448150,Clothing Accessories Stores,*,IS4773,*,wig and hairpiece stores,US1
+XW1062,448190,Other Clothing Stores,whole,IS4771,*,Full NAICS definition,US1
+XW1063,448210,Shoe Stores,whole,IS4771,*,Full NAICS definition,US1
+XW1064,448310,Jewelry Stores ,*,IS4773,*,except jewelry stores with primary repair receipts,US1
+XW1065,448310,Jewelry Stores ,*,IS9529,*,"retailing new jewelry, clocks, and watches in combination with repair of these items, repair primary source of revenue",US1
+XW1066,448320,Luggage and Leather Goods Stores,*,IS4771,*,except luggage and leather goods stores with primary repair receipts,US1
+XW1067,448320,Luggage and Leather Goods Stores,*,IS9523,*,retailing new luggage and leather goods with repair as primary source of receipts,US1
+XW1068,451110,Sporting Goods Stores,*,IS4763,*,except sporting goods stores with primary repair receipts,US1
+XW1069,451110,Sporting Goods Stores,*,IS9529,*,sporting goods stores with primary repair receipts,US1
+XW1070,451120,"Hobby, Toy, and Game Stores",whole,IS4764,whole,Full NAICS definition,US1
+XW1071,451130,"Sewing, Needlework, and Piece Goods Stores",whole,IS4751,whole,Full NAICS definition,US1
+XW1072,451140,Musical Instrument and Supplies Stores ,*,IS4759,*,except musical instrument stores with primary repair receipts,US1
+XW1073,451140,Musical Instrument and Supplies Stores ,*,IS9529,*,"retail sale of new musical instruments combined with repair, repair as primary source of receipts",US1
+XW1074,451211,Book Stores,whole,IS4761,*,Full NAICS definition,US1
+XW1075,451212,News Dealers and Newsstands,whole,IS4761,*,Full NAICS definition,US1
+XW1076,452210,Department Stores,whole,IS4719,*,Full NAICS definition,US1
+XW1077,452311,Warehouse Clubs and Supercenters,*,IS4711,*,warehouse clubs and superstores with grocery or beverage lines predominant,US1
+XW1078,452311,Warehouse Clubs and Supercenters,*,IS4719,*,warehouse clubs and superstores with lines other than grocery or beverage predominant,US1
+XW1079,452319,All Other General Merchandise Stores,*,IS4530,*,auto and home stores,US1
+XW1080,452319,All Other General Merchandise Stores,*,IS4719,*,except auto and home stores,US1
+XW1081,453110,Florists ,whole,IS4773,*,Full NAICS definition,US1
+XW1082,453210,Office Supplies and Stationery Stores,whole,IS4761,*,Full NAICS definition,US1
+XW1083,453220,"Gift, Novelty, and Souvenir Stores ",whole,IS4773,*,Full NAICS definition,US1
+XW1084,453310,Used Merchandise Stores ,whole,IS4774,*,Full NAICS definition,US1
+XW1085,453910,Pet and Pet Supplies Stores,whole,IS4773,*,Full NAICS definition,US1
+XW1086,453920,Art Dealers,whole,IS4773,*,Full NAICS definition,US1
+XW1087,453930,Manufactured (Mobile) Home Dealers ,whole,IS4773,*,Full NAICS definition,US1
+XW1088,453991,Tobacco Stores,whole,IS4723,whole,Full NAICS definition,US1
+XW1089,453998,All Other Miscellaneous Store Retailers (except Tobacco Stores),*,IS2396,*,custom finishing and lettering of tombstones,US1
+XW1090,453998,All Other Miscellaneous Store Retailers (except Tobacco Stores),*,IS4752,*,sauna and hot tub stores,US1
+XW1091,453998,All Other Miscellaneous Store Retailers (except Tobacco Stores),*,IS4759,*,home security equipment stores and candle stores,US1
+XW1092,453998,All Other Miscellaneous Store Retailers (except Tobacco Stores),*,IS4773,*,"except sauna and hot tub stores, candle stores, home security stores, and general merchandise auction houses",US1
+XW1093,453998,All Other Miscellaneous Store Retailers (except Tobacco Stores),*,IS4774,*,general merchandise auction houses,US1
+XW1094,454110,Electronic Shopping and Mail-Order Houses,whole,IS4791,whole,Full NAICS definition,US1
+XW1095,454210,Vending Machine Operators,whole,IS4799,*,Full NAICS definition,US1
+XW1096,454310,Fuel Dealers ,whole,IS4799,*,Full NAICS definition,US1
+XW1097,454390,Other Direct Selling Establishments ,*,IS4781,*,"temporary food, beverage, and tobacco stands",US1
+XW1098,454390,Other Direct Selling Establishments ,*,IS4782,whole,temporary apparel stands,US1
+XW1099,454390,Other Direct Selling Establishments ,*,IS4789,whole,"temporary stands (except newsstands), seasonal stands, such as temporary fruit stands and Christmas tree stands, etc., flea market stands, bazaars, street vendors",US1
+XW1100,454390,Other Direct Selling Establishments ,*,IS4799,*,"except temporary stands for food, beverage, tobacco, apparel, street vendors, and flea market stands",US1
+XW1101,481111,Scheduled Passenger Air Transportation,whole,IS5110,*,Full NAICS definition,US1
+XW1102,481112,Scheduled Freight Air Transportation,whole,IS5120,*,Full NAICS definition,US1
+XW1103,481211,Nonscheduled Chartered Passenger Air Transportation,whole,IS5110,*,Full NAICS definition,US1
+XW1104,481212,Nonscheduled Chartered Freight Air Transportation,whole,IS5120,*,Full NAICS definition,US1
+XW1105,481219,Other Nonscheduled Air Transportation,whole,IS5110,*,Full NAICS definition,US1
+XW1106,482111,Line-Haul Railroads,*,IS4911,*,interurban passenger rail transportation,US1
+XW1107,482111,Line-Haul Railroads,*,IS4912,*,except interurban passenger rail transportation,US1
+XW1108,482112,Short Line Railroads,whole,IS4912,*,Full NAICS definition,US1
+XW1109,483111,Deep Sea Freight Transportation ,whole,IS5012,*,Full NAICS definition,US1
+XW1110,483112,Deep Sea Passenger Transportation,whole,IS5011,*,Full NAICS definition,US1
+XW1111,483113,Coastal and Great Lakes Freight Transportation,whole,IS5012,*,Full NAICS definition,US1
+XW1112,483114,Coastal and Great Lakes Passenger Transportation,whole,IS5011,*,Full NAICS definition,US1
+XW1113,483211,Inland Water Freight Transportation,whole,IS5022,whole,Full NAICS definition,US1
+XW1114,483212,Inland Water Passenger Transportation,whole,IS5021,*,Full NAICS definition,US1
+XW1115,484110,"General Freight Trucking, Local",whole,IS4923,*,Full NAICS definition,US1
+XW1116,484121,"General Freight Trucking, Long-Distance, Truckload",whole,IS4923,*,Full NAICS definition,US1
+XW1117,484122,"General Freight Trucking, Long-Distance, Less Than Truckload",whole,IS4923,*,Full NAICS definition,US1
+XW1118,484210,Used Household and Office Goods Moving,whole,IS4923,*,Full NAICS definition,US1
+XW1119,484220,"Specialized Freight (except Used Goods) Trucking, Local",whole,IS4923,*,Full NAICS definition,US1
+XW1120,484230,"Specialized Freight (except Used Goods) Trucking, Long-Distance",whole,IS4923,*,Full NAICS definition,US1
+XW1121,485111,Mixed Mode Transit Systems,whole,IS4921,*,Full NAICS definition,US1
+XW1122,485112,Commuter Rail Systems,whole,IS4921,*,Full NAICS definition,US1
+XW1123,485113,Bus and Other Motor Vehicle Transit Systems,whole,IS4921,*,Full NAICS definition,US1
+XW1124,485119,Other Urban Transit Systems,whole,IS4921,*,Full NAICS definition,US1
+XW1125,485210,Interurban and Rural Bus Transportation,whole,IS4922,*,Full NAICS definition,US1
+XW1126,485310,Taxi Service,whole,IS4922,*,Full NAICS definition,US1
+XW1127,485320,Limousine Service,whole,IS4922,*,Full NAICS definition,US1
+XW1128,485410,School and Employee Bus Transportation,whole,IS4922,*,Full NAICS definition,US1
+XW1129,485510,Charter Bus Industry,whole,IS4922,*,Full NAICS definition,US1
+XW1130,485991,Special Needs Transportation,whole,IS4922,*,Full NAICS definition,US1
+XW1131,485999,All Other Transit and Ground Passenger Transportation,whole,IS4922,*,Full NAICS definition,US1
+XW1132,486110,Pipeline Transportation of Crude Oil,whole,IS4930,*,Full NAICS definition,US1
+XW1133,486210,Pipeline Transportation of Natural Gas,whole,IS4930,*,Full NAICS definition,US1
+XW1134,486910,Pipeline Transportation of Refined Petroleum Products,whole,IS4930,*,Full NAICS definition,US1
+XW1135,486990,All Other Pipeline Transportation,whole,IS4930,*,Full NAICS definition,US1
+XW1136,487110,"Scenic and Sightseeing Transportation, Land",*,IS4911,*,operation of scenic and sightseeing railroads,US1
+XW1137,487110,"Scenic and Sightseeing Transportation, Land",*,IS4922,*,except operation of scenic and sightseeing railroads,US1
+XW1138,487210,"Scenic and Sightseeing Transportation, Water",*,IS5011,*,except inland sightseeing by water and inland charter fishing boats,US1
+XW1139,487210,"Scenic and Sightseeing Transportation, Water",*,IS5021,*,inland water sightseeing transportation and inland charter fishing boats,US1
+XW1140,487990,"Scenic and Sightseeing Transportation, Other",*,IS4922,*,"except air sightseeing transport (helicopter, hot air balloon, etc.)",US1
+XW1141,487990,"Scenic and Sightseeing Transportation, Other",*,IS5110,*,"sightseeing air transportation (helicopter, hot air balloon, etc.), nonscheduled sightseeing transportation",US1
+XW1142,488111,Air Traffic Control,whole,IS5223,*,Full NAICS definition,US1
+XW1143,488119,Other Airport Operations,*,IS5223,*,except contract baggage handling and sweeping runways,US1
+XW1144,488119,Other Airport Operations,*,IS5224,*,baggage or cargo handling on a contract basis at airports,US1
+XW1145,488119,Other Airport Operations,*,IS8129,*,cleaning and sweeping airport runways,US1
+XW1146,488190,Other Support Activities for Air Transportation,*,IS3315,*,"except non-repair services, such as aircraft testing services",US1
+XW1147,488190,Other Support Activities for Air Transportation,*,IS5223,*,"other services, such as aircraft testing services",US1
+XW1148,488210,Support Activities for Rail Transportation,*,IS3315,*,repairing locomotives and railroad cars (except factory rebuilding or factory conversion),US1
+XW1149,488210,Support Activities for Rail Transportation,*,IS5221,*,"except locomotive and railroad car repair, contract loading and unloading of rail cars, and freight car cleaning services",US1
+XW1150,488210,Support Activities for Rail Transportation,*,IS5224,*,"loading and unloading rail cars, contract basis at rail yards",US1
+XW1151,488210,Support Activities for Rail Transportation,*,IS8129,*,freight car cleaning services,US1
+XW1152,488310,Port and Harbor Operations,whole,IS5222,*,Full NAICS definition,US1
+XW1153,488320,Marine Cargo Handling,*,IS5224,*,except ship hold cleaning services,US1
+XW1154,488320,Marine Cargo Handling,*,IS8129,*,ship hold cleaning services,US1
+XW1155,488330,Navigational Services to Shipping,whole,IS5222,*,Full NAICS definition,US1
+XW1156,488390,Other Support Activities for Water Transportation,*,IS3315,*,"ship scaling not done in shipyards, repairs and routine maintenance performed by floating dry-docks",US1
+XW1157,488390,Other Support Activities for Water Transportation,*,IS3830,*,ship breaking or dismantling done on a floating dry dock,US1
+XW1158,488390,Other Support Activities for Water Transportation,*,IS5222,*,vessel supply services,US1
+XW1159,488390,Other Support Activities for Water Transportation,*,IS5229,*,"except vessel supply services, floating dry dock repair and maintenance services, and ship breaking or dismantling on a floating dry dock",US1
+XW1160,488410,Motor Vehicle Towing,whole,IS5221,*,Full NAICS definition,US1
+XW1161,488490,Other Support Activities for Road Transportation,*,IS5221,*,"except loading and unloading trucks, road cargo surveyors, street sweeping and snow removal",US1
+XW1162,488490,Other Support Activities for Road Transportation,*,IS5224,*,loading and unloading trucks at terminals,US1
+XW1163,488490,Other Support Activities for Road Transportation,*,IS5229,*,cargo surveyors-truck transportation,US1
+XW1164,488490,Other Support Activities for Road Transportation,*,IS8129,*,"street sweeping and snow removal on highways, bridges, roads, etc.",US1
+XW1165,488510,Freight Transportation Arrangement,whole,IS5229,*,Full NAICS definition,US1
+XW1166,488991,Packing and Crating,whole,IS5229,*,Full NAICS definition,US1
+XW1167,488999,All Other Support Activities for Transportation,*,IS0910,*,liquefaction of natural gas at the mine site on a contract or fee basis for purpose of transport,US1
+XW1168,488999,All Other Support Activities for Transportation,*,IS5221,*,"except liquefaction of natural gas at the mine site on a contract or fee basis for purpose of transport, nongovernment space flight centers, and arrangement of van or car pools",US1
+XW1169,488999,All Other Support Activities for Transportation,*,IS5223,*,nongovernment space flight operations centers not providing space transportation,US1
+XW1170,488999,All Other Support Activities for Transportation,*,IS5229,*,arrangement of car pools and van pools,US1
+XW1171,491110,Postal Service,whole,IS5310,whole,Full NAICS definition,US1
+XW1172,492110,Couriers and Express Delivery Services,whole,IS5320,*,Full NAICS definition,US1
+XW1173,492210,Local Messengers and Local Delivery,whole,IS5320,*,Full NAICS definition,US1
+XW1174,493110,General Warehousing and Storage,whole,IS5210,*,Full NAICS definition,US1
+XW1175,493120,Refrigerated Warehousing and Storage,whole,IS5210,*,Full NAICS definition,US1
+XW1176,493130,Farm Product Warehousing and Storage,whole,IS5210,*,Full NAICS definition,US1
+XW1177,493190,Other Warehousing and Storage,whole,IS5210,*,Full NAICS definition,US1
+XW1178,511110,Newspaper Publishers,whole,IS5813,*,Full NAICS definition,US1
+XW1179,511120,Periodical Publishers,whole,IS5813,*,Full NAICS definition,US1
+XW1180,511130,Book Publishers,whole,IS5811,*,Full NAICS definition,US1
+XW1181,511140,Directory and Mailing List Publishers,whole,IS5812,*,Full NAICS definition,US1
+XW1182,511191,Greeting Card Publishers,whole,IS5819,*,Full NAICS definition,US1
+XW1183,511199,All Other Publishers,*,IS5811,*,yearbook publishing,US1
+XW1184,511199,All Other Publishers,*,IS5819,*,except yearbook publishing,US1
+XW1185,511210,Software Publishers,whole,IS5820,whole,Full NAICS definition,US1
+XW1186,512110,Motion Picture and Video Production,whole,IS5911,whole,Full NAICS definition,US1
+XW1187,512120,Motion Picture and Video Distribution,whole,IS5913,*,Full NAICS definition,US1
+XW1188,512131,Motion Picture Theaters (except Drive-Ins),whole,IS5914,*,Full NAICS definition,US1
+XW1189,512132,Drive-In Motion Picture Theaters,whole,IS5914,*,Full NAICS definition,US1
+XW1190,512191,Teleproduction and Other Postproduction Services,whole,IS5912,*,Full NAICS definition,US1
+XW1191,512199,Other Motion Picture and Video Industries,*,IS5912,*,except motion picture booking agencies,US1
+XW1192,512199,Other Motion Picture and Video Industries,*,IS5913,*,motion picture booking agencies,US1
+XW1193,512230,Music Publishers,whole,IS5920,*,Full NAICS definition,US1
+XW1194,512240,Sound Recording Studios,whole,IS5920,*,Full NAICS definition,US1
+XW1195,512250,Record Production and Distribution,whole,IS5920,*,Full NAICS definition,US1
+XW1196,512290,Other Sound Recording Industries,whole,IS5920,*,Full NAICS definition,US1
+XW1197,515111,Radio Networks,*,IS6010,*,except transmission only,US1
+XW1198,515111,Radio Networks,*,IS6120,*,transmission only,US1
+XW1199,515112,Radio Stations,*,IS6010,*,except transmission only,US1
+XW1200,515112,Radio Stations,*,IS6120,*,transmission only,US1
+XW1201,515120,Television Broadcasting,*,IS6020,*,except transmission only,US1
+XW1202,515120,Television Broadcasting,*,IS6120,*,transmission only,US1
+XW1203,515210,Cable and Other Subscription Programming,*,IS6020,*,except transmission only,US1
+XW1204,515210,Cable and Other Subscription Programming,*,IS6120,*,transmission only,US1
+XW1205,517311,Wired Telecommunications Carriers,*,IS6110,whole,except direct-to-home satellite television service,US1
+XW1206,517311,Wired Telecommunications Carriers,*,IS6130,*,direct-to-home satellite television service,US1
+XW1207,517312,Wireless Telecommunications Carriers (except Satellite),whole,IS6120,*,Full NAICS definition,US1
+XW1208,517410,Satellite Telecommunications,*,IS6130,*,except satellite telecommunications resellers,US1
+XW1209,517410,Satellite Telecommunications,*,IS6190,*,satellite telecommunications resellers,US1
+XW1210,517911,Telecommunications Resellers,whole,IS6190,*,Full NAICS definition,US1
+XW1211,517919,All Other Telecommunications,whole,IS6190,*,Full NAICS definition,US1
+XW1212,518210,"Data Processing, Hosting, and Related Services",*,IS6311,whole,except microfilming services,US1
+XW1213,518210,"Data Processing, Hosting, and Related Services",*,IS7420,*,microfilming services,US1
+XW1214,519110,News Syndicates,whole,IS6391,whole,Full NAICS definition,US1
+XW1215,519120,Libraries and Archives,whole,IS9101,*,Full NAICS definition,US1
+XW1216,519130,Internet Publishing and Broadcasting and Web Search Portals,*,IS5811,*,Internet only book publishing,US1
+XW1217,519130,Internet Publishing and Broadcasting and Web Search Portals,*,IS5812,*,"on-line directory, collection, and mailing list publishing",US1
+XW1218,519130,Internet Publishing and Broadcasting and Web Search Portals,*,IS5813,*,"Internet only newspaper, journal and periodical publishing",US1
+XW1219,519130,Internet Publishing and Broadcasting and Web Search Portals,*,IS5819,*,"publishing exclusively on the Internet, other than newspapers, journals, periodicals, music, and software",US1
+XW1220,519130,Internet Publishing and Broadcasting and Web Search Portals,*,IS5920,*,Internet music publishing without traditional music publishing,US1
+XW1221,519130,Internet Publishing and Broadcasting and Web Search Portals,*,IS6010,*,Internet radio broadcasting,US1
+XW1222,519130,Internet Publishing and Broadcasting and Web Search Portals,*,IS6020,*,Internet television broadcasting,US1
+XW1223,519130,Internet Publishing and Broadcasting and Web Search Portals,*,IS6312,whole,web search portals,US1
+XW1224,519190,All Other Information Services,*,IS6399,whole,except stock photo libraries and services,US1
+XW1225,519190,All Other Information Services,*,IS9101,*,stock photo libraries and services,US1
+XW1226,521110,Monetary Authorities-Central Bank,whole,IS6411,*,Full NAICS definition,US1
+XW1227,522110,Commercial Banking,whole,IS6419,*,Full NAICS definition,US1
+XW1228,522120,Savings Institutions,whole,IS6419,*,Full NAICS definition,US1
+XW1229,522130,Credit Unions,whole,IS6419,*,Full NAICS definition,US1
+XW1230,522190,Other Depository Credit Intermediation,whole,IS6419,*,Full NAICS definition,US1
+XW1231,522210,Credit Card Issuing,whole,IS6492,*,Full NAICS definition,US1
+XW1232,522220,Sales Financing,*,IS6491,whole,establishments providing a combination of sales financing and finance leasing (finance leasing primary).,US1
+XW1233,522220,Sales Financing,*,IS6492,*,except units providing a combination of sales financing and financial leasing with financial leasing primary,US1
+XW1234,522291,Consumer Lending,whole,IS6492,*,Full NAICS definition,US1
+XW1235,522292,Real Estate Credit,whole,IS6492,*,Full NAICS definition,US1
+XW1236,522293,International Trade Financing,whole,IS6492,*,Full NAICS definition,US1
+XW1237,522294,Secondary Market Financing,whole,IS6499,*,Full NAICS definition,US1
+XW1238,522298,All Other Nondepository Credit Intermediation,*,IS6411,*,national office supervising credit unions (similar to oversight of banks by Central Bank),US1
+XW1239,522298,All Other Nondepository Credit Intermediation,*,IS6492,*,except credit union oversight and factoring accounts receivable,US1
+XW1240,522298,All Other Nondepository Credit Intermediation,*,IS6499,*,factoring accounts receivable,US1
+XW1241,522310,Mortgage and Nonmortgage Loan Brokers,whole,IS6619,*,Full NAICS definition,US1
+XW1242,522320,"Financial Transactions Processing, Reserve, and Clearinghouse Activities",whole,IS6619,*,Full NAICS definition,US1
+XW1243,522390,Other Activities Related to Credit Intermediation,whole,IS6419,*,Full NAICS definition,US1
+XW1244,523110,Investment Banking and Securities Dealing,whole,IS6499,*,Full NAICS definition,US1
+XW1245,523120,Securities Brokerage,whole,IS6612,*,Full NAICS definition,US1
+XW1246,523130,Commodity Contracts Dealing,*,IS6499,*,except foreign currency exchanges,US1
+XW1247,523130,Commodity Contracts Dealing,*,IS6612,*,foreign currency exchanges (selling currency to the public),US1
+XW1248,523140,Commodity Contracts Brokerage,whole,IS6612,*,Full NAICS definition,US1
+XW1249,523210,Securities and Commodity Exchanges,whole,IS6611,whole,Full NAICS definition,US1
+XW1250,523910,Miscellaneous Intermediation,*,IS6499,*,except buying and selling real estate as a trading stock,US1
+XW1251,523910,Miscellaneous Intermediation,*,IS6810,*,buying and selling of real estate as a trading stock of the seller,US1
+XW1252,523920,Portfolio Management,whole,IS6630,whole,Full NAICS definition,US1
+XW1253,523930,Investment Advice,whole,IS6619,*,Full NAICS definition,US1
+XW1254,523991,"Trust, Fiduciary, and Custody Activities",whole,IS6619,*,Full NAICS definition,US1
+XW1255,523999,Miscellaneous Financial Investment Activities,*,IS6612,*,gas and oil lease brokers offices,US1
+XW1256,523999,Miscellaneous Financial Investment Activities,*,IS6619,*,except gas and oil lease brokers offices,US1
+XW1257,524113,Direct Life Insurance Carriers,whole,IS6511,whole,Full NAICS definition,US1
+XW1258,524114,Direct Health and Medical Insurance Carriers,whole,IS6512,*,Full NAICS definition,US1
+XW1259,524126,Direct Property and Causality Insurance Carriers,whole,IS6512,*,Full NAICS definition,US1
+XW1260,524127,Direct Title Insurance Carriers,whole,IS6512,*,Full NAICS definition,US1
+XW1261,524128,"Other Direct Insurance (except Life, Health, and Medical) Carriers",whole,IS6512,*,Full NAICS definition,US1
+XW1262,524130,Reinsurance Carriers,whole,IS6520,whole,Full NAICS definition,US1
+XW1263,524210,Insurance Agencies and Brokerages,whole,IS6622,whole,Full NAICS definition,US1
+XW1264,524291,Claims Adjusting,whole,IS6621,whole,Full NAICS definition,US1
+XW1265,524292,Third Party Administration of Insurance and Pension Funds,whole,IS6629,*,Full NAICS definition,US1
+XW1266,524298,All Other Insurance Related Activities,whole,IS6629,*,Full NAICS definition,US1
+XW1267,525110,Pension Funds,whole,IS6530,whole,Full NAICS definition,US1
+XW1268,525120,Health and Welfare Funds,whole,IS6430,*,Full NAICS definition,US1
+XW1269,525190,Other Insurance Funds,whole,IS6430,*,Full NAICS definition,US1
+XW1270,525910,Open-End Investment Funds,whole,IS6430,*,Full NAICS definition,US1
+XW1271,525920,"Trusts, Estates, and Agency Accounts",whole,IS6430,*,Full NAICS definition,US1
+XW1272,525990,Other Financial Vehicles,whole,IS6430,*,Full NAICS definition,US1
+XW1273,531110,Lessors of Residential Buildings and Dwellings,whole,IS6810,*,Full NAICS definition,US1
+XW1274,531120,Lessors of Nonresidential Buildings (except Miniwarehouses),whole,IS6810,*,Full NAICS definition,US1
+XW1275,531130,Lessors of Miniwarehouses and Self-Storage Units,whole,IS6810,*,Full NAICS definition,US1
+XW1276,531190,Lessors of Other Real Estate Property,whole,IS6810,*,Full NAICS definition,US1
+XW1277,531210,Offices of Real Estate Agents and Brokers,whole,IS6820,*,Full NAICS definition,US1
+XW1278,531311,Residential Property Managers,whole,IS6820,*,Full NAICS definition,US1
+XW1279,531312,Nonresidential Property Managers,whole,IS6820,*,Full NAICS definition,US1
+XW1280,531320,Offices of Real Estate Appraisers,whole,IS6820,*,Full NAICS definition,US1
+XW1281,531390,Other Activities Related to Real Estate,whole,IS6820,*,Full NAICS definition,US1
+XW1282,532111,Passenger Car Rental,whole,IS7710,*,Full NAICS definition,US1
+XW1283,532112,Passenger Car Leasing,whole,IS7710,*,Full NAICS definition,US1
+XW1284,532120,"Truck, Utility Trailer, and RV (Recreational Vehicle) Rental and Leasing",*,IS7710,*,except rental and leasing of RVs,US1
+XW1285,532120,"Truck, Utility Trailer, and RV (Recreational Vehicle) Rental and Leasing",*,IS7730,*,rental and leasing of RVs,US1
+XW1286,532210,Consumer Electronics and Appliances Rental,whole,IS7729,*,Full NAICS definition,US1
+XW1287,532281,Formal Wear and Costume Rental,whole,IS7729,*,Full NAICS definition,US1
+XW1288,532282,Video Tape and Disc Rental,whole,IS7722,whole,Full NAICS definition,US1
+XW1289,532283,Home Health Equipment Rental,whole,IS7729,*,Full NAICS definition,US1
+XW1290,532284,Recreational Goods Rental,*,IS7721,whole,except rental of motorcycles,US1
+XW1291,532284,Recreational Goods Rental,*,IS7730,*,rental of motorcycles,US1
+XW1292,532289,All Other Consumer Goods Rental,whole,IS7729,*,Full NAICS definition,US1
+XW1293,532310,General Rental Centers,*,IS7729,*,renting a range of commercial and household equipment including do-it-yourself equipment (primarily household),US1
+XW1294,532310,General Rental Centers,*,IS7730,*,except general rental centers primarily renting personal or household goods,US1
+XW1295,532411,"Commercial Air, Rail, and Water Transportation Equipment Rental and Leasing",whole,IS7730,*,Full NAICS definition,US1
+XW1296,532412,"Construction, Mining, and Forestry Machinery and Equipment Rental and Leasing",whole,IS7730,*,Full NAICS definition,US1
+XW1297,532420,Office Machinery and Equipment Rental and Leasing,whole,IS7730,*,Full NAICS definition,US1
+XW1298,532490,Other Commercial and Industrial Machinery and Equipment Rental and Leasing,whole,IS7730,*,Full NAICS definition,US1
+XW1299,533110,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),whole,IS7740,whole,Full NAICS definition,US1
+XW1300,541110,Offices of Lawyers,whole,IS6910,*,Full NAICS definition,US1
+XW1301,541120,Offices of Notaries,whole,IS6910,*,null set in US: legal activities carried out by notaries,US1
+XW1302,541191,Title Abstract and Settlement Offices,whole,IS6910,*,Full NAICS definition,US1
+XW1303,541199,All Other Legal Services,whole,IS6910,*,Full NAICS definition,US1
+XW1304,541211,Offices of Certified Public Accountants,whole,IS6920,*,Full NAICS definition,US1
+XW1305,541213,Tax Preparation Services,whole,IS6920,*,Full NAICS definition,US1
+XW1306,541214,Payroll Services,whole,IS6920,*,Full NAICS definition,US1
+XW1307,541219,Other Accounting Services,whole,IS6920,*,Full NAICS definition,US1
+XW1308,541310,Architectural Services,whole,IS7110,*,Full NAICS definition,US1
+XW1309,541320,Landscape Architectural Services,whole,IS7110,*,Full NAICS definition,US1
+XW1310,541330,Engineering Services,whole,IS7110,*,Full NAICS definition,US1
+XW1311,541340,Drafting Services,whole,IS7110,*,Full NAICS definition,US1
+XW1312,541350,Building Inspection Services,whole,IS7110,*,Full NAICS definition,US1
+XW1313,541360,Geophysical Surveying and Mapping Services,whole,IS7110,*,Full NAICS definition,US1
+XW1314,541370,Surveying and Mapping (except Geophysical) Services,whole,IS7110,*,Full NAICS definition,US1
+XW1315,541380,Testing Laboratories,whole,IS7120,*,Full NAICS definition,US1
+XW1316,541410,Interior Design Services,whole,IS7410,*,Full NAICS definition,US1
+XW1317,541420,Industrial Design Services,whole,IS7410,*,Full NAICS definition,US1
+XW1318,541430,Graphic Design Services,whole,IS7410,*,Full NAICS definition,US1
+XW1319,541490,Other Specialized Design Services,whole,IS7410,*,Full NAICS definition,US1
+XW1320,541511,Custom Computer Programming Services,whole,IS6201,whole,Full NAICS definition,US1
+XW1321,541512,Computer Systems Design Services,whole,IS6202,*,Full NAICS definition,US1
+XW1322,541513,Computer Facilities Management Services,whole,IS6202,*,Full NAICS definition,US1
+XW1323,541519,Other Computer Related Services,whole,IS6209,whole,Full NAICS definition,US1
+XW1324,541611,Administrative Management and General Management Consulting Services,whole,IS7020,*,Full NAICS definition,US1
+XW1325,541612,Human Resources Consulting Services ,*,IS6629,*,actuarial consulting services,US1
+XW1326,541612,Human Resources Consulting Services ,*,IS7020,*,except actuarial consulting services,US1
+XW1327,541613,Marketing Consulting Services,whole,IS7020,*,Full NAICS definition,US1
+XW1328,541614,"Process, Physical Distribution, and Logistics Consulting Services",*,IS7020,*,except freight rate auditors and consultants,US1
+XW1329,541614,"Process, Physical Distribution, and Logistics Consulting Services",*,IS7490,*,freight rate auditors and consultants,US1
+XW1330,541618,Other Management Consulting Services,whole,IS7490,*,Full NAICS definition,US1
+XW1331,541620,Environmental Consulting Services,whole,IS7490,*,Full NAICS definition,US1
+XW1332,541690,Other Scientific and Technical Consulting Services,whole,IS7490,*,Full NAICS definition,US1
+XW1333,541713,Research and Development in Nanotechnology,whole,IS7210,*,Full NAICS definition,US1
+XW1334,541714,Research and Development in Biotechnology (except Nanobiotechnology),whole,IS7210,*,Full NAICS definition,US1
+XW1335,541715,"Research and Development in the Physical, Engineering, and Life Sciences (except Nanotechnology and Biotechnology)",whole,IS7210,*,Full NAICS definition,US1
+XW1336,541720,Research and Development in the Social Sciences and Humanities,whole,IS7220,whole,Full NAICS definition,US1
+XW1337,541810,Advertising Agencies,whole,IS7310,*,Full NAICS definition,US1
+XW1338,541820,Public Relations Agencies,whole,IS7020,*,Full NAICS definition,US1
+XW1339,541830,Media Buying Agencies,whole,IS7310,*,Full NAICS definition,US1
+XW1340,541840,Media Representatives,whole,IS7310,*,Full NAICS definition,US1
+XW1341,541850,Outdoor Advertising,whole,IS7310,*,Full NAICS definition,US1
+XW1342,541860,Direct Mail Advertising,whole,IS7310,*,Full NAICS definition,US1
+XW1343,541870,Advertising Material Distribution Services,whole,IS7310,*,Full NAICS definition,US1
+XW1344,541890,Other Services Related to Advertising,whole,IS7310,*,Full NAICS definition,US1
+XW1345,541910,Marketing Research and Public Opinion Polling,whole,IS7320,whole,Full NAICS definition,US1
+XW1346,541921,"Photography Studios, Portrait",whole,IS7420,*,Full NAICS definition,US1
+XW1347,541922,Commercial Photography,whole,IS7420,*,Full NAICS definition,US1
+XW1348,541930,Translation and Interpretation Services,whole,IS7490,*,Full NAICS definition,US1
+XW1349,541940,Veterinary Services,whole,IS7500,*,Full NAICS definition,US1
+XW1350,541990,"All Other Professional, Scientific, and Technical Services",*,IS6910,*,arbitration and conciliation services not provided by lawyers or paralegals,US1
+XW1351,541990,"All Other Professional, Scientific, and Technical Services",*,IS7490,*,"except arbitration and conciliation services, handwriting analysis and consumer credit and debt counseling services",US1
+XW1352,541990,"All Other Professional, Scientific, and Technical Services",*,IS8030,*,handwriting analysis services and expert services,US1
+XW1353,541990,"All Other Professional, Scientific, and Technical Services",*,IS8890,*,consumer credit and debt counseling services,US1
+XW1354,551111,Offices of Bank Holding Companies,whole,IS6420,*,Full NAICS definition,US1
+XW1355,551112,Offices of Other Holding Companies,whole,IS6420,*,Full NAICS definition,US1
+XW1356,551114,"Corporate, Subsidiary, and Regional Managing Offices",whole,IS7010,whole,Full NAICS definition,US1
+XW1357,561110,Office Administrative Services,whole,IS8211,whole,Full NAICS definition,US1
+XW1358,561210,Facilities Support Services,*,IS8110,whole,except private contract operation of prisons,US1
+XW1359,561210,Facilities Support Services,*,IS8423,*,private contract operation of prisons,US1
+XW1360,561311,Employment Placement Agencies,whole,IS7810,*,Full NAICS definition,US1
+XW1361,561312,Executive Search Services,whole,IS7810,*,Full NAICS definition,US1
+XW1362,561320,Temporary Help Services,whole,IS7820,whole,Full NAICS definition,US1
+XW1363,561330,Professional Employer Organizations,whole,IS7830,whole,Full NAICS definition,US1
+XW1364,561410,Document Preparation Services,whole,IS8219,*,Full NAICS definition,US1
+XW1365,561421,Telephone Answering Services,whole,IS8220,*,Full NAICS definition,US1
+XW1366,561422,Telemarketing Bureaus and Other Contact Centers,whole,IS8220,*,Full NAICS definition,US1
+XW1367,561431,Private Mail Centers,whole,IS8219,*,Full NAICS definition,US1
+XW1368,561439,Other Business Service Centers (including Copy Shops),whole,IS8219,*,Full NAICS definition,US1
+XW1369,561440,Collection Agencies,*,IS8291,*,except tax collection on a contract or fee basis,US1
+XW1370,561440,Collection Agencies,*,IS8411,*,tax collection on a contract or fee basis,US1
+XW1371,561450,Credit Bureaus,whole,IS8291,*,Full NAICS definition,US1
+XW1372,561491,Repossession Services,whole,IS8299,*,Full NAICS definition,US1
+XW1373,561492,Court Reporting and Stenotype Services,whole,IS8299,*,Full NAICS definition,US1
+XW1374,561499,All Other Business Support Services,*,IS8292,*,barcode attaching services (labeling services),US1
+XW1375,561499,All Other Business Support Services,*,IS8299,*,except barcode attaching services (labeling services),US1
+XW1376,561510,Travel Agencies,whole,IS7911,whole,Full NAICS definition,US1
+XW1377,561520,Tour Operators,whole,IS7912,whole,Full NAICS definition,US1
+XW1378,561591,Convention and Visitors Bureaus,whole,IS7990,*,Full NAICS definition,US1
+XW1379,561599,All Other Travel Arrangement and Reservation Services,whole,IS7990,*,Full NAICS definition,US1
+XW1380,561611,Investigation Services,*,IS8010,*,"fingerprinting, polygraph services",US1
+XW1381,561611,Investigation Services,*,IS8030,*,except fingerprinting and polygraph services,US1
+XW1382,561612,Security Guards and Patrol Services,whole,IS8010,*,Full NAICS definition,US1
+XW1383,561613,Armored Car Services,whole,IS8010,*,Full NAICS definition,US1
+XW1384,561621,Security Systems Services (except Locksmiths),whole,IS8020,*,Full NAICS definition,US1
+XW1385,561622,Locksmiths,whole,IS8020,*,Full NAICS definition,US1
+XW1386,561710,Exterminating and Pest Control Services,whole,IS8129,*,Full NAICS definition,US1
+XW1387,561720,Janitorial Services,*,IS8121,whole,except cleaning transport equipment and window cleaning services,US1
+XW1388,561720,Janitorial Services,*,IS8129,*,"cleaning of transport equipment, window cleaning services",US1
+XW1389,561730,Landscaping Services,whole,IS8130,whole,Full NAICS definition,US1
+XW1390,561740,Carpet and Upholstery Cleaning Services,whole,IS9601,*,Full NAICS definition,US1
+XW1391,561790,Other Services to Buildings and Dwellings,*,IS4390,*,power washing and other exterior cleaning,US1
+XW1392,561790,Other Services to Buildings and Dwellings,*,IS8129,*,except power washing and other exterior cleaning,US1
+XW1393,561910,Packaging and Labeling Services,whole,IS8292,*,Full NAICS definition,US1
+XW1394,561920,Convention and Trade Show Organizers,whole,IS8230,whole,Full NAICS definition,US1
+XW1395,561990,All Other Support Services,*,IS1313,*,"cloth cutting, winding, or bolting for the trade",US1
+XW1396,561990,All Other Support Services,*,IS8299,*,"except cloth cutting for the trade, motor vehicle license issuing on a contract or fee basis and commercial fire fighting services",US1
+XW1397,561990,All Other Support Services,*,IS8413,*,vehicle license issuing on a contract or fee basis,US1
+XW1398,561990,All Other Support Services,*,IS8423,*,commercial fire fighting,US1
+XW1399,562111,Solid Waste Collection,whole,IS3811,*,Full NAICS definition,US1
+XW1400,562112,Hazardous Waste Collection,whole,IS3812,whole,Full NAICS definition,US1
+XW1401,562119,Other Waste Collection,whole,IS3811,*,Full NAICS definition,US1
+XW1402,562211,Hazardous Waste Treatment and Disposal,whole,IS3822,whole,Full NAICS definition,US1
+XW1403,562212,Solid Waste Landfill,whole,IS3821,*,Full NAICS definition,US1
+XW1404,562213,Solid Waste Combustors and Incinerators,whole,IS3821,*,Full NAICS definition,US1
+XW1405,562219,Other Nonhazardous Waste Treatment and Disposal,*,IS3700,*,treatment and filtration of nonhazardous industrial waste water (not part of sewer system),US1
+XW1406,562219,Other Nonhazardous Waste Treatment and Disposal,*,IS3821,*,except treatment and filtration of nonhazardous industrial waste water (not part of sewer system),US1
+XW1407,562910,Remediation Services,whole,IS3900,whole,Full NAICS definition,US1
+XW1408,562920,Materials Recovery Facilities,whole,IS3830,*,Full NAICS definition,US1
+XW1409,562991,Septic Tank and Related Services,whole,IS3700,*,Full NAICS definition,US1
+XW1410,562998,All Other Miscellaneous Waste Management Services,whole,IS3700,*,Full NAICS definition,US1
+XW1411,611110,Elementary and Secondary Schools,*,IS8510,*,"preschools, kindergartens, elementary schools, and associated school boards",US1
+XW1412,611110,Elementary and Secondary Schools,*,IS8521,whole,"jr. high schools, high schools, and associated school boards",US1
+XW1413,611110,Elementary and Secondary Schools,*,IS8522,*,technical and vocational high schools,US1
+XW1414,611210,Junior Colleges,whole,IS8530,*,Full NAICS definition,US1
+XW1415,611310,"Colleges, Universities, and Professional Schools",whole,IS8530,*,Full NAICS definition,US1
+XW1416,611410,Business and Secretarial Schools,whole,IS8522,*,Full NAICS definition,US1
+XW1417,611420,Computer Training,whole,IS8549,*,Full NAICS definition,US1
+XW1418,611430,Professional and Management Development Training,whole,IS8549,*,Full NAICS definition,US1
+XW1419,611511,Cosmetology and Barber Schools,whole,IS8522,*,Full NAICS definition,US1
+XW1420,611512,Flight Training,*,IS8522,*,"except flight training not resulting in type rating (certificate for 747, 757, etc.)",US1
+XW1421,611512,Flight Training,*,IS8549,*,"flight training not resulting in type rating (certificate for 747, 757, etc.)",US1
+XW1422,611513,Apprenticeship Training,whole,IS8522,*,Full NAICS definition,US1
+XW1423,611519,Other Technical and Trade Schools,whole,IS8522,*,Full NAICS definition,US1
+XW1424,611610,Fine Arts Schools,whole,IS8542,whole,Full NAICS definition,US1
+XW1425,611620,Sports and Recreation Instruction,whole,IS8541,*,Full NAICS definition,US1
+XW1426,611630,Language Schools,whole,IS8549,*,Full NAICS definition,US1
+XW1427,611691,Exam Preparation and Tutoring,*,IS8510,*,adult literacy programs,US1
+XW1428,611691,Exam Preparation and Tutoring,*,IS8549,*,except adult literacy programs,US1
+XW1429,611692,Automobile Driving Schools,whole,IS8549,*,Full NAICS definition,US1
+XW1430,611699,All Other Miscellaneous Schools and Instruction,*,IS8541,*,"yoga instruction, card game instruction (such as bridge)",US1
+XW1431,611699,All Other Miscellaneous Schools and Instruction,*,IS8549,*,except yoga instruction and card game instruction,US1
+XW1432,611710,Educational Support Services,whole,IS8550,whole,Full NAICS definition,US1
+XW1433,621111,Offices of Physicians (except Mental Health Specialists),whole,IS8620,*,Full NAICS definition,US1
+XW1434,621112,"Offices of Physicians, Mental Health Specialists",whole,IS8620,*,Full NAICS definition,US1
+XW1435,621210,Offices of Dentists,whole,IS8620,*,Full NAICS definition,US1
+XW1436,621310,Offices of Chiropractors,whole,IS8690,*,Full NAICS definition,US1
+XW1437,621320,Offices of Optometrists,whole,IS8690,*,Full NAICS definition,US1
+XW1438,621330,Offices of Mental Health Practitioners (except Physicians),whole,IS8690,*,Full NAICS definition,US1
+XW1439,621340,"Offices of Physical, Occupational and Speech Therapists, and Audiologists",whole,IS8690,*,Full NAICS definition,US1
+XW1440,621391,Offices of Podiatrists,whole,IS8690,*,Full NAICS definition,US1
+XW1441,621399,Offices of All Other Miscellaneous Health Practitioners,whole,IS8690,*,Full NAICS definition,US1
+XW1442,621410,Family Planning Centers,*,IS8620,*,except family planning and counseling provided by medical professionals (except doctors) and family planning social services,US1
+XW1443,621410,Family Planning Centers,*,IS8690,*,"medical family planning centers, services by nurses and other medical professionals except doctors",US1
+XW1444,621410,Family Planning Centers,*,IS8890,*,"family planning counseling and services not provided by doctors, nurses, or other medical professionals",US1
+XW1445,621420,Outpatient Mental Health and Substance Abuse Centers,*,IS8620,*,"except outpatient detoxification centers, drug addiction centers, mental health centers etc. without medical doctors providing services",US1
+XW1446,621420,Outpatient Mental Health and Substance Abuse Centers,*,IS8690,*,"outpatient detoxification centers, drug addiction centers, mental health centers etc. without medical doctors providing services",US1
+XW1447,621491,HMO Medical Centers,whole,IS8620,*,Full NAICS definition,US1
+XW1448,621492,Kidney Dialysis Centers,whole,IS8690,*,Full NAICS definition,US1
+XW1449,621493,Freestanding Ambulatory Surgical and Emergency Centers,whole,IS8620,*,Full NAICS definition,US1
+XW1450,621498,All Other Outpatient Care Centers,*,IS8620,*,"except nonmedical treatment facilities, biofeedback centers and sleep disorder centers",US1
+XW1451,621498,All Other Outpatient Care Centers,*,IS8690,*,"nonmedical treatment facilities, biofeedback centers and sleep disorder centers",US1
+XW1452,621511,Medical Laboratories,whole,IS8690,*,Full NAICS definition,US1
+XW1453,621512,Diagnostic Imaging Centers,whole,IS8690,*,Full NAICS definition,US1
+XW1454,621610,Home Health Care Services,whole,IS8690,*,Full NAICS definition,US1
+XW1455,621910,Ambulance Services,whole,IS8690,*,Full NAICS definition,US1
+XW1456,621991,Blood and Organ Banks,whole,IS8690,*,Full NAICS definition,US1
+XW1457,621999,All Other Miscellaneous Ambulatory Health Care Services,whole,IS8690,*,Full NAICS definition,US1
+XW1458,622110,General Medical and Surgical Hospitals,whole,IS8610,*,Full NAICS definition,US1
+XW1459,622210,Psychiatric and Substance Abuse Hospitals,whole,IS8610,*,Full NAICS definition,US1
+XW1460,622310,Specialty (except Psychiatric and Substance Abuse) Hospitals,whole,IS8610,*,Full NAICS definition,US1
+XW1461,623110,Nursing Care Facilities (Skilled Nursing Facilities) ,whole,IS8710,whole,Full NAICS definition,US1
+XW1462,623210,Residential Intellectual and Developmental Disability Facilities,whole,IS8720,*,Full NAICS definition,US1
+XW1463,623220,Residential Mental Health and Substance Abuse Facilities,whole,IS8720,*,Full NAICS definition,US1
+XW1464,623311,Continuing Care Retirement Communities,whole,IS8730,*,Full NAICS definition,US1
+XW1465,623312,Assisted Living Facilities for the Elderly ,whole,IS8730,*,Full NAICS definition,US1
+XW1466,623990,Other Residential Care Facilities,whole,IS8790,whole,Full NAICS definition,US1
+XW1467,624110,Child and Youth Services,whole,IS8890,*,Full NAICS definition,US1
+XW1468,624120,Services for the Elderly and Persons with Disabilities,whole,IS8810,whole,Full NAICS definition,US1
+XW1469,624190,Other Individual and Family Services,whole,IS8890,*,Full NAICS definition,US1
+XW1470,624210,Community Food Services,whole,IS8890,*,Full NAICS definition,US1
+XW1471,624221,Temporary Shelters,whole,IS8890,*,Full NAICS definition,US1
+XW1472,624229,Other Community Housing Services,whole,IS8890,*,Full NAICS definition,US1
+XW1473,624230,Emergency and Other Relief Services,whole,IS8890,*,Full NAICS definition,US1
+XW1474,624310,Vocational Rehabilitation Services,whole,IS8890,*,Full NAICS definition,US1
+XW1475,624410,Child Day Care Services,whole,IS8890,*,Full NAICS definition,US1
+XW1476,711110,Theater Companies and Dinner Theaters,whole,IS9000,*,Full NAICS definition,US1
+XW1477,711120,Dance Companies,whole,IS9000,*,Full NAICS definition,US1
+XW1478,711130,Musical Groups and Artists,whole,IS9000,*,Full NAICS definition,US1
+XW1479,711190,Other Performing Arts Companies,*,IS9000,*,except carnivals,US1
+XW1480,711190,Other Performing Arts Companies,*,IS9329,*,carnivals,US1
+XW1481,711211,Sports Teams and Clubs,whole,IS9312,*,Full NAICS definition,US1
+XW1482,711212,Racetracks,whole,IS9311,*,Full NAICS definition,US1
+XW1483,711219,Other Spectator Sports,whole,IS9319,*,Full NAICS definition,US1
+XW1484,711310,"Promoters of Performing Arts, Sports, and Similar Events with Facilities",*,IS9000,*,arts facilities operators,US1
+XW1485,711310,"Promoters of Performing Arts, Sports, and Similar Events with Facilities",*,IS9311,*,"except arts facilities operators, sports promoters with facilities and fair promoters with facilities",US1
+XW1486,711310,"Promoters of Performing Arts, Sports, and Similar Events with Facilities",*,IS9319,*,sports organizers and promoters with facilities,US1
+XW1487,711310,"Promoters of Performing Arts, Sports, and Similar Events with Facilities",*,IS9329,*,"fair promoters and organizers with facilities, including agricultural fairs",US1
+XW1488,711320,"Promoters of Performing Arts, Sports, and Similar Events without Facilities",*,IS9000,*,arts events organizers without facilities,US1
+XW1489,711320,"Promoters of Performing Arts, Sports, and Similar Events without Facilities",*,IS9319,*,"except arts events organizers without facilities, fair promoters and organizers without facilities and concert booking agencies",US1
+XW1490,711320,"Promoters of Performing Arts, Sports, and Similar Events without Facilities",*,IS9329,*,"concert booking agencies and fair promoters and organizers without facilities, including agricultural fairs",US1
+XW1491,711410,"Agents and Managers for Artists, Athletes, Entertainers, and Other Public Figures",whole,IS7490,*,Full NAICS definition,US1
+XW1492,711510,"Independent Artists, Writers, and Performers",*,IS3290,*,taxidermists (wildlife artists),US1
+XW1493,711510,"Independent Artists, Writers, and Performers",*,IS3319,*,restoration services for organs and similar instruments,US1
+XW1494,711510,"Independent Artists, Writers, and Performers",*,IS7420,*,independent photojournalists,US1
+XW1495,711510,"Independent Artists, Writers, and Performers",*,IS9000,*,"except independent photojournalists, restoration services for organs and similar antique instruments, and taxidermists",US1
+XW1496,712110,Museums,whole,IS9102,*,Full NAICS definition,US1
+XW1497,712120,Historical Sites,whole,IS9102,*,Full NAICS definition,US1
+XW1498,712130,Zoos and Botanical Gardens,whole,IS9103,*,Full NAICS definition,US1
+XW1499,712190,Nature Parks and Other Similar Institutions,whole,IS9103,*,Full NAICS definition,US1
+XW1500,713110,Amusement and Theme Parks,whole,IS9321,whole,Full NAICS definition,US1
+XW1501,713120,Amusement Arcades,whole,IS9329,*,Full NAICS definition,US1
+XW1502,713210,Casinos (except Casino Hotels),whole,IS9200,*,Full NAICS definition,US1
+XW1503,713290,Other Gambling Industries,whole,IS9200,*,Full NAICS definition,US1
+XW1504,713910,Golf Courses and Country Clubs,whole,IS9311,*,Full NAICS definition,US1
+XW1505,713920,Skiing Facilities,*,IS4922,*,ski lift operators,US1
+XW1506,713920,Skiing Facilities,*,IS9329,*,except independent ski lift operators,US1
+XW1507,713930,Marinas,whole,IS9329,*,Full NAICS definition,US1
+XW1508,713940,Fitness and Recreational Sports Centers,whole,IS9311,*,Full NAICS definition,US1
+XW1509,713950,Bowling Centers,whole,IS9311,*,Full NAICS definition,US1
+XW1510,713990,All Other Amusement and Recreation Industries,*,IS7990,*,tourist guide services,US1
+XW1511,713990,All Other Amusement and Recreation Industries,*,IS9312,*,"recreational sporting teams and clubs (such as little league), hunting guides",US1
+XW1512,713990,All Other Amusement and Recreation Industries,*,IS9319,*,"driving ranges, skeet shooting facilities, billiard rooms, and other miscellaneous sporting facility operation",US1
+XW1513,713990,All Other Amusement and Recreation Industries,*,IS9329,*,"except driving ranges, skeet shooting facilities, billiard rooms, recreational sporting teams and clubs, hunting guides, and tourist guide services",US1
+XW1514,721110,Hotels (except Casio Hotels) and Motels,*,IS5510,*,except separate operation of sleeping car services,US1
+XW1515,721110,Hotels (except Casio Hotels) and Motels,*,IS5590,*,separate operation of sleeping car services,US1
+XW1516,721120,Casino Hotels,*,IS5510,*,casino hotels (hotel as plurality of revenue),US1
+XW1517,721120,Casino Hotels,*,IS9200,*,except casino hotels with hotel activities as primary source of receipts,US1
+XW1518,721191,Bed-and-Breakfast Inns,whole,IS5510,*,Full NAICS definition,US1
+XW1519,721199,All Other Traveler Accommodation,whole,IS5510,*,Full NAICS definition,US1
+XW1520,721211,RV (Recreational Vehicle) Parks and Campgrounds,whole,IS5520,*,Full NAICS definition,US1
+XW1521,721214,Recreational and Vacation Camps (except Campgrounds),whole,IS5520,*,Full NAICS definition,US1
+XW1522,721310,"Rooming and Boarding Houses, Dormitories, and Workers' Camps",whole,IS5590,*,Full NAICS definition,US1
+XW1523,722310,Food Service Contractors,whole,IS5629,whole,Full NAICS definition,US1
+XW1524,722320,Caterers,whole,IS5621,whole,Full NAICS definition,US1
+XW1525,722330,Mobile Food Services,*,IS5610,*,except mobile beverage bars and carts,US1
+XW1526,722330,Mobile Food Services,*,IS5630,*,mobile beverage bars and carts,US1
+XW1527,722410,Drinking Places (Alcoholic Beverages),whole,IS5630,*,Full NAICS definition,US1
+XW1528,722511,Full-Service Restaurants ,whole,IS5610,*,Full NAICS definition,US1
+XW1529,722513,Limited-Service Restaurants ,whole,IS5610,*,Full NAICS definition,US1
+XW1530,722514,"Cafeterias, Grill Buffets, and Buffets ",whole,IS5610,*,Full NAICS definition,US1
+XW1531,722515,Snack and Nonalcoholic Beverage Bars ,*,IS5610,*,except nonalcoholic beverage bars,US1
+XW1532,722515,Snack and Nonalcoholic Beverage Bars ,*,IS5630,*,nonalcoholic beverage bars,US1
+XW1533,811111,General Automotive Repair,whole,IS4520,*,Full NAICS definition,US1
+XW1534,811112,Automotive Exhaust System Repair,whole,IS4520,*,Full NAICS definition,US1
+XW1535,811113,Automotive Transmission Repair,whole,IS4520,*,Full NAICS definition,US1
+XW1536,811118,Other Automotive Mechanical and Electrical Repair and Maintenance,whole,IS4520,*,Full NAICS definition,US1
+XW1537,811121,"Automotive Body, Paint, and Interior Repair and Maintenance ",*,IS2920,*,"custom fabrication of trailer bodies in a shop rather than on a factory basis, custom conversion of vans in a shop rather than a factory",US1
+XW1538,811121,"Automotive Body, Paint, and Interior Repair and Maintenance ",*,IS4520,*,"except custom fabrication of trailer bodies in a shop rather than on a factory basis, custom conversion of vans in a shop rather than a factory",US1
+XW1539,811122,Automotive Glass Replacement Shops ,whole,IS4520,*,Full NAICS definition,US1
+XW1540,811191,Automotive Oil Change and Lubrication Shops,whole,IS4520,*,Full NAICS definition,US1
+XW1541,811192,Car Washes ,whole,IS4520,*,Full NAICS definition,US1
+XW1542,811198,All Other Automotive Repair and Maintenance ,*,IS4520,*,except motor vehicle emissions and safety inspection services,US1
+XW1543,811198,All Other Automotive Repair and Maintenance,*,IS7120,*,automobile emissions inspection services and safety inspection services,US1
+XW1544,811211,Consumer Electronics Repair and Maintenance,*,IS3313,*,camera repair shops,US1
+XW1545,811211,Consumer Electronics Repair and Maintenance,*,IS9512,*,cell phone repair,US1
+XW1546,811211,Consumer Electronics Repair and Maintenance,*,IS9521,*,except camera and cell phone repair,US1
+XW1547,811212,Computer and Office Machine Repair and Maintenance,*,IS3312,*,repair of office machinery (except computers) and repair of dictating machines,US1
+XW1548,811212,Computer and Office Machine Repair and Maintenance,*,IS3313,*,repair of digital cameras,US1
+XW1549,811212,Computer and Office Machine Repair and Maintenance,*,IS9511,whole,"except repair of office machines, dictating machines, and digital cameras",US1
+XW1550,811213,Communication Equipment Repair and Maintenance,*,IS3313,*,repair of GPS devices,US1
+XW1551,811213,Communication Equipment Repair and Maintenance,*,IS9512,*,except repair of public address equipment and GPS devices,US1
+XW1552,811213,Communication Equipment Repair and Maintenance,*,IS9521,*,repair and maintenance of public address equipment,US1
+XW1553,811219,Other Electronic and Precision Equipment Repair and Maintenance,*,IS3312,*,weighing equipment repair and maintenance,US1
+XW1554,811219,Other Electronic and Precision Equipment Repair and Maintenance,*,IS3313,*,except repair and maintenance of weighing equipment,US1
+XW1555,811310,Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance,*,IS3311,*,fabricated metal products,US1
+XW1556,811310,Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance,*,IS3312,*,"except fabricated metal products, pulse generators, electrical equipment, shopping carts, trailers, other equipment, such as fishing nets, fertilizer bags, plastics and rubber products, non-metallic mineral products, commercial timing mechanisms, repair of trailers, and cleaning of industrial machinery",US1
+XW1557,811310,Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance,*,IS3313,*,repair of pulse generators,US1
+XW1558,811310,Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance,*,IS3314,whole,repair of electrical equipment,US1
+XW1559,811310,Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance,*,IS3315,*,repair of shopping carts,US1
+XW1560,811310,Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance,*,IS3319,*,"repair of miscellaneous commercial and industrial equipment, such as fishing nets, fertilizer bags, plastics and rubber products, non-metallic mineral products, parking meters, and commercial timing mechanisms",US1
+XW1561,811310,Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance,*,IS4520,*,repair of trailers,US1
+XW1562,811310,Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance,*,IS8129,*,cleaning industrial machinery,US1
+XW1563,811411,Home and Garden Equipment Repair and Maintenance,*,IS3312,*,"repair of power tools, hand-held type",US1
+XW1564,811411,Home and Garden Equipment Repair and Maintenance ,*,IS9522,*,except repair of hand-held power tools,US1
+XW1565,811412,Appliance Repair and Maintenance ,whole,IS9522,*,Full NAICS definition,US1
+XW1566,811420,Reupholstery and Furniture Repair,whole,IS9524,*,Full NAICS definition,US1
+XW1567,811430,Footwear and Leather Goods Repair,whole,IS9523,*,Full NAICS definition,US1
+XW1568,811490,Other Personal and Household Goods Repair and Maintenance,*,IS3311,*,gun repair,US1
+XW1569,811490,Other Personal and Household Goods Repair and Maintenance,*,IS3312,*,repair of bowling alley equipment,US1
+XW1570,811490,Other Personal and Household Goods Repair and Maintenance,*,IS3315,*,"pleasure boat repair and maintenance services (not also selling new boats), repair of animal drawn vehicles",US1
+XW1571,811490,Other Personal and Household Goods Repair and Maintenance,*,IS3319,*,"repair of pin ball machines and other coin-operated games, and similar equipment",US1
+XW1572,811490,Other Personal and Household Goods Repair and Maintenance,*,IS4540,*,"general motorcycle repair shops, without retailing new motorcycles",US1
+XW1573,811490,Other Personal and Household Goods Repair and Maintenance,*,IS9522,*,outboard motor repair,US1
+XW1574,811490,Other Personal and Household Goods Repair and Maintenance,*,IS9529,*,"except gun, bowling alley equipment, boat, animal drawn vehicles, coin-operated games, motorcycle, and outboard motor repair",US1
+XW1575,812111,Barber Shops,whole,IS9602,*,Full NAICS definition,US1
+XW1576,812112,Beauty Salons,whole,IS9602,*,Full NAICS definition,US1
+XW1577,812113,Nail Salons,whole,IS9602,*,Full NAICS definition,US1
+XW1578,812191,Diet and Weight Reducing Centers,whole,IS9609,*,Full NAICS definition,US1
+XW1579,812199,Other Personal Care Services,whole,IS9609,*,Full NAICS definition,US1
+XW1580,812210,Funeral Homes and Funeral Services,whole,IS9603,*,Full NAICS definition,US1
+XW1581,812220,Cemeteries and Crematories,whole,IS9603,*,Full NAICS definition,US1
+XW1582,812310,Coin-Operated Laundries and Drycleaners,whole,IS9601,*,Full NAICS definition,US1
+XW1583,812320,Drycleaning and Laundry Services (except Coin-Operated),whole,IS9601,*,Full NAICS definition,US1
+XW1584,812331,Linen Supply,whole,IS9601,*,Full NAICS definition,US1
+XW1585,812332,Industrial Launderers,whole,IS9601,*,Full NAICS definition,US1
+XW1586,812910,Pet Care (except Veterinary) Services,whole,IS9609,*,Full NAICS definition,US1
+XW1587,812921,Photofinishing Laboratories (except One-Hour),whole,IS7420,*,Full NAICS definition,US1
+XW1588,812922,One-Hour Photofinishing,whole,IS7420,*,Full NAICS definition,US1
+XW1589,812930,Parking Lots and Garages,*,IS5221,*,except valet parking services,US1
+XW1590,812930,Parking Lots and Garages,*,IS9609,*,valet parking services,US1
+XW1591,812990,All Other Personal Services,*,IS6190,*,pay telephone concession operators,US1
+XW1592,812990,All Other Personal Services,*,IS9529,*,baby shoe bronzing,US1
+XW1593,812990,All Other Personal Services,*,IS9609,*,except baby shoe bronzing and pay telephone concession operators,US1
+XW1594,813110,Religious Organizations,whole,IS9491,whole,Full NAICS definition,US1
+XW1595,813211,Grantmaking Foundations,whole,IS9499,*,Full NAICS definition,US1
+XW1596,813212,Voluntary Health Organizations,whole,IS9499,*,Full NAICS definition,US1
+XW1597,813219,Other Grantmaking and Giving Services,whole,IS9499,*,Full NAICS definition,US1
+XW1598,813311,Human Rights Organizations,whole,IS9499,*,Full NAICS definition,US1
+XW1599,813312,"Environment, Conservation and Wildlife Organizations",whole,IS9499,*,Full NAICS definition,US1
+XW1600,813319,Other Social Advocacy Organizations,whole,IS9499,*,Full NAICS definition,US1
+XW1601,813410,Civic and Social Organizations,whole,IS9499,*,Full NAICS definition,US1
+XW1602,813910,Business Associations,whole,IS9411,whole,Full NAICS definition,US1
+XW1603,813920,Professional Organizations,whole,IS9412,whole,Full NAICS definition,US1
+XW1604,813930,Labor Unions and Similar Labor Organizations,whole,IS9420,whole,Full NAICS definition,US1
+XW1605,813940,Political Organizations,whole,IS9492,whole,Full NAICS definition,US1
+XW1606,813990,"Other Similar Organizations (except Business, Professional, Labor, and Political Organizations)",*,IS9319,*,sports leagues and regulating bodies,US1
+XW1607,813990,"Other Similar Organizations (except Business, Professional, Labor, and Political Organizations)",*,IS9499,*,except sports leagues and regulating bodies,US1
+XW1608,814110,Private Households,whole,IS9700,whole,Full NAICS definition,US1
+XW1609,921110,Executive Offices ,whole,IS8411,*,Full NAICS definition,US1
+XW1610,921120,Legislative Bodies,whole,IS8411,*,Full NAICS definition,US1
+XW1611,921130,Public Finance Activities,whole,IS8411,*,Full NAICS definition,US1
+XW1612,921140,"Executive and Legislative Offices, Combined ",whole,IS8411,*,Full NAICS definition,US1
+XW1613,921150,American Indian and Alaska Native Tribal Governments,*,IS8411,*,except tribal courts and tribal police,US1
+XW1614,921150,American Indian and Alaska Native Tribal Governments,*,IS8423,*,tribal courts and tribal police,US1
+XW1615,921190,Other General Government Support,whole,IS8411,*,Full NAICS definition,US1
+XW1616,922110,Courts,whole,IS8423,*,Full NAICS definition,US1
+XW1617,922120,Police Protection,whole,IS8423,*,Full NAICS definition,US1
+XW1618,922130,Legal Counsel and Prosecution,whole,IS8423,*,Full NAICS definition,US1
+XW1619,922140,Correctional Institutions,whole,IS8423,*,Full NAICS definition,US1
+XW1620,922150,Parole Offices and Probation Offices,whole,IS8423,*,Full NAICS definition,US1
+XW1621,922160,Fire Protection,whole,IS8423,*,Full NAICS definition,US1
+XW1622,922190,"Other Justice, Public Order, and Safety Activities",*,IS8411,*,justice statistics centers,US1
+XW1623,922190,"Other Justice, Public Order, and Safety Activities",*,IS8422,*,civil defense activities,US1
+XW1624,922190,"Other Justice, Public Order, and Safety Activities",*,IS8423,*,except civil defense activities and justice statistics centers,US1
+XW1625,923110,Administration of Education Programs ,*,IS8411,*,education statistics centers,US1
+XW1626,923110,Administration of Education Programs ,*,IS8412,*,except education statistics centers,US1
+XW1627,923120,Administration of Public Health Programs,*,IS8411,*,health statistics centers,US1
+XW1628,923120,Administration of Public Health Programs,*,IS8412,*,except health statistics centers,US1
+XW1629,923130,"Administration of Human Resource Programs (except Education, Public Health, and Veterans' Affairs Programs) ",*,IS8412,*,administration of human resource programs,US1
+XW1630,923130,"Administration of Human Resource Programs (except Education, Public Health, and Veterans' Affairs Programs)",*,IS8430,whole,"social security, workers compensation, unemployment insurance and similar social welfare programs",US1
+XW1631,923140,Administration of Veterans' Affairs,whole,IS8412,*,Full NAICS definition,US1
+XW1632,924110,Administration of Air and Water Resource and Solid Waste Management Programs,whole,IS8412,*,Full NAICS definition,US1
+XW1633,924120,Administration of Conservation Programs,*,IS8412,*,except agricultural conservation and stabilization program administration and fishery inspection and protection,US1
+XW1634,924120,Administration of Conservation Programs,*,IS8413,*,conservation and stabilization program administration,US1
+XW1635,924120,Administration of Conservation Programs,*,IS8423,*,fishery inspection and protection,US1
+XW1636,925110,Administration of Housing Programs,whole,IS8412,*,Full NAICS definition,US1
+XW1637,925120,Administration of Urban Planning and Community and Rural Development ,whole,IS8413,*,Full NAICS definition,US1
+XW1638,926110,Administration of General Economic Programs,*,IS7990,*,tourism development and promotion,US1
+XW1639,926110,Administration of General Economic Programs,*,IS8411,*,general government statistics centers,US1
+XW1640,926110,Administration of General Economic Programs,*,IS8412,*,administration of art and cultural programs,US1
+XW1641,926110,Administration of General Economic Programs,*,IS8413,*,"except tourism development, statistics centers, art and cultural programs, and foreign cultural activities",US1
+XW1642,926110,Administration of General Economic Programs,*,IS8421,*,foreign cultural activities,US1
+XW1643,926120,Regulation and Administration of Transportation Programs,*,IS8413,*,except coast guard activities,US1
+XW1644,926120,Regulation and Administration of Transportation Programs,*,IS8423,*,coast guard activities (except academy),US1
+XW1645,926130,"Regulation and Administration of Communications, Electric, Gas, and Other Utilities",whole,IS8413,*,Full NAICS definition,US1
+XW1646,926140,Regulation of Agricultural Marketing and Commodities,whole,IS8413,*,Full NAICS definition,US1
+XW1647,926150,"Regulation, Licensing, and Inspection of Miscellaneous Commercial Sectors ",whole,IS8413,*,Full NAICS definition,US1
+XW1648,927110,Space Research and Technology,*,IS5120,*,transportation of freight using government space vehicles and systems,US1
+XW1649,927110,Space Research and Technology,*,IS8413,*,except space transportation of freight,US1
+XW1650,928110,National Security ,*,IS8421,*,foreign military aid,US1
+XW1651,928110,National Security,*,IS8422,*,"except foreign military aid, military police, and military courts",US1
+XW1652,928110,National Security,*,IS8423,*,"military police, coast guard, and similar",US1
+XW1653,928110,National Security,*,IS8423,*,military courts,US1
+XW1654,928120,International Affairs,*,IS8421,*,except immigration and border police and extraterritorial bodies,US1
+XW1655,928120,International Affairs,*,IS8423,*,immigration and border police,US1
+XW1656,928120,International Affairs,*,IS9900,whole,"UN, world bank, and similar",US1

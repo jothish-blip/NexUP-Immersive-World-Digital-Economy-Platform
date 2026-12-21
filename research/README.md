@@ -1,5 +1,7 @@
 # Research navigation
 
+[Phase 02 · Global industry and application discovery](02-global-industry-application-discovery/README.md)
+
 [Phase 01 · founder vision and platform definition](01-founder-vision-platform-definition/README.md)
 
 [Program home](../README.md) · [All phase charters](00-program-foundation/research-roadmap.md) · [Status](00-program-foundation/research-status.md)

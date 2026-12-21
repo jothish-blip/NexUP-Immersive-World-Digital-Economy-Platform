@@ -1,0 +1,18 @@
+id,application,candidate,comparator
+PR01,AP01,Plans hide crossing conflicts,Marked plans or BIM viewer
+PR02,AP02,Maintenance space omitted,CAD viewer or sample
+PR03,AP03,Photos omit route continuity,Floor map or direct inquiry
+PR04,AP04,Part names misunderstood,Photo chat or service visit
+PR05,AP05,Real practice scarce,Video or supervised practice
+PR06,AP06,Need actual handling or sensation,Site visit and physical sample
+PR07,AP07,Need status or correction,Accessible form or phone
+PR08,AP08,Remote rituals lose context,Chat or local club
+PR09,AP09,Static edition hides behavior,Existing editor or hosted viewer
+PR10,AP10,Proposals conceal local effects,Maps and accessible hearing
+PR11,AP11,Complex brief needs discussion,Secure call and documents
+PR12,AP12,Distant audience lacks participation,Stream or in-person seat
+PR13,AP13,Variant misunderstood before fabrication,Samples or annotated photographs
+PR14,AP14,Preferences hard to combine,Shared links and cart
+PR15,AP15,Worksite expectations differ,Job video or paid visit
+PR16,AP16,Access conflicts between teams,Schedule board or route map
+PR17,AP17,Fragile objects cannot travel,Photography and museum visit

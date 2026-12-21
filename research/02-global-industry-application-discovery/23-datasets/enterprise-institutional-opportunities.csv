@@ -1,0 +1,15 @@
+id,workflow,application,budget_owner,purchase_test
+EI01,Recruitment,AP15,HR,Realistic expectation
+EI02,Onboarding,AP15,Operations,Independent orientation
+EI03,Training,AP05,Faculty,Delayed transfer
+EI04,Sales demo,AP02,Sales,Qualified decision
+EI05,Remote collaboration,AP01,Project lead,Fewer revisions
+EI06,Product visualization,AP13,Merchandising,Lower returns
+EI07,Design review,AP01,Engineering,Fewer late changes
+EI08,Customer care,AP04,Support,First contact resolution
+EI09,Planning,AP16,Logistics,Fewer missed slots
+EI10,Conference,AP12,Events,Useful follow-up
+EI11,Exhibition,AP17,Outreach,Comprehension
+EI12,Partner communication,AP02,Procurement,Fewer specification errors
+EI13,Knowledge transfer,AP05,Learning lead,Unaided performance
+EI14,Business development,AP14,Commercial team,Repeat profitable orders

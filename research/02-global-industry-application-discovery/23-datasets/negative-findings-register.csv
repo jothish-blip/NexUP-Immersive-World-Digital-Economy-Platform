@@ -1,0 +1,18 @@
+application,risk,fallback,why
+AP01,Survey drift and model labor,Marked plans or BIM viewer,Joint sightlines can expose conflicting clearances before commitment
+AP02,Version control and secrecy,CAD viewer or sample,Spatial interference matters but standard CAD may tie
+AP03,Stale dimensions and false assurance,Floor map or direct inquiry,Useful only with verified routes and direct booking
+AP04,Catalogue upkeep,Photo chat or service visit,A labelled photo may already settle the query
+AP05,Instruction design and distraction,Video or supervised practice,A funded example exists but presence may hurt learning
+AP06,False confidence,Site visit and physical sample,Touch or actual work determines acceptance
+AP07,Navigation and private data,Accessible form or phone,Receipt and identity checks dominate room presence
+AP08,Moderation and network migration,Chat or local club,Group norms can matter more than geometry
+AP09,Review and compatibility,Existing editor or hosted viewer,Value depends on author time and repeat distribution
+AP10,Sampling bias and upkeep,Maps and accessible hearing,Exclude no resident who needs written participation
+AP11,Confidentiality and setup,Secure call and documents,Document trails usually carry the decision
+AP12,Audio delay and rights,Stream or in-person seat,A broadcast already serves passive viewers
+AP13,Measurement error and capture time,Samples or annotated photographs,Compare constraints before irreversible work. Feel still requires sampling
+AP14,Social pressure and privacy,Shared links and cart,Only useful if coordination dominates ordering
+AP15,Bias and accessibility,Job video or paid visit,Never infer competence from device fluency
+AP16,Rapid obsolescence,Schedule board or route map,Only exceptional handoffs justify spatial overhead
+AP17,Digitization and cultural permissions,Photography and museum visit,Useful for inaccessible views if reconstruction uncertainty is visible

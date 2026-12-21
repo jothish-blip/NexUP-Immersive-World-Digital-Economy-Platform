@@ -1,0 +1,18 @@
+application,level,buyer,purchase,value_basis,country,date,source,scope_limit,confidence
+AP01,2,University of Birmingham,Survey and BIM framework,GBP 2m framework value,UK,2024-03-06,UK2,No immersive requirement or verified drawdown,Low transfer
+AP02,2,US employers in comparator occupation,Technical artist adjacent labor,See wage comparator,US,2025-05,BL4,Paid occupation only. No software purchase inferred,Low transfer
+AP03,1,Venue operator,OPEN,OPEN,OPEN,OPEN,OPEN,Useful only with verified routes and direct booking,Low transfer
+AP04,2,US employers in comparator occupation,Support agent adjacent labor,See wage comparator,US,2025-05,BL8,Paid occupation only. No software purchase inferred,Low transfer
+AP05,3,Swansea University,Seven VR learning modules,GBP 750k notice value,UK,2023-07-11,UK1,Bespoke curriculum. No realized payment or outcomes inferred,Low transfer
+AP06,0,Service provider,OPEN,OPEN,OPEN,OPEN,OPEN,Touch or actual work determines acceptance,Low transfer
+AP07,0,Administrator,OPEN,OPEN,OPEN,OPEN,OPEN,Receipt and identity checks dominate room presence,Low transfer
+AP08,1,Association,OPEN,OPEN,OPEN,OPEN,OPEN,Group norms can matter more than geometry,Low transfer
+AP09,2,US employers in comparator occupation,Animator adjacent labor,See wage comparator,US,2025-05,BL9,Paid occupation only. No software purchase inferred,Low transfer
+AP10,1,Municipality,OPEN,OPEN,OPEN,OPEN,OPEN,Exclude no resident who needs written participation,Low transfer
+AP11,0,Practice,OPEN,OPEN,OPEN,OPEN,OPEN,Document trails usually carry the decision,Low transfer
+AP12,2,US employers in comparator occupation,Performer adjacent labor,See wage comparator,US,2025-05,BL10,Paid occupation only. No software purchase inferred,Low transfer
+AP13,2,US employers in comparator occupation,Designer adjacent labor,See wage comparator,US,2025-05,BL7,Paid occupation only. No software purchase inferred,Low transfer
+AP14,1,Merchant,OPEN,OPEN,OPEN,OPEN,OPEN,Only useful if coordination dominates ordering,Low transfer
+AP15,1,Employer,OPEN,OPEN,OPEN,OPEN,OPEN,Never infer competence from device fluency,Low transfer
+AP16,1,Logistics operator,OPEN,OPEN,OPEN,OPEN,OPEN,Only exceptional handoffs justify spatial overhead,Low transfer
+AP17,1,Museum,OPEN,OPEN,OPEN,OPEN,OPEN,Useful for inaccessible views if reconstruction uncertainty is visible,Low transfer

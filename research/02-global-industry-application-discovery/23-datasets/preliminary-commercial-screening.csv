@@ -1,0 +1,18 @@
+application,consumer,business,worker,creator,platform,social,technical,uncertainty,buyer,switch_trigger,maintenance,revenue_candidate
+AP01,2,4,1,3,3,3,1,High,Architect practice,Fewer late revisions,Survey drift and model labor,Review license
+AP02,2,4,1,3,3,2,1,High,Equipment supplier,Avoid interface rework,Version control and secrecy,Vendor seats
+AP03,3,3,2,2,2,3,2,High,Venue operator,Rule out unsuitable visits,Stale dimensions and false assurance,Venue subscription
+AP04,3,4,2,3,2,3,2,High,Service network,Reduce misidentified parts,Catalogue upkeep,Service contract
+AP05,3,4,2,3,3,3,2,High,Training institution,Transfer to a different task,Instruction design and distraction,Course license
+AP06,1,1,1,1,1,1,1,High,Service provider,Set expectations only,False confidence,None
+AP07,1,1,1,1,1,1,1,High,Administrator,No clear incremental gain,Navigation and private data,None
+AP08,3,2,1,2,3,4,2,High,Association,Voluntary continuity,Moderation and network migration,Member support
+AP09,2,3,3,4,3,2,2,High,Studio,Reusable licensed experience,Review and compatibility,Distribution fee
+AP10,3,3,1,2,4,3,2,High,Municipality,More specific objections,Sampling bias and upkeep,Public contract
+AP11,1,2,1,1,1,1,1,High,Practice,Context for unusual disputes,Confidentiality and setup,None
+AP12,3,2,3,4,3,2,2,High,Promoter,Collective response,Audio delay and rights,Admission share
+AP13,3,4,2,3,3,2,2,High,Workshop,Reduce corrections,Measurement error and capture time,Author tool
+AP14,2,2,1,1,3,2,2,High,Merchant,Faster agreement,Social pressure and privacy,Merchant service
+AP15,2,3,2,2,2,2,2,High,Employer,Identify mismatch,Bias and accessibility,Employer contract
+AP16,1,3,3,2,2,2,2,High,Logistics operator,Avoid conflicting movements,Rapid obsolescence,Site license
+AP17,3,3,2,4,3,3,2,High,Museum,Explain hidden relations,Digitization and cultural permissions,Curatorial contract

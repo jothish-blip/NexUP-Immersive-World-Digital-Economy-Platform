@@ -1,0 +1,18 @@
+id,application,participants,problem,proposed_experience,payer,worker,asset,systems,source,confidence
+AP01,Layout sign-off,Designer and occupant,Plans hide crossing conflicts,Walk a proposed room and mark blocked paths,Architect practice,Drafter,Building shell,WEN,BL4,Low for incremental value
+AP02,Equipment review,Engineer and technician,Maintenance space omitted,Rotate approved assembly and compare envelopes,Equipment supplier,Technical artist,Simplified assembly,WEN,BL4,Low for incremental value
+AP03,Accessible preview,Traveler and host,Photos omit route continuity,Inspect turns and compare dated dimensions,Venue operator,Access guide,Dated venue,EN,XA,Low for incremental value
+AP04,Support triage,Owner and agent,Part names misunderstood,Point together at model revision before a callout,Service network,Support agent,Parts board,EN,BL8,Low for incremental value
+AP05,Assessed rehearsal,Trainee and tutor,Real practice scarce,Repeat actions and review decisions in a scenario,Training institution,Instructor,Practice lab,WEN,UK1 AC,Low for incremental value
+AP06,Physical performance,Practitioner and client,Need actual handling or sensation,Preview appointment then defer to trained provider,Service provider,Practitioner,Preparation card,N,UN2,Low for incremental value
+AP07,Record completion,Applicant and administrator,Need status or correction,Consider a virtual counter alongside a form,Administrator,Case worker,Direct form,N,XA,Low for incremental value
+AP08,Community gathering,Members and facilitator,Remote rituals lose context,Return to a group place with shared artifacts,Association,Moderator,Club room,WHN,XA,Low for incremental value
+AP09,Interactive publishing,Artist and audience,Static edition hides behavior,Release a manipulable work with version history,Studio,Animator,Versioned scene,EN,BL9,Low for incremental value
+AP10,Civic alternatives,Resident and planner,Proposals conceal local effects,Compare public alternatives and record objections,Municipality,Planner,Public model,WEN,XA,Low for incremental value
+AP11,Private consultation,Adviser and client,Complex brief needs discussion,Review a private document in a meeting room,Practice,Adviser,Private session,N,XA,Low for incremental value
+AP12,Live performance,Performer and audience,Distant audience lacks participation,Stage audience cues in a moderated event,Promoter,Performer,Stage,WHEN,BL10,Low for incremental value
+AP13,Custom fit,Maker and purchaser,Variant misunderstood before fabrication,Configure dimensions and approve a view,Workshop,Designer,Parametric sample,EN,BL7,Low for incremental value
+AP14,Group choice,Household and seller,Preferences hard to combine,Share shortlisted items then leave for private checkout,Merchant,Demonstrator,Shared shelf,WN,BL8,Low for incremental value
+AP15,Job preview,Applicant and supervisor,Worksite expectations differ,Visit a representative task before applying,Employer,Recruiter,Workplace sample,EN,IL2,Low for incremental value
+AP16,Handoff planning,Dispatcher and crew,Access conflicts between teams,Plan shared movement and mark custody changes,Logistics operator,Coordinator,Transfer area,WEN,UN2,Low for incremental value
+AP17,Exhibit interpretation,Curator and group,Fragile objects cannot travel,Explore an annotated reconstruction together,Museum,Curator,Exhibition,WEN,BL9,Low for incremental value

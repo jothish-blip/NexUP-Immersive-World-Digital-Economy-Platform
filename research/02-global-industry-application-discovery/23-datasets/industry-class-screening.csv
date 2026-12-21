@@ -1,0 +1,420 @@
+industry,potential,decision_factor,division_constraint,comparison_route,confidence,source,analyst_rationale
+IS0111,Conditional potential,field rotation,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,Seasonal rotation is easier to compare on a dated parcel map
+IS0112,Direct potential,water levels,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,Relative elevation can make water distribution legible
+IS0113,Conditional potential,bed spacing,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,A plot sketch works until competing access paths overlap
+IS0114,Limited potential,mill delivery,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,Mill schedules depend on timing more than views
+IS0115,Limited potential,buyer grades,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,Buyers need measured grades rather than field appearance
+IS0116,Conditional potential,fibre grading,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,Fibre handling requires a sample even after comparison
+IS0119,Insufficient evidence,local crop calendaring,Field observation and seasonal yield still decide. Compare a marked map and travel cost,OPEN,Low,UN2,Unspecified crop cycles prevent a common timing test
+IS0121,Conditional potential,vine training,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,Vine support geometry can be discussed remotely
+IS0122,Conditional potential,shade rows,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,Shade and access vary by surrounding canopy
+IS0123,Conditional potential,tree spacing,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,Citrus spacing can be checked against equipment reach
+IS0124,Conditional potential,orchard access,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,Branch clearance changes with growth
+IS0125,Conditional potential,berry layouts,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,Picking routes can conflict with row width
+IS0126,Conditional potential,oilmill catchment,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,Travel distance matters but road maps may suffice
+IS0127,Limited potential,tea grades,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,Tasting remains outside the display
+IS0128,Conditional potential,herb beds,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,Sun and access matter for demonstration plots
+IS0129,Insufficient evidence,mixed perennial plots,Field observation and seasonal yield still decide. Compare a marked map and travel cost,OPEN,Low,UN2,Perennial mixes need species-specific evidence
+IS0130,Conditional potential,nursery trays,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,Tray spacing matters in constrained nurseries
+IS0141,Conditional potential,shed access,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,Shared passage width can be checked remotely
+IS0142,Conditional potential,paddock routes,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,A yard view can reveal conflicting paths
+IS0143,Limited potential,herd records,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,Herd records have little spatial ambiguity
+IS0144,Conditional potential,feed layout,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,Feeding access depends on layout
+IS0145,Conditional potential,pen planning,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,Pen geometry may matter more than photographs
+IS0146,Conditional potential,flock housing,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,Crowding is difficult to judge from a single angle
+IS0149,Insufficient evidence,other animal needs,Field observation and seasonal yield still decide. Compare a marked map and travel cost,OPEN,Low,UN2,Animal type and task are unspecified
+IS0150,Conditional potential,shared plot constraints,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,Crop and animal uses may compete for access
+IS0161,Supporting potential,contractor access,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,Shared maps can improve contractor briefing
+IS0162,Supporting potential,veterinary visit logistics,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,Service coordination can benefit without moving care online
+IS0163,Limited potential,sorting labels,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,Low,UN2,Labels and destination dominate sorting
+IS0164,No clear additional value,seed certification,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP07,Low,UN2,Lot identity needs documentary proof
+IS0170,No clear additional value,hunting permits,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP07,Low,UN2,Authorization and field activity require other channels
+IS0210,Conditional potential,canopy gaps,Seasonal imagery can miss recent loss. Verify stands locally before allocating crews,AP10,Low,UN2,Different planting densities can be compared in place
+IS0220,Limited potential,cut timber handling,Seasonal imagery can miss recent loss. Verify stands locally before allocating crews,AP06,Low,UN2,Removal and load handling require people on site
+IS0230,Limited potential,gathering access,Seasonal imagery can miss recent loss. Verify stands locally before allocating crews,AP06,Low,UN2,Local availability changes after capture
+IS0240,Supporting potential,contract boundaries,Seasonal imagery can miss recent loss. Verify stands locally before allocating crews,AP10,Low,UN2,Shared boundaries support contractor coordination
+IS0311,Limited potential,marine landing,Real water conditions and catch quality require local checks,AP06,Low,UN2,Landing condition requires inspection
+IS0312,Limited potential,river access,Real water conditions and catch quality require local checks,AP06,Low,UN2,Access varies with real water levels
+IS0321,Conditional potential,pen layout,Real water conditions and catch quality require local checks,AP16,Low,UN2,Marine pen spacing can affect access planning
+IS0322,Conditional potential,pond layout,Real water conditions and catch quality require local checks,AP16,Low,UN2,Pond arrangement can affect service routes
+IS0510,Supporting potential,visitor induction,Use controlled induction material. No operational model or substitute for supervision,AP05,Low,UN2,Site familiarity may support supervised induction
+IS0520,Limited potential,lignite collection,Use controlled induction material. No operational model or substitute for supervision,AP06,Low,UN2,Extraction still depends on field equipment
+IS0610,Supporting potential,land footprint,Keep sensitive facility detail out. Consultation cannot establish physical performance,AP10,Low,UN2,Public footprint context can support consultation
+IS0620,Supporting potential,public corridor,Keep sensitive facility detail out. Consultation cannot establish physical performance,AP10,Low,UN2,Route comparisons may clarify public objections
+IS0710,Conditional potential,iron landscape,A smooth landscape image can conceal contamination. Require independent site records,AP10,Low,UN2,Community members can compare proposed landforms
+IS0721,No clear additional value,restricted material handling,A smooth landscape image can conceal contamination. Require independent site records,AP07,Low,UN2,Restricted material work excluded from simulation
+IS0729,Insufficient evidence,ore-specific impacts,A smooth landscape image can conceal contamination. Require independent site records,OPEN,Low,UN2,Ore type alone reveals little about buyer workflow
+IS0810,Direct potential,stone finish,Samples determine texture and grade. Generic commodity orders gain little,AP13,Low,UN2,Slab orientation changes the installed appearance
+IS0891,Limited potential,mineral grades,Samples determine texture and grade. Generic commodity orders gain little,AP13,Low,UN2,Material grade needs testing
+IS0892,Limited potential,peat harvesting,Samples determine texture and grade. Generic commodity orders gain little,AP06,Low,UN2,Collection requires physical labor
+IS0893,No clear additional value,salt orders,Samples determine texture and grade. Generic commodity orders gain little,AP07,Low,UN2,Quantity and purity are better recorded as specifications
+IS0899,Insufficient evidence,other extraction,Samples determine texture and grade. Generic commodity orders gain little,OPEN,Low,UN2,Mixed extraction activities have different buyers
+IS0910,Supporting potential,crew orientation,Remote planning cannot verify current site conditions,AP15,Low,UN2,Approved visitor orientation can precede travel
+IS0990,Supporting potential,equipment access,Remote planning cannot verify current site conditions,AP15,Low,UN2,A shared footprint may support preliminary scope
+IS1010,Limited potential,meat quality,Taste and freshness resist simulation. Test samples against display cost,AP06,Low,UN2,Condition requires direct verification
+IS1020,Limited potential,fish freshness,Taste and freshness resist simulation. Test samples against display cost,AP06,Low,UN2,Cold-chain history and freshness need evidence
+IS1030,Limited potential,fruit ripeness,Taste and freshness resist simulation. Test samples against display cost,AP06,Low,UN2,Texture and ripeness need inspection
+IS1040,Limited potential,oil labels,Taste and freshness resist simulation. Test samples against display cost,AP13,Low,UN2,Label compliance needs readable detail
+IS1050,Limited potential,dairy taste,Taste and freshness resist simulation. Test samples against display cost,AP06,Low,UN2,Taste and consistency require sampling
+IS1061,Limited potential,flour grading,Taste and freshness resist simulation. Test samples against display cost,AP13,Low,UN2,Quality depends on measured milling characteristics
+IS1062,No clear additional value,starch specifications,Taste and freshness resist simulation. Test samples against display cost,AP07,Low,UN2,Composition is better documented numerically
+IS1071,Conditional potential,bakery presentation,Taste and freshness resist simulation. Test samples against display cost,AP13,Low,UN2,Display arrangements may influence custom orders
+IS1072,No clear additional value,sugar price,Taste and freshness resist simulation. Test samples against display cost,AP07,Low,UN2,Commodity price comparison is tabular
+IS1073,Limited potential,chocolate tasting,Taste and freshness resist simulation. Test samples against display cost,AP06,Low,UN2,Taste determines acceptance
+IS1074,Limited potential,pasta assortment,Taste and freshness resist simulation. Test samples against display cost,AP13,Low,UN2,A catalogue already shows pack options
+IS1075,Conditional potential,meal packing,Taste and freshness resist simulation. Test samples against display cost,AP13,Low,UN2,Packaging constraints may justify a mock-up
+IS1079,Insufficient evidence,other foods,Taste and freshness resist simulation. Test samples against display cost,OPEN,Low,UN2,Residual products have incompatible acceptance tests
+IS1080,Limited potential,feed composition,Taste and freshness resist simulation. Test samples against display cost,AP13,Low,UN2,Nutritional specifications outweigh shelf appearance
+IS1101,Limited potential,distillery labels,Sensory judgment and age restrictions weaken consumer promotion,AP14,Low,UN2,Mandatory information works on flat labels
+IS1102,Conditional potential,vineyard tour,Sensory judgment and age restrictions weaken consumer promotion,AP14,Low,UN2,A tour might add context to origin
+IS1103,Limited potential,brewery packaging,Sensory judgment and age restrictions weaken consumer promotion,AP14,Low,UN2,Pack variants are easy to list
+IS1104,Conditional potential,bottle display,Sensory judgment and age restrictions weaken consumer promotion,AP14,Low,UN2,Display dimensions may affect shelf allocation
+IS1200,No clear additional value,regulated sales,Avoid promotional immersion and unnecessary exposure,AP07,Low,UN2,Regulated product promotion is outside scope
+IS1311,Limited potential,yarn grade,Use a swatch for feel and colour. Repeated geometry may justify digital previews,AP13,Low,UN2,Buyers require measured yarn properties
+IS1312,Direct potential,pattern repeat,Use a swatch for feel and colour. Repeated geometry may justify digital previews,AP13,Low,UN2,A pattern repeat can break visibly across seams
+IS1313,Limited potential,finish feel,Use a swatch for feel and colour. Repeated geometry may justify digital previews,AP06,Low,UN2,Texture needs a swatch
+IS1391,Conditional potential,knit drape,Use a swatch for feel and colour. Repeated geometry may justify digital previews,AP13,Low,UN2,Stretch can invalidate a visual approximation
+IS1392,Conditional potential,curtain drop,Use a swatch for feel and colour. Repeated geometry may justify digital previews,AP13,Low,UN2,Drop length affects clearance
+IS1393,Direct potential,rug scale,Use a swatch for feel and colour. Repeated geometry may justify digital previews,AP13,Low,UN2,Room-scale motifs are difficult to judge in isolation
+IS1394,Limited potential,rope strength,Use a swatch for feel and colour. Repeated geometry may justify digital previews,AP06,Low,UN2,Strength needs testing
+IS1399,Insufficient evidence,technical textiles,Use a swatch for feel and colour. Repeated geometry may justify digital previews,OPEN,Low,UN2,Specialist textile tolerances differ by use
+IS1410,Conditional potential,silhouette,Avoid retaining body scans. Verify fit at a physical fitting,AP13,Low,UN2,A posed garment may hide motion constraints
+IS1420,Limited potential,material feel,Avoid retaining body scans. Verify fit at a physical fitting,AP06,Low,UN2,Surface feel requires direct touch
+IS1430,Conditional potential,knit fit,Avoid retaining body scans. Verify fit at a physical fitting,AP13,Low,UN2,Fabric elasticity limits digital fit
+IS1511,Limited potential,hide texture,Durability and comfort require handling,AP06,Low,UN2,Texture and durability need physical samples
+IS1512,Conditional potential,bag capacity,Durability and comfort require handling,AP13,Low,UN2,A packing demonstration could clarify volume
+IS1520,Conditional potential,shoe proportions,Durability and comfort require handling,AP13,Low,UN2,Appearance helps but cannot establish comfort
+IS1610,Limited potential,timber grade,Wrong measurements waste stock. Compare a dimensioned sketch and site survey,AP01,Low,UN2,Grade depends on inspected stock
+IS1621,Conditional potential,panel layout,Wrong measurements waste stock. Compare a dimensioned sketch and site survey,AP01,Low,UN2,Layer alignment can be demonstrated
+IS1622,Direct potential,door clearance,Wrong measurements waste stock. Compare a dimensioned sketch and site survey,AP01,Low,UN2,A swing path can intersect another fixture
+IS1623,Conditional potential,crate volume,Wrong measurements waste stock. Compare a dimensioned sketch and site survey,AP01,Low,UN2,Packing geometry matters for odd loads
+IS1629,Conditional potential,crafted proportions,Wrong measurements waste stock. Compare a dimensioned sketch and site survey,AP01,Low,UN2,Custom proportions may be hard to communicate
+IS1701,No clear additional value,pulp specification,Flat specifications suffice for commodity sheets,AP07,Low,UN2,Bulk pulp contracts depend on stated characteristics
+IS1702,Direct potential,carton folds,Flat specifications suffice for commodity sheets,AP13,Low,UN2,Folding can hide labels at corners
+IS1709,Limited potential,paper finish,Flat specifications suffice for commodity sheets,AP13,Low,UN2,Paper quality needs sampling
+IS1811,Conditional potential,wrap alignment,A PDF proof covers flat media. Physical proof remains useful for color,AP09,Low,UN2,Wrap designs change across curved surfaces
+IS1812,Supporting potential,prepress proof,A PDF proof covers flat media. Physical proof remains useful for color,AP09,Low,UN2,Preflight reviews can use a shared proof
+IS1820,No clear additional value,copy count,A PDF proof covers flat media. Physical proof remains useful for color,AP07,Low,UN2,Duplication counts need records only
+IS1910,No clear additional value,coke grade,An environment does little for assay or reconciliation,AP07,Low,UN2,Assays are authoritative for product quality
+IS1920,No clear additional value,fuel invoices,An environment does little for assay or reconciliation,AP07,Low,UN2,Delivery invoices can be reconciled directly
+IS2011,No clear additional value,bulk specification,Use official data sheets for specifications. No process advice,AP07,Low,UN2,Procurement depends on verified specifications
+IS2012,No clear additional value,order quantity,Use official data sheets for specifications. No process advice,AP07,Low,UN2,Requested quantities are tabular
+IS2013,Limited potential,resin selection,Use official data sheets for specifications. No process advice,AP13,Low,UN2,Grade data matters more than illustrations
+IS2021,No clear additional value,regulated labels,Use official data sheets for specifications. No process advice,AP07,Low,UN2,Approved instructions should remain directly readable
+IS2022,Conditional potential,paint appearance,Use official data sheets for specifications. No process advice,AP13,Low,UN2,Lighting changes perceived colour
+IS2023,Limited potential,soap packaging,Use official data sheets for specifications. No process advice,AP13,Low,UN2,A package rendering adds little to repeat orders
+IS2029,Insufficient evidence,specialty mix,Use official data sheets for specifications. No process advice,OPEN,Low,UN2,Product mix prevents generalizing one task
+IS2030,Limited potential,fibre specification,Use official data sheets for specifications. No process advice,AP13,Low,UN2,Fibre samples dominate display quality
+IS2100,No clear additional value,regulated procurement,Never infer efficacy from realistic rendering,AP07,Low,UN2,Procurement requires verified product identifiers
+IS2211,Conditional potential,tyre envelope,Tolerance and material behavior require real tests,AP02,Low,UN2,Wheel clearances may matter before purchase
+IS2219,Direct potential,seal seating,Tolerance and material behavior require real tests,AP02,Low,UN2,Compressed interfaces can reveal fit conflicts
+IS2220,Direct potential,moulded fit,Tolerance and material behavior require real tests,AP02,Low,UN2,Tooling revisions become costly after physical production
+IS2310,Conditional potential,glazing reflection,Light and scale may mislead. Confirm finish with a sample,AP01,Low,UN2,Viewing angle changes apparent reflection
+IS2391,Conditional potential,refractory lining,Light and scale may mislead. Confirm finish with a sample,AP01,Low,UN2,Layer alignment may matter in specialist designs
+IS2392,Direct potential,tile joints,Light and scale may mislead. Confirm finish with a sample,AP01,Low,UN2,Corner joints can disrupt repeated patterns
+IS2393,Conditional potential,ceramic proportions,Light and scale may mislead. Confirm finish with a sample,AP01,Low,UN2,Object proportions matter for custom pieces
+IS2394,No clear additional value,cement grades,Light and scale may mislead. Confirm finish with a sample,AP07,Low,UN2,Material strength cannot be seen
+IS2395,Direct potential,precast seams,Light and scale may mislead. Confirm finish with a sample,AP01,Low,UN2,Panel alignment affects adjacent components
+IS2396,Direct potential,slab matching,Light and scale may mislead. Confirm finish with a sample,AP01,Low,UN2,Actual slab patterns can be positioned across seams
+IS2399,Insufficient evidence,other minerals,Light and scale may mislead. Confirm finish with a sample,OPEN,Low,UN2,Nonmetallic products vary in function
+IS2410,Limited potential,steel grade,Geometry review cannot certify metallurgy,AP02,Low,UN2,Mechanical properties need documentation
+IS2420,No clear additional value,metal price,Geometry review cannot certify metallurgy,AP07,Low,UN2,Reference prices and assay resolve the trade
+IS2431,Direct potential,casting envelope,Geometry review cannot certify metallurgy,AP02,Low,UN2,A client can identify external geometry errors
+IS2432,Conditional potential,nonferrous profile,Geometry review cannot certify metallurgy,AP02,Low,UN2,Surface finish still needs samples
+IS2511,Direct potential,frame joins,No production instructions or safety certification. Check dimensions with qualified staff,AP02,Low,UN2,A shared frame reveals conflicting interfaces
+IS2512,Conditional potential,tank footprint,No production instructions or safety certification. Check dimensions with qualified staff,AP02,Low,UN2,Access footprints matter for siting
+IS2513,Supporting potential,equipment clearance,No production instructions or safety certification. Check dimensions with qualified staff,AP02,Low,UN2,Training can explain exterior clearances only
+IS2520,No clear additional value,restricted procurement,No production instructions or safety certification. Check dimensions with qualified staff,AP07,Low,UN2,Restricted applications excluded
+IS2591,Conditional potential,forged shape,No production instructions or safety certification. Check dimensions with qualified staff,AP02,Low,UN2,Shape review may precede physical sampling
+IS2592,Limited potential,coating finish,No production instructions or safety certification. Check dimensions with qualified staff,AP06,Low,UN2,Coating durability needs measurement
+IS2593,Conditional potential,tool grip,No production instructions or safety certification. Check dimensions with qualified staff,AP02,Low,UN2,Grip comfort needs real handling
+IS2599,Insufficient evidence,miscellaneous fit,No production instructions or safety certification. Check dimensions with qualified staff,OPEN,Low,UN2,Residual fabrication lacks a common interface
+IS2610,Conditional potential,board clearance,A demonstration cannot verify accuracy or compatibility,AP02,Low,UN2,A board may clash with an enclosure
+IS2620,Direct potential,port layout,A demonstration cannot verify accuracy or compatibility,AP02,Low,UN2,Connector access depends on surrounding objects
+IS2630,Conditional potential,antennas placement,A demonstration cannot verify accuracy or compatibility,AP02,Low,UN2,Position alone cannot establish reception
+IS2640,Conditional potential,control position,A demonstration cannot verify accuracy or compatibility,AP02,Low,UN2,Reach differs by user and placement
+IS2651,Supporting potential,instrument training,A demonstration cannot verify accuracy or compatibility,AP02,Low,UN2,A training view can explain instrument controls
+IS2652,Conditional potential,watch scale,A demonstration cannot verify accuracy or compatibility,AP02,Low,UN2,Wrist proportions affect appearance
+IS2660,Supporting potential,room planning,A demonstration cannot verify accuracy or compatibility,AP02,Low,UN2,Facility layout can support purchasing discussions
+IS2670,Conditional potential,optical field,A demonstration cannot verify accuracy or compatibility,AP02,Low,UN2,A model cannot verify optical performance
+IS2680,No clear additional value,storage capacity,A demonstration cannot verify accuracy or compatibility,AP07,Low,UN2,Capacity and compatibility are specification questions
+IS2710,Direct potential,motor access,Electrical installation and inspection remain on site,AP01,Low,UN2,Clearance matters when replacing a motor
+IS2720,Conditional potential,battery size,Electrical installation and inspection remain on site,AP01,Low,UN2,Volume can constrain packaging
+IS2731,Limited potential,route inventory,Electrical installation and inspection remain on site,AP01,Low,UN2,Inventory documentation already records route length
+IS2732,Limited potential,cable count,Electrical installation and inspection remain on site,AP01,Low,UN2,Standard orders rely on length and rating
+IS2733,Conditional potential,connector shape,Electrical installation and inspection remain on site,AP01,Low,UN2,Wall placement can affect usability
+IS2740,Direct potential,light placement,Electrical installation and inspection remain on site,AP01,Low,UN2,Fixtures create different shadows at scale
+IS2750,Direct potential,appliance swing,Electrical installation and inspection remain on site,AP01,Low,UN2,An open door may obstruct movement
+IS2790,Insufficient evidence,other equipment,Electrical installation and inspection remain on site,OPEN,Low,UN2,Residual devices lack consistent buyer constraints
+IS2811,Direct potential,engine envelope,Buyer needs verified clearance and site survey. Compare supplier CAD before a hosted room,AP02,Low,UN2,A proposed envelope may obstruct removal
+IS2812,Conditional potential,hydraulic interfaces,Buyer needs verified clearance and site survey. Compare supplier CAD before a hosted room,AP02,Low,UN2,Interfaces need verified dimensions
+IS2813,Direct potential,pump access,Buyer needs verified clearance and site survey. Compare supplier CAD before a hosted room,AP02,Low,UN2,Maintenance reach can be compared directly
+IS2814,Direct potential,gear alignment,Buyer needs verified clearance and site survey. Compare supplier CAD before a hosted room,AP02,Low,UN2,Parts must align in an assembly
+IS2815,Conditional potential,furnace footprint,Buyer needs verified clearance and site survey. Compare supplier CAD before a hosted room,AP02,Low,UN2,Site context matters before acceptance
+IS2816,Direct potential,lift clearance,Buyer needs verified clearance and site survey. Compare supplier CAD before a hosted room,AP02,Low,UN2,Clearances depend on the full movement path
+IS2817,Conditional potential,office layout,Buyer needs verified clearance and site survey. Compare supplier CAD before a hosted room,AP02,Low,UN2,Office equipment can block circulation
+IS2818,Limited potential,hand tool weight,Buyer needs verified clearance and site survey. Compare supplier CAD before a hosted room,AP06,Low,UN2,Weight and vibration require handling
+IS2819,Insufficient evidence,custom tooling,Buyer needs verified clearance and site survey. Compare supplier CAD before a hosted room,OPEN,Low,UN2,Tooling needs vary by buyer
+IS2821,Conditional potential,farm implement fit,Buyer needs verified clearance and site survey. Compare supplier CAD before a hosted room,AP02,Low,UN2,A gate may constrain implement movement
+IS2822,Direct potential,press space,Buyer needs verified clearance and site survey. Compare supplier CAD before a hosted room,AP02,Low,UN2,A press competes for workshop clearance
+IS2823,Conditional potential,site access,Buyer needs verified clearance and site survey. Compare supplier CAD before a hosted room,AP02,Low,UN2,Travel access may constrain delivery
+IS2824,Direct potential,food line layout,Buyer needs verified clearance and site survey. Compare supplier CAD before a hosted room,AP02,Low,UN2,Line stages must align at handoff
+IS2825,Direct potential,textile line layout,Buyer needs verified clearance and site survey. Compare supplier CAD before a hosted room,AP02,Low,UN2,Long equipment may constrain operator access
+IS2826,Direct potential,paper line layout,Buyer needs verified clearance and site survey. Compare supplier CAD before a hosted room,AP02,Low,UN2,A connected paper line has multiple interfaces
+IS2829,Insufficient evidence,other machinery,Buyer needs verified clearance and site survey. Compare supplier CAD before a hosted room,OPEN,Low,UN2,Bespoke machinery needs its own case
+IS2910,Direct potential,cabin ergonomics,Test drive and inspection determine physical acceptance,AP02,Low,UN2,Cabin access varies with passenger dimensions
+IS2920,Direct potential,trailer capacity,Test drive and inspection determine physical acceptance,AP02,Low,UN2,Body volume constrains payload arrangement
+IS2930,Conditional potential,parts compatibility,Test drive and inspection determine physical acceptance,AP02,Low,UN2,Exact part number can supersede an image
+IS3011,Direct potential,deck routes,Certified engineering and physical testing remain separate,AP02,Low,UN2,Deck routes affect movement between spaces
+IS3012,Conditional potential,small craft seating,Certified engineering and physical testing remain separate,AP02,Low,UN2,Seats can crowd a small interior
+IS3020,Direct potential,rail accessibility,Certified engineering and physical testing remain separate,AP02,Low,UN2,Boarding layouts can exclude mobility equipment
+IS3030,Direct potential,aircraft cabin,Certified engineering and physical testing remain separate,AP02,Low,UN2,Cabin geometry affects accessible circulation
+IS3040,No clear additional value,restricted platforms,Certified engineering and physical testing remain separate,AP07,Low,UN2,Restricted vehicles excluded
+IS3091,Limited potential,rider balance,Certified engineering and physical testing remain separate,AP06,Low,UN2,Balance depends on a physical trial
+IS3092,Conditional potential,cycle geometry,Certified engineering and physical testing remain separate,AP02,Low,UN2,Frame proportions can guide initial selection
+IS3099,Insufficient evidence,other vehicle,Certified engineering and physical testing remain separate,OPEN,Low,UN2,Residual vehicles vary by operating environment
+IS3100,Direct potential,doorway and sofa fit,Room measurements and comfortable seating need physical confirmation,AP13,Low,UN2,A cabinet must pass the delivery route before fitting the room
+IS3211,Conditional potential,jewel scale,A shop can lose money modeling low-value one-off items,AP13,Low,UN2,Apparent scale can change with body position
+IS3212,Limited potential,costume catalogue,A shop can lose money modeling low-value one-off items,AP13,Low,UN2,Flat catalogues suit standardized ornaments
+IS3220,Limited potential,instrument tone,A shop can lose money modeling low-value one-off items,AP06,Low,UN2,Sound requires a listening trial
+IS3230,Conditional potential,sports equipment fit,A shop can lose money modeling low-value one-off items,AP13,Low,UN2,Real movement can invalidate a fit preview
+IS3240,Conditional potential,toy interaction,A shop can lose money modeling low-value one-off items,AP13,Low,UN2,Interaction can explain an unfamiliar toy
+IS3250,Supporting potential,medical exhibit,A shop can lose money modeling low-value one-off items,AP13,Low,UN2,Approved training can explain form without clinical claims
+IS3290,Insufficient evidence,custom goods,A shop can lose money modeling low-value one-off items,OPEN,Low,UN2,Miscellaneous items have no common decision
+IS3311,Conditional potential,metal damage,Remote orientation can reduce repeat visits. Never claim visual checks replace repair,AP04,Low,UN2,Photos may suffice for surface damage
+IS3312,Direct potential,machine identification,Remote orientation can reduce repeat visits. Never claim visual checks replace repair,AP04,Low,UN2,Correct machine identification can prevent repeat dispatch
+IS3313,Conditional potential,panel variant,Remote orientation can reduce repeat visits. Never claim visual checks replace repair,AP04,Low,UN2,Lookalike panels may require close comparison
+IS3314,Conditional potential,motor model,Remote orientation can reduce repeat visits. Never claim visual checks replace repair,AP04,Low,UN2,Labels may resolve revision faster
+IS3315,Conditional potential,vehicle component,Remote orientation can reduce repeat visits. Never claim visual checks replace repair,AP04,Low,UN2,Vehicle type affects location of the fault
+IS3319,Insufficient evidence,other repair,Remote orientation can reduce repeat visits. Never claim visual checks replace repair,OPEN,Low,UN2,Other repairs require different evidence
+IS3320,Direct potential,installation envelope,Remote orientation can reduce repeat visits. Never claim visual checks replace repair,AP04,Low,UN2,Clearance checks can prevent a failed site visit
+IS3510,Conditional potential,public easement,Publish only approved public context. Actual supply depends on real assets,AP10,Low,UN2,Residents can compare public route impacts
+IS3520,Limited potential,account changes,Publish only approved public context. Actual supply depends on real assets,AP10,Low,UN2,Billing changes need a clear transaction log
+IS3530,Conditional potential,district heating footprint,Publish only approved public context. Actual supply depends on real assets,AP10,Low,UN2,Public site footprint can clarify consultation
+IS3600,Conditional potential,neighborhood impact,Customer billing and water quality results need accessible records,AP10,Low,UN2,A service-area view may explain disruption
+IS3700,Limited potential,street closures,An accessible street map can outperform a detailed model,AP10,Low,UN2,A short-lived road closure rarely warrants reconstruction
+IS3811,Conditional potential,bin access,Site signage and licensed treatment remain decisive,AP16,Low,UN2,Collection access depends on turning space
+IS3812,No clear additional value,controlled pickup,Site signage and licensed treatment remain decisive,AP07,Low,UN2,Controlled collection needs verified manifests
+IS3821,Limited potential,disposal labor,Site signage and licensed treatment remain decisive,AP06,Low,UN2,Treatment is physical work
+IS3822,No clear additional value,regulated disposal,Site signage and licensed treatment remain decisive,AP07,Low,UN2,Regulated handoff requires a record
+IS3830,Conditional potential,sorting education,Site signage and licensed treatment remain decisive,AP16,Low,UN2,Examples can help distinguish sorting categories
+IS3900,Conditional potential,reuse boundaries,Require measured outcomes before claims of recovery,AP10,Low,UN2,Terrain depiction needs dated independent evidence
+IS4100,Direct potential,room circulation,BIM viewers already show geometry. Test whether non-experts catch costly late changes,AP01,Low,UN2,Door swings and turning room can be examined before construction
+IS4210,Direct potential,crossing access,Display uncertainties and preserve accessible written objections,AP10,Low,UN2,Different viewpoints reveal access constraints
+IS4220,Conditional potential,service corridor,Display uncertainties and preserve accessible written objections,AP10,Low,UN2,Easements may be legible on ordinary maps
+IS4290,Conditional potential,public space,Display uncertainties and preserve accessible written objections,AP10,Low,UN2,Shared viewpoints may aid public discussion
+IS4311,Supporting potential,demolition scope,Record changes after each trade. A stale model can cause rework,AP01,Low,UN2,Approved scope views aid coordination only
+IS4312,Conditional potential,grade interface,Record changes after each trade. A stale model can cause rework,AP01,Low,UN2,Level changes can affect circulation
+IS4321,Conditional potential,fixture positions,Record changes after each trade. A stale model can cause rework,AP01,Low,UN2,Placement affects room use
+IS4322,Direct potential,pipe clearance,Record changes after each trade. A stale model can cause rework,AP01,Low,UN2,Multiple service paths can intersect
+IS4329,Conditional potential,other installation,Record changes after each trade. A stale model can cause rework,AP01,Low,UN2,Clearance differs by installed equipment
+IS4330,Direct potential,finish alignment,Record changes after each trade. A stale model can cause rework,AP01,Low,UN2,Surface transitions matter to final appearance
+IS4390,Insufficient evidence,specialized scope,Record changes after each trade. A stale model can cause rework,OPEN,Low,UN2,Specialist trades need separate tolerances
+IS4510,Conditional potential,cabin preview,Exact identification beats appearance. Compare a searchable parts list,AP04,Low,UN2,A cabin view cannot confirm ride quality
+IS4520,Conditional potential,repair triage,Exact identification beats appearance. Compare a searchable parts list,AP04,Low,UN2,Pointing can reduce ambiguous symptom descriptions
+IS4530,Limited potential,part number,Exact identification beats appearance. Compare a searchable parts list,AP04,Low,UN2,Exact catalog identifiers normally dominate
+IS4540,Limited potential,riding comfort,Exact identification beats appearance. Compare a searchable parts list,AP06,Low,UN2,Handling requires riding conditions
+IS4610,Limited potential,agent quotations,Repeat commodity purchases need stock and price first,AP02,Low,UN2,Quotes are already comparable as records
+IS4620,Limited potential,raw produce grade,Repeat commodity purchases need stock and price first,AP06,Low,UN2,Bulk buyers inspect samples
+IS4630,Limited potential,food samples,Repeat commodity purchases need stock and price first,AP06,Low,UN2,Taste needs actual product
+IS4641,Conditional potential,soft furnishings,Repeat commodity purchases need stock and price first,AP02,Low,UN2,Pattern and scale may affect merchandising
+IS4649,Conditional potential,household display,Repeat commodity purchases need stock and price first,AP02,Low,UN2,Display space can constrain assortment
+IS4651,Conditional potential,workstation fit,Repeat commodity purchases need stock and price first,AP02,Low,UN2,Hardware layout may affect workspace compatibility
+IS4652,No clear additional value,component number,Repeat commodity purchases need stock and price first,AP07,Low,UN2,Part identifiers dominate replenishment
+IS4653,Direct potential,implement width,Repeat commodity purchases need stock and price first,AP02,Low,UN2,Width determines whether equipment can enter
+IS4659,Direct potential,equipment layout,Repeat commodity purchases need stock and price first,AP02,Low,UN2,Buyers can compare room constraints before committing
+IS4661,No clear additional value,fuel contract,Repeat commodity purchases need stock and price first,AP07,Low,UN2,Fuel supply depends on contract and grade
+IS4662,No clear additional value,metal quantities,Repeat commodity purchases need stock and price first,AP07,Low,UN2,Metal trades depend on quantity and specification
+IS4663,Direct potential,building finish,Repeat commodity purchases need stock and price first,AP02,Low,UN2,Surface placement changes what buyers perceive
+IS4669,Insufficient evidence,other supplies,Repeat commodity purchases need stock and price first,OPEN,Low,UN2,Specialized inputs have different acceptance tests
+IS4690,Limited potential,general assortment,Repeat commodity purchases need stock and price first,AP02,Low,UN2,Broad inventory is easier to search directly
+IS4711,No clear additional value,grocery reorder,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP07,Low,UN2,Repeat staples reward fast checkout
+IS4719,Limited potential,mixed range,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP14,Low,UN2,Only selected products need context
+IS4721,Limited potential,food quality,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP06,Low,UN2,Perishables need inspection
+IS4722,Limited potential,drink selection,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP14,Low,UN2,Label details can be compared in a list
+IS4723,No clear additional value,regulated sale,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP07,Low,UN2,No promotional use for controlled goods
+IS4730,No clear additional value,fuel purchase,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP07,Low,UN2,Payment is the central step
+IS4741,Conditional potential,device layout,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP14,Low,UN2,Dimensions may inform device placement
+IS4742,Conditional potential,AV placement,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP14,Low,UN2,Room context may clarify viewing distance
+IS4751,Conditional potential,textile pattern,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP14,Low,UN2,Pattern size changes with distance
+IS4752,Direct potential,hardware fit,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP14,Low,UN2,A fitting must match a physical opening
+IS4753,Direct potential,floor finish,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP14,Low,UN2,Surface scale affects buying decisions
+IS4759,Direct potential,home arrangement,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP14,Low,UN2,Large goods can obstruct room movement
+IS4761,No clear additional value,book search,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP07,Low,UN2,Titles and metadata support search
+IS4762,No clear additional value,audio download,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP07,Low,UN2,Audio may be sampled directly
+IS4763,Conditional potential,sport fit,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP14,Low,UN2,Sizing needs physical confirmation
+IS4764,Conditional potential,toy demo,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP14,Low,UN2,Interaction can illustrate an unfamiliar mechanism
+IS4771,Conditional potential,garment fit,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP14,Low,UN2,Fit depends on actual fabric
+IS4772,No clear additional value,private pharmacy,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP07,Low,UN2,Health purchasing needs private direct access
+IS4773,Insufficient evidence,other specialty,Keep direct reorder and avoid leaking purchase history. Verify stock at source,OPEN,Low,UN2,Mixed specialty stores lack a common comparison
+IS4774,Conditional potential,used condition,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP14,Low,UN2,Photos may hide defects in used goods
+IS4781,Limited potential,market freshness,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP06,Low,UN2,Market produce requires freshness checks
+IS4782,Limited potential,stall garments,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP14,Low,UN2,Turnover can outpace garment modeling
+IS4789,Insufficient evidence,other stall,Keep direct reorder and avoid leaking purchase history. Verify stock at source,OPEN,Low,UN2,Stall inventory is too heterogeneous
+IS4791,Conditional potential,web size comparison,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP14,Low,UN2,Visual scale may reduce mistaken online choices
+IS4799,Limited potential,direct selling,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP14,Low,UN2,Direct repeat orders need few steps
+IS4911,Direct potential,station transfers,Live status and ticketing are more important during disruption,AP03,Low,UN2,Complex platform transfers benefit from route rehearsal
+IS4912,Conditional potential,loading geometry,Live status and ticketing are more important during disruption,AP03,Low,UN2,Load geometry may matter before dispatch
+IS4921,Conditional potential,accessible interchange,Live status and ticketing are more important during disruption,AP03,Low,UN2,An interchange preview requires current access status
+IS4922,Limited potential,coach timetable,Live status and ticketing are more important during disruption,AP03,Low,UN2,Timetable information is primarily textual
+IS4923,Conditional potential,freight space,Live status and ticketing are more important during disruption,AP03,Low,UN2,Irregular loads need space checks
+IS4930,No clear additional value,pipeline accounting,Live status and ticketing are more important during disruption,AP07,Low,UN2,Pipeline accounting requires measurements
+IS5011,Conditional potential,ferry boarding,Weather and actual terminal access need fresh updates,AP16,Low,UN2,Boarding arrangements can vary by vessel
+IS5012,Conditional potential,cargo clearance,Weather and actual terminal access need fresh updates,AP16,Low,UN2,Oversized freight needs clearance verification
+IS5021,Conditional potential,inland landing,Weather and actual terminal access need fresh updates,AP16,Low,UN2,Landing conditions can differ from a model
+IS5022,Limited potential,freight status,Weather and actual terminal access need fresh updates,AP16,Low,UN2,Shipment status needs current data
+IS5110,Direct potential,cabin access,Carrier controls actual assignment. Connection anxiety may be better served by directions,AP03,Low,UN2,Seat approach and transfer geometry can change choice
+IS5120,Conditional potential,freight dimensions,Carrier controls actual assignment. Connection anxiety may be better served by directions,AP03,Low,UN2,Unusual cargo may need dimension checks
+IS5210,Direct potential,rack layout,Existing routing tools win for routine dispatch. Check clearance in person,AP16,Low,UN2,Rack and aisle geometry constrains movement
+IS5221,Conditional potential,terminal access,Existing routing tools win for routine dispatch. Check clearance in person,AP16,Low,UN2,Terminal familiarity can reduce orientation errors
+IS5222,Conditional potential,quay layout,Existing routing tools win for routine dispatch. Check clearance in person,AP16,Low,UN2,Transfer layouts can change by berth
+IS5223,Direct potential,airport wayfinding,Existing routing tools win for routine dispatch. Check clearance in person,AP16,Low,UN2,Multiple levels make airport transfers hard to infer
+IS5224,Direct potential,loading bay,Existing routing tools win for routine dispatch. Check clearance in person,AP16,Low,UN2,Bay allocation can conflict physically
+IS5229,Limited potential,dispatch records,Existing routing tools win for routine dispatch. Check clearance in person,AP16,Low,UN2,Dispatch paperwork is already structured
+IS5310,No clear additional value,mail status,Do not expose household locations or add steps to tracking,AP07,Low,UN2,A tracking event supplies the relevant evidence
+IS5320,No clear additional value,parcel status,Do not expose household locations or add steps to tracking,AP07,Low,UN2,A missing item needs an accountable trace
+IS5510,Direct potential,room access,An indicative model can misrepresent the assigned room. Require dated facts and direct booking,AP03,Low,UN2,A specific room layout can disqualify an otherwise suitable stay
+IS5520,Conditional potential,pitch terrain,An indicative model can misrepresent the assigned room. Require dated facts and direct booking,AP03,Low,UN2,Slope and access change seasonally
+IS5590,Conditional potential,shared dorm layout,An indicative model can misrepresent the assigned room. Require dated facts and direct booking,AP03,Low,UN2,A shared room requires privacy controls
+IS5610,Limited potential,meal taste,Actual taste and availability need direct confirmation. Simple menus are cheaper,AP06,Low,UN2,Taste cannot be rendered
+IS5621,Direct potential,catering layout,Actual taste and availability need direct confirmation. Simple menus are cheaper,AP01,Low,UN2,Service lines compete with guest movement
+IS5629,Limited potential,meal plan,Actual taste and availability need direct confirmation. Simple menus are cheaper,AP01,Low,UN2,Allotments are better listed
+IS5630,Limited potential,drink orders,Actual taste and availability need direct confirmation. Simple menus are cheaper,AP01,Low,UN2,Drink selection usually needs a menu
+IS5811,Conditional potential,book diagrams,Rights and editorial maintenance may cost more than the title earns,AP09,Low,UN2,An interactive figure may clarify depth
+IS5812,No clear additional value,directory lookup,Rights and editorial maintenance may cost more than the title earns,AP07,Low,UN2,Directory lookup needs search
+IS5813,Limited potential,news images,Rights and editorial maintenance may cost more than the title earns,AP09,Low,UN2,Text and photography suit many stories
+IS5819,Insufficient evidence,other editions,Rights and editorial maintenance may cost more than the title earns,OPEN,Low,UN2,Other formats lack stable interaction needs
+IS5820,Direct potential,software interaction,Rights and editorial maintenance may cost more than the title earns,AP09,Low,UN2,Interactive behavior benefits from direct manipulation
+IS5911,Direct potential,blocking,Color and sound depend on equipment. Seat inventories belong to venues,AP09,Low,UN2,Camera movement changes perceived blocking
+IS5912,Direct potential,set continuity,Color and sound depend on equipment. Seat inventories belong to venues,AP09,Low,UN2,Multiple perspectives can expose continuity mistakes
+IS5913,No clear additional value,rights delivery,Color and sound depend on equipment. Seat inventories belong to venues,AP07,Low,UN2,Distribution rights need contracts
+IS5914,Conditional potential,seat view,Color and sound depend on equipment. Seat inventories belong to venues,AP09,Low,UN2,Seat previews depend on the exact auditorium
+IS5920,Limited potential,audio mastering,Color and sound depend on equipment. Seat inventories belong to venues,AP06,Low,UN2,Mastering requires controlled listening
+IS6010,No clear additional value,radio listening,Bandwidth and moderation complicate a broadcast that already reaches passive viewers,AP07,Low,UN2,A visual layer burdens audio listeners
+IS6020,Conditional potential,studio participation,Bandwidth and moderation complicate a broadcast that already reaches passive viewers,AP12,Low,UN2,Audience participation may justify additional production
+IS6110,Supporting potential,cable orientation,Keep private infrastructure confidential. Diagrams often suffice,AP05,Low,UN2,Equipment recognition can support training
+IS6120,Supporting potential,antenna identification,Keep private infrastructure confidential. Diagrams often suffice,AP05,Low,UN2,Device identification may help users describe faults
+IS6130,Limited potential,satellite service,Keep private infrastructure confidential. Diagrams often suffice,AP05,Low,UN2,Service quality needs measured data
+IS6190,Insufficient evidence,bundled networks,Keep private infrastructure confidential. Diagrams often suffice,OPEN,Low,UN2,Other network offerings vary
+IS6201,Direct potential,prototype interaction,Issue trackers and screen sharing outperform meetings for small changes,AP09,Low,UN2,Behavior is easier to evaluate in an interactive preview
+IS6202,Conditional potential,workflow review,Issue trackers and screen sharing outperform meetings for small changes,AP09,Low,UN2,Complex changes can benefit from joint review
+IS6209,Limited potential,IT ticket,Issue trackers and screen sharing outperform meetings for small changes,AP09,Low,UN2,Most ticket updates are textual
+IS6311,Supporting potential,asset hosting,Indexing and general news rarely need a room. Verify rights and source integrity,AP09,Low,UN2,Hosting supports delivery without requiring a world
+IS6312,Conditional potential,portal discovery,Indexing and general news rarely need a room. Verify rights and source integrity,AP09,Low,UN2,Discovery may include spatial content
+IS6391,Limited potential,news search,Indexing and general news rarely need a room. Verify rights and source integrity,AP09,Low,UN2,Text search finds known stories quickly
+IS6399,No clear additional value,information request,Indexing and general news rarely need a room. Verify rights and source integrity,AP07,Low,UN2,Information requests need direct answers
+IS6411,No clear additional value,monetary records,Immersive financial decisions raise privacy and distraction concerns. Preserve regulated channels,AP07,Low,UN2,Monetary records need accuracy and auditability
+IS6419,No clear additional value,account transfer,Immersive financial decisions raise privacy and distraction concerns. Preserve regulated channels,AP07,Low,UN2,A payment receipt must be unambiguous
+IS6420,No clear additional value,holding reports,Immersive financial decisions raise privacy and distraction concerns. Preserve regulated channels,AP07,Low,UN2,Holding structures need documentary review
+IS6430,No clear additional value,fund records,Immersive financial decisions raise privacy and distraction concerns. Preserve regulated channels,AP07,Low,UN2,Fund terms require readable records
+IS6491,Limited potential,asset inspection,Immersive financial decisions raise privacy and distraction concerns. Preserve regulated channels,AP07,Low,UN2,Asset visualization cannot settle finance terms
+IS6492,No clear additional value,credit application,Immersive financial decisions raise privacy and distraction concerns. Preserve regulated channels,AP07,Low,UN2,Credit applications contain private information
+IS6499,Insufficient evidence,other finance,Immersive financial decisions raise privacy and distraction concerns. Preserve regulated channels,OPEN,Low,UN2,Specialized finance workflows remain uncertain
+IS6511,No clear additional value,life cover,Staged imagery can mislead. Preserve independent verification and accessible forms,AP07,Low,UN2,Private cover decisions need clear terms
+IS6512,Conditional potential,property damage,Staged imagery can mislead. Preserve independent verification and accessible forms,AP11,Low,UN2,Visible damage location can aid discussion
+IS6520,No clear additional value,risk treaties,Staged imagery can mislead. Preserve independent verification and accessible forms,AP07,Low,UN2,Portfolio exposure needs analytical tools
+IS6530,No clear additional value,pension review,Staged imagery can mislead. Preserve independent verification and accessible forms,AP07,Low,UN2,Retirement balances need accessible statements
+IS6611,No clear additional value,exchange records,Sensitive decisions need auditable records. A scene can help locate disputed damage only,AP07,Low,UN2,Exchange records require reliable timestamps
+IS6612,No clear additional value,broker orders,Sensitive decisions need auditable records. A scene can help locate disputed damage only,AP07,Low,UN2,Order execution needs direct confirmation
+IS6619,Insufficient evidence,auxiliary services,Sensitive decisions need auditable records. A scene can help locate disputed damage only,OPEN,Low,UN2,The auxiliary role is unspecified
+IS6621,Conditional potential,damage location,Sensitive decisions need auditable records. A scene can help locate disputed damage only,AP11,Low,UN2,Claimants can mark the location of disputed damage
+IS6622,Limited potential,policy advice,Sensitive decisions need auditable records. A scene can help locate disputed damage only,AP11,Low,UN2,Policy language needs careful reading
+IS6629,Insufficient evidence,other insurance,Sensitive decisions need auditable records. A scene can help locate disputed damage only,OPEN,Low,UN2,Other services have different records
+IS6630,No clear additional value,fund allocation,Sensitive decisions need auditable records. A scene can help locate disputed damage only,AP07,Low,UN2,Allocation decisions need comparable numerical data
+IS6810,Direct potential,unit comparison,Actual dimensions and legal rights require independent checks,AP03,Low,UN2,Room relationships can rule out a costly visit
+IS6820,Direct potential,guided viewing,Actual dimensions and legal rights require independent checks,AP03,Low,UN2,A guided showing lets multiple parties inspect the same constraint
+IS6910,Limited potential,case explanation,Secure document exchange is faster and easier to audit than an avatar meeting,AP11,Low,UN2,Document review benefits from privacy and precise text
+IS6920,No clear additional value,tax filing,Secure document exchange is faster and easier to audit than an avatar meeting,AP07,Low,UN2,Filing requires validated entries
+IS7010,Limited potential,board decisions,A room may distract from agreements that need a written owner,AP11,Low,UN2,Minutes already preserve management decisions
+IS7020,Conditional potential,workshop facilitation,A room may distract from agreements that need a written owner,AP11,Low,UN2,Facilitation may benefit from a shared planning surface
+IS7110,Direct potential,design coordination,A signed survey remains necessary. Compare an existing model viewer with joint markup,AP01,Low,UN2,Stakeholders can inspect alternative approach paths
+IS7120,Limited potential,test measurement,A signed survey remains necessary. Compare an existing model viewer with joint markup,AP06,Low,UN2,A display cannot supply physical test measurements
+IS7210,Conditional potential,spatial model review,Visual persuasion can exceed supporting evidence. Preserve assumptions and consent,AP17,Low,UN2,A model can expose assumptions if uncertainty is shown
+IS7220,Limited potential,interview coding,Visual persuasion can exceed supporting evidence. Preserve assumptions and consent,AP17,Low,UN2,Most coded responses need text analysis
+IS7310,Conditional potential,display context,A virtual study may recruit a biased sample and overstate real behavior,AP14,Low,UN2,Proposed placements can be evaluated in context
+IS7320,Conditional potential,shopper path,A virtual study may recruit a biased sample and overstate real behavior,AP14,Low,UN2,Virtual paths may diverge from real shopping
+IS7410,Direct potential,design critique,Signed briefs and samples still govern. Test revision time rather than likes,AP13,Low,UN2,Iterative critique can catch proportion mistakes early
+IS7420,Conditional potential,photographic set,Signed briefs and samples still govern. Test revision time rather than likes,AP13,Low,UN2,Previews can reduce setup uncertainty
+IS7490,Insufficient evidence,other professions,Signed briefs and samples still govern. Test revision time rather than likes,OPEN,Low,UN2,Professional outputs vary by specialty
+IS7500,Limited potential,animal examination,Do not substitute simulated observation for examination,AP06,Low,UN2,Animal examination requires qualified physical assessment
+IS7710,Conditional potential,vehicle capacity,Current availability and damage terms matter more than presentation for standard items,AP02,Low,UN2,Capacity may guide fleet selection
+IS7721,Conditional potential,sport gear fit,Current availability and damage terms matter more than presentation for standard items,AP02,Low,UN2,Actual equipment fit still needs confirmation
+IS7722,No clear additional value,media title,Current availability and damage terms matter more than presentation for standard items,AP07,Low,UN2,Title availability needs simple search
+IS7729,Limited potential,household booking,Current availability and damage terms matter more than presentation for standard items,AP02,Low,UN2,Standard hire benefits from quick dates and prices
+IS7730,Direct potential,machine envelope,Current availability and damage terms matter more than presentation for standard items,AP02,Low,UN2,Site geometry can exclude heavy equipment
+IS7740,No clear additional value,rights licensing,Current availability and damage terms matter more than presentation for standard items,AP07,Low,UN2,Rights depend on license terms
+IS7810,Conditional potential,job preview,Avoid automated selection and expensive hardware gates. Verify actual working conditions,AP15,Low,UN2,A task preview may clarify a role
+IS7820,Limited potential,staff matching,Avoid automated selection and expensive hardware gates. Verify actual working conditions,AP15,Low,UN2,Matching depends on availability and skills
+IS7830,No clear additional value,staff administration,Avoid automated selection and expensive hardware gates. Verify actual working conditions,AP07,Low,UN2,Payroll administration needs secure records
+IS7911,Conditional potential,destination comparison,Booking errors and current restrictions require direct provider checks,AP03,Low,UN2,A preview may help unfamiliar destinations
+IS7912,Direct potential,tour accessibility,Booking errors and current restrictions require direct provider checks,AP03,Low,UN2,Group route constraints can exclude a tour
+IS7990,No clear additional value,reservation change,Booking errors and current restrictions require direct provider checks,AP07,Low,UN2,Changing a reservation requires provider authority
+IS8010,Supporting potential,front desk induction,Avoid operational exposure. Limit study to public information or administrative work,AP15,Low,UN2,Approved public induction can precede in-person duties
+IS8020,No clear additional value,private records,Avoid operational exposure. Limit study to public information or administrative work,AP07,Low,UN2,Private system records should remain restricted
+IS8030,No clear additional value,case administration,Avoid operational exposure. Limit study to public information or administrative work,AP07,Low,UN2,Investigations require protected evidence
+IS8110,Conditional potential,building coverage,A tour may reduce quoting trips but cannot certify conditions,AP01,Low,UN2,Shared allocation can clarify contractor scope
+IS8121,Limited potential,cleaning quote,A tour may reduce quoting trips but cannot certify conditions,AP01,Low,UN2,Standard cleaning quotes may use simple area data
+IS8129,Conditional potential,special access,A tour may reduce quoting trips but cannot certify conditions,AP01,Low,UN2,Special access may change an estimate
+IS8130,Direct potential,garden layout,A tour may reduce quoting trips but cannot certify conditions,AP01,Low,UN2,A proposed garden changes across sightlines
+IS8211,No clear additional value,office queue,Only exceptions with spatial ambiguity may warrant a scene. Protect private records,AP07,Low,UN2,Queue routing needs clear status
+IS8219,No clear additional value,copy order,Only exceptions with spatial ambiguity may warrant a scene. Protect private records,AP07,Low,UN2,Copy requests require file and quantity
+IS8220,Conditional potential,support demonstration,Only exceptions with spatial ambiguity may warrant a scene. Protect private records,AP12,Low,UN2,Spatial faults sometimes warrant pointing
+IS8230,Direct potential,exhibit layout,Only exceptions with spatial ambiguity may warrant a scene. Protect private records,AP12,Low,UN2,Booth placement affects visitor access
+IS8291,No clear additional value,debt administration,Only exceptions with spatial ambiguity may warrant a scene. Protect private records,AP07,Low,UN2,Debt records require confidentiality
+IS8292,Conditional potential,package dimensions,Only exceptions with spatial ambiguity may warrant a scene. Protect private records,AP12,Low,UN2,Package changes can affect stacking
+IS8299,Insufficient evidence,other support,Only exceptions with spatial ambiguity may warrant a scene. Protect private records,OPEN,Low,UN2,Other support services lack common needs
+IS8411,Conditional potential,planning consultation,Do not require an avatar for benefits. Validate representation across languages,AP10,Low,UN2,Planning alternatives can be viewed from residents’ positions
+IS8412,Limited potential,programme notice,Do not require an avatar for benefits. Validate representation across languages,AP10,Low,UN2,Program notices prioritize reach and language
+IS8413,No clear additional value,regulatory form,Do not require an avatar for benefits. Validate representation across languages,AP07,Low,UN2,Forms need authoritative responses
+IS8421,Limited potential,diplomatic meeting,Do not require an avatar for benefits. Validate representation across languages,AP10,Low,UN2,Existing remote meetings can carry discussion
+IS8422,No clear additional value,restricted functions,Do not require an avatar for benefits. Validate representation across languages,AP07,Low,UN2,Operational defense uses excluded
+IS8423,Supporting potential,public orientation,Do not require an avatar for benefits. Validate representation across languages,AP10,Low,UN2,Public orientation can supplement official instructions
+IS8430,No clear additional value,benefits filing,Do not require an avatar for benefits. Validate representation across languages,AP07,Low,UN2,Benefits should remain accessible without a headset
+IS8510,Conditional potential,primary exploration,Protect minors and measure transfer after novelty. Some exercises need supervised equipment,AP05,Low,UN2,Short guided exploration requires child safeguards
+IS8521,Conditional potential,secondary models,Protect minors and measure transfer after novelty. Some exercises need supervised equipment,AP05,Low,UN2,Models may clarify difficult geometric concepts
+IS8522,Direct potential,trade rehearsal,Protect minors and measure transfer after novelty. Some exercises need supervised equipment,AP05,Low,UN2,Rehearsal can expose misunderstandings before practice
+IS8530,Direct potential,university models,Protect minors and measure transfer after novelty. Some exercises need supervised equipment,AP05,Low,UN2,Interactive models can expose hidden mechanisms
+IS8541,Limited potential,physical coaching,Protect minors and measure transfer after novelty. Some exercises need supervised equipment,AP06,Low,UN2,Physical technique requires actual movement
+IS8542,Conditional potential,cultural practice,Protect minors and measure transfer after novelty. Some exercises need supervised equipment,AP05,Low,UN2,Interpretive context may add value
+IS8549,Insufficient evidence,topic-specific teaching,Protect minors and measure transfer after novelty. Some exercises need supervised equipment,OPEN,Low,UN2,Mixed education needs subject-specific tests
+IS8550,No clear additional value,enrollment records,Protect minors and measure transfer after novelty. Some exercises need supervised equipment,AP07,Low,UN2,Roster changes require records
+IS8610,Supporting potential,team communication,No diagnosis or treatment in simulation. Compare clinical education outcomes separately,AP05,Low,UN2,Fictional scenarios can support staff communication
+IS8620,Limited potential,clinical examination,No diagnosis or treatment in simulation. Compare clinical education outcomes separately,AP06,Low,UN2,Care decisions require qualified examination
+IS8690,Insufficient evidence,other health service,No diagnosis or treatment in simulation. Compare clinical education outcomes separately,OPEN,Low,UN2,Other services lack common task constraints
+IS8710,Conditional potential,room orientation,Resident privacy and safeguarding outweigh marketing reach. Care stays physical,AP03,Low,UN2,Facility visits may benefit from route preview
+IS8720,Limited potential,private support,Resident privacy and safeguarding outweigh marketing reach. Care stays physical,AP03,Low,UN2,Confidential assistance may be hindered by visibility
+IS8730,Conditional potential,access preview,Resident privacy and safeguarding outweigh marketing reach. Care stays physical,AP03,Low,UN2,Access reviews require current dimensions
+IS8790,Insufficient evidence,other residence,Resident privacy and safeguarding outweigh marketing reach. Care stays physical,OPEN,Low,UN2,Occupancy and care conditions vary
+IS8810,Limited potential,home support scheduling,No exposure of sensitive identities. Accessible phone or in-person support may win,AP11,Low,UN2,Appointment coordination benefits from low friction
+IS8890,Limited potential,service referral,No exposure of sensitive identities. Accessible phone or in-person support may win,AP11,Low,UN2,Referral relies on provider availability
+IS9000,Direct potential,interactive performance,"Rights, audio delay and moderation matter. Compare with streaming and attendance",AP12,Low,UN2,Audience influence on a live performance can change its course
+IS9101,Conditional potential,archive interpretation,Digital access may miss material detail. Record provenance and accessibility,AP17,Low,UN2,Annotations may illuminate inaccessible originals
+IS9102,Direct potential,exhibit exploration,Digital access may miss material detail. Record provenance and accessibility,AP17,Low,UN2,Multiple viewpoints expose hidden collection details
+IS9103,Conditional potential,garden interpretation,Digital access may miss material detail. Record provenance and accessibility,AP17,Low,UN2,Outdoor conditions change with the season
+IS9200,No clear additional value,exclusion administration,Do not intensify gambling or use immersive engagement incentives,AP07,Low,UN2,Immersive engagement conflicts with exclusion support
+IS9311,Direct potential,venue approach,Training skill and actual attendance are separate outcomes. Preserve physical access,AP03,Low,UN2,A complex venue can be reviewed before attendance
+IS9312,Conditional potential,team gathering,Training skill and actual attendance are separate outcomes. Preserve physical access,AP03,Low,UN2,Team gatherings may benefit from shared artifacts
+IS9319,Conditional potential,spectator context,Training skill and actual attendance are separate outcomes. Preserve physical access,AP03,Low,UN2,A remote viewpoint may complement attendance
+IS9321,Conditional potential,park accessibility,Training skill and actual attendance are separate outcomes. Preserve physical access,AP03,Low,UN2,Access previews need current restrictions
+IS9329,Insufficient evidence,other leisure,Training skill and actual attendance are separate outcomes. Preserve physical access,OPEN,Low,UN2,Leisure preferences remain heterogeneous
+IS9411,Conditional potential,industry forum,Text and voice meetings avoid exposure of sensitive affiliations. Preserve voluntary anonymity,AP08,Low,UN2,Meetings may gain context from shared demonstrations
+IS9412,Conditional potential,professional mentoring,Text and voice meetings avoid exposure of sensitive affiliations. Preserve voluntary anonymity,AP08,Low,UN2,Remote mentoring can use shared examples
+IS9420,Limited potential,union meeting,Text and voice meetings avoid exposure of sensitive affiliations. Preserve voluntary anonymity,AP08,Low,UN2,Sensitive representation favors restricted channels
+IS9491,Conditional potential,faith gathering,Text and voice meetings avoid exposure of sensitive affiliations. Preserve voluntary anonymity,AP08,Low,UN2,Community rituals depend on consent
+IS9492,No clear additional value,political targeting,Text and voice meetings avoid exposure of sensitive affiliations. Preserve voluntary anonymity,AP07,Low,UN2,Political targeting is outside the intended study
+IS9499,Insufficient evidence,other memberships,Text and voice meetings avoid exposure of sensitive affiliations. Preserve voluntary anonymity,OPEN,Low,UN2,Membership aims differ greatly
+IS9511,Conditional potential,computer variant,A model may identify an item but handling confirms the defect. Compare ordinary photos,AP04,Low,UN2,Shared images may resolve a component variant
+IS9512,Limited potential,handset symptoms,A model may identify an item but handling confirms the defect. Compare ordinary photos,AP04,Low,UN2,Serial identification often suffices
+IS9521,Conditional potential,AV connections,A model may identify an item but handling confirms the defect. Compare ordinary photos,AP04,Low,UN2,Visible ports may clarify a support request
+IS9522,Conditional potential,appliance fit,A model may identify an item but handling confirms the defect. Compare ordinary photos,AP04,Low,UN2,Physical access can determine repair feasibility
+IS9523,Limited potential,shoe repair,A model may identify an item but handling confirms the defect. Compare ordinary photos,AP06,Low,UN2,Shoe condition requires inspection
+IS9524,Conditional potential,furniture repair,A model may identify an item but handling confirms the defect. Compare ordinary photos,AP04,Low,UN2,Furniture dimensions can change the collection plan
+IS9529,Insufficient evidence,other repairs,A model may identify an item but handling confirms the defect. Compare ordinary photos,OPEN,Low,UN2,Other items need category-specific diagnostics
+IS9601,No clear additional value,laundry collection,Repeat bookings need speed. Sensitive rituals and body data require participant control,AP07,Low,UN2,Collection scheduling is a simple transaction
+IS9602,Conditional potential,style preview,Repeat bookings need speed. Sensitive rituals and body data require participant control,AP13,Low,UN2,Style references may help set expectations
+IS9603,Limited potential,memorial access,Repeat bookings need speed. Sensitive rituals and body data require participant control,AP13,Low,UN2,Private streams may already meet needs
+IS9609,Insufficient evidence,other services,Repeat bookings need speed. Sensitive rituals and body data require participant control,OPEN,Low,UN2,Remaining personal services differ
+IS9700,No clear additional value,private hiring,Giving strangers a home model is disproportionate to scheduling needs,AP07,Low,UN2,An appointment should not expose home geometry
+IS9810,Conditional potential,home craft,A service may have social value without a plausible payer. Preserve offline practice,AP08,Low,UN2,A family can demonstrate a making technique
+IS9820,Limited potential,household coordination,A service may have social value without a plausible payer. Preserve offline practice,AP08,Low,UN2,Routine coordination can use messages
+IS9900,Conditional potential,multilateral meeting,"Time zones, interpretation, safety and institutional mandates may favor asynchronous submissions",AP10,Low,UN2,Group interpretation may help when language access is preserved

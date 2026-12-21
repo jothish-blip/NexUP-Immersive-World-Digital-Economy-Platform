@@ -1,0 +1,18 @@
+id,application,candidate,comparator
+BN01,AP01,Joint sightlines can expose conflicting clearances before commitment,Marked plans or BIM viewer
+BN02,AP02,Spatial interference matters but standard CAD may tie,CAD viewer or sample
+BN03,AP03,Useful only with verified routes and direct booking,Floor map or direct inquiry
+BN04,AP04,A labelled photo may already settle the query,Photo chat or service visit
+BN05,AP05,A funded example exists but presence may hurt learning,Video or supervised practice
+BN06,AP06,Touch or actual work determines acceptance,Site visit and physical sample
+BN07,AP07,Receipt and identity checks dominate room presence,Accessible form or phone
+BN08,AP08,Group norms can matter more than geometry,Chat or local club
+BN09,AP09,Value depends on author time and repeat distribution,Existing editor or hosted viewer
+BN10,AP10,Exclude no resident who needs written participation,Maps and accessible hearing
+BN11,AP11,Document trails usually carry the decision,Secure call and documents
+BN12,AP12,A broadcast already serves passive viewers,Stream or in-person seat
+BN13,AP13,Compare constraints before irreversible work. Feel still requires sampling,Samples or annotated photographs
+BN14,AP14,Only useful if coordination dominates ordering,Shared links and cart
+BN15,AP15,Never infer competence from device fluency,Job video or paid visit
+BN16,AP16,Only exceptional handoffs justify spatial overhead,Schedule board or route map
+BN17,AP17,Useful for inaccessible views if reconstruction uncertainty is visible,Photography and museum visit

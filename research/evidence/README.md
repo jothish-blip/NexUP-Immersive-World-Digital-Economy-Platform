@@ -1,5 +1,7 @@
 # Evidence guide
 
+[Phase 02 source records](../02-global-industry-application-discovery/23-datasets/source-evidence-register.csv)
+
 [Phase 01 external evidence and limitations](../01-founder-vision-platform-definition/03-ecosystem-definition/evidence-notes.md)
 
 Use the [291-source register](../experiments/03-datasets/source-verification-register.csv) for attributed claims, dates, alternate URLs, access limitations and contradictory findings. Historical commercial observations retain their original scope. No live revalidation was performed. Join on exact source ID, retaining issuer overlap. L051–L055 refer to [package records](../experiments/03-datasets/environment-and-dependency-register.csv).

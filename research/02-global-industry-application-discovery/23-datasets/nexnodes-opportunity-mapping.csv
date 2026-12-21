@@ -1,0 +1,18 @@
+application,scope,service_intent,cost_driver,integration_comparator
+AP01,Candidate,Walk a proposed room and mark blocked paths,Survey drift and model labor,Marked plans or BIM viewer
+AP02,Candidate,Rotate approved assembly and compare envelopes,Version control and secrecy,CAD viewer or sample
+AP03,Candidate,Inspect turns and compare dated dimensions,Stale dimensions and false assurance,Floor map or direct inquiry
+AP04,Candidate,Point together at model revision before a callout,Catalogue upkeep,Photo chat or service visit
+AP05,Candidate,Repeat actions and review decisions in a scenario,Instruction design and distraction,Video or supervised practice
+AP06,Candidate,Preview appointment then defer to trained provider,False confidence,Site visit and physical sample
+AP07,Candidate,Consider a virtual counter alongside a form,Navigation and private data,Accessible form or phone
+AP08,Candidate,Return to a group place with shared artifacts,Moderation and network migration,Chat or local club
+AP09,Candidate,Release a manipulable work with version history,Review and compatibility,Existing editor or hosted viewer
+AP10,Candidate,Compare public alternatives and record objections,Sampling bias and upkeep,Maps and accessible hearing
+AP11,Candidate,Review a private document in a meeting room,Confidentiality and setup,Secure call and documents
+AP12,Candidate,Stage audience cues in a moderated event,Audio delay and rights,Stream or in-person seat
+AP13,Candidate,Configure dimensions and approve a view,Measurement error and capture time,Samples or annotated photographs
+AP14,Candidate,Share shortlisted items then leave for private checkout,Social pressure and privacy,Shared links and cart
+AP15,Candidate,Visit a representative task before applying,Bias and accessibility,Job video or paid visit
+AP16,Candidate,Plan shared movement and mark custody changes,Rapid obsolescence,Schedule board or route map
+AP17,Candidate,Explore an annotated reconstruction together,Digitization and cultural permissions,Photography and museum visit

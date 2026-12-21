@@ -1,0 +1,24 @@
+id,inside_action,application,minimum_data,provider_authority,fulfilment,confirmation,fallback
+RI01,Product catalogue,AP14,SKU,Merchant catalogue,List correct variant,Listing receipt,Correct feed
+RI02,Availability,AP14,Stock date,Seller stock system,Confirm availability,Stock response,Refresh
+RI03,Inventory,AP16,Bin ID,Warehouse,Reserve quantity,Pick confirmation,Release
+RI04,Purchase,AP13,Order,Seller ledger,Accept sale,Order receipt,Reverse
+RI05,Delivery,AP16,Shipment,Carrier,Transfer custody,Delivery proof,Trace
+RI06,Return,AP04,Case ID,Merchant,Collect item,Credit record,Escalate
+RI07,Ticket,AP12,Seat,Venue,Admit,Scan,Reissue
+RI08,Reservation,AP03,Slot,Operator,Hold capacity,Booking code,Release
+RI09,Appointment,AP11,Time,Practice,Attend,Check-in,Reschedule
+RI10,Hotel,AP03,Room type,Hotel,Provide stay,Allocation,Relocate
+RI11,Travel,AP03,Itinerary,Carrier,Travel,Boarding,Rebook
+RI12,Attendance,AP12,Pass,Promoter,Enter event,Gate log,Refund review
+RI13,Enrollment,AP05,Learner,Registrar,Join class,Roster,Reassign
+RI14,Professional session,AP11,Brief,Practice,Deliver review,Report,Second review
+RI15,Application,AP15,Consent,Employer,Consider candidate,Application ID,Withdraw
+RI16,Paid task,AP09,Work ID,Client,Accept release,Approval,Adjudicate
+RI17,Compensation,AP09,Statement,Payroll,Pay worker,Cleared funds,Reconcile
+RI18,Customer support,AP04,Device revision,Repair shop,Dispatch,Service record,Reopen
+RI19,Membership,AP08,Member ID,Club,Grant rights,Roster,Appeal
+RI20,Business verification,AP14,Entity ID,Registry,Verify seller,Scope record,Suspend
+RI21,Identity,AP07,Role claim,Credential issuer,Verify role,Current grant,Revoke
+RI22,Communication,AP02,Decision ID,Firm,Approve change,Minutes,Reconfirm
+RI23,Accessibility discrepancy,AP03,Dated route,Venue,Correct access facts,Survey,Remove stale preview

@@ -1,0 +1,27 @@
+id,case,application,barrier,simpler_option
+SM01,Independent tailor,AP13,Alteration misunderstanding,Pinned photo
+SM02,Small clothing shop,AP14,Fast stock turnover,Chat catalogue
+SM03,Jeweler,AP13,Reflective finish,Physical sample
+SM04,Furniture workshop,AP01,Clearance dispute,Dimension sketch
+SM05,Repair shop,AP04,Wrong model,Photo tag
+SM06,Tuition centre,AP05,Limited devices,Printed diagram
+SM07,Music teacher,AP05,Audio latency,Recorded exercise
+SM08,Independent instructor,AP05,Preparation burden,Video lesson
+SM09,Craft collective,AP17,Attribution,Curated gallery
+SM10,Small manufacturer,AP02,Tooling mismatch,CAD export
+SM11,Local tour operator,AP03,Outdated routes,Dated map
+SM12,Independent consultant,AP11,Private files,Secure call
+SM13,Freelance designer,AP01,Repeated revision,Shared sketch
+SM14,Local event producer,AP12,Attendance uncertainty,Stream
+SM15,Neighborhood service provider,AP04,Dispatch uncertainty,Phone
+SM16,Traditional artist,AP09,Unlicensed copying,Watermarked folio
+SM17,Regional language educator,AP05,Caption availability,Local audio
+SM18,Home business,AP14,Location exposure,Private order form
+SM19,Family shop,AP14,Unpaid hosting,Catalogue
+SM20,Independent technician,AP04,Compatibility,Serial lookup
+SM21,Skilled joiner,AP13,Incorrect dimensions,Measured template
+SM22,Grower cooperative,AP10,Seasonal scheduling,Paper map
+SM23,Funeral service,AP12,Privacy in shared mourning,Restricted stream
+SM24,Packaging converter,AP13,Fold misalignment,Physical mock-up
+SM25,Inland ferry operator,AP03,Boarding access,Staff confirmation
+SM26,Instrument repairer,AP04,Tone impossible to inspect visually,Local audition

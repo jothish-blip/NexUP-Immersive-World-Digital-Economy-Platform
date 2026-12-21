@@ -1,0 +1,18 @@
+application,scope,asset_work,data,change
+AP01,Candidate,Model survey,Measured plans,Scale
+AP02,Candidate,Assembly author,Supplier drawings,Revision
+AP03,Candidate,Route annotation,Site survey,Access change
+AP04,Candidate,Parts callouts,Catalogue,SKU change
+AP05,Candidate,Scenario logic,Instructor rubric,Outcome drift
+AP06,Omit,Direct access,No separate subsystem,No tenure assumed
+AP07,Omit,Direct access,No separate subsystem,No tenure assumed
+AP08,Omit,Direct access,No separate subsystem,No tenure assumed
+AP09,Candidate,Interactive narrative,Original media,License expiry
+AP10,Candidate,Proposal alternatives,Public map,Consultation close
+AP11,Omit,Direct access,No separate subsystem,No tenure assumed
+AP12,Candidate,Stage cues,Performance rights,Rights window
+AP13,Candidate,Parametric variants,Measurements,Material change
+AP14,Omit,Direct access,No separate subsystem,No tenure assumed
+AP15,Candidate,Job sample,Role brief,Role changes
+AP16,Candidate,Depot annotation,Approved layout,Shift change
+AP17,Candidate,Interpretation,Collection rights,Attribution

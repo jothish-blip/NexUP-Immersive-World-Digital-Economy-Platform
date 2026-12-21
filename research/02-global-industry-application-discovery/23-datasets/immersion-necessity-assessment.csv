@@ -1,0 +1,18 @@
+application,Q1_to_Q6,Q7_alternative,Q8_target,Q9_burden,verdict,Q10_reason
+AP01,YYYYYS,Marked plans or BIM viewer,Fewer late revisions,Survey drift and model labor,B,Joint sightlines can expose conflicting clearances before commitment
+AP02,YYSSSY,CAD viewer or sample,Avoid interface rework,Version control and secrecy,B,Spatial interference matters but standard CAD may tie
+AP03,YSSSYS,Floor map or direct inquiry,Rule out unsuitable visits,Stale dimensions and false assurance,C,Useful only with verified routes and direct booking
+AP04,SYSYNY,Photo chat or service visit,Reduce misidentified parts,Catalogue upkeep,C,A labelled photo may already settle the query
+AP05,SYSYSY,Video or supervised practice,Transfer to a different task,Instruction design and distraction,C,A funded example exists but presence may hurt learning
+AP06,SNNNSN,Site visit and physical sample,Set expectations only,False confidence,F,Touch or actual work determines acceptance
+AP07,NNNNNN,Accessible form or phone,No clear incremental gain,Navigation and private data,E,Receipt and identity checks dominate room presence
+AP08,SYYYSN,Chat or local club,Voluntary continuity,Moderation and network migration,D,Group norms can matter more than geometry
+AP09,YSYSSY,Existing editor or hosted viewer,Reusable licensed experience,Review and compatibility,C,Value depends on author time and repeat distribution
+AP10,YYSSYS,Maps and accessible hearing,More specific objections,Sampling bias and upkeep,C,Exclude no resident who needs written participation
+AP11,NYNSNN,Secure call and documents,Context for unusual disputes,Confidentiality and setup,E,Document trails usually carry the decision
+AP12,SYNYYS,Stream or in-person seat,Collective response,Audio delay and rights,D,A broadcast already serves passive viewers
+AP13,YSSSYS,Samples or annotated photographs,Reduce corrections,Measurement error and capture time,B,Compare constraints before irreversible work. Feel still requires sampling
+AP14,SYSYSN,Shared links and cart,Faster agreement,Social pressure and privacy,D,Only useful if coordination dominates ordering
+AP15,SSNSYS,Job video or paid visit,Identify mismatch,Bias and accessibility,C,Never infer competence from device fluency
+AP16,YYYSNY,Schedule board or route map,Avoid conflicting movements,Rapid obsolescence,C,Only exceptional handoffs justify spatial overhead
+AP17,YSSSYS,Photography and museum visit,Explain hidden relations,Digitization and cultural permissions,B,Useful for inaccessible views if reconstruction uncertainty is visible

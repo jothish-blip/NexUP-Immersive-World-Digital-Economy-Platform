@@ -1,0 +1,18 @@
+id,application,candidate,comparator
+CN01,AP01,Fewer late revisions,Marked plans or BIM viewer
+CN02,AP02,Avoid interface rework,CAD viewer or sample
+CN03,AP03,Rule out unsuitable visits,Floor map or direct inquiry
+CN04,AP04,Reduce misidentified parts,Photo chat or service visit
+CN05,AP05,Transfer to a different task,Video or supervised practice
+CN06,AP06,Set expectations only,Site visit and physical sample
+CN07,AP07,No clear incremental gain,Accessible form or phone
+CN08,AP08,Voluntary continuity,Chat or local club
+CN09,AP09,Reusable licensed experience,Existing editor or hosted viewer
+CN10,AP10,More specific objections,Maps and accessible hearing
+CN11,AP11,Context for unusual disputes,Secure call and documents
+CN12,AP12,Collective response,Stream or in-person seat
+CN13,AP13,Reduce corrections,Samples or annotated photographs
+CN14,AP14,Faster agreement,Shared links and cart
+CN15,AP15,Identify mismatch,Job video or paid visit
+CN16,AP16,Avoid conflicting movements,Schedule board or route map
+CN17,AP17,Explain hidden relations,Photography and museum visit

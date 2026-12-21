@@ -1,0 +1,9 @@
+id,segment,participant,barrier,test,application
+IN01,Metro,Design studio,Model revision cost,Compare CAD handoff,AP01
+IN02,Tier 2,Independent technician,Cataloguing effort,Compare annotated photos,AP04
+IN03,Tier 3,Family merchant,Device sharing,Separate cart from public demo,AP14
+IN04,Small town,Local tutor,Preparation time,Compare narrated clips,AP05
+IN05,Rural,Cooperative,Intermittent network,Offline map then group review,AP10
+IN06,Young worker,First job applicant,Phone ownership and privacy,Accessible workplace preview,AP15
+IN07,Educational institution,Vocational instructor,Assessment validity,Supervised transfer check,AP05
+IN08,Independent professional,Language interpreter,Confidentiality and pay,Compare secure call,AP11

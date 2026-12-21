@@ -1,0 +1,29 @@
+id,role,application,occupation,skill_output,payer,verification,possible_pay_basis,comparator
+WK01,Sales representative,AP14,OC5,Match product variant,Merchant,Order match,Shift plus commission,BL8
+WK02,Support agent,AP04,OC4,Interpret fault description,Service firm,Resolved ticket,Hours,BL8
+WK03,Teacher,AP05,OC2,Explain model,School,Assessed exercise,Salary,UK1
+WK04,Trainer,AP05,OC2,Review rehearsal,Employer,Demonstrated transfer,Session,UK1
+WK05,Tutor,AP05,OC2,Give targeted feedback,Family,Independent solution,Session,OPEN
+WK06,Consultant,AP11,OC2,Analyze brief,Client,Accepted memo,Project,OPEN
+WK07,Receptionist,AP07,OC4,Route inquiries,Venue,Correct referral,Hours,BL8
+WK08,Guide,AP17,OC5,Interpret collection,Museum,Delivered tour,Session,OPEN
+WK09,Event organizer,AP12,OC3,Coordinate attendance,Promoter,Event log,Project,BL10
+WK10,Digital architect,AP01,OC2,Plan room,Institution,Plan accepted,Project,BL4
+WK11,Interior designer,AP13,OC2,Specify finish,Household,Signed sample,Project,BL7
+WK12,3D artist,AP09,OC2,Model asset,Studio,Licensed handoff,License,BL9
+WK13,Application developer,AP09,OC2,Implement interaction,Publisher,Acceptance tests,Milestone,OPEN
+WK14,Simulation creator,AP05,OC2,Author exercise,College,Expert review,Contract,UK1
+WK15,Avatar designer,AP08,OC2,Create expression set,Community,Rights clearance,License,BL9
+WK16,Clothing designer,AP13,OC2,Draft garment,Tailor,Fitting review,Royalty,OPEN
+WK17,Environment builder,AP01,OC3,Prepare scene,Venue,Scale check,Project,BL4
+WK18,Community manager,AP08,OC1,Set member norms,Association,Member feedback,Salary,OPEN
+WK19,Moderator,AP08,OC3,Review abuse,Operator,Appeal audit,Shift,OPEN
+WK20,Translator,AP17,OC2,Localize exhibit,Curator,Language review,Per work,BL11
+WK21,Interpreter,AP10,OC2,Enable multilingual meeting,Agency,Participant confirmation,Hour,BL11
+WK22,Business administrator,AP07,OC4,Reconcile orders,Firm,Matched receipts,Salary,OPEN
+WK23,Property administrator,AP03,OC3,Verify unit access,Landlord,Grant log,Management fee,OPEN
+WK24,Content creator,AP09,OC2,Produce interactive edition,Publisher,Reader acceptance,Revenue share,BL9
+WK25,Entertainer,AP12,OC2,Perform,Organizer,Performance log,Appearance,OPEN
+WK26,Independent adviser,AP11,OC2,Review custom requirements,Client,Signed deliverable,Own practice,OPEN
+WK27,Access reviewer,AP03,OC3,Compare virtual and surveyed path,Venue,Discrepancy log,Visit and report,OPEN
+WK28,Model steward,AP02,OC3,Reconcile outdated versions,Equipment owner,Revision audit,Retainer,BL4

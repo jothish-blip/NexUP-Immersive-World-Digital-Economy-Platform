@@ -1,0 +1,108 @@
+01. Agriculture.|01
+02. Agricultural services.|01
+03. Forestry.|02
+04. Fishing and aquaculture.|03
+05. Mining and extraction.|05-09
+06. Manufacturing.|10-33
+07. Energy production.|35
+08. Electricity and utilities.|35
+09. Water and sanitation.|36-37
+10. Waste management.|38-39
+11. Construction.|41
+12. Architecture.|71
+13. Urban planning.|71
+14. Real estate.|68
+15. Wholesale.|46
+16. Retail.|47
+17. E-commerce.|47
+18. Transportation.|49-51
+19. Logistics.|52
+20. Supply chain management.|52
+21. Automotive.|29
+22. Aviation.|51
+23. Aerospace.|30
+24. Maritime industries.|50
+25. Hotels and accommodation.|55
+26. Restaurants and food services.|56
+27. Tourism.|79
+28. Travel services.|79
+29. Information technology.|62
+30. Software development.|62
+31. Telecommunications.|61
+32. Cloud and digital services.|63
+33. Banking.|64
+34. Financial services.|66
+35. Insurance.|65
+36. Accounting.|69
+37. Taxation.|69
+38. Legal services.|69
+39. Consulting.|70
+40. Professional services.|74
+41. Employment and recruitment.|78
+42. Human resources.|78
+43. Primary education.|85
+44. Secondary education.|85
+45. Higher education.|85
+46. Vocational education.|85
+47. Professional training.|85
+48. Scientific research.|72
+49. Engineering services.|71
+50. Healthcare.|86
+51. Medical education.|85
+52. Medical simulation.|86
+53. Pharmaceutical business operations.|21
+54. Biotechnology business operations.|72
+55. Mental health services.|86
+56. Social care.|88
+57. Government.|84
+58. Public administration.|84
+59. Municipal services.|84
+60. Public safety.|84
+61. Emergency services.|84
+62. Media.|59
+63. Broadcasting.|60
+64. Cinema.|59
+65. Music.|59
+66. Performing arts.|90
+67. Gaming.|58
+68. Interactive entertainment.|90
+69. Sports.|93
+70. Recreation.|93
+71. Fitness.|93
+72. Wellness.|96
+73. Fashion.|74
+74. Clothing.|14
+75. Beauty.|96
+76. Personal care.|96
+77. Consumer electronics.|26
+78. Furniture.|31
+79. Home improvement.|43
+80. Advertising.|73
+81. Marketing.|73
+82. Events.|82
+83. Exhibitions.|82
+84. Conferences.|82
+85. Art.|90
+86. Museums.|91
+87. Cultural heritage.|91
+88. Journalism.|63
+89. Publishing.|58
+90. Creator economy.|90
+91. Social networking.|63
+92. Community organizations.|94
+93. Religious organizations.|94
+94. Charitable organizations.|88
+95. Nonprofit organizations.|94
+96. Environmental services.|39
+97. Sustainability.|38
+98. Accessibility services.|71
+99. Independent professionals.|74
+100. Informal economic activities.|98
+101. Household services.|97
+102. Local and traditional businesses.|95
+103. Small and medium enterprises.|46
+104. Repair and maintenance services.|95
+105. Rental and leasing services.|77
+106. Personal services.|96
+107. Emerging economic activities.|62
+108. Other industries discovered during research.|17

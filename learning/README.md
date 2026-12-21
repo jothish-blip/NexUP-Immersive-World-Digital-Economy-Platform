@@ -1,5 +1,7 @@
 # Founder study framework
 
+[Phase 02 study and assessment · unattempted](../research/02-global-industry-application-discovery/27-founder-study/phase-02-founder-study-guide.md)
+
 [Phase 01 study companion · no progress awarded](../research/01-founder-vision-platform-definition/16-founder-notes/phase-01-founder-study-guide.md)
 
 [Program](../README.md) · [Phase 18](../research/18-founder-study/README.md) · [Progress](progress-tracker.md)

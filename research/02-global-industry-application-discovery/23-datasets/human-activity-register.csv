@@ -1,0 +1,33 @@
+id,objective,application,current_method,frequency_trigger
+HA01,Learn concepts,AP05,Course,lesson
+HA02,Work together,AP01,Meeting,revision
+HA03,Find work,AP15,Job board,vacancy
+HA04,Shop,AP14,Catalogue,purchase
+HA05,Socialize,AP08,Chat,informal
+HA06,Meet friends,AP08,Call,invitation
+HA07,Meet strangers,AP08,Forum,introduction
+HA08,Join community,AP08,Club,meeting
+HA09,Attend institution,AP03,Campus tour,first visit
+HA10,Attend event,AP12,Stream,event
+HA11,Travel,AP03,Guidebook,trip
+HA12,Plan,AP16,Dispatch board,shift
+HA13,Design,AP01,Sketch,approval
+HA14,Create,AP09,Editor,release
+HA15,Practise,AP05,Workshop,exercise
+HA16,Experiment safely,AP05,Supervised model,trial
+HA17,Explore,AP17,Gallery,visit
+HA18,Compare products,AP13,Swatches,order
+HA19,Seek help,AP04,Phone,incident
+HA20,Consult,AP11,Secure call,case
+HA21,Participate in culture,AP17,Museum,exhibition
+HA22,Recreation,AP12,Local play,gathering
+HA23,Manage space,AP03,Property portal,turnover
+HA24,Organize activities,AP16,Calendar,event
+HA25,Collaborate,AP02,CAD,revision
+HA26,Teach,AP05,Classroom,lesson
+HA27,Receive training,AP05,Mentoring,onboarding
+HA28,Manage business,AP07,Ledger,shift
+HA29,Access public services,AP10,Hearing,proposal
+HA30,Personal development,AP05,Self study,practice
+HA31,Leisure,AP08,Video,free time
+HA32,Provide unpaid care,AP06,Home visit,care need

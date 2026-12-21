@@ -1,0 +1,9 @@
+id,capability,applications,classes,division_workflows,dependency,limit,confidence
+CP01,Shared markup,AP01 AP02 AP04 AP10 AP16,157,35,Versioned coordinates,Incorrect scale,Low
+CP02,Accessible wayfinding,AP01 AP03 AP10 AP17,103,28,Dated path,Stale survey,Low
+CP03,Permissioned rooms,AP08 AP12,11,5,Revocable audience,Group abuse,Low
+CP04,Content licensing,AP05 AP09 AP12 AP17,34,14,Rights history,Withdrawal,Low
+CP05,Configuration,AP02 AP13 AP14,106,23,Variant rules,Invalid options,Low
+CP06,Practice feedback,AP05 AP15,15,7,Rubric,Misleading transfer,Low
+CP07,Private handoff,AP03 AP04 AP13 AP14,89,24,Provider receipt,Duplicate action,Low
+CP08,Group coordination,AP08 AP10 AP12 AP14 AP16,90,23,Audience and timing,Network friction,Low

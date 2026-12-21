@@ -1,0 +1,18 @@
+application,scope,participants,interaction,space
+AP01,Candidate,Designer and occupant,Walk a proposed room and mark blocked paths,Building shell
+AP02,Candidate,Engineer and technician,Rotate approved assembly and compare envelopes,Simplified assembly
+AP03,Omit,Direct access,No separate subsystem,No tenure assumed
+AP04,Omit,Direct access,No separate subsystem,No tenure assumed
+AP05,Candidate,Trainee and tutor,Repeat actions and review decisions in a scenario,Practice lab
+AP06,Omit,Direct access,No separate subsystem,No tenure assumed
+AP07,Omit,Direct access,No separate subsystem,No tenure assumed
+AP08,Candidate,Members and facilitator,Return to a group place with shared artifacts,Club room
+AP09,Omit,Direct access,No separate subsystem,No tenure assumed
+AP10,Candidate,Resident and planner,Compare public alternatives and record objections,Public model
+AP11,Omit,Direct access,No separate subsystem,No tenure assumed
+AP12,Candidate,Performer and audience,Stage audience cues in a moderated event,Stage
+AP13,Omit,Direct access,No separate subsystem,No tenure assumed
+AP14,Candidate,Household and seller,Share shortlisted items then leave for private checkout,Shared shelf
+AP15,Omit,Direct access,No separate subsystem,No tenure assumed
+AP16,Candidate,Dispatcher and crew,Plan shared movement and mark custody changes,Transfer area
+AP17,Candidate,Curator and group,Explore an annotated reconstruction together,Exhibition

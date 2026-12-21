@@ -1,0 +1,19 @@
+id,activity,application,return_hypothesis,risk_or_boundary
+SC01,Friendship,AP08,Shared memories,Location privacy
+SC02,Family,AP08,Shared routines,Minor safety
+SC03,Distant partners,AP08,Rituals,Coercive presence
+SC04,Community,AP08,Shared projects,Exclusion
+SC05,Shopping,AP14,Joint approval,Hide cart
+SC06,Learning,AP05,Peer practice,No public grades
+SC07,Entertainment,AP12,Collective response,Crowd abuse
+SC08,Professional network,AP15,Referrals,Credential fraud
+SC09,Club,AP08,Scheduled activities,Gatekeeping
+SC10,Language exchange,AP08,Conversation practice,Voice consent
+SC11,Cultural exchange,AP17,Shared interpretation,Respect custodians
+SC12,Creation,AP09,Coauthor revisions,Attribution
+SC13,Support group,AP11,Continuity,Confidentiality
+SC14,Networking event,AP12,Introductions,Unwanted contact
+SC15,Public discussion,AP10,Participation,Intimidation
+SC16,Hobby group,AP13,Shared projects,Imitation
+SC17,Private celebration,AP12,Occasion,Guest control
+SC18,International team,AP01,Recurring decisions,Time zones

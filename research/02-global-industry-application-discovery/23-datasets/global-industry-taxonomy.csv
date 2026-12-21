@@ -1,0 +1,767 @@
+id,edition,code,activity_scope,parent,level,section,geography,source,inclusions_exclusions_reference,status
+ISA,ISIC Rev.4,A,"Agriculture, forestry and fishing",ROOT,section,A,Global,UN1,See UN2 under A,inventoried
+IS01,ISIC Rev.4,01,"Crop and animal production, hunting and related service activities",ISA,division,A,Global,UN1,See UN2 under 01,inventoried
+IS011,ISIC Rev.4,011,Growing of non-perennial crops,IS01,group,A,Global,UN1,See UN2 under 011,inventoried
+IS0111,ISIC Rev.4,0111,"Growing of cereals (except rice), leguminous crops and oil seeds",IS011,class,A,Global,UN1,UN2 PDF page 80,screened
+IS0112,ISIC Rev.4,0112,Growing of rice,IS011,class,A,Global,UN1,UN2 PDF page 81,screened
+IS0113,ISIC Rev.4,0113,"Growing of vegetables and melons, roots and tubers",IS011,class,A,Global,UN1,UN2 PDF page 81,screened
+IS0114,ISIC Rev.4,0114,Growing of sugar cane,IS011,class,A,Global,UN1,UN2 PDF page 82,screened
+IS0115,ISIC Rev.4,0115,Growing of tobacco,IS011,class,A,Global,UN1,UN2 PDF page 82,screened
+IS0116,ISIC Rev.4,0116,Growing of fibre crops,IS011,class,A,Global,UN1,UN2 PDF page 82,screened
+IS0119,ISIC Rev.4,0119,Growing of other non-perennial crops,IS011,class,A,Global,UN1,UN2 PDF page 83,screened
+IS012,ISIC Rev.4,012,Growing of perennial crops,IS01,group,A,Global,UN1,See UN2 under 012,inventoried
+IS0121,ISIC Rev.4,0121,Growing of grapes,IS012,class,A,Global,UN1,UN2 PDF page 83,screened
+IS0122,ISIC Rev.4,0122,Growing of tropical and subtropical fruits,IS012,class,A,Global,UN1,UN2 PDF page 83,screened
+IS0123,ISIC Rev.4,0123,Growing of citrus fruits,IS012,class,A,Global,UN1,UN2 PDF page 83,screened
+IS0124,ISIC Rev.4,0124,Growing of pome fruits and stone fruits,IS012,class,A,Global,UN1,UN2 PDF page 84,screened
+IS0125,ISIC Rev.4,0125,Growing of other tree and bush fruits and nuts,IS012,class,A,Global,UN1,UN2 PDF page 84,screened
+IS0126,ISIC Rev.4,0126,Growing of oleaginous fruits,IS012,class,A,Global,UN1,UN2 PDF page 84,screened
+IS0127,ISIC Rev.4,0127,Growing of beverage crops,IS012,class,A,Global,UN1,UN2 PDF page 85,screened
+IS0128,ISIC Rev.4,0128,"Growing of spices, aromatic, drug and pharmaceutical crops",IS012,class,A,Global,UN1,UN2 PDF page 82,screened
+IS0129,ISIC Rev.4,0129,Growing of other perennial crops,IS012,class,A,Global,UN1,UN2 PDF page 85,screened
+IS013,ISIC Rev.4,013,Plant propagation,IS01,group,A,Global,UN1,See UN2 under 013,inventoried
+IS0130,ISIC Rev.4,0130,Plant propagation,IS013,class,A,Global,UN1,UN2 PDF page 85,screened
+IS014,ISIC Rev.4,014,Animal production,IS01,group,A,Global,UN1,See UN2 under 014,inventoried
+IS0141,ISIC Rev.4,0141,Raising of cattle and buffaloes,IS014,class,A,Global,UN1,UN2 PDF page 86,screened
+IS0142,ISIC Rev.4,0142,Raising of horses and other equines,IS014,class,A,Global,UN1,UN2 PDF page 86,screened
+IS0143,ISIC Rev.4,0143,Raising of camels and camelids,IS014,class,A,Global,UN1,UN2 PDF page 86,screened
+IS0144,ISIC Rev.4,0144,Raising of sheep and goats,IS014,class,A,Global,UN1,UN2 PDF page 86,screened
+IS0145,ISIC Rev.4,0145,Raising of swine/pigs,IS014,class,A,Global,UN1,UN2 PDF page 87,screened
+IS0146,ISIC Rev.4,0146,Raising of poultry,IS014,class,A,Global,UN1,UN2 PDF page 87,screened
+IS0149,ISIC Rev.4,0149,Raising of other animals,IS014,class,A,Global,UN1,UN2 PDF page 87,screened
+IS015,ISIC Rev.4,015,Mixed farming,IS01,group,A,Global,UN1,See UN2 under 015,inventoried
+IS0150,ISIC Rev.4,0150,Mixed farming,IS015,class,A,Global,UN1,UN2 PDF page 87,screened
+IS016,ISIC Rev.4,016,Support activities to agriculture and post-harvest crop activities,IS01,group,A,Global,UN1,See UN2 under 016,inventoried
+IS0161,ISIC Rev.4,0161,Support activities for crop production,IS016,class,A,Global,UN1,UN2 PDF page 88,screened
+IS0162,ISIC Rev.4,0162,Support activities for animal production,IS016,class,A,Global,UN1,UN2 PDF page 88,screened
+IS0163,ISIC Rev.4,0163,Post-harvest crop activities,IS016,class,A,Global,UN1,UN2 PDF page 89,screened
+IS0164,ISIC Rev.4,0164,Seed processing for propagation,IS016,class,A,Global,UN1,UN2 PDF page 89,screened
+IS017,ISIC Rev.4,017,"Hunting, trapping and related service activities",IS01,group,A,Global,UN1,See UN2 under 017,inventoried
+IS0170,ISIC Rev.4,0170,"Hunting, trapping and related service activities",IS017,class,A,Global,UN1,UN2 PDF page 89,screened
+IS02,ISIC Rev.4,02,Forestry and logging,ISA,division,A,Global,UN1,See UN2 under 02,inventoried
+IS021,ISIC Rev.4,021,Silviculture and other forestry activities,IS02,group,A,Global,UN1,See UN2 under 021,inventoried
+IS0210,ISIC Rev.4,0210,Silviculture and other forestry activities,IS021,class,A,Global,UN1,UN2 PDF page 90,screened
+IS022,ISIC Rev.4,022,Logging,IS02,group,A,Global,UN1,See UN2 under 022,inventoried
+IS0220,ISIC Rev.4,0220,Logging,IS022,class,A,Global,UN1,UN2 PDF page 90,screened
+IS023,ISIC Rev.4,023,Gathering of non-wood forest products,IS02,group,A,Global,UN1,See UN2 under 023,inventoried
+IS0230,ISIC Rev.4,0230,Gathering of non-wood forest products,IS023,class,A,Global,UN1,UN2 PDF page 91,screened
+IS024,ISIC Rev.4,024,Support services to forestry,IS02,group,A,Global,UN1,See UN2 under 024,inventoried
+IS0240,ISIC Rev.4,0240,Support services to forestry,IS024,class,A,Global,UN1,UN2 PDF page 91,screened
+IS03,ISIC Rev.4,03,Fishing and aquaculture,ISA,division,A,Global,UN1,See UN2 under 03,inventoried
+IS031,ISIC Rev.4,031,Fishing,IS03,group,A,Global,UN1,See UN2 under 031,inventoried
+IS0311,ISIC Rev.4,0311,Marine fishing,IS031,class,A,Global,UN1,UN2 PDF page 92,screened
+IS0312,ISIC Rev.4,0312,Freshwater fishing,IS031,class,A,Global,UN1,UN2 PDF page 93,screened
+IS032,ISIC Rev.4,032,Aquaculture,IS03,group,A,Global,UN1,See UN2 under 032,inventoried
+IS0321,ISIC Rev.4,0321,Marine aquaculture,IS032,class,A,Global,UN1,UN2 PDF page 93,screened
+IS0322,ISIC Rev.4,0322,Freshwater aquaculture,IS032,class,A,Global,UN1,UN2 PDF page 93,screened
+ISB,ISIC Rev.4,B,Mining and quarrying,ROOT,section,B,Global,UN1,See UN2 under B,inventoried
+IS05,ISIC Rev.4,05,Mining of coal and lignite,ISB,division,B,Global,UN1,See UN2 under 05,inventoried
+IS051,ISIC Rev.4,051,Mining of hard coal,IS05,group,B,Global,UN1,See UN2 under 051,inventoried
+IS0510,ISIC Rev.4,0510,Mining of hard coal,IS051,class,B,Global,UN1,UN2 PDF page 94,screened
+IS052,ISIC Rev.4,052,Mining of lignite,IS05,group,B,Global,UN1,See UN2 under 052,inventoried
+IS0520,ISIC Rev.4,0520,Mining of lignite,IS052,class,B,Global,UN1,UN2 PDF page 95,screened
+IS06,ISIC Rev.4,06,Extraction of crude petroleum and natural gas,ISB,division,B,Global,UN1,See UN2 under 06,inventoried
+IS061,ISIC Rev.4,061,Extraction of crude petroleum,IS06,group,B,Global,UN1,See UN2 under 061,inventoried
+IS0610,ISIC Rev.4,0610,Extraction of crude petroleum,IS061,class,B,Global,UN1,UN2 PDF page 96,screened
+IS062,ISIC Rev.4,062,Extraction of natural gas,IS06,group,B,Global,UN1,See UN2 under 062,inventoried
+IS0620,ISIC Rev.4,0620,Extraction of natural gas,IS062,class,B,Global,UN1,UN2 PDF page 96,screened
+IS07,ISIC Rev.4,07,Mining of metal ores,ISB,division,B,Global,UN1,See UN2 under 07,inventoried
+IS071,ISIC Rev.4,071,Mining of iron ores,IS07,group,B,Global,UN1,See UN2 under 071,inventoried
+IS0710,ISIC Rev.4,0710,Mining of iron ores,IS071,class,B,Global,UN1,UN2 PDF page 97,screened
+IS072,ISIC Rev.4,072,Mining of non-ferrous metal ores,IS07,group,B,Global,UN1,See UN2 under 072,inventoried
+IS0721,ISIC Rev.4,0721,Mining of uranium and thorium ores,IS072,class,B,Global,UN1,UN2 PDF page 97,screened
+IS0729,ISIC Rev.4,0729,Mining of other non-ferrous metal ores,IS072,class,B,Global,UN1,UN2 PDF page 97,screened
+IS08,ISIC Rev.4,08,Other mining and quarrying,ISB,division,B,Global,UN1,See UN2 under 08,inventoried
+IS081,ISIC Rev.4,081,"Quarrying of stone, sand and clay",IS08,group,B,Global,UN1,See UN2 under 081,inventoried
+IS0810,ISIC Rev.4,0810,"Quarrying of stone, sand and clay",IS081,class,B,Global,UN1,UN2 PDF page 97,screened
+IS089,ISIC Rev.4,089,Mining and quarrying n.e.c.,IS08,group,B,Global,UN1,See UN2 under 089,inventoried
+IS0891,ISIC Rev.4,0891,Mining of chemical and fertilizer minerals,IS089,class,B,Global,UN1,UN2 PDF page 98,screened
+IS0892,ISIC Rev.4,0892,Extraction of peat,IS089,class,B,Global,UN1,UN2 PDF page 98,screened
+IS0893,ISIC Rev.4,0893,Extraction of salt,IS089,class,B,Global,UN1,UN2 PDF page 98,screened
+IS0899,ISIC Rev.4,0899,Other mining and quarrying n.e.c.,IS089,class,B,Global,UN1,UN2 PDF page 99,screened
+IS09,ISIC Rev.4,09,Mining support service activities,ISB,division,B,Global,UN1,See UN2 under 09,inventoried
+IS091,ISIC Rev.4,091,Support activities for petroleum and natural gas extraction,IS09,group,B,Global,UN1,See UN2 under 091,inventoried
+IS0910,ISIC Rev.4,0910,Support activities for petroleum and natural gas extraction,IS091,class,B,Global,UN1,UN2 PDF page 99,screened
+IS099,ISIC Rev.4,099,Support activities for other mining and quarrying,IS09,group,B,Global,UN1,See UN2 under 099,inventoried
+IS0990,ISIC Rev.4,0990,Support activities for other mining and quarrying,IS099,class,B,Global,UN1,UN2 PDF page 100,screened
+ISC,ISIC Rev.4,C,Manufacturing,ROOT,section,C,Global,UN1,See UN2 under C,inventoried
+IS10,ISIC Rev.4,10,Manufacture of food products,ISC,division,C,Global,UN1,See UN2 under 10,inventoried
+IS101,ISIC Rev.4,101,Processing and preserving of meat,IS10,group,C,Global,UN1,See UN2 under 101,inventoried
+IS1010,ISIC Rev.4,1010,Processing and preserving of meat,IS101,class,C,Global,UN1,UN2 PDF page 102,screened
+IS102,ISIC Rev.4,102,"Processing and preserving of fish, crustaceans and molluscs",IS10,group,C,Global,UN1,See UN2 under 102,inventoried
+IS1020,ISIC Rev.4,1020,"Processing and preserving of fish, crustaceans and molluscs",IS102,class,C,Global,UN1,UN2 PDF page 92,screened
+IS103,ISIC Rev.4,103,Processing and preserving of fruit and vegetables,IS10,group,C,Global,UN1,See UN2 under 103,inventoried
+IS1030,ISIC Rev.4,1030,Processing and preserving of fruit and vegetables,IS103,class,C,Global,UN1,UN2 PDF page 103,screened
+IS104,ISIC Rev.4,104,Manufacture of vegetable and animal oils and fats,IS10,group,C,Global,UN1,See UN2 under 104,inventoried
+IS1040,ISIC Rev.4,1040,Manufacture of vegetable and animal oils and fats,IS104,class,C,Global,UN1,UN2 PDF page 104,screened
+IS105,ISIC Rev.4,105,Manufacture of dairy products,IS10,group,C,Global,UN1,See UN2 under 105,inventoried
+IS1050,ISIC Rev.4,1050,Manufacture of dairy products,IS105,class,C,Global,UN1,UN2 PDF page 104,screened
+IS106,ISIC Rev.4,106,"Manufacture of grain mill products, starches and starch products",IS10,group,C,Global,UN1,See UN2 under 106,inventoried
+IS1061,ISIC Rev.4,1061,Manufacture of grain mill products,IS106,class,C,Global,UN1,UN2 PDF page 105,screened
+IS1062,ISIC Rev.4,1062,Manufacture of starches and starch products,IS106,class,C,Global,UN1,UN2 PDF page 105,screened
+IS107,ISIC Rev.4,107,Manufacture of other food products,IS10,group,C,Global,UN1,See UN2 under 107,inventoried
+IS1071,ISIC Rev.4,1071,Manufacture of bakery products,IS107,class,C,Global,UN1,UN2 PDF page 106,screened
+IS1072,ISIC Rev.4,1072,Manufacture of sugar,IS107,class,C,Global,UN1,UN2 PDF page 106,screened
+IS1073,ISIC Rev.4,1073,"Manufacture of cocoa, chocolate and sugar confectionery",IS107,class,C,Global,UN1,UN2 PDF page 106,screened
+IS1074,ISIC Rev.4,1074,"Manufacture of macaroni, noodles, couscous and similar farinaceous products",IS107,class,C,Global,UN1,UN2 PDF page 107,screened
+IS1075,ISIC Rev.4,1075,Manufacture of prepared meals and dishes,IS107,class,C,Global,UN1,UN2 PDF page 107,screened
+IS1079,ISIC Rev.4,1079,Manufacture of other food products n.e.c.,IS107,class,C,Global,UN1,UN2 PDF page 107,screened
+IS108,ISIC Rev.4,108,Manufacture of prepared animal feeds,IS10,group,C,Global,UN1,See UN2 under 108,inventoried
+IS1080,ISIC Rev.4,1080,Manufacture of prepared animal feeds,IS108,class,C,Global,UN1,UN2 PDF page 108,screened
+IS11,ISIC Rev.4,11,Manufacture of beverages,ISC,division,C,Global,UN1,See UN2 under 11,inventoried
+IS110,ISIC Rev.4,110,Manufacture of beverages,IS11,group,C,Global,UN1,See UN2 under 110,inventoried
+IS1101,ISIC Rev.4,1101,"Distilling, rectifying and blending of spirits",IS110,class,C,Global,UN1,UN2 PDF page 109,screened
+IS1102,ISIC Rev.4,1102,Manufacture of wines,IS110,class,C,Global,UN1,UN2 PDF page 109,screened
+IS1103,ISIC Rev.4,1103,Manufacture of malt liquors and malt,IS110,class,C,Global,UN1,UN2 PDF page 109,screened
+IS1104,ISIC Rev.4,1104,Manufacture of soft drinks; production of mineral waters and other bottled waters,IS110,class,C,Global,UN1,UN2 PDF page 110,screened
+IS12,ISIC Rev.4,12,Manufacture of tobacco products,ISC,division,C,Global,UN1,See UN2 under 12,inventoried
+IS120,ISIC Rev.4,120,Manufacture of tobacco products,IS12,group,C,Global,UN1,See UN2 under 120,inventoried
+IS1200,ISIC Rev.4,1200,Manufacture of tobacco products,IS120,class,C,Global,UN1,UN2 PDF page 110,screened
+IS13,ISIC Rev.4,13,Manufacture of textiles,ISC,division,C,Global,UN1,See UN2 under 13,inventoried
+IS131,ISIC Rev.4,131,"Spinning, weaving and finishing of textiles",IS13,group,C,Global,UN1,See UN2 under 131,inventoried
+IS1311,ISIC Rev.4,1311,Preparation and spinning of textile fibres,IS131,class,C,Global,UN1,UN2 PDF page 111,screened
+IS1312,ISIC Rev.4,1312,Weaving of textiles,IS131,class,C,Global,UN1,UN2 PDF page 111,screened
+IS1313,ISIC Rev.4,1313,Finishing of textiles,IS131,class,C,Global,UN1,UN2 PDF page 112,screened
+IS139,ISIC Rev.4,139,Manufacture of other textiles,IS13,group,C,Global,UN1,See UN2 under 139,inventoried
+IS1391,ISIC Rev.4,1391,Manufacture of knitted and crocheted fabrics,IS139,class,C,Global,UN1,UN2 PDF page 112,screened
+IS1392,ISIC Rev.4,1392,"Manufacture of made-up textile articles, except apparel",IS139,class,C,Global,UN1,UN2 PDF page 112,screened
+IS1393,ISIC Rev.4,1393,Manufacture of carpets and rugs,IS139,class,C,Global,UN1,UN2 PDF page 113,screened
+IS1394,ISIC Rev.4,1394,"Manufacture of cordage, rope, twine and netting",IS139,class,C,Global,UN1,UN2 PDF page 113,screened
+IS1399,ISIC Rev.4,1399,Manufacture of other textiles n.e.c.,IS139,class,C,Global,UN1,UN2 PDF page 113,screened
+IS14,ISIC Rev.4,14,Manufacture of wearing apparel,ISC,division,C,Global,UN1,See UN2 under 14,inventoried
+IS141,ISIC Rev.4,141,"Manufacture of wearing apparel, except fur apparel",IS14,group,C,Global,UN1,See UN2 under 141,inventoried
+IS1410,ISIC Rev.4,1410,"Manufacture of wearing apparel, except fur apparel",IS141,class,C,Global,UN1,UN2 PDF page 114,screened
+IS142,ISIC Rev.4,142,Manufacture of articles of fur,IS14,group,C,Global,UN1,See UN2 under 142,inventoried
+IS1420,ISIC Rev.4,1420,Manufacture of articles of fur,IS142,class,C,Global,UN1,UN2 PDF page 115,screened
+IS143,ISIC Rev.4,143,Manufacture of knitted and crocheted apparel,IS14,group,C,Global,UN1,See UN2 under 143,inventoried
+IS1430,ISIC Rev.4,1430,Manufacture of knitted and crocheted apparel,IS143,class,C,Global,UN1,UN2 PDF page 116,screened
+IS15,ISIC Rev.4,15,Manufacture of leather and related products,ISC,division,C,Global,UN1,See UN2 under 15,inventoried
+IS151,ISIC Rev.4,151,"Tanning and dressing of leather; manufacture of luggage, handbags, saddlery and harness; dressing and dyeing of fur",IS15,group,C,Global,UN1,See UN2 under 151,inventoried
+IS1511,ISIC Rev.4,1511,Tanning and dressing of leather; dressing and dyeing of fur,IS151,class,C,Global,UN1,UN2 PDF page 116,screened
+IS1512,ISIC Rev.4,1512,"Manufacture of luggage, handbags and the like, saddlery and harness",IS151,class,C,Global,UN1,UN2 PDF page 116,screened
+IS152,ISIC Rev.4,152,Manufacture of footwear,IS15,group,C,Global,UN1,See UN2 under 152,inventoried
+IS1520,ISIC Rev.4,1520,Manufacture of footwear,IS152,class,C,Global,UN1,UN2 PDF page 117,screened
+IS16,ISIC Rev.4,16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",ISC,division,C,Global,UN1,See UN2 under 16,inventoried
+IS161,ISIC Rev.4,161,Sawmilling and planing of wood,IS16,group,C,Global,UN1,See UN2 under 161,inventoried
+IS1610,ISIC Rev.4,1610,Sawmilling and planing of wood,IS161,class,C,Global,UN1,UN2 PDF page 118,screened
+IS162,ISIC Rev.4,162,"Manufacture of products of wood, cork, straw and plaiting materials",IS16,group,C,Global,UN1,See UN2 under 162,inventoried
+IS1621,ISIC Rev.4,1621,Manufacture of veneer sheets and wood-based panels,IS162,class,C,Global,UN1,UN2 PDF page 118,screened
+IS1622,ISIC Rev.4,1622,Manufacture of builders' carpentry and joinery,IS162,class,C,Global,UN1,UN2 PDF page 118,screened
+IS1623,ISIC Rev.4,1623,Manufacture of wooden containers,IS162,class,C,Global,UN1,UN2 PDF page 119,screened
+IS1629,ISIC Rev.4,1629,"Manufacture of other products of wood; manufacture of articles of cork, straw and plaiting materials",IS162,class,C,Global,UN1,UN2 PDF page 119,screened
+IS17,ISIC Rev.4,17,Manufacture of paper and paper products,ISC,division,C,Global,UN1,See UN2 under 17,inventoried
+IS170,ISIC Rev.4,170,Manufacture of paper and paper products,IS17,group,C,Global,UN1,See UN2 under 170,inventoried
+IS1701,ISIC Rev.4,1701,"Manufacture of pulp, paper and paperboard",IS170,class,C,Global,UN1,UN2 PDF page 120,screened
+IS1702,ISIC Rev.4,1702,Manufacture of corrugated paper and paperboard and of containers of paper and paperboard,IS170,class,C,Global,UN1,UN2 PDF page 121,screened
+IS1709,ISIC Rev.4,1709,Manufacture of other articles of paper and paperboard,IS170,class,C,Global,UN1,UN2 PDF page 114,screened
+IS18,ISIC Rev.4,18,Printing and reproduction of recorded media,ISC,division,C,Global,UN1,See UN2 under 18,inventoried
+IS181,ISIC Rev.4,181,Printing and service activities related to printing,IS18,group,C,Global,UN1,See UN2 under 181,inventoried
+IS1811,ISIC Rev.4,1811,Printing,IS181,class,C,Global,UN1,UN2 PDF page 122,screened
+IS1812,ISIC Rev.4,1812,Service activities related to printing,IS181,class,C,Global,UN1,UN2 PDF page 123,screened
+IS182,ISIC Rev.4,182,Reproduction of recorded media,IS18,group,C,Global,UN1,See UN2 under 182,inventoried
+IS1820,ISIC Rev.4,1820,Reproduction of recorded media,IS182,class,C,Global,UN1,UN2 PDF page 123,screened
+IS19,ISIC Rev.4,19,Manufacture of coke and refined petroleum products,ISC,division,C,Global,UN1,See UN2 under 19,inventoried
+IS191,ISIC Rev.4,191,Manufacture of coke oven products,IS19,group,C,Global,UN1,See UN2 under 191,inventoried
+IS1910,ISIC Rev.4,1910,Manufacture of coke oven products,IS191,class,C,Global,UN1,UN2 PDF page 124,screened
+IS192,ISIC Rev.4,192,Manufacture of refined petroleum products,IS19,group,C,Global,UN1,See UN2 under 192,inventoried
+IS1920,ISIC Rev.4,1920,Manufacture of refined petroleum products,IS192,class,C,Global,UN1,UN2 PDF page 124,screened
+IS20,ISIC Rev.4,20,Manufacture of chemicals and chemical products,ISC,division,C,Global,UN1,See UN2 under 20,inventoried
+IS201,ISIC Rev.4,201,"Manufacture of basic chemicals, fertilizers and nitrogen compounds, plastics and synthetic rubber in primary forms",IS20,group,C,Global,UN1,See UN2 under 201,inventoried
+IS2011,ISIC Rev.4,2011,Manufacture of basic chemicals,IS201,class,C,Global,UN1,UN2 PDF page 125,screened
+IS2012,ISIC Rev.4,2012,Manufacture of fertilizers and nitrogen compounds,IS201,class,C,Global,UN1,UN2 PDF page 126,screened
+IS2013,ISIC Rev.4,2013,Manufacture of plastics and synthetic rubber in primary forms,IS201,class,C,Global,UN1,UN2 PDF page 126,screened
+IS202,ISIC Rev.4,202,Manufacture of other chemical products,IS20,group,C,Global,UN1,See UN2 under 202,inventoried
+IS2021,ISIC Rev.4,2021,Manufacture of pesticides and other agrochemical products,IS202,class,C,Global,UN1,UN2 PDF page 127,screened
+IS2022,ISIC Rev.4,2022,"Manufacture of paints, varnishes and similar coatings, printing ink and mastics",IS202,class,C,Global,UN1,UN2 PDF page 127,screened
+IS2023,ISIC Rev.4,2023,"Manufacture of soap and detergents, cleaning and polishing preparations, perfumes and toilet preparations",IS202,class,C,Global,UN1,UN2 PDF page 127,screened
+IS2029,ISIC Rev.4,2029,Manufacture of other chemical products n.e.c.,IS202,class,C,Global,UN1,UN2 PDF page 128,screened
+IS203,ISIC Rev.4,203,Manufacture of man-made fibres,IS20,group,C,Global,UN1,See UN2 under 203,inventoried
+IS2030,ISIC Rev.4,2030,Manufacture of man-made fibres,IS203,class,C,Global,UN1,UN2 PDF page 129,screened
+IS21,ISIC Rev.4,21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,ISC,division,C,Global,UN1,See UN2 under 21,inventoried
+IS210,ISIC Rev.4,210,"Manufacture of pharmaceuticals, medicinal chemical and botanical products",IS21,group,C,Global,UN1,See UN2 under 210,inventoried
+IS2100,ISIC Rev.4,2100,"Manufacture of pharmaceuticals, medicinal chemical and botanical products",IS210,class,C,Global,UN1,UN2 PDF page 130,screened
+IS22,ISIC Rev.4,22,Manufacture of rubber and plastics products,ISC,division,C,Global,UN1,See UN2 under 22,inventoried
+IS221,ISIC Rev.4,221,Manufacture of rubber products,IS22,group,C,Global,UN1,See UN2 under 221,inventoried
+IS2211,ISIC Rev.4,2211,Manufacture of rubber tyres and tubes; retreading and rebuilding of rubber tyres,IS221,class,C,Global,UN1,UN2 PDF page 130,screened
+IS2219,ISIC Rev.4,2219,Manufacture of other rubber products,IS221,class,C,Global,UN1,UN2 PDF page 131,screened
+IS222,ISIC Rev.4,222,Manufacture of plastics products,IS22,group,C,Global,UN1,See UN2 under 222,inventoried
+IS2220,ISIC Rev.4,2220,Manufacture of plastics products,IS222,class,C,Global,UN1,UN2 PDF page 132,screened
+IS23,ISIC Rev.4,23,Manufacture of other non-metallic mineral products,ISC,division,C,Global,UN1,See UN2 under 23,inventoried
+IS231,ISIC Rev.4,231,Manufacture of glass and glass products,IS23,group,C,Global,UN1,See UN2 under 231,inventoried
+IS2310,ISIC Rev.4,2310,Manufacture of glass and glass products,IS231,class,C,Global,UN1,UN2 PDF page 133,screened
+IS239,ISIC Rev.4,239,Manufacture of non-metallic mineral products n.e.c.,IS23,group,C,Global,UN1,See UN2 under 239,inventoried
+IS2391,ISIC Rev.4,2391,Manufacture of refractory products,IS239,class,C,Global,UN1,UN2 PDF page 133,screened
+IS2392,ISIC Rev.4,2392,Manufacture of clay building materials,IS239,class,C,Global,UN1,UN2 PDF page 134,screened
+IS2393,ISIC Rev.4,2393,Manufacture of other porcelain and ceramic products,IS239,class,C,Global,UN1,UN2 PDF page 134,screened
+IS2394,ISIC Rev.4,2394,"Manufacture of cement, lime and plaster",IS239,class,C,Global,UN1,UN2 PDF page 134,screened
+IS2395,ISIC Rev.4,2395,"Manufacture of articles of concrete, cement and plaster",IS239,class,C,Global,UN1,UN2 PDF page 135,screened
+IS2396,ISIC Rev.4,2396,"Cutting, shaping and finishing of stone",IS239,class,C,Global,UN1,UN2 PDF page 135,screened
+IS2399,ISIC Rev.4,2399,Manufacture of other non-metallic mineral products n.e.c.,IS239,class,C,Global,UN1,UN2 PDF page 135,screened
+IS24,ISIC Rev.4,24,Manufacture of basic metals,ISC,division,C,Global,UN1,See UN2 under 24,inventoried
+IS241,ISIC Rev.4,241,Manufacture of basic iron and steel,IS24,group,C,Global,UN1,See UN2 under 241,inventoried
+IS2410,ISIC Rev.4,2410,Manufacture of basic iron and steel,IS241,class,C,Global,UN1,UN2 PDF page 136,screened
+IS242,ISIC Rev.4,242,Manufacture of basic precious and other non-ferrous metals,IS24,group,C,Global,UN1,See UN2 under 242,inventoried
+IS2420,ISIC Rev.4,2420,Manufacture of basic precious and other non-ferrous metals,IS242,class,C,Global,UN1,UN2 PDF page 137,screened
+IS243,ISIC Rev.4,243,Casting of metals,IS24,group,C,Global,UN1,See UN2 under 243,inventoried
+IS2431,ISIC Rev.4,2431,Casting of iron and steel,IS243,class,C,Global,UN1,UN2 PDF page 138,screened
+IS2432,ISIC Rev.4,2432,Casting of non-ferrous metals,IS243,class,C,Global,UN1,UN2 PDF page 139,screened
+IS25,ISIC Rev.4,25,"Manufacture of fabricated metal products, except machinery and equipment",ISC,division,C,Global,UN1,See UN2 under 25,inventoried
+IS251,ISIC Rev.4,251,"Manufacture of structural metal products, tanks, reservoirs and steam generators",IS25,group,C,Global,UN1,See UN2 under 251,inventoried
+IS2511,ISIC Rev.4,2511,Manufacture of structural metal products,IS251,class,C,Global,UN1,UN2 PDF page 139,screened
+IS2512,ISIC Rev.4,2512,"Manufacture of tanks, reservoirs and containers of metal",IS251,class,C,Global,UN1,UN2 PDF page 139,screened
+IS2513,ISIC Rev.4,2513,"Manufacture of steam generators, except central heating hot water boilers",IS251,class,C,Global,UN1,UN2 PDF page 140,screened
+IS252,ISIC Rev.4,252,Manufacture of weapons and ammunition,IS25,group,C,Global,UN1,See UN2 under 252,inventoried
+IS2520,ISIC Rev.4,2520,Manufacture of weapons and ammunition,IS252,class,C,Global,UN1,UN2 PDF page 140,screened
+IS259,ISIC Rev.4,259,Manufacture of other fabricated metal products; metalworking service activities,IS25,group,C,Global,UN1,See UN2 under 259,inventoried
+IS2591,ISIC Rev.4,2591,"Forging, pressing, stamping and roll-forming of metal; powder metallurgy",IS259,class,C,Global,UN1,UN2 PDF page 141,screened
+IS2592,ISIC Rev.4,2592,Treatment and coating of metals; machining,IS259,class,C,Global,UN1,UN2 PDF page 141,screened
+IS2593,ISIC Rev.4,2593,"Manufacture of cutlery, hand tools and general hardware",IS259,class,C,Global,UN1,UN2 PDF page 141,screened
+IS2599,ISIC Rev.4,2599,Manufacture of other fabricated metal products n.e.c.,IS259,class,C,Global,UN1,UN2 PDF page 142,screened
+IS26,ISIC Rev.4,26,"Manufacture of computer, electronic and optical products",ISC,division,C,Global,UN1,See UN2 under 26,inventoried
+IS261,ISIC Rev.4,261,Manufacture of electronic components and boards,IS26,group,C,Global,UN1,See UN2 under 261,inventoried
+IS2610,ISIC Rev.4,2610,Manufacture of electronic components and boards,IS261,class,C,Global,UN1,UN2 PDF page 143,screened
+IS262,ISIC Rev.4,262,Manufacture of computers and peripheral equipment,IS26,group,C,Global,UN1,See UN2 under 262,inventoried
+IS2620,ISIC Rev.4,2620,Manufacture of computers and peripheral equipment,IS262,class,C,Global,UN1,UN2 PDF page 144,screened
+IS263,ISIC Rev.4,263,Manufacture of communication equipment,IS26,group,C,Global,UN1,See UN2 under 263,inventoried
+IS2630,ISIC Rev.4,2630,Manufacture of communication equipment,IS263,class,C,Global,UN1,UN2 PDF page 145,screened
+IS264,ISIC Rev.4,264,Manufacture of consumer electronics,IS26,group,C,Global,UN1,See UN2 under 264,inventoried
+IS2640,ISIC Rev.4,2640,Manufacture of consumer electronics,IS264,class,C,Global,UN1,UN2 PDF page 146,screened
+IS265,ISIC Rev.4,265,"Manufacture of measuring, testing, navigating and control equipment; watches and clocks",IS26,group,C,Global,UN1,See UN2 under 265,inventoried
+IS2651,ISIC Rev.4,2651,"Manufacture of measuring, testing, navigating and control equipment",IS265,class,C,Global,UN1,UN2 PDF page 147,screened
+IS2652,ISIC Rev.4,2652,Manufacture of watches and clocks,IS265,class,C,Global,UN1,UN2 PDF page 148,screened
+IS266,ISIC Rev.4,266,"Manufacture of irradiation, electromedical and electrotherapeutic equipment",IS26,group,C,Global,UN1,See UN2 under 266,inventoried
+IS2660,ISIC Rev.4,2660,"Manufacture of irradiation, electromedical and electrotherapeutic equipment",IS266,class,C,Global,UN1,UN2 PDF page 148,screened
+IS267,ISIC Rev.4,267,Manufacture of optical instruments and photographic equipment,IS26,group,C,Global,UN1,See UN2 under 267,inventoried
+IS2670,ISIC Rev.4,2670,Manufacture of optical instruments and photographic equipment,IS267,class,C,Global,UN1,UN2 PDF page 149,screened
+IS268,ISIC Rev.4,268,Manufacture of magnetic and optical media,IS26,group,C,Global,UN1,See UN2 under 268,inventoried
+IS2680,ISIC Rev.4,2680,Manufacture of magnetic and optical media,IS268,class,C,Global,UN1,UN2 PDF page 150,screened
+IS27,ISIC Rev.4,27,Manufacture of electrical equipment,ISC,division,C,Global,UN1,See UN2 under 27,inventoried
+IS271,ISIC Rev.4,271,"Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus",IS27,group,C,Global,UN1,See UN2 under 271,inventoried
+IS2710,ISIC Rev.4,2710,"Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus",IS271,class,C,Global,UN1,UN2 PDF page 150,screened
+IS272,ISIC Rev.4,272,Manufacture of batteries and accumulators,IS27,group,C,Global,UN1,See UN2 under 272,inventoried
+IS2720,ISIC Rev.4,2720,Manufacture of batteries and accumulators,IS272,class,C,Global,UN1,UN2 PDF page 151,screened
+IS273,ISIC Rev.4,273,Manufacture of wiring and wiring devices,IS27,group,C,Global,UN1,See UN2 under 273,inventoried
+IS2731,ISIC Rev.4,2731,Manufacture of fibre optic cables,IS273,class,C,Global,UN1,UN2 PDF page 151,screened
+IS2732,ISIC Rev.4,2732,Manufacture of other electronic and electric wires and cables,IS273,class,C,Global,UN1,UN2 PDF page 152,screened
+IS2733,ISIC Rev.4,2733,Manufacture of wiring devices,IS273,class,C,Global,UN1,UN2 PDF page 152,screened
+IS274,ISIC Rev.4,274,Manufacture of electric lighting equipment,IS27,group,C,Global,UN1,See UN2 under 274,inventoried
+IS2740,ISIC Rev.4,2740,Manufacture of electric lighting equipment,IS274,class,C,Global,UN1,UN2 PDF page 152,screened
+IS275,ISIC Rev.4,275,Manufacture of domestic appliances,IS27,group,C,Global,UN1,See UN2 under 275,inventoried
+IS2750,ISIC Rev.4,2750,Manufacture of domestic appliances,IS275,class,C,Global,UN1,UN2 PDF page 153,screened
+IS279,ISIC Rev.4,279,Manufacture of other electrical equipment,IS27,group,C,Global,UN1,See UN2 under 279,inventoried
+IS2790,ISIC Rev.4,2790,Manufacture of other electrical equipment,IS279,class,C,Global,UN1,UN2 PDF page 154,screened
+IS28,ISIC Rev.4,28,Manufacture of machinery and equipment n.e.c.,ISC,division,C,Global,UN1,See UN2 under 28,inventoried
+IS281,ISIC Rev.4,281,Manufacture of general-purpose machinery,IS28,group,C,Global,UN1,See UN2 under 281,inventoried
+IS2811,ISIC Rev.4,2811,"Manufacture of engines and turbines, except aircraft, vehicle and cycle engines",IS281,class,C,Global,UN1,UN2 PDF page 156,screened
+IS2812,ISIC Rev.4,2812,Manufacture of fluid power equipment,IS281,class,C,Global,UN1,UN2 PDF page 156,screened
+IS2813,ISIC Rev.4,2813,"Manufacture of other pumps, compressors, taps and valves",IS281,class,C,Global,UN1,UN2 PDF page 156,screened
+IS2814,ISIC Rev.4,2814,"Manufacture of bearings, gears, gearing and driving elements",IS281,class,C,Global,UN1,UN2 PDF page 157,screened
+IS2815,ISIC Rev.4,2815,"Manufacture of ovens, furnaces and furnace burners",IS281,class,C,Global,UN1,UN2 PDF page 157,screened
+IS2816,ISIC Rev.4,2816,Manufacture of lifting and handling equipment,IS281,class,C,Global,UN1,UN2 PDF page 158,screened
+IS2817,ISIC Rev.4,2817,Manufacture of office machinery and equipment (except computers and peripheral equipment),IS281,class,C,Global,UN1,UN2 PDF page 158,screened
+IS2818,ISIC Rev.4,2818,Manufacture of power-driven hand tools,IS281,class,C,Global,UN1,UN2 PDF page 159,screened
+IS2819,ISIC Rev.4,2819,Manufacture of other general-purpose machinery,IS281,class,C,Global,UN1,UN2 PDF page 159,screened
+IS282,ISIC Rev.4,282,Manufacture of special-purpose machinery,IS28,group,C,Global,UN1,See UN2 under 282,inventoried
+IS2821,ISIC Rev.4,2821,Manufacture of agricultural and forestry machinery,IS282,class,C,Global,UN1,UN2 PDF page 160,screened
+IS2822,ISIC Rev.4,2822,Manufacture of metal-forming machinery and machine tools,IS282,class,C,Global,UN1,UN2 PDF page 161,screened
+IS2823,ISIC Rev.4,2823,Manufacture of machinery for metallurgy,IS282,class,C,Global,UN1,UN2 PDF page 161,screened
+IS2824,ISIC Rev.4,2824,"Manufacture of machinery for mining, quarrying and construction",IS282,class,C,Global,UN1,UN2 PDF page 158,screened
+IS2825,ISIC Rev.4,2825,"Manufacture of machinery for food, beverage and tobacco processing",IS282,class,C,Global,UN1,UN2 PDF page 162,screened
+IS2826,ISIC Rev.4,2826,"Manufacture of machinery for textile, apparel and leather production",IS282,class,C,Global,UN1,UN2 PDF page 163,screened
+IS2829,ISIC Rev.4,2829,Manufacture of other special-purpose machinery,IS282,class,C,Global,UN1,UN2 PDF page 164,screened
+IS29,ISIC Rev.4,29,"Manufacture of motor vehicles, trailers and semi-trailers",ISC,division,C,Global,UN1,See UN2 under 29,inventoried
+IS291,ISIC Rev.4,291,Manufacture of motor vehicles,IS29,group,C,Global,UN1,See UN2 under 291,inventoried
+IS2910,ISIC Rev.4,2910,Manufacture of motor vehicles,IS291,class,C,Global,UN1,UN2 PDF page 165,screened
+IS292,ISIC Rev.4,292,Manufacture of bodies (coachwork) for motor vehicles; manufacture of trailers and semi-trailers,IS29,group,C,Global,UN1,See UN2 under 292,inventoried
+IS2920,ISIC Rev.4,2920,Manufacture of bodies (coachwork) for motor vehicles; manufacture of trailers and semi-trailers,IS292,class,C,Global,UN1,UN2 PDF page 165,screened
+IS293,ISIC Rev.4,293,Manufacture of parts and accessories for motor vehicles,IS29,group,C,Global,UN1,See UN2 under 293,inventoried
+IS2930,ISIC Rev.4,2930,Manufacture of parts and accessories for motor vehicles,IS293,class,C,Global,UN1,UN2 PDF page 155,screened
+IS30,ISIC Rev.4,30,Manufacture of other transport equipment,ISC,division,C,Global,UN1,See UN2 under 30,inventoried
+IS301,ISIC Rev.4,301,Building of ships and boats,IS30,group,C,Global,UN1,See UN2 under 301,inventoried
+IS3011,ISIC Rev.4,3011,Building of ships and floating structures,IS301,class,C,Global,UN1,UN2 PDF page 166,screened
+IS3012,ISIC Rev.4,3012,Building of pleasure and sporting boats,IS301,class,C,Global,UN1,UN2 PDF page 167,screened
+IS302,ISIC Rev.4,302,Manufacture of railway locomotives and rolling stock,IS30,group,C,Global,UN1,See UN2 under 302,inventoried
+IS3020,ISIC Rev.4,3020,Manufacture of railway locomotives and rolling stock,IS302,class,C,Global,UN1,UN2 PDF page 155,screened
+IS303,ISIC Rev.4,303,Manufacture of air and spacecraft and related machinery,IS30,group,C,Global,UN1,See UN2 under 303,inventoried
+IS3030,ISIC Rev.4,3030,Manufacture of air and spacecraft and related machinery,IS303,class,C,Global,UN1,UN2 PDF page 168,screened
+IS304,ISIC Rev.4,304,Manufacture of military fighting vehicles,IS30,group,C,Global,UN1,See UN2 under 304,inventoried
+IS3040,ISIC Rev.4,3040,Manufacture of military fighting vehicles,IS304,class,C,Global,UN1,UN2 PDF page 169,screened
+IS309,ISIC Rev.4,309,Manufacture of transport equipment n.e.c.,IS30,group,C,Global,UN1,See UN2 under 309,inventoried
+IS3091,ISIC Rev.4,3091,Manufacture of motorcycles,IS309,class,C,Global,UN1,UN2 PDF page 169,screened
+IS3092,ISIC Rev.4,3092,Manufacture of bicycles and invalid carriages,IS309,class,C,Global,UN1,UN2 PDF page 169,screened
+IS3099,ISIC Rev.4,3099,Manufacture of other transport equipment n.e.c.,IS309,class,C,Global,UN1,UN2 PDF page 170,screened
+IS31,ISIC Rev.4,31,Manufacture of furniture,ISC,division,C,Global,UN1,See UN2 under 31,inventoried
+IS310,ISIC Rev.4,310,Manufacture of furniture,IS31,group,C,Global,UN1,See UN2 under 310,inventoried
+IS3100,ISIC Rev.4,3100,Manufacture of furniture,IS310,class,C,Global,UN1,UN2 PDF page 170,screened
+IS32,ISIC Rev.4,32,Other manufacturing,ISC,division,C,Global,UN1,See UN2 under 32,inventoried
+IS321,ISIC Rev.4,321,"Manufacture of jewellery, bijouterie and related articles",IS32,group,C,Global,UN1,See UN2 under 321,inventoried
+IS3211,ISIC Rev.4,3211,Manufacture of jewellery and related articles,IS321,class,C,Global,UN1,UN2 PDF page 171,screened
+IS3212,ISIC Rev.4,3212,Manufacture of imitation jewellery and related articles,IS321,class,C,Global,UN1,UN2 PDF page 172,screened
+IS322,ISIC Rev.4,322,Manufacture of musical instruments,IS32,group,C,Global,UN1,See UN2 under 322,inventoried
+IS3220,ISIC Rev.4,3220,Manufacture of musical instruments,IS322,class,C,Global,UN1,UN2 PDF page 172,screened
+IS323,ISIC Rev.4,323,Manufacture of sports goods,IS32,group,C,Global,UN1,See UN2 under 323,inventoried
+IS3230,ISIC Rev.4,3230,Manufacture of sports goods,IS323,class,C,Global,UN1,UN2 PDF page 173,screened
+IS324,ISIC Rev.4,324,Manufacture of games and toys,IS32,group,C,Global,UN1,See UN2 under 324,inventoried
+IS3240,ISIC Rev.4,3240,Manufacture of games and toys,IS324,class,C,Global,UN1,UN2 PDF page 174,screened
+IS325,ISIC Rev.4,325,Manufacture of medical and dental instruments and supplies,IS32,group,C,Global,UN1,See UN2 under 325,inventoried
+IS3250,ISIC Rev.4,3250,Manufacture of medical and dental instruments and supplies,IS325,class,C,Global,UN1,UN2 PDF page 174,screened
+IS329,ISIC Rev.4,329,Other manufacturing n.e.c.,IS32,group,C,Global,UN1,See UN2 under 329,inventoried
+IS3290,ISIC Rev.4,3290,Other manufacturing n.e.c.,IS329,class,C,Global,UN1,UN2 PDF page 132,screened
+IS33,ISIC Rev.4,33,Repair and installation of machinery and equipment,ISC,division,C,Global,UN1,See UN2 under 33,inventoried
+IS331,ISIC Rev.4,331,"Repair of fabricated metal products, machinery and equipment",IS33,group,C,Global,UN1,See UN2 under 331,inventoried
+IS3311,ISIC Rev.4,3311,Repair of fabricated metal products,IS331,class,C,Global,UN1,UN2 PDF page 176,screened
+IS3312,ISIC Rev.4,3312,Repair of machinery,IS331,class,C,Global,UN1,UN2 PDF page 177,screened
+IS3313,ISIC Rev.4,3313,Repair of electronic and optical equipment,IS331,class,C,Global,UN1,UN2 PDF page 178,screened
+IS3314,ISIC Rev.4,3314,Repair of electrical equipment,IS331,class,C,Global,UN1,UN2 PDF page 179,screened
+IS3315,ISIC Rev.4,3315,"Repair of transport equipment, except motor vehicles",IS331,class,C,Global,UN1,UN2 PDF page 179,screened
+IS3319,ISIC Rev.4,3319,Repair of other equipment,IS331,class,C,Global,UN1,UN2 PDF page 179,screened
+IS332,ISIC Rev.4,332,Installation of industrial machinery and equipment,IS33,group,C,Global,UN1,See UN2 under 332,inventoried
+IS3320,ISIC Rev.4,3320,Installation of industrial machinery and equipment,IS332,class,C,Global,UN1,UN2 PDF page 180,screened
+ISD,ISIC Rev.4,D,"Electricity, gas, steam and air conditioning supply",ROOT,section,D,Global,UN1,See UN2 under D,inventoried
+IS35,ISIC Rev.4,35,"Electricity, gas, steam and air conditioning supply",ISD,division,D,Global,UN1,See UN2 under 35,inventoried
+IS351,ISIC Rev.4,351,"Electric power generation, transmission and distribution",IS35,group,D,Global,UN1,See UN2 under 351,inventoried
+IS3510,ISIC Rev.4,3510,"Electric power generation, transmission and distribution",IS351,class,D,Global,UN1,UN2 PDF page 181,screened
+IS352,ISIC Rev.4,352,Manufacture of gas; distribution of gaseous fuels through mains,IS35,group,D,Global,UN1,See UN2 under 352,inventoried
+IS3520,ISIC Rev.4,3520,Manufacture of gas; distribution of gaseous fuels through mains,IS352,class,D,Global,UN1,UN2 PDF page 181,screened
+IS353,ISIC Rev.4,353,Steam and air conditioning supply,IS35,group,D,Global,UN1,See UN2 under 353,inventoried
+IS3530,ISIC Rev.4,3530,Steam and air conditioning supply,IS353,class,D,Global,UN1,UN2 PDF page 182,screened
+ISE,ISIC Rev.4,E,"Water supply; sewerage, waste management and remediation activities",ROOT,section,E,Global,UN1,See UN2 under E,inventoried
+IS36,ISIC Rev.4,36,"Water collection, treatment and supply",ISE,division,E,Global,UN1,See UN2 under 36,inventoried
+IS360,ISIC Rev.4,360,"Water collection, treatment and supply",IS36,group,E,Global,UN1,See UN2 under 360,inventoried
+IS3600,ISIC Rev.4,3600,"Water collection, treatment and supply",IS360,class,E,Global,UN1,UN2 PDF page 182,screened
+IS37,ISIC Rev.4,37,Sewerage,ISE,division,E,Global,UN1,See UN2 under 37,inventoried
+IS370,ISIC Rev.4,370,Sewerage,IS37,group,E,Global,UN1,See UN2 under 370,inventoried
+IS3700,ISIC Rev.4,3700,Sewerage,IS370,class,E,Global,UN1,UN2 PDF page 183,screened
+IS38,ISIC Rev.4,38,"Waste collection, treatment and disposal activities; materials recovery",ISE,division,E,Global,UN1,See UN2 under 38,inventoried
+IS381,ISIC Rev.4,381,Waste collection,IS38,group,E,Global,UN1,See UN2 under 381,inventoried
+IS3811,ISIC Rev.4,3811,Collection of non-hazardous waste,IS381,class,E,Global,UN1,UN2 PDF page 184,screened
+IS3812,ISIC Rev.4,3812,Collection of hazardous waste,IS381,class,E,Global,UN1,UN2 PDF page 184,screened
+IS382,ISIC Rev.4,382,Waste treatment and disposal,IS38,group,E,Global,UN1,See UN2 under 382,inventoried
+IS3821,ISIC Rev.4,3821,Treatment and disposal of non-hazardous waste,IS382,class,E,Global,UN1,UN2 PDF page 185,screened
+IS3822,ISIC Rev.4,3822,Treatment and disposal of hazardous waste,IS382,class,E,Global,UN1,UN2 PDF page 185,screened
+IS383,ISIC Rev.4,383,Materials recovery,IS38,group,E,Global,UN1,See UN2 under 383,inventoried
+IS3830,ISIC Rev.4,3830,Materials recovery,IS383,class,E,Global,UN1,UN2 PDF page 100,screened
+IS39,ISIC Rev.4,39,Remediation activities and other waste management services,ISE,division,E,Global,UN1,See UN2 under 39,inventoried
+IS390,ISIC Rev.4,390,Remediation activities and other waste management services,IS39,group,E,Global,UN1,See UN2 under 390,inventoried
+IS3900,ISIC Rev.4,3900,Remediation activities and other waste management services,IS390,class,E,Global,UN1,UN2 PDF page 187,screened
+ISF,ISIC Rev.4,F,Construction,ROOT,section,F,Global,UN1,See UN2 under F,inventoried
+IS41,ISIC Rev.4,41,Construction of buildings,ISF,division,F,Global,UN1,See UN2 under 41,inventoried
+IS410,ISIC Rev.4,410,Construction of buildings,IS41,group,F,Global,UN1,See UN2 under 410,inventoried
+IS4100,ISIC Rev.4,4100,Construction of buildings,IS410,class,F,Global,UN1,UN2 PDF page 188,screened
+IS42,ISIC Rev.4,42,Civil engineering,ISF,division,F,Global,UN1,See UN2 under 42,inventoried
+IS421,ISIC Rev.4,421,Construction of roads and railways,IS42,group,F,Global,UN1,See UN2 under 421,inventoried
+IS4210,ISIC Rev.4,4210,Construction of roads and railways,IS421,class,F,Global,UN1,UN2 PDF page 189,screened
+IS422,ISIC Rev.4,422,Construction of utility projects,IS42,group,F,Global,UN1,See UN2 under 422,inventoried
+IS4220,ISIC Rev.4,4220,Construction of utility projects,IS422,class,F,Global,UN1,UN2 PDF page 189,screened
+IS429,ISIC Rev.4,429,Construction of other civil engineering projects,IS42,group,F,Global,UN1,See UN2 under 429,inventoried
+IS4290,ISIC Rev.4,4290,Construction of other civil engineering projects,IS429,class,F,Global,UN1,UN2 PDF page 190,screened
+IS43,ISIC Rev.4,43,Specialized construction activities,ISF,division,F,Global,UN1,See UN2 under 43,inventoried
+IS431,ISIC Rev.4,431,Demolition and site preparation,IS43,group,F,Global,UN1,See UN2 under 431,inventoried
+IS4311,ISIC Rev.4,4311,Demolition,IS431,class,F,Global,UN1,UN2 PDF page 191,screened
+IS4312,ISIC Rev.4,4312,Site preparation,IS431,class,F,Global,UN1,UN2 PDF page 191,screened
+IS432,ISIC Rev.4,432,"Electrical, plumbing and other construction installation activities",IS43,group,F,Global,UN1,See UN2 under 432,inventoried
+IS4321,ISIC Rev.4,4321,Electrical installation,IS432,class,F,Global,UN1,UN2 PDF page 191,screened
+IS4322,ISIC Rev.4,4322,"Plumbing, heat and air-conditioning installation",IS432,class,F,Global,UN1,UN2 PDF page 192,screened
+IS4329,ISIC Rev.4,4329,Other construction installation,IS432,class,F,Global,UN1,UN2 PDF page 192,screened
+IS433,ISIC Rev.4,433,Building completion and finishing,IS43,group,F,Global,UN1,See UN2 under 433,inventoried
+IS4330,ISIC Rev.4,4330,Building completion and finishing,IS433,class,F,Global,UN1,UN2 PDF page 193,screened
+IS439,ISIC Rev.4,439,Other specialized construction activities,IS43,group,F,Global,UN1,See UN2 under 439,inventoried
+IS4390,ISIC Rev.4,4390,Other specialized construction activities,IS439,class,F,Global,UN1,UN2 PDF page 193,screened
+ISG,ISIC Rev.4,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,ROOT,section,G,Global,UN1,See UN2 under G,inventoried
+IS45,ISIC Rev.4,45,Wholesale and retail trade and repair of motor vehicles and motorcycles,ISG,division,G,Global,UN1,See UN2 under 45,inventoried
+IS451,ISIC Rev.4,451,Sale of motor vehicles,IS45,group,G,Global,UN1,See UN2 under 451,inventoried
+IS4510,ISIC Rev.4,4510,Sale of motor vehicles,IS451,class,G,Global,UN1,UN2 PDF page 195,screened
+IS452,ISIC Rev.4,452,Maintenance and repair of motor vehicles,IS45,group,G,Global,UN1,See UN2 under 452,inventoried
+IS4520,ISIC Rev.4,4520,Maintenance and repair of motor vehicles,IS452,class,G,Global,UN1,UN2 PDF page 195,screened
+IS453,ISIC Rev.4,453,Sale of motor vehicle parts and accessories,IS45,group,G,Global,UN1,See UN2 under 453,inventoried
+IS4530,ISIC Rev.4,4530,Sale of motor vehicle parts and accessories,IS453,class,G,Global,UN1,UN2 PDF page 196,screened
+IS454,ISIC Rev.4,454,"Sale, maintenance and repair of motorcycles and related parts and accessories",IS45,group,G,Global,UN1,See UN2 under 454,inventoried
+IS4540,ISIC Rev.4,4540,"Sale, maintenance and repair of motorcycles and related parts and accessories",IS454,class,G,Global,UN1,UN2 PDF page 196,screened
+IS46,ISIC Rev.4,46,"Wholesale trade, except of motor vehicles and motorcycles",ISG,division,G,Global,UN1,See UN2 under 46,inventoried
+IS461,ISIC Rev.4,461,Wholesale on a fee or contract basis,IS46,group,G,Global,UN1,See UN2 under 461,inventoried
+IS4610,ISIC Rev.4,4610,Wholesale on a fee or contract basis,IS461,class,G,Global,UN1,UN2 PDF page 197,screened
+IS462,ISIC Rev.4,462,Wholesale of agricultural raw materials and live animals,IS46,group,G,Global,UN1,See UN2 under 462,inventoried
+IS4620,ISIC Rev.4,4620,Wholesale of agricultural raw materials and live animals,IS462,class,G,Global,UN1,UN2 PDF page 197,screened
+IS463,ISIC Rev.4,463,"Wholesale of food, beverages and tobacco",IS46,group,G,Global,UN1,See UN2 under 463,inventoried
+IS4630,ISIC Rev.4,4630,"Wholesale of food, beverages and tobacco",IS463,class,G,Global,UN1,UN2 PDF page 198,screened
+IS464,ISIC Rev.4,464,Wholesale of household goods,IS46,group,G,Global,UN1,See UN2 under 464,inventoried
+IS4641,ISIC Rev.4,4641,"Wholesale of textiles, clothing and footwear",IS464,class,G,Global,UN1,UN2 PDF page 198,screened
+IS4649,ISIC Rev.4,4649,Wholesale of other household goods,IS464,class,G,Global,UN1,UN2 PDF page 199,screened
+IS465,ISIC Rev.4,465,"Wholesale of machinery, equipment and supplies",IS46,group,G,Global,UN1,See UN2 under 465,inventoried
+IS4651,ISIC Rev.4,4651,"Wholesale of computers, computer peripheral equipment and software",IS465,class,G,Global,UN1,UN2 PDF page 199,screened
+IS4652,ISIC Rev.4,4652,Wholesale of electronic and telecommunications equipment and parts,IS465,class,G,Global,UN1,UN2 PDF page 200,screened
+IS4653,ISIC Rev.4,4653,"Wholesale of agricultural machinery, equipment and supplies",IS465,class,G,Global,UN1,UN2 PDF page 200,screened
+IS4659,ISIC Rev.4,4659,Wholesale of other machinery and equipment,IS465,class,G,Global,UN1,UN2 PDF page 200,screened
+IS466,ISIC Rev.4,466,Other specialized wholesale,IS46,group,G,Global,UN1,See UN2 under 466,inventoried
+IS4661,ISIC Rev.4,4661,"Wholesale of solid, liquid and gaseous fuels and related products",IS466,class,G,Global,UN1,UN2 PDF page 201,screened
+IS4662,ISIC Rev.4,4662,Wholesale of metals and metal ores,IS466,class,G,Global,UN1,UN2 PDF page 201,screened
+IS4663,ISIC Rev.4,4663,"Wholesale of construction materials, hardware, plumbing and heating equipment and supplies",IS466,class,G,Global,UN1,UN2 PDF page 201,screened
+IS4669,ISIC Rev.4,4669,Wholesale of waste and scrap and other products n.e.c.,IS466,class,G,Global,UN1,UN2 PDF page 202,screened
+IS469,ISIC Rev.4,469,Non-specialized wholesale trade,IS46,group,G,Global,UN1,See UN2 under 469,inventoried
+IS4690,ISIC Rev.4,4690,Non-specialized wholesale trade,IS469,class,G,Global,UN1,UN2 PDF page 202,screened
+IS47,ISIC Rev.4,47,"Retail trade, except of motor vehicles and motorcycles",ISG,division,G,Global,UN1,See UN2 under 47,inventoried
+IS471,ISIC Rev.4,471,Retail sale in non-specialized stores,IS47,group,G,Global,UN1,See UN2 under 471,inventoried
+IS4711,ISIC Rev.4,4711,"Retail sale in non-specialized stores with food, beverages or tobacco predominating",IS471,class,G,Global,UN1,UN2 PDF page 203,screened
+IS4719,ISIC Rev.4,4719,Other retail sale in non-specialized stores,IS471,class,G,Global,UN1,UN2 PDF page 204,screened
+IS472,ISIC Rev.4,472,"Retail sale of food, beverages and tobacco in specialized stores",IS47,group,G,Global,UN1,See UN2 under 472,inventoried
+IS4721,ISIC Rev.4,4721,Retail sale of food in specialized stores,IS472,class,G,Global,UN1,UN2 PDF page 204,screened
+IS4722,ISIC Rev.4,4722,Retail sale of beverages in specialized stores,IS472,class,G,Global,UN1,UN2 PDF page 204,screened
+IS4723,ISIC Rev.4,4723,Retail sale of tobacco products in specialized stores,IS472,class,G,Global,UN1,UN2 PDF page 204,screened
+IS473,ISIC Rev.4,473,Retail sale of automotive fuel in specialized stores,IS47,group,G,Global,UN1,See UN2 under 473,inventoried
+IS4730,ISIC Rev.4,4730,Retail sale of automotive fuel in specialized stores,IS473,class,G,Global,UN1,UN2 PDF page 203,screened
+IS474,ISIC Rev.4,474,Retail sale of information and communications equipment in specialized stores,IS47,group,G,Global,UN1,See UN2 under 474,inventoried
+IS4741,ISIC Rev.4,4741,"Retail sale of computers, peripheral units, software and telecommunications equipment in specialized stores",IS474,class,G,Global,UN1,UN2 PDF page 205,screened
+IS4742,ISIC Rev.4,4742,Retail sale of audio and video equipment in specialized stores,IS474,class,G,Global,UN1,UN2 PDF page 205,screened
+IS475,ISIC Rev.4,475,Retail sale of other household equipment in specialized stores,IS47,group,G,Global,UN1,See UN2 under 475,inventoried
+IS4751,ISIC Rev.4,4751,Retail sale of textiles in specialized stores,IS475,class,G,Global,UN1,UN2 PDF page 205,screened
+IS4752,ISIC Rev.4,4752,"Retail sale of hardware, paints and glass in specialized stores",IS475,class,G,Global,UN1,UN2 PDF page 205,screened
+IS4753,ISIC Rev.4,4753,"Retail sale of carpets, rugs, wall and floor coverings in specialized stores",IS475,class,G,Global,UN1,UN2 PDF page 206,screened
+IS4759,ISIC Rev.4,4759,"Retail sale of electrical household appliances, furniture, lighting equipment and other household articles in specialized stores",IS475,class,G,Global,UN1,UN2 PDF page 206,screened
+IS476,ISIC Rev.4,476,Retail sale of cultural and recreation goods in specialized stores,IS47,group,G,Global,UN1,See UN2 under 476,inventoried
+IS4761,ISIC Rev.4,4761,"Retail sale of books, newspapers and stationary in specialized stores",IS476,class,G,Global,UN1,UN2 PDF page 206,screened
+IS4762,ISIC Rev.4,4762,Retail sale of music and video recordings in specialized stores,IS476,class,G,Global,UN1,UN2 PDF page 207,screened
+IS4763,ISIC Rev.4,4763,Retail sale of sporting equipment in specialized stores,IS476,class,G,Global,UN1,UN2 PDF page 207,screened
+IS4764,ISIC Rev.4,4764,Retail sale of games and toys in specialized stores,IS476,class,G,Global,UN1,UN2 PDF page 207,screened
+IS477,ISIC Rev.4,477,Retail sale of other goods in specialized stores,IS47,group,G,Global,UN1,See UN2 under 477,inventoried
+IS4771,ISIC Rev.4,4771,"Retail sale of clothing, footwear and leather articles in specialized stores",IS477,class,G,Global,UN1,UN2 PDF page 207,screened
+IS4772,ISIC Rev.4,4772,"Retail sale of pharmaceutical and medical goods, cosmetic and toilet articles in specialized stores",IS477,class,G,Global,UN1,UN2 PDF page 207,screened
+IS4773,ISIC Rev.4,4773,Other retail sale of new goods in specialized stores,IS477,class,G,Global,UN1,UN2 PDF page 208,screened
+IS4774,ISIC Rev.4,4774,Retail sale of second-hand goods,IS477,class,G,Global,UN1,UN2 PDF page 208,screened
+IS478,ISIC Rev.4,478,Retail sale via stalls and markets,IS47,group,G,Global,UN1,See UN2 under 478,inventoried
+IS4781,ISIC Rev.4,4781,"Retail sale via stalls and markets of food, beverages and tobacco products",IS478,class,G,Global,UN1,UN2 PDF page 208,screened
+IS4782,ISIC Rev.4,4782,"Retail sale via stalls and markets of textiles, clothing and footwear",IS478,class,G,Global,UN1,UN2 PDF page 208,screened
+IS4789,ISIC Rev.4,4789,Retail sale via stalls and markets of other goods,IS478,class,G,Global,UN1,UN2 PDF page 208,screened
+IS479,ISIC Rev.4,479,"Retail trade not in stores, stalls or markets",IS47,group,G,Global,UN1,See UN2 under 479,inventoried
+IS4791,ISIC Rev.4,4791,Retail sale via mail order houses or via Internet,IS479,class,G,Global,UN1,UN2 PDF page 209,screened
+IS4799,ISIC Rev.4,4799,"Other retail sale not in stores, stalls or markets",IS479,class,G,Global,UN1,UN2 PDF page 209,screened
+ISH,ISIC Rev.4,H,Transportation and storage,ROOT,section,H,Global,UN1,See UN2 under H,inventoried
+IS49,ISIC Rev.4,49,Land transport and transport via pipelines,ISH,division,H,Global,UN1,See UN2 under 49,inventoried
+IS491,ISIC Rev.4,491,Transport via railways,IS49,group,H,Global,UN1,See UN2 under 491,inventoried
+IS4911,ISIC Rev.4,4911,"Passenger rail transport, interurban",IS491,class,H,Global,UN1,UN2 PDF page 210,screened
+IS4912,ISIC Rev.4,4912,Freight rail transport,IS491,class,H,Global,UN1,UN2 PDF page 210,screened
+IS492,ISIC Rev.4,492,Other land transport,IS49,group,H,Global,UN1,See UN2 under 492,inventoried
+IS4921,ISIC Rev.4,4921,Urban and suburban passenger land transport,IS492,class,H,Global,UN1,UN2 PDF page 210,screened
+IS4922,ISIC Rev.4,4922,Other passenger land transport,IS492,class,H,Global,UN1,UN2 PDF page 211,screened
+IS4923,ISIC Rev.4,4923,Freight transport by road,IS492,class,H,Global,UN1,UN2 PDF page 211,screened
+IS493,ISIC Rev.4,493,Transport via pipeline,IS49,group,H,Global,UN1,See UN2 under 493,inventoried
+IS4930,ISIC Rev.4,4930,Transport via pipeline,IS493,class,H,Global,UN1,UN2 PDF page 212,screened
+IS50,ISIC Rev.4,50,Water transport,ISH,division,H,Global,UN1,See UN2 under 50,inventoried
+IS501,ISIC Rev.4,501,Sea and coastal water transport,IS50,group,H,Global,UN1,See UN2 under 501,inventoried
+IS5011,ISIC Rev.4,5011,Sea and coastal passenger water transport,IS501,class,H,Global,UN1,UN2 PDF page 212,screened
+IS5012,ISIC Rev.4,5012,Sea and coastal freight water transport,IS501,class,H,Global,UN1,UN2 PDF page 212,screened
+IS502,ISIC Rev.4,502,Inland water transport,IS50,group,H,Global,UN1,See UN2 under 502,inventoried
+IS5021,ISIC Rev.4,5021,Inland passenger water transport,IS502,class,H,Global,UN1,UN2 PDF page 213,screened
+IS5022,ISIC Rev.4,5022,Inland freight water transport,IS502,class,H,Global,UN1,UN2 PDF page 213,screened
+IS51,ISIC Rev.4,51,Air transport,ISH,division,H,Global,UN1,See UN2 under 51,inventoried
+IS511,ISIC Rev.4,511,Passenger air transport,IS51,group,H,Global,UN1,See UN2 under 511,inventoried
+IS5110,ISIC Rev.4,5110,Passenger air transport,IS511,class,H,Global,UN1,UN2 PDF page 213,screened
+IS512,ISIC Rev.4,512,Freight air transport,IS51,group,H,Global,UN1,See UN2 under 512,inventoried
+IS5120,ISIC Rev.4,5120,Freight air transport,IS512,class,H,Global,UN1,UN2 PDF page 214,screened
+IS52,ISIC Rev.4,52,Warehousing and support activities for transportation,ISH,division,H,Global,UN1,See UN2 under 52,inventoried
+IS521,ISIC Rev.4,521,Warehousing and storage,IS52,group,H,Global,UN1,See UN2 under 521,inventoried
+IS5210,ISIC Rev.4,5210,Warehousing and storage,IS521,class,H,Global,UN1,UN2 PDF page 214,screened
+IS522,ISIC Rev.4,522,Support activities for transportation,IS52,group,H,Global,UN1,See UN2 under 522,inventoried
+IS5221,ISIC Rev.4,5221,Service activities incidental to land transportation,IS522,class,H,Global,UN1,UN2 PDF page 214,screened
+IS5222,ISIC Rev.4,5222,Service activities incidental to water transportation,IS522,class,H,Global,UN1,UN2 PDF page 215,screened
+IS5223,ISIC Rev.4,5223,Service activities incidental to air transportation,IS522,class,H,Global,UN1,UN2 PDF page 215,screened
+IS5224,ISIC Rev.4,5224,Cargo handling,IS522,class,H,Global,UN1,UN2 PDF page 215,screened
+IS5229,ISIC Rev.4,5229,Other transportation support activities,IS522,class,H,Global,UN1,UN2 PDF page 216,screened
+IS53,ISIC Rev.4,53,Postal and courier activities,ISH,division,H,Global,UN1,See UN2 under 53,inventoried
+IS531,ISIC Rev.4,531,Postal activities,IS53,group,H,Global,UN1,See UN2 under 531,inventoried
+IS5310,ISIC Rev.4,5310,Postal activities,IS531,class,H,Global,UN1,UN2 PDF page 216,screened
+IS532,ISIC Rev.4,532,Courier activities,IS53,group,H,Global,UN1,See UN2 under 532,inventoried
+IS5320,ISIC Rev.4,5320,Courier activities,IS532,class,H,Global,UN1,UN2 PDF page 217,screened
+ISI,ISIC Rev.4,I,Accommodation and food service activities,ROOT,section,I,Global,UN1,See UN2 under I,inventoried
+IS55,ISIC Rev.4,55,Accommodation,ISI,division,I,Global,UN1,See UN2 under 55,inventoried
+IS551,ISIC Rev.4,551,Short term accommodation activities,IS55,group,I,Global,UN1,See UN2 under 551,inventoried
+IS5510,ISIC Rev.4,5510,Short term accommodation activities,IS551,class,I,Global,UN1,UN2 PDF page 217,screened
+IS552,ISIC Rev.4,552,"Camping grounds, recreational vehicle parks and trailer parks",IS55,group,I,Global,UN1,See UN2 under 552,inventoried
+IS5520,ISIC Rev.4,5520,"Camping grounds, recreational vehicle parks and trailer parks",IS552,class,I,Global,UN1,UN2 PDF page 218,screened
+IS559,ISIC Rev.4,559,Other accommodation,IS55,group,I,Global,UN1,See UN2 under 559,inventoried
+IS5590,ISIC Rev.4,5590,Other accommodation,IS559,class,I,Global,UN1,UN2 PDF page 218,screened
+IS56,ISIC Rev.4,56,Food and beverage service activities,ISI,division,I,Global,UN1,See UN2 under 56,inventoried
+IS561,ISIC Rev.4,561,Restaurants and mobile food service activities,IS56,group,I,Global,UN1,See UN2 under 561,inventoried
+IS5610,ISIC Rev.4,5610,Restaurants and mobile food service activities,IS561,class,I,Global,UN1,UN2 PDF page 219,screened
+IS562,ISIC Rev.4,562,Event catering and other food service activities,IS56,group,I,Global,UN1,See UN2 under 562,inventoried
+IS5621,ISIC Rev.4,5621,Event catering,IS562,class,I,Global,UN1,UN2 PDF page 219,screened
+IS5629,ISIC Rev.4,5629,Other food service activities,IS562,class,I,Global,UN1,UN2 PDF page 220,screened
+IS563,ISIC Rev.4,563,Beverage serving activities,IS56,group,I,Global,UN1,See UN2 under 563,inventoried
+IS5630,ISIC Rev.4,5630,Beverage serving activities,IS563,class,I,Global,UN1,UN2 PDF page 212,screened
+ISJ,ISIC Rev.4,J,Information and communication,ROOT,section,J,Global,UN1,See UN2 under J,inventoried
+IS58,ISIC Rev.4,58,Publishing activities,ISJ,division,J,Global,UN1,See UN2 under 58,inventoried
+IS581,ISIC Rev.4,581,"Publishing of books, periodicals and other publishing activities",IS58,group,J,Global,UN1,See UN2 under 581,inventoried
+IS5811,ISIC Rev.4,5811,Book publishing,IS581,class,J,Global,UN1,UN2 PDF page 221,screened
+IS5812,ISIC Rev.4,5812,Publishing of directories and mailing lists,IS581,class,J,Global,UN1,UN2 PDF page 222,screened
+IS5813,ISIC Rev.4,5813,"Publishing of newspapers, journals and periodicals",IS581,class,J,Global,UN1,UN2 PDF page 222,screened
+IS5819,ISIC Rev.4,5819,Other publishing activities,IS581,class,J,Global,UN1,UN2 PDF page 222,screened
+IS582,ISIC Rev.4,582,Software publishing,IS58,group,J,Global,UN1,See UN2 under 582,inventoried
+IS5820,ISIC Rev.4,5820,Software publishing,IS582,class,J,Global,UN1,UN2 PDF page 222,screened
+IS59,ISIC Rev.4,59,"Motion picture, video and television programme production, sound recording and music publishing activities",ISJ,division,J,Global,UN1,See UN2 under 59,inventoried
+IS591,ISIC Rev.4,591,"Motion picture, video and television programme activities",IS59,group,J,Global,UN1,See UN2 under 591,inventoried
+IS5911,ISIC Rev.4,5911,"Motion picture, video and television programme production activities",IS591,class,J,Global,UN1,UN2 PDF page 223,screened
+IS5912,ISIC Rev.4,5912,"Motion picture, video and television programme post-production activities",IS591,class,J,Global,UN1,UN2 PDF page 224,screened
+IS5913,ISIC Rev.4,5913,"Motion picture, video and television programme distribution activities",IS591,class,J,Global,UN1,UN2 PDF page 224,screened
+IS5914,ISIC Rev.4,5914,Motion picture projection activities,IS591,class,J,Global,UN1,UN2 PDF page 224,screened
+IS592,ISIC Rev.4,592,Sound recording and music publishing activities,IS59,group,J,Global,UN1,See UN2 under 592,inventoried
+IS5920,ISIC Rev.4,5920,Sound recording and music publishing activities,IS592,class,J,Global,UN1,UN2 PDF page 225,screened
+IS60,ISIC Rev.4,60,Programming and broadcasting activities,ISJ,division,J,Global,UN1,See UN2 under 60,inventoried
+IS601,ISIC Rev.4,601,Radio broadcasting,IS60,group,J,Global,UN1,See UN2 under 601,inventoried
+IS6010,ISIC Rev.4,6010,Radio broadcasting,IS601,class,J,Global,UN1,UN2 PDF page 225,screened
+IS602,ISIC Rev.4,602,Television programming and broadcasting activities,IS60,group,J,Global,UN1,See UN2 under 602,inventoried
+IS6020,ISIC Rev.4,6020,Television programming and broadcasting activities,IS602,class,J,Global,UN1,UN2 PDF page 226,screened
+IS61,ISIC Rev.4,61,Telecommunications,ISJ,division,J,Global,UN1,See UN2 under 61,inventoried
+IS611,ISIC Rev.4,611,Wired telecommunications activities,IS61,group,J,Global,UN1,See UN2 under 611,inventoried
+IS6110,ISIC Rev.4,6110,Wired telecommunications activities,IS611,class,J,Global,UN1,UN2 PDF page 226,screened
+IS612,ISIC Rev.4,612,Wireless telecommunications activities,IS61,group,J,Global,UN1,See UN2 under 612,inventoried
+IS6120,ISIC Rev.4,6120,Wireless telecommunications activities,IS612,class,J,Global,UN1,UN2 PDF page 227,screened
+IS613,ISIC Rev.4,613,Satellite telecommunications activities,IS61,group,J,Global,UN1,See UN2 under 613,inventoried
+IS6130,ISIC Rev.4,6130,Satellite telecommunications activities,IS613,class,J,Global,UN1,UN2 PDF page 227,screened
+IS619,ISIC Rev.4,619,Other telecommunications activities,IS61,group,J,Global,UN1,See UN2 under 619,inventoried
+IS6190,ISIC Rev.4,6190,Other telecommunications activities,IS619,class,J,Global,UN1,UN2 PDF page 228,screened
+IS62,ISIC Rev.4,62,"Computer programming, consultancy and related activities",ISJ,division,J,Global,UN1,See UN2 under 62,inventoried
+IS620,ISIC Rev.4,620,"Computer programming, consultancy and related activities",IS62,group,J,Global,UN1,See UN2 under 620,inventoried
+IS6201,ISIC Rev.4,6201,Computer programming activities,IS620,class,J,Global,UN1,UN2 PDF page 228,screened
+IS6202,ISIC Rev.4,6202,Computer consultancy and computer facilities management activities,IS620,class,J,Global,UN1,UN2 PDF page 229,screened
+IS6209,ISIC Rev.4,6209,Other information technology and computer service activities,IS620,class,J,Global,UN1,UN2 PDF page 229,screened
+IS63,ISIC Rev.4,63,Information service activities,ISJ,division,J,Global,UN1,See UN2 under 63,inventoried
+IS631,ISIC Rev.4,631,"Data processing, hosting and related activities; web portals",IS63,group,J,Global,UN1,See UN2 under 631,inventoried
+IS6311,ISIC Rev.4,6311,"Data processing, hosting and related activities",IS631,class,J,Global,UN1,UN2 PDF page 230,screened
+IS6312,ISIC Rev.4,6312,Web portals,IS631,class,J,Global,UN1,UN2 PDF page 230,screened
+IS639,ISIC Rev.4,639,Other information service activities,IS63,group,J,Global,UN1,See UN2 under 639,inventoried
+IS6391,ISIC Rev.4,6391,News agency activities,IS639,class,J,Global,UN1,UN2 PDF page 230,screened
+IS6399,ISIC Rev.4,6399,Other information service activities n.e.c.,IS639,class,J,Global,UN1,UN2 PDF page 230,screened
+ISK,ISIC Rev.4,K,Financial and insurance activities,ROOT,section,K,Global,UN1,See UN2 under K,inventoried
+IS64,ISIC Rev.4,64,"Financial service activities, except insurance and pension funding",ISK,division,K,Global,UN1,See UN2 under 64,inventoried
+IS641,ISIC Rev.4,641,Monetary intermediation,IS64,group,K,Global,UN1,See UN2 under 641,inventoried
+IS6411,ISIC Rev.4,6411,Central banking,IS641,class,K,Global,UN1,UN2 PDF page 231,screened
+IS6419,ISIC Rev.4,6419,Other monetary intermediation,IS641,class,K,Global,UN1,UN2 PDF page 231,screened
+IS642,ISIC Rev.4,642,Activities of holding companies,IS64,group,K,Global,UN1,See UN2 under 642,inventoried
+IS6420,ISIC Rev.4,6420,Activities of holding companies,IS642,class,K,Global,UN1,UN2 PDF page 232,screened
+IS643,ISIC Rev.4,643,"Trusts, funds and similar financial entities",IS64,group,K,Global,UN1,See UN2 under 643,inventoried
+IS6430,ISIC Rev.4,6430,"Trusts, funds and similar financial entities",IS643,class,K,Global,UN1,UN2 PDF page 232,screened
+IS649,ISIC Rev.4,649,"Other financial service activities, except insurance and pension funding activities",IS64,group,K,Global,UN1,See UN2 under 649,inventoried
+IS6491,ISIC Rev.4,6491,Financial leasing,IS649,class,K,Global,UN1,UN2 PDF page 232,screened
+IS6492,ISIC Rev.4,6492,Other credit granting,IS649,class,K,Global,UN1,UN2 PDF page 233,screened
+IS6499,ISIC Rev.4,6499,"Other financial service activities, except insurance and pension funding activities, n.e.c.",IS649,class,K,Global,UN1,UN2 PDF page 233,screened
+IS65,ISIC Rev.4,65,"Insurance, reinsurance and pension funding, except compulsory social security",ISK,division,K,Global,UN1,See UN2 under 65,inventoried
+IS651,ISIC Rev.4,651,Insurance,IS65,group,K,Global,UN1,See UN2 under 651,inventoried
+IS6511,ISIC Rev.4,6511,Life insurance,IS651,class,K,Global,UN1,UN2 PDF page 234,screened
+IS6512,ISIC Rev.4,6512,Non-life insurance,IS651,class,K,Global,UN1,UN2 PDF page 234,screened
+IS652,ISIC Rev.4,652,Reinsurance,IS65,group,K,Global,UN1,See UN2 under 652,inventoried
+IS6520,ISIC Rev.4,6520,Reinsurance,IS652,class,K,Global,UN1,UN2 PDF page 234,screened
+IS653,ISIC Rev.4,653,Pension funding,IS65,group,K,Global,UN1,See UN2 under 653,inventoried
+IS6530,ISIC Rev.4,6530,Pension funding,IS653,class,K,Global,UN1,UN2 PDF page 234,screened
+IS66,ISIC Rev.4,66,Activities auxiliary to financial service and insurance activities,ISK,division,K,Global,UN1,See UN2 under 66,inventoried
+IS661,ISIC Rev.4,661,"Activities auxiliary to financial service activities, except insurance and pension funding",IS66,group,K,Global,UN1,See UN2 under 661,inventoried
+IS6611,ISIC Rev.4,6611,Administration of financial markets,IS661,class,K,Global,UN1,UN2 PDF page 235,screened
+IS6612,ISIC Rev.4,6612,Security and commodity contracts brokerage,IS661,class,K,Global,UN1,UN2 PDF page 235,screened
+IS6619,ISIC Rev.4,6619,Other activities auxiliary to financial service activities,IS661,class,K,Global,UN1,UN2 PDF page 235,screened
+IS662,ISIC Rev.4,662,Activities auxiliary to insurance and pension funding,IS66,group,K,Global,UN1,See UN2 under 662,inventoried
+IS6621,ISIC Rev.4,6621,Risk and damage evaluation,IS662,class,K,Global,UN1,UN2 PDF page 236,screened
+IS6622,ISIC Rev.4,6622,Activities of insurance agents and brokers,IS662,class,K,Global,UN1,UN2 PDF page 236,screened
+IS6629,ISIC Rev.4,6629,Other activities auxiliary to insurance and pension funding,IS662,class,K,Global,UN1,UN2 PDF page 236,screened
+IS663,ISIC Rev.4,663,Fund management activities,IS66,group,K,Global,UN1,See UN2 under 663,inventoried
+IS6630,ISIC Rev.4,6630,Fund management activities,IS663,class,K,Global,UN1,UN2 PDF page 236,screened
+ISL,ISIC Rev.4,L,Real estate activities,ROOT,section,L,Global,UN1,See UN2 under L,inventoried
+IS68,ISIC Rev.4,68,Real estate activities,ISL,division,L,Global,UN1,See UN2 under 68,inventoried
+IS681,ISIC Rev.4,681,Real estate activities with own or leased property,IS68,group,L,Global,UN1,See UN2 under 681,inventoried
+IS6810,ISIC Rev.4,6810,Real estate activities with own or leased property,IS681,class,L,Global,UN1,UN2 PDF page 237,screened
+IS682,ISIC Rev.4,682,Real estate activities on a fee or contract basis,IS68,group,L,Global,UN1,See UN2 under 682,inventoried
+IS6820,ISIC Rev.4,6820,Real estate activities on a fee or contract basis,IS682,class,L,Global,UN1,UN2 PDF page 237,screened
+ISM,ISIC Rev.4,M,"Professional, scientific and technical activities",ROOT,section,M,Global,UN1,See UN2 under M,inventoried
+IS69,ISIC Rev.4,69,Legal and accounting activities,ISM,division,M,Global,UN1,See UN2 under 69,inventoried
+IS691,ISIC Rev.4,691,Legal activities,IS69,group,M,Global,UN1,See UN2 under 691,inventoried
+IS6910,ISIC Rev.4,6910,Legal activities,IS691,class,M,Global,UN1,UN2 PDF page 238,screened
+IS692,ISIC Rev.4,692,"Accounting, bookkeeping and auditing activities; tax consultancy",IS69,group,M,Global,UN1,See UN2 under 692,inventoried
+IS6920,ISIC Rev.4,6920,"Accounting, bookkeeping and auditing activities; tax consultancy",IS692,class,M,Global,UN1,UN2 PDF page 239,screened
+IS70,ISIC Rev.4,70,Activities of head offices; management consultancy activities,ISM,division,M,Global,UN1,See UN2 under 70,inventoried
+IS701,ISIC Rev.4,701,Activities of head offices,IS70,group,M,Global,UN1,See UN2 under 701,inventoried
+IS7010,ISIC Rev.4,7010,Activities of head offices,IS701,class,M,Global,UN1,UN2 PDF page 239,screened
+IS702,ISIC Rev.4,702,Management consultancy activities,IS70,group,M,Global,UN1,See UN2 under 702,inventoried
+IS7020,ISIC Rev.4,7020,Management consultancy activities,IS702,class,M,Global,UN1,UN2 PDF page 240,screened
+IS71,ISIC Rev.4,71,Architectural and engineering activities; technical testing and analysis,ISM,division,M,Global,UN1,See UN2 under 71,inventoried
+IS711,ISIC Rev.4,711,Architectural and engineering activities and related technical consultancy,IS71,group,M,Global,UN1,See UN2 under 711,inventoried
+IS7110,ISIC Rev.4,7110,Architectural and engineering activities and related technical consultancy,IS711,class,M,Global,UN1,UN2 PDF page 240,screened
+IS712,ISIC Rev.4,712,Technical testing and analysis,IS71,group,M,Global,UN1,See UN2 under 712,inventoried
+IS7120,ISIC Rev.4,7120,Technical testing and analysis,IS712,class,M,Global,UN1,UN2 PDF page 241,screened
+IS72,ISIC Rev.4,72,Scientific research and development,ISM,division,M,Global,UN1,See UN2 under 72,inventoried
+IS721,ISIC Rev.4,721,Research and experimental development on natural sciences and engineering,IS72,group,M,Global,UN1,See UN2 under 721,inventoried
+IS7210,ISIC Rev.4,7210,Research and experimental development on natural sciences and engineering,IS721,class,M,Global,UN1,UN2 PDF page 242,screened
+IS722,ISIC Rev.4,722,Research and experimental development on social sciences and humanities,IS72,group,M,Global,UN1,See UN2 under 722,inventoried
+IS7220,ISIC Rev.4,7220,Research and experimental development on social sciences and humanities,IS722,class,M,Global,UN1,UN2 PDF page 242,screened
+IS73,ISIC Rev.4,73,Advertising and market research,ISM,division,M,Global,UN1,See UN2 under 73,inventoried
+IS731,ISIC Rev.4,731,Advertising,IS73,group,M,Global,UN1,See UN2 under 731,inventoried
+IS7310,ISIC Rev.4,7310,Advertising,IS731,class,M,Global,UN1,UN2 PDF page 243,screened
+IS732,ISIC Rev.4,732,Market research and public opinion polling,IS73,group,M,Global,UN1,See UN2 under 732,inventoried
+IS7320,ISIC Rev.4,7320,Market research and public opinion polling,IS732,class,M,Global,UN1,UN2 PDF page 243,screened
+IS74,ISIC Rev.4,74,"Other professional, scientific and technical activities",ISM,division,M,Global,UN1,See UN2 under 74,inventoried
+IS741,ISIC Rev.4,741,Specialized design activities,IS74,group,M,Global,UN1,See UN2 under 741,inventoried
+IS7410,ISIC Rev.4,7410,Specialized design activities,IS741,class,M,Global,UN1,UN2 PDF page 244,screened
+IS742,ISIC Rev.4,742,Photographic activities,IS74,group,M,Global,UN1,See UN2 under 742,inventoried
+IS7420,ISIC Rev.4,7420,Photographic activities,IS742,class,M,Global,UN1,UN2 PDF page 244,screened
+IS749,ISIC Rev.4,749,"Other professional, scientific and technical activities n.e.c.",IS74,group,M,Global,UN1,See UN2 under 749,inventoried
+IS7490,ISIC Rev.4,7490,"Other professional, scientific and technical activities n.e.c.",IS749,class,M,Global,UN1,UN2 PDF page 245,screened
+IS75,ISIC Rev.4,75,Veterinary activities,ISM,division,M,Global,UN1,See UN2 under 75,inventoried
+IS750,ISIC Rev.4,750,Veterinary activities,IS75,group,M,Global,UN1,See UN2 under 750,inventoried
+IS7500,ISIC Rev.4,7500,Veterinary activities,IS750,class,M,Global,UN1,UN2 PDF page 246,screened
+ISN,ISIC Rev.4,N,Administrative and support service activities,ROOT,section,N,Global,UN1,See UN2 under N,inventoried
+IS77,ISIC Rev.4,77,Rental and leasing activities,ISN,division,N,Global,UN1,See UN2 under 77,inventoried
+IS771,ISIC Rev.4,771,Renting and leasing of motor vehicles,IS77,group,N,Global,UN1,See UN2 under 771,inventoried
+IS7710,ISIC Rev.4,7710,Renting and leasing of motor vehicles,IS771,class,N,Global,UN1,UN2 PDF page 247,screened
+IS772,ISIC Rev.4,772,Renting and leasing of personal and household goods,IS77,group,N,Global,UN1,See UN2 under 772,inventoried
+IS7721,ISIC Rev.4,7721,Renting and leasing of recreational and sports goods,IS772,class,N,Global,UN1,UN2 PDF page 247,screened
+IS7722,ISIC Rev.4,7722,Renting of video tapes and disks,IS772,class,N,Global,UN1,UN2 PDF page 248,screened
+IS7729,ISIC Rev.4,7729,Renting and leasing of other personal and household goods,IS772,class,N,Global,UN1,UN2 PDF page 248,screened
+IS773,ISIC Rev.4,773,"Renting and leasing of other machinery, equipment and tangible goods",IS77,group,N,Global,UN1,See UN2 under 773,inventoried
+IS7730,ISIC Rev.4,7730,"Renting and leasing of other machinery, equipment and tangible goods",IS773,class,N,Global,UN1,UN2 PDF page 248,screened
+IS774,ISIC Rev.4,774,"Leasing of intellectual property and similar products, except copyrighted works",IS77,group,N,Global,UN1,See UN2 under 774,inventoried
+IS7740,ISIC Rev.4,7740,"Leasing of intellectual property and similar products, except copyrighted works",IS774,class,N,Global,UN1,UN2 PDF page 249,screened
+IS78,ISIC Rev.4,78,Employment activities,ISN,division,N,Global,UN1,See UN2 under 78,inventoried
+IS781,ISIC Rev.4,781,Activities of employment placement agencies,IS78,group,N,Global,UN1,See UN2 under 781,inventoried
+IS7810,ISIC Rev.4,7810,Activities of employment placement agencies,IS781,class,N,Global,UN1,UN2 PDF page 250,screened
+IS782,ISIC Rev.4,782,Temporary employment agency activities,IS78,group,N,Global,UN1,See UN2 under 782,inventoried
+IS7820,ISIC Rev.4,7820,Temporary employment agency activities,IS782,class,N,Global,UN1,UN2 PDF page 251,screened
+IS783,ISIC Rev.4,783,Other human resources provision,IS78,group,N,Global,UN1,See UN2 under 783,inventoried
+IS7830,ISIC Rev.4,7830,Other human resources provision,IS783,class,N,Global,UN1,UN2 PDF page 251,screened
+IS79,ISIC Rev.4,79,"Travel agency, tour operator, reservation service and related activities",ISN,division,N,Global,UN1,See UN2 under 79,inventoried
+IS791,ISIC Rev.4,791,Travel agency and tour operator activities,IS79,group,N,Global,UN1,See UN2 under 791,inventoried
+IS7911,ISIC Rev.4,7911,Travel agency activities,IS791,class,N,Global,UN1,UN2 PDF page 251,screened
+IS7912,ISIC Rev.4,7912,Tour operator activities,IS791,class,N,Global,UN1,UN2 PDF page 252,screened
+IS799,ISIC Rev.4,799,Other reservation service and related activities,IS79,group,N,Global,UN1,See UN2 under 799,inventoried
+IS7990,ISIC Rev.4,7990,Other reservation service and related activities,IS799,class,N,Global,UN1,UN2 PDF page 252,screened
+IS80,ISIC Rev.4,80,Security and investigation activities,ISN,division,N,Global,UN1,See UN2 under 80,inventoried
+IS801,ISIC Rev.4,801,Private security activities,IS80,group,N,Global,UN1,See UN2 under 801,inventoried
+IS8010,ISIC Rev.4,8010,Private security activities,IS801,class,N,Global,UN1,UN2 PDF page 252,screened
+IS802,ISIC Rev.4,802,Security systems service activities,IS80,group,N,Global,UN1,See UN2 under 802,inventoried
+IS8020,ISIC Rev.4,8020,Security systems service activities,IS802,class,N,Global,UN1,UN2 PDF page 253,screened
+IS803,ISIC Rev.4,803,Investigation activities,IS80,group,N,Global,UN1,See UN2 under 803,inventoried
+IS8030,ISIC Rev.4,8030,Investigation activities,IS803,class,N,Global,UN1,UN2 PDF page 253,screened
+IS81,ISIC Rev.4,81,Services to buildings and landscape activities,ISN,division,N,Global,UN1,See UN2 under 81,inventoried
+IS811,ISIC Rev.4,811,Combined facilities support activities,IS81,group,N,Global,UN1,See UN2 under 811,inventoried
+IS8110,ISIC Rev.4,8110,Combined facilities support activities,IS811,class,N,Global,UN1,UN2 PDF page 254,screened
+IS812,ISIC Rev.4,812,Cleaning activities,IS81,group,N,Global,UN1,See UN2 under 812,inventoried
+IS8121,ISIC Rev.4,8121,General cleaning of buildings,IS812,class,N,Global,UN1,UN2 PDF page 254,screened
+IS8129,ISIC Rev.4,8129,Other building and industrial cleaning activities,IS812,class,N,Global,UN1,UN2 PDF page 255,screened
+IS813,ISIC Rev.4,813,Landscape care and maintenance service activities,IS81,group,N,Global,UN1,See UN2 under 813,inventoried
+IS8130,ISIC Rev.4,8130,Landscape care and maintenance service activities,IS813,class,N,Global,UN1,UN2 PDF page 255,screened
+IS82,ISIC Rev.4,82,"Office administrative, office support and other business support activities",ISN,division,N,Global,UN1,See UN2 under 82,inventoried
+IS821,ISIC Rev.4,821,Office administrative and support activities,IS82,group,N,Global,UN1,See UN2 under 821,inventoried
+IS8211,ISIC Rev.4,8211,Combined office administrative service activities,IS821,class,N,Global,UN1,UN2 PDF page 256,screened
+IS8219,ISIC Rev.4,8219,"Photocopying, document preparation and other specialized office support activities",IS821,class,N,Global,UN1,UN2 PDF page 256,screened
+IS822,ISIC Rev.4,822,Activities of call centres,IS82,group,N,Global,UN1,See UN2 under 822,inventoried
+IS8220,ISIC Rev.4,8220,Activities of call centres,IS822,class,N,Global,UN1,UN2 PDF page 257,screened
+IS823,ISIC Rev.4,823,Organization of conventions and trade shows,IS82,group,N,Global,UN1,See UN2 under 823,inventoried
+IS8230,ISIC Rev.4,8230,Organization of conventions and trade shows,IS823,class,N,Global,UN1,UN2 PDF page 257,screened
+IS829,ISIC Rev.4,829,Business support service activities n.e.c.,IS82,group,N,Global,UN1,See UN2 under 829,inventoried
+IS8291,ISIC Rev.4,8291,Activities of collection agencies and credit bureaus,IS829,class,N,Global,UN1,UN2 PDF page 257,screened
+IS8292,ISIC Rev.4,8292,Packaging activities,IS829,class,N,Global,UN1,UN2 PDF page 258,screened
+IS8299,ISIC Rev.4,8299,Other business support service activities n.e.c.,IS829,class,N,Global,UN1,UN2 PDF page 258,screened
+ISO,ISIC Rev.4,O,Public administration and defence; compulsory social security,ROOT,section,O,Global,UN1,See UN2 under O,inventoried
+IS84,ISIC Rev.4,84,Public administration and defence; compulsory social security,ISO,division,O,Global,UN1,See UN2 under 84,inventoried
+IS841,ISIC Rev.4,841,Administration of the State and the economic and social policy of the community,IS84,group,O,Global,UN1,See UN2 under 841,inventoried
+IS8411,ISIC Rev.4,8411,General public administration activities,IS841,class,O,Global,UN1,UN2 PDF page 259,screened
+IS8412,ISIC Rev.4,8412,"Regulation of the activities of providing health care, education, cultural services and other social services, excluding social security",IS841,class,O,Global,UN1,UN2 PDF page 259,screened
+IS8413,ISIC Rev.4,8413,Regulation of and contribution to more efficient operation of businesses,IS841,class,O,Global,UN1,UN2 PDF page 260,screened
+IS842,ISIC Rev.4,842,Provision of services to the community as a whole,IS84,group,O,Global,UN1,See UN2 under 842,inventoried
+IS8421,ISIC Rev.4,8421,Foreign affairs,IS842,class,O,Global,UN1,UN2 PDF page 261,screened
+IS8422,ISIC Rev.4,8422,Defence activities,IS842,class,O,Global,UN1,UN2 PDF page 261,screened
+IS8423,ISIC Rev.4,8423,Public order and safety activities,IS842,class,O,Global,UN1,UN2 PDF page 261,screened
+IS843,ISIC Rev.4,843,Compulsory social security activities,IS84,group,O,Global,UN1,See UN2 under 843,inventoried
+IS8430,ISIC Rev.4,8430,Compulsory social security activities,IS843,class,O,Global,UN1,UN2 PDF page 262,screened
+ISP,ISIC Rev.4,P,Education,ROOT,section,P,Global,UN1,See UN2 under P,inventoried
+IS85,ISIC Rev.4,85,Education,ISP,division,P,Global,UN1,See UN2 under 85,inventoried
+IS851,ISIC Rev.4,851,Pre-primary and primary education,IS85,group,P,Global,UN1,See UN2 under 851,inventoried
+IS8510,ISIC Rev.4,8510,Pre-primary and primary education,IS851,class,P,Global,UN1,UN2 PDF page 263,screened
+IS852,ISIC Rev.4,852,Secondary education,IS85,group,P,Global,UN1,See UN2 under 852,inventoried
+IS8521,ISIC Rev.4,8521,General secondary education,IS852,class,P,Global,UN1,UN2 PDF page 263,screened
+IS8522,ISIC Rev.4,8522,Technical and vocational secondary education,IS852,class,P,Global,UN1,UN2 PDF page 264,screened
+IS853,ISIC Rev.4,853,Higher education,IS85,group,P,Global,UN1,See UN2 under 853,inventoried
+IS8530,ISIC Rev.4,8530,Higher education,IS853,class,P,Global,UN1,UN2 PDF page 264,screened
+IS854,ISIC Rev.4,854,Other education,IS85,group,P,Global,UN1,See UN2 under 854,inventoried
+IS8541,ISIC Rev.4,8541,Sports and recreation education,IS854,class,P,Global,UN1,UN2 PDF page 265,screened
+IS8542,ISIC Rev.4,8542,Cultural education,IS854,class,P,Global,UN1,UN2 PDF page 265,screened
+IS8549,ISIC Rev.4,8549,Other education n.e.c.,IS854,class,P,Global,UN1,UN2 PDF page 266,screened
+IS855,ISIC Rev.4,855,Educational support activities,IS85,group,P,Global,UN1,See UN2 under 855,inventoried
+IS8550,ISIC Rev.4,8550,Educational support activities,IS855,class,P,Global,UN1,UN2 PDF page 266,screened
+ISQ,ISIC Rev.4,Q,Human health and social work activities,ROOT,section,Q,Global,UN1,See UN2 under Q,inventoried
+IS86,ISIC Rev.4,86,Human health activities,ISQ,division,Q,Global,UN1,See UN2 under 86,inventoried
+IS861,ISIC Rev.4,861,Hospital activities,IS86,group,Q,Global,UN1,See UN2 under 861,inventoried
+IS8610,ISIC Rev.4,8610,Hospital activities,IS861,class,Q,Global,UN1,UN2 PDF page 267,screened
+IS862,ISIC Rev.4,862,Medical and dental practice activities,IS86,group,Q,Global,UN1,See UN2 under 862,inventoried
+IS8620,ISIC Rev.4,8620,Medical and dental practice activities,IS862,class,Q,Global,UN1,UN2 PDF page 268,screened
+IS869,ISIC Rev.4,869,Other human health activities,IS86,group,Q,Global,UN1,See UN2 under 869,inventoried
+IS8690,ISIC Rev.4,8690,Other human health activities,IS869,class,Q,Global,UN1,UN2 PDF page 268,screened
+IS87,ISIC Rev.4,87,Residential care activities,ISQ,division,Q,Global,UN1,See UN2 under 87,inventoried
+IS871,ISIC Rev.4,871,Residential nursing care facilities,IS87,group,Q,Global,UN1,See UN2 under 871,inventoried
+IS8710,ISIC Rev.4,8710,Residential nursing care facilities,IS871,class,Q,Global,UN1,UN2 PDF page 269,screened
+IS872,ISIC Rev.4,872,"Residential care activities for mental retardation, mental health and substance abuse",IS87,group,Q,Global,UN1,See UN2 under 872,inventoried
+IS8720,ISIC Rev.4,8720,"Residential care activities for mental retardation, mental health and substance abuse",IS872,class,Q,Global,UN1,UN2 PDF page 269,screened
+IS873,ISIC Rev.4,873,Residential care activities for the elderly and disabled,IS87,group,Q,Global,UN1,See UN2 under 873,inventoried
+IS8730,ISIC Rev.4,8730,Residential care activities for the elderly and disabled,IS873,class,Q,Global,UN1,UN2 PDF page 270,screened
+IS879,ISIC Rev.4,879,Other residential care activities,IS87,group,Q,Global,UN1,See UN2 under 879,inventoried
+IS8790,ISIC Rev.4,8790,Other residential care activities,IS879,class,Q,Global,UN1,UN2 PDF page 270,screened
+IS88,ISIC Rev.4,88,Social work activities without accommodation,ISQ,division,Q,Global,UN1,See UN2 under 88,inventoried
+IS881,ISIC Rev.4,881,Social work activities without accommodation for the elderly and disabled,IS88,group,Q,Global,UN1,See UN2 under 881,inventoried
+IS8810,ISIC Rev.4,8810,Social work activities without accommodation for the elderly and disabled,IS881,class,Q,Global,UN1,UN2 PDF page 271,screened
+IS889,ISIC Rev.4,889,Other social work activities without accommodation,IS88,group,Q,Global,UN1,See UN2 under 889,inventoried
+IS8890,ISIC Rev.4,8890,Other social work activities without accommodation,IS889,class,Q,Global,UN1,UN2 PDF page 264,screened
+ISR,ISIC Rev.4,R,"Arts, entertainment and recreation",ROOT,section,R,Global,UN1,See UN2 under R,inventoried
+IS90,ISIC Rev.4,90,"Creative, arts and entertainment activities",ISR,division,R,Global,UN1,See UN2 under 90,inventoried
+IS900,ISIC Rev.4,900,"Creative, arts and entertainment activities",IS90,group,R,Global,UN1,See UN2 under 900,inventoried
+IS9000,ISIC Rev.4,9000,"Creative, arts and entertainment activities",IS900,class,R,Global,UN1,UN2 PDF page 272,screened
+IS91,ISIC Rev.4,91,"Libraries, archives, museums and other cultural activities",ISR,division,R,Global,UN1,See UN2 under 91,inventoried
+IS910,ISIC Rev.4,910,"Libraries, archives, museums and other cultural activities",IS91,group,R,Global,UN1,See UN2 under 910,inventoried
+IS9101,ISIC Rev.4,9101,Library and archives activities,IS910,class,R,Global,UN1,UN2 PDF page 273,screened
+IS9102,ISIC Rev.4,9102,Museums activities and operation of historical sites and buildings,IS910,class,R,Global,UN1,UN2 PDF page 274,screened
+IS9103,ISIC Rev.4,9103,Botanical and zoological gardens and nature reserves activities,IS910,class,R,Global,UN1,UN2 PDF page 274,screened
+IS92,ISIC Rev.4,92,Gambling and betting activities,ISR,division,R,Global,UN1,See UN2 under 92,inventoried
+IS920,ISIC Rev.4,920,Gambling and betting activities,IS92,group,R,Global,UN1,See UN2 under 920,inventoried
+IS9200,ISIC Rev.4,9200,Gambling and betting activities,IS920,class,R,Global,UN1,UN2 PDF page 274,screened
+IS93,ISIC Rev.4,93,Sports activities and amusement and recreation activities,ISR,division,R,Global,UN1,See UN2 under 93,inventoried
+IS931,ISIC Rev.4,931,Sports activities,IS93,group,R,Global,UN1,See UN2 under 931,inventoried
+IS9311,ISIC Rev.4,9311,Operation of sports facilities,IS931,class,R,Global,UN1,UN2 PDF page 275,screened
+IS9312,ISIC Rev.4,9312,Activities of sports clubs,IS931,class,R,Global,UN1,UN2 PDF page 275,screened
+IS9319,ISIC Rev.4,9319,Other sports activities,IS931,class,R,Global,UN1,UN2 PDF page 276,screened
+IS932,ISIC Rev.4,932,Other amusement and recreation activities,IS93,group,R,Global,UN1,See UN2 under 932,inventoried
+IS9321,ISIC Rev.4,9321,Activities of amusement parks and theme parks,IS932,class,R,Global,UN1,UN2 PDF page 276,screened
+IS9329,ISIC Rev.4,9329,Other amusement and recreation activities n.e.c.,IS932,class,R,Global,UN1,UN2 PDF page 248,screened
+ISS,ISIC Rev.4,S,Other service activities,ROOT,section,S,Global,UN1,See UN2 under S,inventoried
+IS94,ISIC Rev.4,94,Activities of membership organizations,ISS,division,S,Global,UN1,See UN2 under 94,inventoried
+IS941,ISIC Rev.4,941,"Activities of business, employers and professional membership organizations",IS94,group,S,Global,UN1,See UN2 under 941,inventoried
+IS9411,ISIC Rev.4,9411,Activities of business and employers membership organizations,IS941,class,S,Global,UN1,UN2 PDF page 278,screened
+IS9412,ISIC Rev.4,9412,Activities of professional membership organizations,IS941,class,S,Global,UN1,UN2 PDF page 278,screened
+IS942,ISIC Rev.4,942,Activities of trade unions,IS94,group,S,Global,UN1,See UN2 under 942,inventoried
+IS9420,ISIC Rev.4,9420,Activities of trade unions,IS942,class,S,Global,UN1,UN2 PDF page 278,screened
+IS949,ISIC Rev.4,949,Activities of other membership organizations,IS94,group,S,Global,UN1,See UN2 under 949,inventoried
+IS9491,ISIC Rev.4,9491,Activities of religious organizations,IS949,class,S,Global,UN1,UN2 PDF page 279,screened
+IS9492,ISIC Rev.4,9492,Activities of political organizations,IS949,class,S,Global,UN1,UN2 PDF page 279,screened
+IS9499,ISIC Rev.4,9499,Activities of other membership organizations n.e.c.,IS949,class,S,Global,UN1,UN2 PDF page 279,screened
+IS95,ISIC Rev.4,95,Repair of computers and personal and household goods,ISS,division,S,Global,UN1,See UN2 under 95,inventoried
+IS951,ISIC Rev.4,951,Repair of computers and communication equipment,IS95,group,S,Global,UN1,See UN2 under 951,inventoried
+IS9511,ISIC Rev.4,9511,Repair of computers and peripheral equipment,IS951,class,S,Global,UN1,UN2 PDF page 280,screened
+IS9512,ISIC Rev.4,9512,Repair of communication equipment,IS951,class,S,Global,UN1,UN2 PDF page 281,screened
+IS952,ISIC Rev.4,952,Repair of personal and household goods,IS95,group,S,Global,UN1,See UN2 under 952,inventoried
+IS9521,ISIC Rev.4,9521,Repair of consumer electronics,IS952,class,S,Global,UN1,UN2 PDF page 281,screened
+IS9522,ISIC Rev.4,9522,Repair of household appliances and home and garden equipment,IS952,class,S,Global,UN1,UN2 PDF page 281,screened
+IS9523,ISIC Rev.4,9523,Repair of footwear and leather goods,IS952,class,S,Global,UN1,UN2 PDF page 281,screened
+IS9524,ISIC Rev.4,9524,Repair of furniture and home furnishings,IS952,class,S,Global,UN1,UN2 PDF page 282,screened
+IS9529,ISIC Rev.4,9529,Repair of other personal and household goods,IS952,class,S,Global,UN1,UN2 PDF page 282,screened
+IS96,ISIC Rev.4,96,Other personal service activities,ISS,division,S,Global,UN1,See UN2 under 96,inventoried
+IS960,ISIC Rev.4,960,Other personal service activities,IS96,group,S,Global,UN1,See UN2 under 960,inventoried
+IS9601,ISIC Rev.4,9601,Washing and (dry-) cleaning of textile and fur products,IS960,class,S,Global,UN1,UN2 PDF page 282,screened
+IS9602,ISIC Rev.4,9602,Hairdressing and other beauty treatment,IS960,class,S,Global,UN1,UN2 PDF page 283,screened
+IS9603,ISIC Rev.4,9603,Funeral and related activities,IS960,class,S,Global,UN1,UN2 PDF page 283,screened
+IS9609,ISIC Rev.4,9609,Other personal service activities n.e.c.,IS960,class,S,Global,UN1,UN2 PDF page 283,screened
+IST,ISIC Rev.4,T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use,ROOT,section,T,Global,UN1,See UN2 under T,inventoried
+IS97,ISIC Rev.4,97,Activities of households as employers of domestic personnel,IST,division,T,Global,UN1,See UN2 under 97,inventoried
+IS970,ISIC Rev.4,970,Activities of households as employers of domestic personnel,IS97,group,T,Global,UN1,See UN2 under 970,inventoried
+IS9700,ISIC Rev.4,9700,Activities of households as employers of domestic personnel,IS970,class,T,Global,UN1,UN2 PDF page 284,screened
+IS98,ISIC Rev.4,98,Undifferentiated goods- and services-producing activities of private households for own use,IST,division,T,Global,UN1,See UN2 under 98,inventoried
+IS981,ISIC Rev.4,981,Undifferentiated goods-producing activities of private households for own use,IS98,group,T,Global,UN1,See UN2 under 981,inventoried
+IS9810,ISIC Rev.4,9810,Undifferentiated goods-producing activities of private households for own use,IS981,class,T,Global,UN1,UN2 PDF page 284,screened
+IS982,ISIC Rev.4,982,Undifferentiated service-producing activities of private households for own use,IS98,group,T,Global,UN1,See UN2 under 982,inventoried
+IS9820,ISIC Rev.4,9820,Undifferentiated service-producing activities of private households for own use,IS982,class,T,Global,UN1,UN2 PDF page 285,screened
+ISU,ISIC Rev.4,U,Activities of extraterritorial organizations and bodies,ROOT,section,U,Global,UN1,See UN2 under U,inventoried
+IS99,ISIC Rev.4,99,Activities of extraterritorial organizations and bodies,ISU,division,U,Global,UN1,See UN2 under 99,inventoried
+IS990,ISIC Rev.4,990,Activities of extraterritorial organizations and bodies,IS99,group,U,Global,UN1,See UN2 under 990,inventoried
+IS9900,ISIC Rev.4,9900,Activities of extraterritorial organizations and bodies,IS990,class,U,Global,UN1,UN2 PDF page 285,screened

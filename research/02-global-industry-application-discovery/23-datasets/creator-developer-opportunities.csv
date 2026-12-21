@@ -1,0 +1,18 @@
+id,application,craft,input,maintenance,existing_tool
+CR01,AP01,Model survey,Measured plans,Scale,CAD
+CR02,AP02,Assembly author,Supplier drawings,Revision,CAD
+CR03,AP03,Route annotation,Site survey,Access change,Photo editor
+CR04,AP04,Parts callouts,Catalogue,SKU change,Diagram tool
+CR05,AP05,Scenario logic,Instructor rubric,Outcome drift,Simulator
+CR06,AP06,No scene,Direct referral,Stale listing,Directory
+CR07,AP07,No scene,Accessible status,Form changes,Form builder
+CR08,AP08,Group template,Member art,Consent withdrawal,Room editor
+CR09,AP09,Interactive narrative,Original media,License expiry,Game editor
+CR10,AP10,Proposal alternatives,Public map,Consultation close,GIS
+CR11,AP11,No scene,Private agenda,Delete notes,Call tool
+CR12,AP12,Stage cues,Performance rights,Rights window,Streaming tools
+CR13,AP13,Parametric variants,Measurements,Material change,CAD
+CR14,AP14,Shared shelf,Stock feed,Stockouts,Storefront
+CR15,AP15,Job sample,Role brief,Role changes,Video editor
+CR16,AP16,Depot annotation,Approved layout,Shift change,Planning tools
+CR17,AP17,Interpretation,Collection rights,Attribution,Photogrammetry

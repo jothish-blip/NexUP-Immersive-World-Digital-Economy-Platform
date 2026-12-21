@@ -2,7 +2,7 @@
 
 **NexUP Global Immersive World and Digital Economy Research**
 
-**Documentation complete · IN REVIEW** · [Research status](../00-program-foundation/research-status.md) · [Charter](phase-01-research-charter.md)
+**Documentation complete · REVIEWED** · [Research status](../00-program-foundation/research-status.md) · [Charter](phase-01-research-charter.md)
 
 Start with the [complete founder vision](01-founder-vision/nexup-complete-founder-vision.md). Use the [data guide](15-datasets/README.md) for traceability and the [atlas](14-conceptual-diagrams/conceptual-atlas.md) for relationships.
 

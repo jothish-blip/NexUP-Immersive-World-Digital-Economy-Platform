@@ -1,0 +1,11 @@
+occupation,task,workplace_tools,communication,scope,application,alternative,outcome_test
+OC0,Restricted work,Public administration only,Exclude operational activity,Out of scope,AP07,Accessible form or phone,No clear incremental gain
+OC1,Approve resources and compare plans,Meeting and budget sheets,Coordinate reviewers and track decisions,Test remote approvals,AP01,Marked plans or BIM viewer,Fewer late revisions
+OC2,Teach or design models,Studio and specialist editor,Explain assumptions to clients,Remote draft and local verification,AP01,Marked plans or BIM viewer,Fewer late revisions
+OC3,Annotate site observations,Site and measuring equipment,Refer uncertainty to supervisor,Remote triage with local inspection,AP04,Photo chat or service visit,Reduce misidentified parts
+OC4,Verify records,Office and forms,Private case handoff,Digital work but weak immersion case,AP07,Accessible form or phone,No clear incremental gain
+OC5,Guide selection,Shop and catalogue,Clarify variants with buyers,Remote assistance only,AP14,Shared links and cart,Faster agreement
+OC6,Coordinate harvest,Field and map,Seasonal planning with crews,Planning only,AP10,Maps and accessible hearing,More specific objections
+OC7,Make to specification,Workshop and samples,Agree dimensions with buyer,Remote sign-off and physical making,AP13,Samples or annotated photographs,Reduce corrections
+OC8,Move goods,Depot and equipment,Coordinate shifts and handoffs,Physical operation remains,AP16,Schedule board or route map,Avoid conflicting movements
+OC9,Clean or carry,Premises and physical tools,Receive instructions from lead,Briefing only,AP06,Site visit and physical sample,Set expectations only

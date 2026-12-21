@@ -1,5 +1,7 @@
 # Historical comparison tables
 
+[Phase 02 data dictionary](../02-global-industry-application-discovery/23-datasets/dictionary.md)
+
 [Phase 01 conceptual registers](../01-founder-vision-platform-definition/15-datasets/README.md)
 
 Use as leads and candidate tests. Dates and judgments belong to the original studies. Resolve source codes through the [evidence guide](../evidence/README.md). The phase prefixes are historical identifiers. Verify every version, term and proposed control before reuse.

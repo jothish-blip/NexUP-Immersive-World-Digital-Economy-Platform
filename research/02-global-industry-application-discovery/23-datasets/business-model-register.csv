@@ -1,0 +1,28 @@
+id,model,industry,application,payer_and_value,revenue_basis,cost_or_barrier
+BM01,Business to consumer,IS47,AP14,Buyer pays for useful choice,Sale,Returns
+BM02,Business to business,IS28,AP02,Plant buys equipment review,Supply agreement,Integration
+BM03,Business to government,IS42,AP10,Agency buys accessible consultation,Tender,Procurement delays
+BM04,Peer exchange,IS47,AP14,Peer buys used item,Resale,Condition disputes
+BM05,Direct producer,IS31,AP13,Household orders fitted table,Deposit and balance,Measurement error
+BM06,Subscription,IS62,AP09,Team retains authoring access,Renewal,Churn
+BM07,Marketplace,IS47,AP14,Seller pays for matching,Listing,Thin local supply
+BM08,Professional services,IS71,AP01,Client buys design,Milestones,Liability
+BM09,Rental,IS77,AP03,Visitor buys temporary use,Daily rent,Availability
+BM10,Leasing,IS68,AP03,Tenant controls a unit,Periodic rent,Exit rights
+BM11,Licensing,IS58,AP09,Publisher buys usage rights,Royalty,Rights audit
+BM12,Franchise,IS56,AP05,Branch buys consistent induction,Franchise dues,Localization
+BM13,Agency,IS79,AP03,Traveler uses intermediary,Agency fee,Stale inventory
+BM14,Commission,IS45,AP14,Dealer rewards conversion,Sale share,Mis-selling
+BM15,Usage based,IS63,AP09,Author buys processing,Meter,Unexpected spend
+BM16,Transaction based,IS66,AP07,Merchant processes order,Per event,Fraud
+BM17,Advertising,IS73,AP12,Sponsor buys attention,Placement,Privacy
+BM18,Creator support,IS90,AP12,Fans support performer,Patronage,Unstable audience
+BM19,Freemium,IS62,AP09,Power user buys export,Upgrade,Free support burden
+BM20,Enterprise contract,IS70,AP01,Firm standardizes review,Service contract,Access integration
+BM21,Education,IS85,AP05,Institution buys rehearsal,Course provision,Outcome proof
+BM22,Membership,IS94,AP08,Member gets group continuity,Dues,Network migration
+BM23,Cooperative,IS01,AP10,Growers share planning,Pooled contributions,Seasonal capacity
+BM24,Nonprofit,IS88,AP11,Donor funds advice,Grant,Eligibility
+BM25,Public service,IS84,AP10,Public budget supports residents,Appropriation,Exclusion
+BM26,Contractor,IS74,AP13,Maker commissions draft,Project fee,Revisions
+BM27,Shared public collection,IS91,AP17,Consortium funds access,Cost sharing,Stewardship

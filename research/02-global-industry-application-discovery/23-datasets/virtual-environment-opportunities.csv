@@ -1,0 +1,26 @@
+id,space,application,controller,grant,maintenance_driver
+VE01,Home,AP08,Resident,Invitation,Personal artifacts
+VE02,Apartment,AP03,Landlord,Viewing,Unit changes
+VE03,Shared residence,AP08,Residents,Mutual,Guest limits
+VE04,Shopping centre,AP14,Operator,Public,Tenant directory
+VE05,Store,AP14,Merchant,Public,Stock feed
+VE06,Office,AP01,Firm,Staff,Decision log
+VE07,Coworking,AP08,Members,Timed,Roster
+VE08,School,AP05,School,Roster,Class work
+VE09,University,AP05,Faculty,Course,Versions
+VE10,Laboratory,AP05,Instructor,Supervised,Practice state
+VE11,Training site,AP15,Employer,Trainees,Role examples
+VE12,Simulated hospital,AP05,Faculty,Supervised,Approved cases
+VE13,Consultation room,AP11,Practice,Private,Delete session
+VE14,Event venue,AP12,Organizer,Pass,Date
+VE15,Auditorium,AP12,Host,Ticket,Captions
+VE16,Concert hall,AP12,Promoter,Ticket,Rights
+VE17,Exhibition centre,AP17,Curator,Timed,Stands
+VE18,Museum,AP17,Museum,Public,Attribution
+VE19,Sports ground,AP03,Club,Visitor,Routes
+VE20,Factory model,AP02,Operator,Cleared,Equipment version
+VE21,Showroom,AP13,Maker,Public,Variants
+VE22,Pop-up,AP14,Trader,Timed,Expiry
+VE23,Public plaza,AP10,Agency,Public,Proposals
+VE24,Private group,AP08,Association,Member,Community rules
+VE25,Depot,AP16,Dispatcher,Crew,Shift plan

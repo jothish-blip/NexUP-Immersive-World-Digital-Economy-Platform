@@ -1,0 +1,18 @@
+id,gap,phase,test
+G01,Class fit and missing local variants,03,Identify alternatives by sample market
+G02,Demand and nonusers,04,Observe repeated behavior versus incumbent
+G03,Worker economics,05,Verify paid hours and waiting
+G04,Margins and refund liability,06,Reconcile actual invoices
+G05,Recurring voluntary presence,07,Compare return with ordinary group chat
+G06,Author effort,08,Time updates after a version change
+G07,Space rights,09,Test expiry and asset recovery
+G08,Synchronization,10,Measure stale state
+G09,Fidelity,11,Compare task errors by rendering cost
+G10,Device exclusion,12,Measure assisted completion and data spend
+G11,Provider authority,13,Match missing and duplicate outcomes
+G12,Regional law and abuse,14,Qualified review by jurisdiction
+G13,Feasibility,15,Independent benchmark
+G14,Capacity,16,Obtain budget evidence
+G15,Prioritization,17,Compare deferral
+G16,Founder learning,18,Personal demonstration
+G17,Consolidation,19,Review unresolved evidence

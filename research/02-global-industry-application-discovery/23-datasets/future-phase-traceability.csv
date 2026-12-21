@@ -1,0 +1,25 @@
+requirement,application,finding,next_phase,test
+F01,AP08,Group norms can matter more than geometry,03,Trace a cross-role visit through exit
+F02,AP08,Group norms can matter more than geometry,07,Compare resumed and accepted state
+F03,AP03,Useful only with verified routes and direct booking,07,Measure direct entry against navigation
+F04,AP08,Group norms can matter more than geometry,14,Test role and likeness confusion
+F05,AP14,Only useful if coordination dominates ordering,04,Observe consent and repeat group use
+F06,AP13,Compare constraints before irreversible work. Feel still requires sampling,08,Observe independent publishing attempts
+F07,AP09,Value depends on author time and repeat distribution,08,Check upgrade and rollback
+F08,AP08,Group norms can matter more than geometry,09,Review grants after transfer
+F09,AP16,Only exceptional handoffs justify spatial overhead,10,Reconcile interrupted actions
+F10,AP01,Joint sightlines can expose conflicting clearances before commitment,10,Test revoked access after restoration
+F11,AP13,Compare constraints before irreversible work. Feel still requires sampling,13,Match receipts to delivered variants
+F12,AP03,Useful only with verified routes and direct booking,13,Trace booking through admission
+F13,AP14,Only useful if coordination dominates ordering,06,Compare net contribution against current channel
+F14,AP04,A labelled photo may already settle the query,05,Verify net receipts including disputes
+F15,AP13,Compare constraints before irreversible work. Feel still requires sampling,06,Reconcile receipts under flat demand
+F16,AP09,Value depends on author time and repeat distribution,08,Measure net proceeds and exit losses
+F17,AP05,A funded example exists but presence may hurt learning,04,Compare delayed independent task performance
+F18,AP12,A broadcast already serves passive viewers,07,Assess accessible participation under load
+F19,AP10,Exclude no resident who needs written participation,03,Audit coverage gaps by geography
+F20,AP03,Useful only with verified routes and direct booking,11,Compare task accuracy across quality tiers
+F21,AP03,Useful only with verified routes and direct booking,12,Test comparable outcomes on constrained devices
+F22,AP11,Document trails usually carry the decision,14,Test report confidentiality and deletion
+F23,AP08,Group norms can matter more than geometry,07,Review absence consequences
+F24,AP07,Receipt and identity checks dominate room presence,17,Audit decision record before product selection

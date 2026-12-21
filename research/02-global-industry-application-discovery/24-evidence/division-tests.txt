@@ -1,0 +1,88 @@
+01|Co-op plots to seasonal allocation|Compare contour annotations with field walk. Ground-level water access could overturn apparent crop suitability. Count changes after inspection.
+02|Land steward commissions planting zones|Track conflicting boundaries resolved before crew travel. Canopy imagery cannot establish tenure or permission.
+03|Landing coordinator sells cold space by slot|Audit mismatched tote dimensions separately from arrival delays. A calendar solves the latter.
+05|Training manager buys induction|Measure route recall against approved placards. Exclude restricted details and stop if onsite briefing must be repeated intact.
+06|Community liaison commissions a public exhibit|Compare objections resolved with and without viewpoints. Participation bias matters more than photorealism.
+07|Closure authority procures remediation reviews|Require surveyed contours with dates. Compare public understanding of alternative land uses without implying soil safety.
+08|Stone buyer requests sample before bulk order|Try slab orientation against a wall. Reject online approval of fracture risk or true color.
+09|Site owner requests contractor quotations|Compare travel avoided with onboarding effort. Restrict to approved public visitor logistics.
+10|Processor sells packaged lots to distributors|Compare carton placement decisions against printed dielines. Physical sampling remains the decision point for flavor.
+11|Bottler sells display placements through distributors|Count shelf conflicts caught before shipping. Merchandising effort can exceed savings on small runs.
+12|Distributor files regulated records|Audit completeness through forms. Reject engagement design for controlled products.
+13|Interior buyer commissions mill samples|Review pattern breaks on a fitted surface. Record swatch changes after preview as failures of the model.
+14|Tailor quotes a custom alteration|Track repeat fittings and private image handling. A better silhouette has no value if measurements remain wrong.
+15|Retail buyer selects a bag range|Compare capacity demonstrations with standard measurements. Exclude evaluating leather quality from rendered shine.
+16|Builder orders joinery from a workshop|Check whether a proposed door blocks a fixture. Compare avoidable remakes against redrawing the site.
+17|Brand owner approves packaging proof|Inspect a folded mock-up for hidden labels. Test against physically folded paper before licensing software.
+18|Printer prices prepress revisions|Check alignment across curved surfaces. A flat poster has little need for a navigable room.
+19|Industrial buyer contracts material by grade|Compare certificates and shipment references. A visual replica adds no independent assay evidence.
+20|Specifier chooses a finish from a catalogue|Compare choices under alternative light assumptions. Require actual samples for confirmation.
+21|Institution purchases labelled stock|Trace approved records through receipt. A virtual shelf could hide identifiers better shown as searchable text.
+22|Manufacturer buys a component design review|Overlay part boundaries and flag clearance issues. Deformation under use requires separate testing.
+23|Contractor orders cut slabs|Compare seam placement before cutting. Account for natural variation across delivered lots.
+24|Foundry prices changes before a casting run|Check external geometry review against annotated sections. Do not infer composition or strength.
+25|Builder contracts structural fabrication|Measure clashes found during joint review. Keep certified drawings authoritative and exclude weapons work.
+26|IT buyer commissions installation|Compare clearance and reach around equipment. Only real tests resolve signal or calibration performance.
+27|Facilities buyer approves fixture locations|Track inaccessible controls and door conflicts. Measure whether a dimensioned plan already covers them.
+28|Plant purchases equipment and maintenance access|Compare layout reviews before installation with supplier CAD. Record blocked access and model conversion time.
+29|Fleet manager specifies a cabin|Invite users with different mobility needs to assess stowage. Verify reach and comfort with a vehicle trial.
+30|Transit authority buys carriage design|Review turning room with passengers and maintainers. Keep certification and controlled systems outside scope.
+31|Household orders a fitted cabinet|Check both final position and delivery path. Deduct survey visits and redraws from any avoided return.
+32|Craft buyer pays for a commissioned object|Compare design revisions for jewelry with instrument trials. Shape can transfer where sound cannot.
+33|Service network assigns a technician|Compare revision identification before dispatch. Count unnecessary trips alongside unresolved faults after photo triage.
+35|Utility funds public consultation|Compare understandable easement feedback with static plans. Household billing remains a separate direct process.
+36|Municipal team commissions an expansion hearing|Ask residents to locate affected public areas. Preserve written notices and avoid exposing protected assets.
+37|Works department announces closures|Test rerouting success with a simple street map first. A temporary diversion may expire before a scene is ready.
+38|Property manager schedules collections|Evaluate access to pickup points with collectors. Pickup confirmations need custody records rather than animation.
+39|Agency funds public restoration updates|Compare dated terrain views with signed measurements. Rendering an attractive future can bias public judgment.
+41|Developer commissions preconstruction review|Track door and route conflicts discovered before contract variation. Exclude changes already visible in existing BIM.
+42|Transport authority funds a crossing consultation|Compare sightlines for seated and standing users. Record objections from people excluded by device requirements.
+43|General contractor coordinates paid trades|Test a shared ceiling model for service collisions. Log installation deviations that invalidate the model.
+45|Owner requests a part from a dealer|Compare identifying the location of damage with serial lookup. Reject substitution by appearance alone.
+46|Distributor demonstrates to a trade buyer|Compare fixture clearance issues before a large batch order. Replenishment should retain direct ordering.
+47|Household compares goods then purchases privately|Contrast an unfamiliar bulky purchase with grocery reorders. Measure returns and completion time separately.
+49|Transit operator provides interchange guidance|Compare missed transfers with map-based routing. Check for elevator outages and current timetable changes.
+50|Port coordinator allocates cargo space|Examine handoff conflicts before arrival. Authoritative loading decisions stay with qualified personnel.
+51|Airline sells a selected seat|Check passenger understanding of access restrictions before booking. Aircraft substitution can invalidate the preview.
+52|Depot manager assigns space to carriers|Measure bottlenecks noticed before a shift against routing software. Record how quickly stale information accumulates.
+53|Sender purchases tracked delivery|Compare resolution time for a lost parcel through direct tracking. A scene cannot supply proof of delivery.
+55|Guest books an accessible room|Compare description against the specific confirmed room. Record substitutions as mismatches even if the preview was accurate.
+56|Event host commissions catering|Compare serving queues and aisle clearance against a floor plan. A meal order alone belongs on a menu.
+58|Publisher licenses an instructional edition|Test whether manipulating a figure improves explanation over a diagram. Include royalties and updates.
+59|Producer buys previsualization|Compare blocking revisions before renting a set. Distribution licensing remains a contract workflow.
+60|Broadcaster funds a companion audience room|Compare repeat contributions with ordinary live chat. Audio programming already works without a screen.
+61|Operator funds customer equipment orientation|Compare successful identification of public device variants with photos. Omit network topology and service credentials.
+62|Client purchases interactive development|Record misinterpreted gestures during review. Use a normal issue tracker for defects with no spatial component.
+63|Publisher contracts hosting|Measure the cost of serving large exhibits relative to occasional use. A search portal should remain lightweight.
+64|Account holder verifies a transfer|Measure errors on an accessible statement. Immersive distractions have no demonstrated value in a private payment.
+65|Insurer commissions a damage assessment|Distinguish visible location from cause. Use independent records before a settlement determination.
+66|Adjuster coordinates claimant documents|Check whether annotations reduce requests for clarification. Keep authenticated records separate from reconstructed views.
+68|Tenant shortlists spaces through an agent|Count wasted visits avoided after physical inspection. A tour cannot validate title or current availability.
+69|Professional charges for case review|Test secure document sharing and auditability. Presence can impede confidential reading and precise edits.
+70|Head office buys facilitation|Compare decision clarity with a written agenda. Shared space adds little when asynchronous approvals suffice.
+71|Architect sells design review services|Compare novice detection of access conflicts against specialist markups. Keep accountability for measurement explicit.
+72|Research group commissions a visualization|Check whether collaborators can identify uncertainty and alternative explanations. Do not disclose restricted datasets.
+73|Brand commissions a layout study|Compare recalled placement with actual choice. A virtual sample can exclude the intended purchasing group.
+74|Designer bills concept iterations|Compare material sign-off with photographs and swatches. Identify when revision history improves communication.
+75|Owner books veterinary care|Keep scheduling direct. A stylized animal cannot supply physical evidence for an examination.
+77|Contractor rents equipment|Test access before reserving a unit. The rental system must confirm exact dimensions and live availability.
+78|Employer pays an agency for placement|Compare realistic role previews with a paid site visit. Monitor exclusion of applicants with limited devices.
+79|Tour organizer sells a group itinerary|Compare mobility needs across proposed stops. Disruption and rebooking still need current supplier records.
+80|Client purchases reception induction|Restrict content to approved visitor interactions. A checklist may dominate a detailed simulation.
+81|Facilities customer requests quotations|Compare estimates after a joint walkthrough against photo quotes. Account for hidden conditions at inspection.
+82|Exhibition client rents a stand|Review visitor routes and setup space. Do not extend this rationale to ordinary office correspondence.
+84|Agency procures a planning consultation|Compare accessible feedback quality with conventional hearings. Preserve routes for anonymous and written input.
+85|Institution licenses teaching materials|Separate curriculum procurement from skill transfer. Test an unfamiliar task after delay against ordinary instruction.
+86|Training lead commissions a communication exercise|Compare handoff comprehension in fictional scenarios. No patient data or unsupervised clinical decision support.
+87|Family shortlists a residence|Compare dated room layouts with a visit. Omit real residents from any published imagery.
+88|Nonprofit funds access to support|Compare private phone contact against a hosted meeting. Exposure of membership may outweigh group benefits.
+90|Audience pays for a participatory show|Compare voluntary repeat attendance with a stream. Deduct rights, moderation and performer rehearsal time.
+91|Museum commissions a digital exhibit|Compare understanding of hidden details with labelled photos. Obtain permission for culturally sensitive objects.
+92|Operator handles exclusion requests|Keep rapid private access to controls. Introducing additional engagement defeats this workflow.
+93|Venue sells admission or recreation access|Compare entrance and sightline expectations with the visit. A booking page already handles routine ticketing.
+94|Association collects dues|Compare sustained member collaboration with existing forums. Protect sensitive affiliation and allow anonymous attendance where appropriate.
+95|Household requests a repair quote|Compare identifying parts from images with an in-person visit. Record both avoided transport and missed defects.
+96|Local stylist books a customer|Compare style references against a consultation. Consider privacy and the cost of maintaining realistic representations.
+97|Household hires assistance|Use references and appointment confirmation. Sharing detailed home geometry unnecessarily exposes private information.
+98|Relatives coordinate unpaid work|Observe whether demonstrations improve participation without requiring payment. Preserve a direct route for care.
+99|International organization funds multilingual sessions|Compare translated asynchronous submissions with live participation. Time zones and accessibility may dominate the decision.

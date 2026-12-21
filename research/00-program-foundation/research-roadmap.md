@@ -7,8 +7,8 @@ Phase 00 covers foundation work under 00.0. Numbering defines the review sequenc
 | Phase | Investigation | Depends on | Status |
 |---|---|---|---|
 | 00.0 | [Program foundation](research-program-charter.md) | Founder directive | COMPLETE |
-| 01 | [Founder vision and platform definition](../01-founder-vision-platform-definition/README.md) | 00 | IN REVIEW |
-| 02 | [Global industry and application discovery](../02-global-industry-application-discovery/README.md) | 01 | NOT STARTED |
+| 01 | [Founder vision and platform definition](../01-founder-vision-platform-definition/README.md) | 00 | REVIEWED |
+| 02 | [Global industry and application discovery](../02-global-industry-application-discovery/README.md) | 01 | IN REVIEW |
 | 03 | [Competitors and historical outcomes](../03-competitor-historical-research/README.md) | 02 | NOT STARTED |
 | 04 | [Consumer and business demand](../04-consumer-business-demand/README.md) | 02,03 | NOT STARTED |
 | 05 | [Digital economy and employment](../05-digital-economy-employment/README.md) | 04 | NOT STARTED |

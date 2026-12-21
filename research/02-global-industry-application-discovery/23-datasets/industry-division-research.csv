@@ -1,0 +1,89 @@
+industry,scope,decision,countercase,application,source,confidence
+IS01,"Crop and animal production, hunting and related service activities",Grower and extension adviser compare site plans before committing scarce land,Field observation and seasonal yield still decide. Compare a marked map and travel cost,AP10,UN2,Low
+IS02,Forestry and logging,Forester and contractor align restoration zones across ownership boundaries,Seasonal imagery can miss recent loss. Verify stands locally before allocating crews,AP10,UN2,Low
+IS03,Fishing and aquaculture,Cooperative compares landing schedules with processing space,Real water conditions and catch quality require local checks,AP16,UN2,Low
+IS05,Mining of coal and lignite,Site manager briefs new personnel on approved visitor areas,Use controlled induction material. No operational model or substitute for supervision,AP05,UN2,Low
+IS06,Extraction of crude petroleum and natural gas,Operator reviews public infrastructure proposals with communities,Keep sensitive facility detail out. Consultation cannot establish physical performance,AP10,UN2,Low
+IS07,Mining of metal ores,Planner compares restoration plans at closure,A smooth landscape image can conceal contamination. Require independent site records,AP10,UN2,Low
+IS08,Other mining and quarrying,Quarry supplier explains source and finish to a buyer,Samples determine texture and grade. Generic commodity orders gain little,AP13,UN2,Low
+IS09,Mining support service activities,Service buyer scopes contractor work before mobilization,Remote planning cannot verify current site conditions,AP15,UN2,Low
+IS10,Manufacture of food products,Processor presents a batch to wholesale buyers and checks packaging constraints,Taste and freshness resist simulation. Test samples against display cost,AP13,UN2,Low
+IS11,Manufacture of beverages,Producer compares a branded display with the distributor before print,Sensory judgment and age restrictions weaken consumer promotion,AP14,UN2,Low
+IS12,Manufacture of tobacco products,Compliance manager reviews product records,Avoid promotional immersion and unnecessary exposure,AP07,UN2,Low
+IS13,Manufacture of textiles,Mill and buyer inspect pattern alignment before cutting,Use a swatch for feel and colour. Repeated geometry may justify digital previews,AP13,UN2,Low
+IS14,Manufacture of wearing apparel,Tailor and customer choose alterations from a draft,Avoid retaining body scans. Verify fit at a physical fitting,AP13,UN2,Low
+IS15,Manufacture of leather and related products,Designer compares accessories against use context,Durability and comfort require handling,AP13,UN2,Low
+IS16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",Joiner checks custom work with a builder before fabrication,Wrong measurements waste stock. Compare a dimensioned sketch and site survey,AP01,UN2,Low
+IS17,Manufacture of paper and paper products,Converter checks a package proof with the purchaser,Flat specifications suffice for commodity sheets,AP13,UN2,Low
+IS18,Printing and reproduction of recorded media,Printer obtains approval before producing a run,A PDF proof covers flat media. Physical proof remains useful for color,AP09,UN2,Low
+IS19,Manufacture of coke and refined petroleum products,Buyer verifies contracted specifications at receipt,An environment does little for assay or reconciliation,AP07,UN2,Low
+IS20,Manufacture of chemicals and chemical products,Supplier communicates approved product information to a buyer,Use official data sheets for specifications. No process advice,AP13,UN2,Low
+IS21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,Institution checks supplier documentation and packaging identity,Never infer efficacy from realistic rendering,AP07,UN2,Low
+IS22,Manufacture of rubber and plastics products,Engineer reviews component interfaces with a customer before tooling,Tolerance and material behavior require real tests,AP02,UN2,Low
+IS23,Manufacture of other non-metallic mineral products,Architect reviews material layout in a room,Light and scale may mislead. Confirm finish with a sample,AP01,UN2,Low
+IS24,Manufacture of basic metals,Foundry and designer examine proposed shape before sampling,Geometry review cannot certify metallurgy,AP02,UN2,Low
+IS25,"Manufacture of fabricated metal products, except machinery and equipment",Fabricator aligns a contractor drawing with space constraints,No production instructions or safety certification. Check dimensions with qualified staff,AP02,UN2,Low
+IS26,"Manufacture of computer, electronic and optical products",Integrator compares device placement and usability with procurement,A demonstration cannot verify accuracy or compatibility,AP02,UN2,Low
+IS27,Manufacture of electrical equipment,Facilities team checks equipment envelopes against available space,Electrical installation and inspection remain on site,AP01,UN2,Low
+IS28,Manufacture of machinery and equipment n.e.c.,Equipment buyer reviews a proposed layout with maintenance staff,Buyer needs verified clearance and site survey. Compare supplier CAD before a hosted room,AP02,UN2,Low
+IS29,"Manufacture of motor vehicles, trailers and semi-trailers",Fleet buyer tests configuration against passengers and loads,Test drive and inspection determine physical acceptance,AP02,UN2,Low
+IS30,Manufacture of other transport equipment,Transport designer checks passenger movement in a mock-up,Certified engineering and physical testing remain separate,AP02,UN2,Low
+IS31,Manufacture of furniture,Household and maker agree furniture size before cutting,Room measurements and comfortable seating need physical confirmation,AP13,UN2,Low
+IS32,Other manufacturing,Specialist maker previews a commission with the customer,A shop can lose money modeling low-value one-off items,AP13,UN2,Low
+IS33,Repair and installation of machinery and equipment,Technician and client identify the equipment revision before dispatch,Remote orientation can reduce repeat visits. Never claim visual checks replace repair,AP04,UN2,Low
+IS35,"Electricity, gas, steam and air conditioning supply",Utility discusses proposed public works with residents,Publish only approved public context. Actual supply depends on real assets,AP10,UN2,Low
+IS36,"Water collection, treatment and supply",Water authority explains service-area expansion in a meeting,Customer billing and water quality results need accessible records,AP10,UN2,Low
+IS37,Sewerage,Municipality schedules disruption notices with affected households,An accessible street map can outperform a detailed model,AP10,UN2,Low
+IS38,"Waste collection, treatment and disposal activities; materials recovery",Collector coordinates pickup areas with property managers,Site signage and licensed treatment remain decisive,AP16,UN2,Low
+IS39,Remediation activities and other waste management services,Land steward shares before-and-after restoration proposals,Require measured outcomes before claims of recovery,AP10,UN2,Low
+IS41,Construction of buildings,Builder and occupants walk proposed rooms before sign-off,BIM viewers already show geometry. Test whether non-experts catch costly late changes,AP01,UN2,Low
+IS42,Civil engineering,Public planner compares route impacts in consultation,Display uncertainties and preserve accessible written objections,AP10,UN2,Low
+IS43,Specialized construction activities,Trades coordinate interfaces during fit-out,Record changes after each trade. A stale model can cause rework,AP01,UN2,Low
+IS45,Wholesale and retail trade and repair of motor vehicles and motorcycles,Dealer and service team check vehicle choice or replacement item,Exact identification beats appearance. Compare a searchable parts list,AP04,UN2,Low
+IS46,"Wholesale trade, except of motor vehicles and motorcycles",Distributor demonstrates a product range before a buyer places a bulk order,Repeat commodity purchases need stock and price first,AP02,UN2,Low
+IS47,"Retail trade, except of motor vehicles and motorcycles",Household compares items with a companion before private checkout,Keep direct reorder and avoid leaking purchase history. Verify stock at source,AP14,UN2,Low
+IS49,Land transport and transport via pipelines,Passenger or dispatcher checks transfer constraints before travel,Live status and ticketing are more important during disruption,AP03,UN2,Low
+IS50,Water transport,Operator shows boarding or cargo constraints to a customer,Weather and actual terminal access need fresh updates,AP16,UN2,Low
+IS51,Air transport,Traveler previews an unfamiliar terminal or seat,Carrier controls actual assignment. Connection anxiety may be better served by directions,AP03,UN2,Low
+IS52,Warehousing and support activities for transportation,Warehouse lead coordinates loading bays and transfer routes,Existing routing tools win for routine dispatch. Check clearance in person,AP16,UN2,Low
+IS53,Postal and courier activities,Customer specifies a handoff and follows delivery,Do not expose household locations or add steps to tracking,AP07,UN2,Low
+IS55,Accommodation,Traveler checks a particular room type against mobility needs,An indicative model can misrepresent the assigned room. Require dated facts and direct booking,AP03,UN2,Low
+IS56,Food and beverage service activities,Organizer confirms service space with a venue,Actual taste and availability need direct confirmation. Simple menus are cheaper,AP01,UN2,Low
+IS58,Publishing activities,Publisher commissions an interactive explanation for readers,Rights and editorial maintenance may cost more than the title earns,AP09,UN2,Low
+IS59,"Motion picture, video and television programme production, sound recording and music publishing activities",Production crew rehearses camera and venue decisions with a client,Color and sound depend on equipment. Seat inventories belong to venues,AP09,UN2,Low
+IS60,Programming and broadcasting activities,Producer tests participation in a live programme,Bandwidth and moderation complicate a broadcast that already reaches passive viewers,AP12,UN2,Low
+IS61,Telecommunications,Network operator prepares staff to recognize device locations,Keep private infrastructure confidential. Diagrams often suffice,AP05,UN2,Low
+IS62,"Computer programming, consultancy and related activities",Development team reviews interactive behavior with a customer,Issue trackers and screen sharing outperform meetings for small changes,AP09,UN2,Low
+IS63,Information service activities,Publisher or host syndicates a spatial exhibit,Indexing and general news rarely need a room. Verify rights and source integrity,AP09,UN2,Low
+IS64,"Financial service activities, except insurance and pension funding",Account holder needs an accurate private record and accessible explanations,Immersive financial decisions raise privacy and distraction concerns. Preserve regulated channels,AP07,UN2,Low
+IS65,"Insurance, reinsurance and pension funding, except compulsory social security",Policyholder documents a damage claim for an assessor,Staged imagery can mislead. Preserve independent verification and accessible forms,AP11,UN2,Low
+IS66,Activities auxiliary to financial service and insurance activities,Intermediary organizes evidence for regulated counterparties,Sensitive decisions need auditable records. A scene can help locate disputed damage only,AP11,UN2,Low
+IS68,Real estate activities,Agent and tenant eliminate unsuitable sites before travel,Actual dimensions and legal rights require independent checks,AP03,UN2,Low
+IS69,Legal and accounting activities,Adviser reviews confidential records with a client,Secure document exchange is faster and easier to audit than an avatar meeting,AP11,UN2,Low
+IS70,Activities of head offices; management consultancy activities,Manager coordinates a distributed review of organizational change,A room may distract from agreements that need a written owner,AP11,UN2,Low
+IS71,Architectural and engineering activities; technical testing and analysis,Architect and client resolve access conflicts before approval,A signed survey remains necessary. Compare an existing model viewer with joint markup,AP01,UN2,Low
+IS72,Scientific research and development,Researchers explain models to collaborators across institutions,Visual persuasion can exceed supporting evidence. Preserve assumptions and consent,AP17,UN2,Low
+IS73,Advertising and market research,Agency tests proposed store layouts with participants,A virtual study may recruit a biased sample and overstate real behavior,AP14,UN2,Low
+IS74,"Other professional, scientific and technical activities",Designer presents alternatives before undertaking custom production,Signed briefs and samples still govern. Test revision time rather than likes,AP13,UN2,Low
+IS75,Veterinary activities,Clinic explains an approved care concept to owners,Do not substitute simulated observation for examination,AP06,UN2,Low
+IS77,Rental and leasing activities,Renter compares equipment or venue needs against a catalogue,Current availability and damage terms matter more than presentation for standard items,AP02,UN2,Low
+IS78,Employment activities,Employer shows workplace tasks before candidates apply,Avoid automated selection and expensive hardware gates. Verify actual working conditions,AP15,UN2,Low
+IS79,"Travel agency, tour operator, reservation service and related activities",Agent coordinates a group itinerary with travelers of different mobility,Booking errors and current restrictions require direct provider checks,AP03,UN2,Low
+IS80,Security and investigation activities,Facility manager reviews public visitor orientation with contractors,Avoid operational exposure. Limit study to public information or administrative work,AP15,UN2,Low
+IS81,Services to buildings and landscape activities,Site manager and contractor scope work before a visit,A tour may reduce quoting trips but cannot certify conditions,AP01,UN2,Low
+IS82,"Office administrative, office support and other business support activities",Service team handles administrative tasks or prepares a live exhibition,Only exceptions with spatial ambiguity may warrant a scene. Protect private records,AP12,UN2,Low
+IS84,Public administration and defence; compulsory social security,Public body invites comment on public proposals with accessible alternatives,Do not require an avatar for benefits. Validate representation across languages,AP10,UN2,Low
+IS85,Education,Teacher checks independent understanding after a demonstration,Protect minors and measure transfer after novelty. Some exercises need supervised equipment,AP05,UN2,Low
+IS86,Human health activities,Institution commissions supervised staff communication practice,No diagnosis or treatment in simulation. Compare clinical education outcomes separately,AP05,UN2,Low
+IS87,Residential care activities,Family and provider compare accommodation or visit options,Resident privacy and safeguarding outweigh marketing reach. Care stays physical,AP03,UN2,Low
+IS88,Social work activities without accommodation,Support organization schedules a private appointment with a client,No exposure of sensitive identities. Accessible phone or in-person support may win,AP11,UN2,Low
+IS90,"Creative, arts and entertainment activities",Performer and audience share a live performance,"Rights, audio delay and moderation matter. Compare with streaming and attendance",AP12,UN2,Low
+IS91,"Libraries, archives, museums and other cultural activities",Curator opens fragile collections to distant visitors,Digital access may miss material detail. Record provenance and accessibility,AP17,UN2,Low
+IS92,Gambling and betting activities,Operator manages exclusion requests,Do not intensify gambling or use immersive engagement incentives,AP07,UN2,Low
+IS93,Sports activities and amusement and recreation activities,Venue and visitors prepare for group recreation,Training skill and actual attendance are separate outcomes. Preserve physical access,AP03,UN2,Low
+IS94,Activities of membership organizations,Association convenes members across locations,Text and voice meetings avoid exposure of sensitive affiliations. Preserve voluntary anonymity,AP08,UN2,Low
+IS95,Repair of computers and personal and household goods,Repair shop triages faults before requesting a visit,A model may identify an item but handling confirms the defect. Compare ordinary photos,AP04,UN2,Low
+IS96,Other personal service activities,Local service business helps a customer communicate a preference,Repeat bookings need speed. Sensitive rituals and body data require participant control,AP13,UN2,Low
+IS97,Activities of households as employers of domestic personnel,Household arranges domestic help through trusted contacts,Giving strangers a home model is disproportionate to scheduling needs,AP07,UN2,Low
+IS98,Undifferentiated goods- and services-producing activities of private households for own use,Household shares a repair or care skill among relatives,A service may have social value without a plausible payer. Preserve offline practice,AP08,UN2,Low
+IS99,Activities of extraterritorial organizations and bodies,International institution facilitates multilingual consultation,"Time zones, interpretation, safety and institutional mandates may favor asynchronous submissions",AP10,UN2,Low
