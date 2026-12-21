@@ -1,5 +1,7 @@
 # Research navigation
 
+[Phase 01 · founder vision and platform definition](01-founder-vision-platform-definition/README.md)
+
 [Program home](../README.md) · [All phase charters](00-program-foundation/research-roadmap.md) · [Status](00-program-foundation/research-status.md)
 
 ## Foundation

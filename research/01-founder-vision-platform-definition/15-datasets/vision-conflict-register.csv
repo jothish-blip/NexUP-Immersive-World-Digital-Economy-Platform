@@ -1,0 +1,26 @@
+ID,Objectives in tension,Affected,Consequence,Approach to compare with existing practice,Advantage,Disadvantage,Evidence,Decision criterion,Phase,Status,Class
+VC01,Photorealism versus affordable devices,Visitors,Device exclusion,Quality tiers,Wider access,Visual variation,Device trials,Preserve task accuracy on affordable hardware,11,OPEN,O
+VC02,Persistent worlds versus operational costs,Operators,Idle expense,Restore on demand,Lower idle cost,Resume delay,Idle and return traces,Meet recovery expectations within cost limits,10,OPEN,O
+VC03,Large-scale multiplayer versus responsiveness,Groups,Late actions,Bound room size,Lower contention,Split crowds,Crowd traces,Tail response permits coordination,10,OPEN,O
+VC04,User freedom versus moderation,Members,Abuse,Local rules with appeal,Context,Inconsistent protection,Case outcomes,Reduce repeat harm with fair review,14,OPEN,O
+VC05,Digital ownership versus platform dependency,Creators,Lost investments,Portable exports,Exit path,Missing features,Reimport tests,Recover essential licensed work,09,OPEN,O
+VC06,Social visibility versus privacy,Friends,Unwanted tracking,Selective presence,Control,Missed connections,Disclosure tests,No unintended audience,14,OPEN,O
+VC07,Realistic experiences versus ease of use,Visitors,Complex controls,Direct actions,Faster entry,Less exploration,Usability trials,Unaided completion,12,OPEN,O
+VC08,Immersive shopping versus fast conventional shopping,Shoppers,Slow purchase,Optional shared preview,Joint evaluation,Extra steps,Matched orders,Better choices offset effort,04,OPEN,O
+VC09,Digital education versus physical practical experience,Students,Unsafe transfer,Blended practice,Repeatability,Equipment still needed,Supervised transfer,Independent performance holds,04,OPEN,O
+VC10,AI automation versus human employment,Workers,Lost income,Assist with review,Less routine effort,Training cost,Net hours and earnings,No hidden uncompensated burden,05,OPEN,O
+VC11,Creator freedom versus intellectual property,Creators,Unauthorized reuse,Provenance checks,Attribution,Review delay,License cases,Resolve contested use fairly,14,OPEN,O
+VC12,Global availability versus local regulations,Institutions,Invalid local terms,Regional review,Local accountability,Uneven availability,Jurisdiction reviews,Launch only with resolved obligations,14,OPEN,O
+VC13,Business monetization versus user affordability,Consumers,Exclusion,Optional paid features,Basic access,Subsidy cost,Participation by income,Affordable routes remain sustainable,06,OPEN,O
+VC14,Open creation versus platform integrity,Developers,Faulty releases,Staged publication,Contain harm,Slower release,Failure drills,Recover without corrupting shared work,08,OPEN,O
+VC15,Platform revenue versus worker compensation,Workers,Low net earnings,Transparent deductions,Comparable offers,Margin pressure,Settlement histories,Positive net value for both sides,06,OPEN,O
+VC16,World continuity versus account deletion,Members,Residual data,Separate identity from shared work,Continuity,Reidentification risk,Deletion drills,Verify agreed deletion throughout restore,14,OPEN,O
+VC17,Real-world integration versus transaction complexity,Merchants,Double charging,Pending state and reconciliation,Traceability,Longer waits,Provider replay,One resolved outcome per intent,13,OPEN,O
+VC18,High-quality content versus creation costs,Artists,Expensive production,Reusable components,Lower repeated effort,Visual sameness,Authoring logs,Quality survives lower total effort,08,OPEN,O
+VC19,Broad industry coverage versus development focus,Businesses,Diluted effort,Broad discovery then evidence gates,Coverage,Decision delay,Coverage gaps,Justify focus with comparable evidence,17,OPEN,O
+VC20,Long-term ambition versus initial funding capacity,Founder,Resource shortfall,Conditional stages,Bound exposure,Deferred features,Costed alternatives,Fit verified capacity,16,OPEN,O
+VC21,One interconnected world versus performance isolation,Groups,Fragmented presence,Connected rooms,Failure isolation,Handoff delay,Transition tests,Preserve rights and conversation,07,OPEN,O
+VC22,Virtual property scarcity versus accessibility,Tenants,Exclusion,Expandable spaces,Wider supply,Weaker exclusivity,Vacancy and access,Avoid speculative barriers,09,OPEN,O
+VC23,Realistic identity versus personal anonymity,Professionals,Unwanted disclosure,Scoped credentials,Role trust,Verification burden,Impersonation cases,Prove role with minimal exposure,14,OPEN,O
+VC24,User engagement versus healthy participation,Families,Compulsion,Penalty-free breaks,Autonomy,Less repeat traffic,Exit studies,Voluntary return without pressure,04,OPEN,O
+VC25,Centralized governance versus creator independence,Creators,Arbitrary control,Delegated rules and appeal,Local agency,Enforcement variation,Appeal outcomes,Maintain safety and contestability,14,OPEN,O

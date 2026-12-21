@@ -1,0 +1,5 @@
+ID,Owner,Responsibility,Input,Permission,Output,Limit,Recovery,Class
+SR01,NexWorld,Present activity and social presence,Participant intent,Audience choice,Session view,Cannot promise external delivery,Refresh authoritative status,I
+SR02,NexEngine,Author and distribute content,Assets and rules,Edit and release,Versioned creation,Cannot grant occupancy,Withdraw faulty version,I
+SR03,NexHousing,Administer space rights,Agreement and term,Delegation,Scoped grant,Cannot assign physical title,Review contested grant,I
+SR04,NexNodes,Enforce and record operations,Identity and request,Current authorization,Accepted result,Cannot decide external settlement,Compare independent receipts,I

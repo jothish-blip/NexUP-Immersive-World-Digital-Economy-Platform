@@ -1,0 +1,28 @@
+ID,Role,Activity and responsibility,Permission,Dependency,Potential cost,Risk and exit trigger,Conflict,Economic relationship,Specific reason to leave,Class
+ST01,Visitors,Browse a public preview,Public view,Host listing,Data allowance,Tracking,Operator wants signup,Possible later buyer,Forced registration,I
+ST02,Registered users,Restore profile,Own account,Recovery channel,Setup time,Takeover,Convenience vs checks,Optional subscriber,Inaccessible recovery,I
+ST03,Individual consumers,Compare and buy,Confirm own order,Merchant inventory,Delivery fee,Misdescription,Seller wants conversion,Pays seller,Unclear refund,I
+ST04,Friends and groups,Invite and navigate,Mutual presence,Availability,Coordination,Unwanted disclosure,Group pressure,Shared admission,Harassment,I
+ST05,Families,Supervise a visit,Bounded family access,Age safeguards,Shared device,Child exposure,Oversight vs independence,Household purchase,Unsafe contact,I
+ST06,Community members,Join a club,Group membership,Community rules,Volunteer time,Exclusion,Majority vs dissent,Possible dues,Unfair bans,I
+ST07,Students,Manipulate a model,Course access,Instructor materials,Tuition and equipment,False confidence,Grades vs exploration,Pays or sponsored,No learning gain,I
+ST08,Teachers,Lead a session,Teaching role,Roster and tools,Preparation,Recording misuse,Reach vs privacy,Receives teaching pay,Unpaid preparation,I
+ST09,Professionals,Review a case,Verified scope,Credentials,Insurance and time,Bad advice,Revenue vs suitability,Professional fee,Unclear liability,I
+ST10,Employees,Staff a counter,Shift privileges,Employer systems,Connectivity,Surveillance,Monitoring vs autonomy,Wages,Unpaid time,I
+ST11,Freelancers,Submit a milestone,Contract access,Client acceptance,Bidding time,Nonpayment,Scope creep,Project fee,Disputed revisions,I
+ST12,Business owners,Operate a branch,Business administration,Verification,Staff and setup,Low demand,Sales vs truthful claims,Receives trading surplus,High overhead,I
+ST13,Merchants,Update stock,Catalogue access,Warehouse,Returns,Overselling,Stock allocation,Receives receipts,Stock mismatch,I
+ST14,Creators,License an asset,Publish owned work,Rights record,Production effort,Copying,Reach vs control,License proceeds,Lock-in,I
+ST15,Developers,Release an app,Scoped execution,Runtime version,Maintenance,Faulty updates,Telemetry vs privacy,Service contract,Breaking changes,I
+ST16,Designers,Revise a scene,Edit grant,Source files,Rendering time,Uncredited reuse,Client vs author rights,Design fee,Lost attribution,I
+ST17,Property administrators,Allocate rooms,Scoped delegation,Grant history,Dispute handling,Double assignment,Fee vs fair access,Management fee,Unclear authority,I
+ST18,Educational institutions,Enroll learners,Institution administration,Roster,Staff training,Record leak,Assessment vs consent,Tuition or sponsorship,Poor transfer,I
+ST19,Enterprises,Run restricted projects,Organization role,Access directory,Integration,Confidentiality loss,Visibility vs secrecy,Service purchase,Poor controls,I
+ST20,Government organizations,Hold consultations,Agency mandate,Accessible alternatives,Public budget,Exclusion,Transparency vs privacy,Public funding,Unequal access,I
+ST21,Nonprofits,Host outreach,Event grant,Volunteers,Donor resources,Mission drift,Sponsor influence,Donations,High burden,I
+ST22,External service providers,Confirm a reservation,Specific service request,Provider records,Support,Stale capacity,Volume vs accuracy,Service proceeds,Unmatched records,I
+ST23,Payment partners,Report payment status,Limited payment scope,Settlement records,Processing,Fraud,Speed vs review,Processing fee,Loss exposure,I
+ST24,Logistics partners,Report custody,Shipment scope,Delivery address,Transport,Loss,Speed vs care,Delivery charge,Failed handoff,I
+ST25,Platform operators,Restore availability,Audited operations,Monitoring,Compute,Outage,Growth vs reliability,Platform receipts,Unsustainable load,I
+ST26,Moderators,Review a report,Case access,Evidence,Review time,Bias,Speed vs fairness,Staff pay,Distress,I
+ST27,Support teams,Reconcile a case,Limited case access,Provider contact,Staff effort,Social engineering,Closure vs remedy,Support budget,No escalation,I

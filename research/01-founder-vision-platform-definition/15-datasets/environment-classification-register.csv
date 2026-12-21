@@ -1,0 +1,18 @@
+ID,Facet,Example,Use,Economic option,Control,Class
+EN01,Personal,Individual studio,Personal practice,Optional tools,Owner access,I
+EN02,Residential,Apartment,Host friends,Occupancy plan,Guest expiry,I
+EN03,Commercial,Store,Demonstrate goods,Sales,Staff roles,I
+EN04,Institutional,Agency hall,Public consultation,Public budget,Mandate,I
+EN05,Educational,Classroom,Teach,Tuition,Roster,I
+EN06,Industrial,Factory model,Rehearse operation,Training contract,Safety review,I
+EN07,Professional,Consultation room,Advise,Case fee,Confidentiality,I
+EN08,Social,Club,Meet peers,Dues or free,Member rules,I
+EN09,Entertainment,Theatre,Perform,Tickets,Performance rights,I
+EN10,Scientific,Lab,Compare models,Research funding,Data rights,I
+EN11,Public,Plaza,Discover events,Civic funding,Moderation,I
+EN12,Private,Office,Discuss plans,Organization plan,Invitation,I
+EN13,Temporary,Festival booth,Limited showcase,Rental,Sunset,I
+EN14,Persistent,Archive,Return to work,Stewardship budget,Recovery,I
+EN15,Physical-world representations,Venue model,Preview visit,Referral,Freshness,I
+EN16,Entirely digital environments,Imaginary city,Explore,Creator support,Content license,I
+EN17,Hybrid environments,Showroom,Order delivery,Commerce,Provider confirmation,I

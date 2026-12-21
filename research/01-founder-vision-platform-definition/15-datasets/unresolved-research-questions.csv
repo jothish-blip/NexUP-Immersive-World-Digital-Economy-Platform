@@ -1,0 +1,125 @@
+ID,Origin,Question,Phase,Evidence,Class,Status
+O01,VC01,Can quality tiers address device exclusion without unacceptable visual variation?,11,Device trials,O,OPEN
+O02,VC02,Can restore on demand address idle expense without unacceptable resume delay?,10,Idle and return traces,O,OPEN
+O03,VC03,Can bound room size address late actions without unacceptable split crowds?,10,Crowd traces,O,OPEN
+O04,VC04,Can local rules with appeal address abuse without unacceptable inconsistent protection?,14,Case outcomes,O,OPEN
+O05,VC05,Can portable exports address lost investments without unacceptable missing features?,09,Reimport tests,O,OPEN
+O06,VC06,Can selective presence address unwanted tracking without unacceptable missed connections?,14,Disclosure tests,O,OPEN
+O07,VC07,Can direct actions address complex controls without unacceptable less exploration?,12,Usability trials,O,OPEN
+O08,VC08,Can optional shared preview address slow purchase without unacceptable extra steps?,04,Matched orders,O,OPEN
+O09,VC09,Can blended practice address unsafe transfer without unacceptable equipment still needed?,04,Supervised transfer,O,OPEN
+O10,VC10,Can assist with review address lost income without unacceptable training cost?,05,Net hours and earnings,O,OPEN
+O11,VC11,Can provenance checks address unauthorized reuse without unacceptable review delay?,14,License cases,O,OPEN
+O12,VC12,Can regional review address invalid local terms without unacceptable uneven availability?,14,Jurisdiction reviews,O,OPEN
+O13,VC13,Can optional paid features address exclusion without unacceptable subsidy cost?,06,Participation by income,O,OPEN
+O14,VC14,Can staged publication address faulty releases without unacceptable slower release?,08,Failure drills,O,OPEN
+O15,VC15,Can transparent deductions address low net earnings without unacceptable margin pressure?,06,Settlement histories,O,OPEN
+O16,VC16,Can separate identity from shared work address residual data without unacceptable reidentification risk?,14,Deletion drills,O,OPEN
+O17,VC17,Can pending state and reconciliation address double charging without unacceptable longer waits?,13,Provider replay,O,OPEN
+O18,VC18,Can reusable components address expensive production without unacceptable visual sameness?,08,Authoring logs,O,OPEN
+O19,VC19,Can broad discovery then evidence gates address diluted effort without unacceptable decision delay?,17,Coverage gaps,O,OPEN
+O20,VC20,Can conditional stages address resource shortfall without unacceptable deferred features?,16,Costed alternatives,O,OPEN
+O21,VC21,Can connected rooms address fragmented presence without unacceptable handoff delay?,07,Transition tests,O,OPEN
+O22,VC22,Can expandable spaces address exclusion without unacceptable weaker exclusivity?,09,Vacancy and access,O,OPEN
+O23,VC23,Can scoped credentials address unwanted disclosure without unacceptable verification burden?,14,Impersonation cases,O,OPEN
+O24,VC24,Can penalty-free breaks address compulsion without unacceptable less repeat traffic?,04,Exit studies,O,OPEN
+O25,VC25,Can delegated rules and appeal address arbitrary control without unacceptable enforcement variation?,14,Appeal outcomes,O,OPEN
+O26,PN01,Can a guest exit unseen?,04,Participant observation,O,OPEN
+O27,PN02,Can a lost device be replaced?,04,Participant observation,O,OPEN
+O28,PN03,Does preview improve choice?,04,Participant observation,O,OPEN
+O29,PN04,Can one person leave privately?,04,Participant observation,O,OPEN
+O30,PN05,Who controls invitations?,04,Participant observation,O,OPEN
+O31,PN06,Can members contest removal?,04,Participant observation,O,OPEN
+O32,PN07,Does skill transfer?,04,Participant observation,O,OPEN
+O33,PN08,Is feedback manageable?,04,Participant observation,O,OPEN
+O34,PN09,Which tasks need presence?,04,Participant observation,O,OPEN
+O35,PN10,Can hours be challenged?,04,Participant observation,O,OPEN
+O36,PN11,Is net pay viable?,04,Participant observation,O,OPEN
+O37,PN12,Does repeat use cover costs?,04,Participant observation,O,OPEN
+O38,PN13,Can cancellations reconcile?,04,Participant observation,O,OPEN
+O39,PN14,Can rights survive withdrawal?,04,Participant observation,O,OPEN
+O40,PN15,Can release roll back?,04,Participant observation,O,OPEN
+O41,PN16,Which edits remain portable?,04,Participant observation,O,OPEN
+O42,PN17,Who settles overlap?,04,Participant observation,O,OPEN
+O43,PN18,Is assessment valid?,04,Participant observation,O,OPEN
+O44,PN19,Can offboarding be verified?,04,Participant observation,O,OPEN
+O45,PN20,Who cannot participate?,04,Participant observation,O,OPEN
+O46,PN21,Are beneficiaries reached?,04,Participant observation,O,OPEN
+O47,PN22,Who accepts cancellations?,04,Participant observation,O,OPEN
+O48,PN23,Can reversals be matched?,04,Participant observation,O,OPEN
+O49,PN24,How is receipt established?,04,Participant observation,O,OPEN
+O50,PN25,What recovery is acceptable?,04,Participant observation,O,OPEN
+O51,PN26,Can another reviewer intervene?,04,Participant observation,O,OPEN
+O52,PN27,Can users obtain a remedy?,04,Participant observation,O,OPEN
+O53,J01,Can guests leave unaided?,12,Comparative walkthrough,O,OPEN
+O54,J02,Does customization feel safe?,07,Comparative walkthrough,O,OPEN
+O55,J03,Can privacy survive regrouping?,07,Comparative walkthrough,O,OPEN
+O56,J04,Can guests see restricted items?,09,Comparative walkthrough,O,OPEN
+O57,J05,Can renters recover belongings?,09,Comparative walkthrough,O,OPEN
+O58,J06,Does setup justify overhead?,09,Comparative walkthrough,O,OPEN
+O59,J07,Can tenants remain independent?,09,Comparative walkthrough,O,OPEN
+O60,J08,Do variants match stock?,13,Comparative walkthrough,O,OPEN
+O61,J09,Does joint review help?,04,Comparative walkthrough,O,OPEN
+O62,J10,Does advice reduce errors?,04,Comparative walkthrough,O,OPEN
+O63,J11,Is duplicate payment prevented?,13,Comparative walkthrough,O,OPEN
+O64,J12,Can loss be resolved?,13,Comparative walkthrough,O,OPEN
+O65,J13,Who bears return costs?,13,Comparative walkthrough,O,OPEN
+O66,J14,Can teachers manage access?,08,Comparative walkthrough,O,OPEN
+O67,J15,Do controls preserve meaning?,08,Comparative walkthrough,O,OPEN
+O68,J16,Does learning justify cost?,05,Comparative walkthrough,O,OPEN
+O69,J17,Does practice transfer?,04,Comparative walkthrough,O,OPEN
+O70,J18,Are listings genuine?,05,Comparative walkthrough,O,OPEN
+O71,J19,Can quality be verified?,05,Comparative walkthrough,O,OPEN
+O72,J20,What is net income?,05,Comparative walkthrough,O,OPEN
+O73,J21,Are tools sufficient?,08,Comparative walkthrough,O,OPEN
+O74,J22,Can appeals restore reach?,08,Comparative walkthrough,O,OPEN
+O75,J23,Do receipts cover support?,05,Comparative walkthrough,O,OPEN
+O76,J24,Can attendance support cost?,07,Comparative walkthrough,O,OPEN
+O77,J25,Does networking justify travel time?,07,Comparative walkthrough,O,OPEN
+O78,J26,Does preview match reality?,13,Comparative walkthrough,O,OPEN
+O79,J27,Does admission reconcile?,13,Comparative walkthrough,O,OPEN
+O80,J28,Is administration efficient?,06,Comparative walkthrough,O,OPEN
+O81,J29,Can ambiguity be bounded?,13,Comparative walkthrough,O,OPEN
+O82,J30,Is remedy timely?,14,Comparative walkthrough,O,OPEN
+O83,J31,Can returning users orient?,07,Comparative walkthrough,O,OPEN
+O84,J32,Can claims survive closure?,09,Comparative walkthrough,O,OPEN
+O85,J33,Can exported work be reused?,14,Comparative walkthrough,O,OPEN
+O86,J34,What must remain?,14,Comparative walkthrough,O,OPEN
+O87,J35,Can recovery avoid stale access?,10,Comparative walkthrough,O,OPEN
+O88,RI01,13,13,Provider process evidence,O,OPEN
+O89,RI02,13,13,Provider process evidence,O,OPEN
+O90,RI03,13,13,Provider process evidence,O,OPEN
+O91,RI04,13,13,Provider process evidence,O,OPEN
+O92,RI05,13,13,Provider process evidence,O,OPEN
+O93,RI06,13,13,Provider process evidence,O,OPEN
+O94,RI07,13,13,Provider process evidence,O,OPEN
+O95,RI08,13,13,Provider process evidence,O,OPEN
+O96,RI09,13,13,Provider process evidence,O,OPEN
+O97,RI10,13,13,Provider process evidence,O,OPEN
+O98,RI11,13,13,Provider process evidence,O,OPEN
+O99,RI12,13,13,Provider process evidence,O,OPEN
+O100,RI13,13,13,Provider process evidence,O,OPEN
+O101,RI14,13,13,Provider process evidence,O,OPEN
+O102,RI15,13,13,Provider process evidence,O,OPEN
+O103,RI16,13,13,Provider process evidence,O,OPEN
+O104,RI17,13,13,Provider process evidence,O,OPEN
+O105,RI18,13,13,Provider process evidence,O,OPEN
+O106,RI19,13,13,Provider process evidence,O,OPEN
+O107,SD01,Which versions coexist?,08,Boundary review,O,OPEN
+O108,SD02,How fast does removal apply?,09,Boundary review,O,OPEN
+O109,SD03,What delay is acceptable?,10,Boundary review,O,OPEN
+O110,SD04,Who owns revisions?,09,Boundary review,O,OPEN
+O111,SD05,Can licenses be checked?,08,Boundary review,O,OPEN
+O112,SD06,Which receipt governs?,10,Boundary review,O,OPEN
+O113,SD07,Who can appeal?,14,Boundary review,O,OPEN
+O114,SD08,Who refunds?,13,Boundary review,O,OPEN
+O115,SD09,What time counts?,05,Boundary review,O,OPEN
+O116,SD10,Who verifies origin?,08,Boundary review,O,OPEN
+O117,SD11,Who supports prior users?,08,Boundary review,O,OPEN
+O118,SD12,Who may record?,07,Boundary review,O,OPEN
+O119,SD13,How is exit proved?,09,Boundary review,O,OPEN
+O120,SD14,What counts as final?,13,Boundary review,O,OPEN
+O121,SD15,Who bears loss?,13,Boundary review,O,OPEN
+O122,SD16,Who accepts loss?,10,Boundary review,O,OPEN
+O123,SD17,Who sets terms?,09,Boundary review,O,OPEN
+O124,SD18,Who can reinstate?,14,Boundary review,O,OPEN

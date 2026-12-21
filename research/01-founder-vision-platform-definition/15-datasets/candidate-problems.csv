@@ -1,0 +1,15 @@
+ID,Candidate,Affected person,Activity,Current comparator,Possible gain,Added barrier,Evidence lead,Unknown and test,Phase,Class
+HP01,Geographical limitations,Distant family,Gather,Video call,Shared place,Device exclusion,Brief §06 only,Importance unknown. Compare repeat meetings,04,H
+HP02,Limited access to educational facilities,Rural student,Visit a facility,Recorded tour,Explore layout,Bandwidth,Brief §06 only,Importance unknown. Test orientation recall,04,H
+HP03,Limited access to professional opportunities,Remote worker,Meet employers,Job boards,Demonstrate skill,Bias,E03,Importance unknown. Compare qualified referrals,04,H
+HP04,Difficulty experiencing products remotely,Buyer,Judge fit,Photos,View proportions,Wrong scale,Brief §06 only,Importance unknown. Compare choice errors,04,H
+HP05,Limitations of conventional two-dimensional interfaces,Designer,Explain depth,Diagrams,Rotate together,Motion discomfort,Brief §06 only,Importance unknown. Measure interpretation errors,04,H
+HP06,Remote collaboration difficulties,Team,Coordinate changes,Screen share,Point together,Conflicting edits,Brief §06 only,Importance unknown. Compare rework,04,H
+HP07,Limited access to practical training,Apprentice,Rehearse,Workshop,Repeat procedures,False confidence,E02,Importance unknown. Assess supervised transfer,04,H
+HP08,Business limitations associated with physical locations,Local shop,Reach visitors,Web store,Guided visit,Staff burden,Brief §06 only,Importance unknown. Measure incremental margin,04,H
+HP09,Limited opportunities for creators to monetize skills,Artist,Sell work,Portfolio,Demonstrate in use,License abuse,Brief §06 only,Importance unknown. Compare net receipts,04,H
+HP10,Social separation,Newcomer,Meet peers,Forums,Shared activity,Harassment,Brief §06 only,Importance unknown. Study voluntary return,04,H
+HP11,Accessibility barriers,Disabled visitor,Access controls,Assisted service,Multiple input options,Gesture barriers,E01,Importance unknown. Test independent completion,04,H
+HP12,Fragmented digital experiences,Returning user,Resume work,Separate accounts,Linked state,Cross-context leaks,Brief §06 only,Importance unknown. Measure safe resumption,04,H
+HP13,Limited access to expensive physical equipment,School,Access equipment,Shared booking,Simulated access,Missing force,Brief §06 only,Importance unknown. Test instrument handling,04,H
+HP14,Difficulty demonstrating complex three-dimensional concepts remotely,Instructor,Explain a mechanism,Animation,Shared manipulation,Distraction,E02,Importance unknown. Compare delayed explanations,04,H

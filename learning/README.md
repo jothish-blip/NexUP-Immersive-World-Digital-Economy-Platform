@@ -1,5 +1,7 @@
 # Founder study framework
 
+[Phase 01 study companion · no progress awarded](../research/01-founder-vision-platform-definition/16-founder-notes/phase-01-founder-study-guide.md)
+
 [Program](../README.md) · [Phase 18](../research/18-founder-study/README.md) · [Progress](progress-tracker.md)
 
 This is a curriculum design. Begin with everyday language and worked examples in A–C, then follow systems and failure cases in D–I. Apply economic, human and governance reasoning in J–M before making resource and leadership decisions in N–O.

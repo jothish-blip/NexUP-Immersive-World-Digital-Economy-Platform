@@ -1,0 +1,11 @@
+ID,Payer,Recipient,Value,Gross basis,Platform revenue candidate,Worker component,Merchant or provider basis,Operating expense,Potential remedy owner,Profit uncertainty,Phase,Class
+VF01,Customer,Merchant,Goods,Order total,Possible transaction fee,Staff cost,Sale less returns,Delivery,Seller,Return frequency,06,H
+VF02,Enterprise,Developer,Application,Contract amount,Service fee possible,Developer time,Contract receipts,Maintenance,Contractor,Upgrade burden,06,H
+VF03,Individual,Peer,Eligible asset,Transfer amount,Listing fee possible,None implied,Peer proceeds,Review,Transferor,Resale rights,06,H
+VF04,Business,Creator,IP license,License amount,Marketplace fee possible,Creator proceeds,Studio share if agreed,Creation,Licensor,Rights disputes,06,H
+VF05,Employer,Worker,Labour,Agreed compensation,No automatic share,Net settlement,No new sale,Payroll,Employer correction,Unpaid time,06,H
+VF06,Learner,Institution,Knowledge,Tuition,Hosting fee possible,Teacher compensation,Institution receipts,Instruction,School,Completion,06,H
+VF07,Tenant,Space operator,Permission,Rent,Administration fee possible,Admin pay,Operator receipts,Storage,Operator,Vacancy,06,H
+VF08,Business,NexUP,Platform service,Subscription,Earned service portion,Support wages,No resale implied,Compute,NexUP,Churn,06,H
+VF09,Merchant,Carrier,Physical fulfilment,Delivery charge,No automatic share,Courier pay,Carrier receipts,Transport,Carrier claim,Loss rate,06,H
+VF10,Sponsor,Event organizer,Attention,Sponsorship,Placement fee possible,Production crew,Organizer receipts,Production,Organizer,Audience consent,06,H

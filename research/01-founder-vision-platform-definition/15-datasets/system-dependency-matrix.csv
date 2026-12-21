@@ -1,0 +1,19 @@
+ID,Requester,Counterparty,Exchange,Permission,Economic link,Failure,Recovery,Question,Class
+SD01,NexWorld,NexEngine,Release version,Run content,Licensed experience,Incompatible update,Revert,Which versions coexist?,I
+SD02,NexWorld,NexHousing,Entry request,Visit,Paid occupancy possible,Expired invitation,Recheck,How fast does removal apply?,I
+SD03,NexWorld,NexNodes,Session changes,Join and act,Service costs,Stale view,Resync,What delay is acceptable?,I
+SD04,NexEngine,NexHousing,Placement request,Modify space,Commissioned work,Grant withdrawn,Save private draft,Who owns revisions?,I
+SD05,NexEngine,NexNodes,Publish assets,Release rights,Delivery cost,Broken dependency,Restore release,Can licenses be checked?,I
+SD06,NexHousing,NexNodes,Grant update,Administration,Lease settlement,Stale grant,Invalidate and reconcile,Which receipt governs?,I
+SD07,NexUP,NexWorld,Participation rules,Policy authority,Service funding,Unsafe activity,Review intervention,Who can appeal?,I
+SD08,Consumers,Businesses,Order details,Purchase approval,Goods payment,Missing delivery,Merchant claim,Who refunds?,I
+SD09,Workers,Businesses,Accepted hours,Work agreement,Wages,Short payment,Review timesheet,What time counts?,I
+SD10,Creators,NexEngine,Licensed asset,Author grant,Creator proceeds,Misuse,Contest distribution,Who verifies origin?,I
+SD11,Developers,NexEngine,Executable release,Scoped publishing,Maintenance fee,Unsafe change,Rollback,Who supports prior users?,I
+SD12,Educational institutions,NexWorld,Class membership,Enrollment,Tuition,Roster exposure,Restrict class,Who may record?,I
+SD13,Enterprises,NexHousing,Staff assignments,Tenant delegation,Space fee,Former staff access,Revoke,How is exit proved?,I
+SD14,NexNodes,External service providers,Order reference,Specific consent,Processing cost,Duplicate notice,Match receipt,What counts as final?,I
+SD15,Businesses,Physical organizations,Fulfilment details,Delivery scope,Supplier payment,Stock failure,Offer reversal,Who bears loss?,I
+SD16,NexUP,NexNodes,Incident mandate,Audited recovery,Operations budget,Lost records,Restore and reconcile,Who accepts loss?,I
+SD17,NexUP,NexHousing,Allocation rules,Governance mandate,Space operations,Disputed lease,Independent review,Who sets terms?,I
+SD18,NexUP,NexEngine,Publication rules,Review mandate,Creator support,Unfair removal,Appeal,Who can reinstate?,I

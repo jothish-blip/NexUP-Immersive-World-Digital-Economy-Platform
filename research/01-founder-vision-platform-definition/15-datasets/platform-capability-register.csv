@@ -1,0 +1,25 @@
+ID,Capability,Systems,Preconditions,Failure risk,Evidence test,Phase,Class,Requirement
+C01,Coordinate roles across places,NexWorld / NexNodes / NexHousing / NexEngine,Public listing / Verified operator / Institution authorized / Active branch,Fragmented identities,Trace a cross-role visit through exit,07,I,F01
+C02,Restore permitted activity,NexWorld / NexNodes / NexHousing,Public listing / Dormant account / Interrupted service,Stale state,Compare resumed and accepted state,07,I,F02
+C03,Reach chosen activities,NexWorld / NexNodes / NexHousing,Public listing / Mutual invitation / Event registration,Forced travel,Measure direct entry against navigation,07,I,F03
+C04,Choose identity presentation,NexWorld / NexEngine / NexNodes,Profile available / Incident observed,Impersonation,Test role and likeness confusion,07,I,F04
+C05,Meet and collaborate voluntarily,NexWorld / NexNodes / NexHousing,Mutual invitation / Shared invite / Event registration / Incident observed,Unwanted exposure,Observe consent and repeat group use,04,I,F05
+C06,Build spaces and objects,NexWorld / NexHousing / NexEngine / NexNodes,Eligible space / Multi-unit authority / Institution authorized / Licensed source,Tool complexity,Observe independent publishing attempts,08,I,F06
+C07,Release maintainable experiences,NexWorld / NexEngine / NexNodes,Development workspace / Reviewed draft / Eligible content,Incompatible updates,Check upgrade and rollback,08,I,F07
+C08,Allocate and end space rights,NexWorld / NexHousing / NexEngine / NexNodes,Eligible space / Offer with duration / Verified operator / Multi-unit authority / Transfer authority,Conflicting claims,Review grants after transfer,09,I,F08
+C09,Maintain reliable shared services,NexNodes / NexWorld / NexHousing,Accepted work / Pending receipt / Interrupted service,Conflicting receipts,Reconcile interrupted actions,10,I,F09
+C10,Resume after offline changes,NexWorld / NexHousing / NexNodes,Dormant account / Transfer authority / Authenticated request / Interrupted service,Deletion conflicts,Test revoked access after restoration,10,I,F10
+C11,Obtain accountable delivery,NexWorld / NexEngine / NexNodes,Catalogue authority / Shared invite / Staff available / Confirmed offer / Accepted order / Order evidence,Inventory divergence,Match receipts to delivered variants,13,I,F11
+C12,Obtain a real reservation,NexWorld / NexEngine / NexNodes,Dated auditorium model / Live availability / Pending receipt,Expired capacity,Trace booking through admission,13,I,F12
+C13,Serve and support customers,NexWorld / NexHousing / NexEngine / NexNodes,Verified operator / Catalogue authority / Staff available / Active branch,Operating overhead,Compare net contribution against current channel,06,I,F13
+C14,Receive pay for accepted work,NexWorld / NexNodes / NexHousing,Verified listing / Agreed scope / Accepted work,Unpaid time,Verify net receipts including disputes,05,I,F14
+C15,Attribute value and costs,NexWorld / NexNodes / NexHousing / NexEngine,Confirmed offer / Enrolled class / Accepted work / Sale rights / Active branch,Double counting,Reconcile receipts under flat demand,06,I,F15
+C16,License and maintain creations,NexWorld / NexEngine / NexNodes,Development workspace / Reviewed draft / Sale rights / Eligible content,Platform dependence,Measure net proceeds and exit losses,05,I,F16
+C17,Practise and teach together,NexWorld / NexHousing / NexEngine / NexNodes,Institution authorized / Licensed source / Enrolled class / Assigned simulation,Weak transfer,Compare delayed independent task performance,04,I,F17
+C18,Attend shared performances,NexWorld / NexHousing / NexEngine / NexNodes,Venue and performance rights / Event registration / Dated auditorium model / Live availability,Crowd disruption,Assess accessible participation under load,07,I,F18
+C19,Discover underserved activities,NexWorld / NexHousing / NexEngine / NexNodes,Verified operator / Assigned simulation / Agreed scope / Venue and performance rights / Active branch,Selection bias,Audit coverage gaps by geography,02,I,F19
+C20,Understand form and expression,NexWorld / NexEngine / NexNodes,Profile available / Licensed source / Dated auditorium model,Resource cost,Compare task accuracy across quality tiers,11,I,F20
+C21,Participate across devices and abilities,NexWorld / NexNodes / NexEngine / NexHousing,Public listing / Mutual invitation / Assigned simulation / Event registration / Interrupted service,Input exclusion,Test comparable outcomes on constrained devices,12,I,F21
+C22,Control exposure and seek remedy,NexWorld / NexNodes / NexEngine,Incident observed / Eligible content / Authenticated request,Retaliation,Test report confidentiality and deletion,14,I,F22
+C23,Leave without artificial penalties,NexWorld / NexNodes / NexHousing / NexEngine,Mutual invitation / Eligible space / Dormant account,Engagement pressure,Review absence consequences,07,I,F23
+C24,Distinguish proposed scope from commitments,NexWorld / NexNodes / NexEngine / NexHousing,Public listing / Development workspace / Active branch,Premature commitments,Audit decision record before product selection,17,I,F24

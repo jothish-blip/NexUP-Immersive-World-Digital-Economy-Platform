@@ -1,0 +1,20 @@
+ID,Model,Worker,Beneficiary,Payer,Value,Verification,Pay basis,Worker cost,Dispute review,Recurring demand condition,Unknown,Phase,Class
+WK01,Salaried employment,Employee,Customers,Employer,Staffed shift,Timesheet,Period pay,Connectivity,Roster review,Regular shifts,Overtime,05,H
+WK02,Freelance work,Freelancer,Client,Client,Project output,Handover,Milestone,Bids,Scope review,Repeat projects,Unpaid revisions,05,H
+WK03,Independent contracting,Contractor,Enterprise,Principal,Managed service,Service report,Retainer,Insurance,Service audit,Renewal,Classification,05,H
+WK04,Professional services,Practitioner,Client,Practice,Case advice,Signed record,Consultation,Credentials,Peer review,Follow-up,Jurisdiction,05,H
+WK05,Teaching,Teacher,Students,School,Lesson,Attendance,Session,Preparation,Class review,Term,Learning quality,05,H
+WK06,Training,Trainer,Employees,Employer,Practice,Assessment,Cohort,Equipment,Retest,Induction,Skill transfer,05,H
+WK07,Customer assistance,Agent,Buyers,Merchant,Resolved issue,Case history,Hours,Headset,Ticket review,Support shifts,Surveillance,05,H
+WK08,Sales representation,Representative,Customers,Seller,Assisted orders,Order attribution,Base plus possible commission,Demo time,Attribution appeal,Seasonal,Pressure selling,05,H
+WK09,Business management,Manager,Staff,Owner,Branch oversight,Operations report,Salary,Availability,Independent audit,Continuous,Authority,05,H
+WK10,Virtual environment design,Designer,Tenant,Tenant,Usable room,Acceptance tour,Design stages,Software,Revision log,Refits,Reuse rights,05,H
+WK11,Architecture,Architect,Client,Commissioner,Spatial plan,Reviewed plans,Project stages,Professional tools,Expert review,New briefs,Physical accuracy,05,H
+WK12,Software development,Engineer,Users,Studio,Maintained code,Test record,Hours,Testing,Defect review,Maintenance,Dependencies,05,H
+WK13,Application creation,App maker,Business,Licensee,Working app,Release receipt,License,Support,Version review,Renewal,Compatibility,05,H
+WK14,Asset creation,Artist,Creator,Buyer,Reusable model,Rights receipt,Per license,Production,Origin review,Repeat sales,Copying,05,H
+WK15,Entertainment,Performer,Audience,Promoter,Performance,Event log,Appearance,Rehearsal,Show review,Tour dates,Recording,05,H
+WK16,Event organization,Producer,Attendees,Sponsor,Coordinated event,Run sheet,Production fee,Crew,Attendance audit,Series,Cancellation,05,H
+WK17,Consulting,Consultant,Team,Client,Recommendation,Report,Engagement,Research,Brief comparison,Periodic,Outcome attribution,05,H
+WK18,Remote demonstrations,Demonstrator,Prospects,Supplier,Product tour,Session log,Shift,Equipment,Recording if consented,Launches,Misrepresentation,05,H
+WK19,Digital maintenance,Maintainer,Occupants,Operator,Working space,Repair log,Service period,On-call time,Reopen ticket,Updates,Downtime,05,H

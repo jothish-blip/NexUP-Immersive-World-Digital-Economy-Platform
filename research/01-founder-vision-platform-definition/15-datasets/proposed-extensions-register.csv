@@ -1,0 +1,17 @@
+ID,Extension,Failure to test,Phase,Source,Class,Status
+P01,AI-assisted environment creation,Origin of generated layouts,08,Brief §25,P,Unapproved
+P02,3D asset generation,Mesh license,08,Brief §25,P,Unapproved
+P03,Application creation assistance,Unsafe generated code,08,Brief §25,P,Unapproved
+P04,Natural-language interaction,Unintended commands,12,Brief §25,P,Unapproved
+P05,Translation,Meaning reversal,12,Brief §25,P,Unapproved
+P06,Accessibility assistance,Incorrect descriptions,12,Brief §25,P,Unapproved
+P07,Intelligent virtual assistants,Unauthorized delegation,14,Brief §25,P,Unapproved
+P08,Educational assistance,False explanations,04,Brief §25,P,Unapproved
+P09,Business assistance,Confidential records,06,Brief §25,P,Unapproved
+P10,Customer support,False refund promises,13,Brief §25,P,Unapproved
+P11,Navigation assistance,Inaccessible route,12,Brief §25,P,Unapproved
+P12,Environment optimization,Quality loss,11,Brief §25,P,Unapproved
+P13,Content discovery,Commercial manipulation,04,Brief §25,P,Unapproved
+P14,Moderation assistance,Biased removal,14,Brief §25,P,Unapproved
+P15,Creator productivity,Displacement of paid craft,05,Brief §25,P,Unapproved
+P16,Simulation assistance,False precision,15,Brief §25,P,Unapproved

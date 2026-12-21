@@ -1,0 +1,25 @@
+ID,Requirement,Capability,Journeys,Lead phase,Evidence gate,Future status
+T01,F01,C01,J01 J06 J14 J28,07,Trace a cross-role visit through exit,NOT STARTED
+T02,F02,C02,J01 J31 J35,07,Compare resumed and accepted state,NOT STARTED
+T03,F03,C03,J01 J03 J25,07,Measure direct entry against navigation,NOT STARTED
+T04,F04,C04,J02 J30,07,Test role and likeness confusion,NOT STARTED
+T05,F05,C05,J03 J09 J25 J30,04,Observe consent and repeat group use,NOT STARTED
+T06,F06,C06,J04 J07 J14 J15,08,Observe independent publishing attempts,NOT STARTED
+T07,F07,C07,J21 J22 J33,08,Check upgrade and rollback,NOT STARTED
+T08,F08,C08,J04 J05 J06 J07 J32,09,Review grants after transfer,NOT STARTED
+T09,F09,C09,J20 J29 J35,10,Reconcile interrupted actions,NOT STARTED
+T10,F10,C10,J31 J32 J34 J35,10,Test revoked access after restoration,NOT STARTED
+T11,F11,C11,J08 J09 J10 J11 J12 J13,13,Match receipts to delivered variants,NOT STARTED
+T12,F12,C12,J26 J27 J29,13,Trace booking through admission,NOT STARTED
+T13,F13,C13,J06 J08 J10 J28,06,Compare net contribution against current channel,NOT STARTED
+T14,F14,C14,J18 J19 J20,05,Verify net receipts including disputes,NOT STARTED
+T15,F15,C15,J11 J16 J20 J23 J28,06,Reconcile receipts under flat demand,NOT STARTED
+T16,F16,C16,J21 J22 J23 J33,05,Measure net proceeds and exit losses,NOT STARTED
+T17,F17,C17,J14 J15 J16 J17,04,Compare delayed independent task performance,NOT STARTED
+T18,F18,C18,J24 J25 J26 J27,07,Assess accessible participation under load,NOT STARTED
+T19,F19,C19,J06 J17 J19 J24 J28,02,Audit coverage gaps by geography,NOT STARTED
+T20,F20,C20,J02 J15 J26,11,Compare task accuracy across quality tiers,NOT STARTED
+T21,F21,C21,J01 J03 J17 J25 J35,12,Test comparable outcomes on constrained devices,NOT STARTED
+T22,F22,C22,J30 J33 J34,14,Test report confidentiality and deletion,NOT STARTED
+T23,F23,C23,J03 J04 J31,07,Review absence consequences,NOT STARTED
+T24,F24,C24,J01 J21 J28,17,Audit decision record before product selection,NOT STARTED

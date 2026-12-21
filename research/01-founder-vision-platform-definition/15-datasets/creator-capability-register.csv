@@ -1,0 +1,29 @@
+ID,Capability,Required review,System,Phase,Class
+CR01,World building,Region links,NexEngine,08,I
+CR02,Environment creation,Scene load,NexEngine,08,I
+CR03,Residential building design,Guest isolation,NexEngine,08,I
+CR04,Commercial building creation,Tenant boundary,NexEngine,08,I
+CR05,Educational environment design,Roster isolation,NexEngine,08,I
+CR06,Laboratory construction,Instrument fidelity,NexEngine,08,I
+CR07,Application development,Runtime scope,NexEngine,08,I
+CR08,Simulation development,Repeatability,NexEngine,08,I
+CR09,Interactive object creation,Action limits,NexEngine,08,I
+CR10,Avatar customization,Likeness consent,NexEngine,08,I
+CR11,Clothing and accessory creation,License trace,NexEngine,08,I
+CR12,Asset importing,Scale and units,NexEngine,08,I
+CR13,Asset exporting,Dependency manifest,NexEngine,08,I
+CR14,Model customization,Source attribution,NexEngine,08,I
+CR15,No-code creation,Undo,NexEngine,08,I
+CR16,Low-code creation,Rule inspection,NexEngine,08,I
+CR17,Professional scripting,Privilege limits,NexEngine,08,I
+CR18,AI-assisted creation,Provenance and consent,NexEngine,08,P
+CR19,Collaborative editing,Conflict handling,NexEngine,08,I
+CR20,Testing and preview,Accessible preview,NexEngine,08,I
+CR21,Publishing,Current grant,NexEngine,08,I
+CR22,Version management,Rollback,NexEngine,08,I
+CR23,Content distribution,Revocation,NexEngine,08,I
+CR24,Creator analytics,Aggregate privacy,NexEngine,08,I
+CR25,Creator monetization,Payout proof,NexEngine,08,I
+CR26,Marketplace participation,Discovery fairness,NexEngine,08,I
+CR27,Content moderation,Appeal,NexEngine,08,I
+CR28,Intellectual property protection,Rights dispute,NexEngine,08,I

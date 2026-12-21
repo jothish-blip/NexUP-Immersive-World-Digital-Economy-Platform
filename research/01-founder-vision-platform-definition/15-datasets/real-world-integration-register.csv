@@ -1,0 +1,20 @@
+ID,Objective,Virtual experience,Responsible external organization,Required information,Decision,Real outcome,Completion proof,Failure or cancellation trigger,Potential remedy,Protect,Opportunity,Comparator,Validation question,Phase,Class
+RI01,Physical product purchases,Inspect variant,Retailer,SKU and address,Accept order,Delivered item,Proof of delivery,Stock loss,Reverse charge,Address,Retail margin,Web store,Does scale match?,13,I
+RI02,Home delivery,Follow shipment,Carrier,Tracking token,Accept handoff,Parcel received,Recipient receipt,Loss,Trace or replace,Location,Shipping fee,Carrier portal,Who proves custody?,13,I
+RI03,Product demonstrations,Watch a demonstration,Manufacturer,Model code,Request sample,Sample sent,Dispatch record,Wrong version,Replace sample,Contact,Qualified lead,Video,Does understanding improve?,13,I
+RI04,Product customization,Configure finish,Workshop,Design revision,Approve build,Made item,Inspection,Wrong finish,Remake review,Design files,Custom sale,Configurator,Can tolerances be shown?,13,I
+RI05,Shopping assistance,Ask a representative,Store,Preference,Accept advice,Choice made,Written specification,Bad advice,Correct quote,Preferences,Assisted sale,Chat,Does guidance reduce returns?,13,I
+RI06,Physical ticket booking,Inspect seating,Box office,Seat and time,Book,Admission right,Venue code,Expired hold,Release or refund,Ticket code,Booking fee,Venue portal,Can inventory race?,13,I
+RI07,Venue previews,Explore layout,Venue,Access needs,Request tour,Site visit,Staff confirmation,Layout changed,Rebook,Mobility data,Visit referral,Floor plan,Are routes accurate?,13,I
+RI08,Hotel reservations,Tour room type,Hotel,Dates and guests,Reserve,Stay,Hotel reference,Overbooking,Relocate or refund,Travel dates,Room revenue,Hotel website,Is room type guaranteed?,13,I
+RI09,Tourism planning,Explore itinerary,Tour operator,Route and dates,Confirm tour,Guided trip,Guide check-in,Route closed,Reschedule,Travel plans,Package sale,Guidebook,Who updates closures?,13,I
+RI10,Property discovery,Walk through listing,Agent,Property ID,Schedule viewing,Physical visit,Visit receipt,Stale listing,Cancel appointment,Home details,Agency lead,Listing site,Is the model current?,13,I
+RI11,Educational enrollment,Preview class,Registrar,Applicant ID,Enroll,Roster entry,Enrollment receipt,Full cohort,Waitlist or refund,Student data,Tuition,School portal,Who admits?,13,I
+RI12,Professional consultation,Discuss a model,Practice,Case summary,Commission review,Advice delivered,Signed report,Wrong scope,Second review,Client files,Advisory fee,Phone,What needs inspection?,13,I
+RI13,Employment,Present portfolio,Employer,Application,Accept offer,Work begins,Agreement,False role,Withdraw and report,Identity,Staffing service,Job board,Who verifies employer?,13,I
+RI14,Business meetings,Review proposal,Company,Agenda,Authorize follow-up,Action assigned,Minutes,No authority,Reconfirm mandate,Trade secrets,Contract lead,Video call,Is approval binding?,13,I
+RI15,Physical appointments,Inspect availability,Local provider,Time slot,Book visit,Service visit,Check-in,No show,Reschedule,Contact,Service fee,Phone booking,What if delayed?,13,I
+RI16,Customer service,Show defect,Service desk,Receipt,Authorize repair,Repair,Closure record,Unresolved fault,Reopen case,Serial number,Support contract,Helpdesk,Can diagnosis transfer?,13,I
+RI17,Training,Rehearse procedure,Training centre,Course ID,Book assessment,Supervised test,Assessor record,Skill gap,Repeat instruction,Scores,Training fee,Workshop,Does skill transfer?,13,I
+RI18,Equipment demonstrations,Inspect equipment,Supplier,Machine version,Request trial,Site demonstration,Trial record,Unsafe mismatch,Cancel and review,Site details,Equipment sale,Brochure,Is operation faithful?,13,I
+RI19,Real-world event participation,Join event preview,Organizer,Attendance token,Attend,Event entry,Gate scan,Cancellation,Organizer remedy,Attendance,Admission,Venue listing,Does access work?,13,I

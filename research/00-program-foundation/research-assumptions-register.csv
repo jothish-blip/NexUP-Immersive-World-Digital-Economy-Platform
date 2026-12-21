@@ -1,12 +1,12 @@
-ID,Phase,Assumption,Uncertainty,Evidence required,Validation method,Status
-A01,02,Shared presence matters across activities,Sector bias,Regional workflow records,Crosswalk and seek negative cases,OPEN
-A02,04,People return voluntarily,Novelty effect,Consented repeat behavior,Compare against existing channels,OPEN
-A03,05,Work creates legitimate net income,Unpaid time and disputes,Settlement and time records,Reconcile earnings after costs,OPEN
-A04,06,Operating costs can be covered,Low occupancy,Price and cost observations,Stress zero growth,OPEN
-A05,07,Continuity improves participation,Unwanted persistence,Return and exit journeys,Compare opt-out and restore behavior,OPEN
-A06,08,Existing tools support creation,Lost semantics,Licensed round trips,Compare independently reviewed outputs,OPEN
-A07,09,Space rights can be administered fairly,Revocation and transfers,Contract review and conflict cases,Walk through expiry and appeals,OPEN
-A08,10,Shared state can recover,Conflicting writers,Failure traces,Compare restored outcomes,OPEN
-A09,11–12,Realism is broadly accessible,Device and bandwidth limits,Profiles across device tiers,Test reduced fidelity and accessibility,OPEN
-A10,13,External fulfilment can be reconciled,Duplicate charge,Provider receipts,Trace interrupted purchase and refund,OPEN
-A11,14,Participants can obtain effective redress,Unequal harm,Reviewed abuse cases,Evaluate response and appeal paths,OPEN
+ID,Phase,Assumption,Uncertainty,Evidence required,Validation method,Status,Phase 01 hypothesis
+A01,02,Shared presence matters across activities,Sector bias,Regional workflow records,Crosswalk and seek negative cases,OPEN,H12
+A02,04,People return voluntarily,Novelty effect,Consented repeat behavior,Compare against existing channels,OPEN,H02
+A03,05,Work creates legitimate net income,Unpaid time and disputes,Settlement and time records,Reconcile earnings after costs,OPEN,H03
+A04,06,Operating costs can be covered,Low occupancy,Price and cost observations,Stress zero growth,OPEN,H04
+A05,07,Continuity improves participation,Unwanted persistence,Return and exit journeys,Compare opt-out and restore behavior,OPEN,H02
+A06,08,Existing tools support creation,Lost semantics,Licensed round trips,Compare independently reviewed outputs,OPEN,H05
+A07,09,Space rights can be administered fairly,Revocation and transfers,Contract review and conflict cases,Walk through expiry and appeals,OPEN,H06
+A08,10,Shared state can recover,Conflicting writers,Failure traces,Compare restored outcomes,OPEN,H07
+A09,11–12,Realism is broadly accessible,Device and bandwidth limits,Profiles across device tiers,Test reduced fidelity and accessibility,OPEN,H08 H09
+A10,13,External fulfilment can be reconciled,Duplicate charge,Provider receipts,Trace interrupted purchase and refund,OPEN,H10
+A11,14,Participants can obtain effective redress,Unequal harm,Reviewed abuse cases,Evaluate response and appeal paths,OPEN,H11

@@ -1,0 +1,19 @@
+ID,Boundary,Disposition,Class,Source
+B01,NexUP is the parent company and platform ecosystem,Established,F,§31
+B02,The four subsystem names are internal identifiers,Established,F,§31
+B03,NexWorld is the primary user-facing environment,Established,F,§31
+B04,NexEngine supports creation,Established,F,§31
+B05,NexHousing supports digital space management,Established,F,§31
+B06,NexNodes supports internal infrastructure,Established,F,§31
+B07,Physical-world economic integration is central,Established,F,§31
+B08,General-purpose spatial infrastructure as primary business,Excluded,F,§31
+B09,Creating a proprietary game engine is undecided,Undecided or unvalidated,O,§31
+B10,Building hardware is not an established requirement,Undecided or unvalidated,O,§31
+B11,Blockchain is not an established requirement,Undecided or unvalidated,O,§31
+B12,Cryptocurrency is not an established requirement,Undecided or unvalidated,O,§31
+B13,NFTs are not an established requirement,Undecided or unvalidated,O,§31
+B14,Mandatory VR headsets are not an established requirement,Undecided or unvalidated,O,§31
+B15,Specific industry prioritization remains undecided,Undecided or unvalidated,O,§31
+B16,A final MVP has not been selected,Undecided or unvalidated,O,§31
+B17,A final technology stack has not been selected,Undecided or unvalidated,O,§31
+B18,Financial feasibility remains unvalidated,Undecided or unvalidated,O,§31

@@ -1,0 +1,28 @@
+ID,Stakeholder,Objective and participation benefit,Validation question,Class,Phase
+PN01,ST01,Explore without commitment,Can a guest exit unseen?,H,04
+PN02,ST02,Return to saved work,Can a lost device be replaced?,H,04
+PN03,ST03,Evaluate an offer,Does preview improve choice?,H,04
+PN04,ST04,Meet across distance,Can one person leave privately?,H,04
+PN05,ST05,Share age-appropriate activities,Who controls invitations?,H,04
+PN06,ST06,Belong and contribute,Can members contest removal?,H,04
+PN07,ST07,Practise a difficult task,Does skill transfer?,H,04
+PN08,ST08,Explain spatial relations,Is feedback manageable?,H,04
+PN09,ST09,Advise a client,Which tasks need presence?,H,04
+PN10,ST10,Complete assigned duties,Can hours be challenged?,H,04
+PN11,ST11,Find paid projects,Is net pay viable?,H,04
+PN12,ST12,Reach customers,Does repeat use cover costs?,H,04
+PN13,ST13,Fulfil orders,Can cancellations reconcile?,H,04
+PN14,ST14,Distribute original work,Can rights survive withdrawal?,H,04
+PN15,ST15,Provide working tools,Can release roll back?,H,04
+PN16,ST16,Convey a design,Which edits remain portable?,H,04
+PN17,ST17,Manage occupancy,Who settles overlap?,H,04
+PN18,ST18,Deliver instruction,Is assessment valid?,H,04
+PN19,ST19,Coordinate teams,Can offboarding be verified?,H,04
+PN20,ST20,Offer inclusive services,Who cannot participate?,H,04
+PN21,ST21,Serve a mission,Are beneficiaries reached?,H,04
+PN22,ST22,Deliver external outcomes,Who accepts cancellations?,H,04
+PN23,ST23,Process authorized transfers,Can reversals be matched?,H,04
+PN24,ST24,Deliver physical goods,How is receipt established?,H,04
+PN25,ST25,Maintain service,What recovery is acceptable?,H,04
+PN26,ST26,Protect participation,Can another reviewer intervene?,H,04
+PN27,ST27,Resolve problems,Can users obtain a remedy?,H,04
