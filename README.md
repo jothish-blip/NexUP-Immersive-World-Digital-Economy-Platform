@@ -1,1 +1,46 @@
-# NexUP-Spatial-Computing
+# NexUP
+
+**NexUP Global Immersive World and Digital Economy Research**
+
+NexUP is the proposed parent company and platform ecosystem for a persistent, realistic and interconnected digital world. People should be able to meet, learn, work, create, run businesses and leave freely while shared environments persist. Research will examine whether these experiences support meaningful real-world outcomes such as paid work, physical delivery and fulfilled services.
+
+**Phase 00.0 complete locally. Phases 01–19 NOT STARTED.** [Status](research/00-program-foundation/research-status.md) · [Migration report](research/00-program-foundation/phase-00-completion-report.md) · [Research index](research/README.md)
+
+## Internal systems
+
+- **NexWorld** is the primary world of avatars, places, communities and activities.
+- **NexEngine** supports creation, customization and application publishing. Existing tools will be evaluated first.
+- **NexHousing** manages virtual spaces and contractual rights to use, rent or transfer them.
+- **NexNodes** supports internal operations, identity, synchronization, persistence, payments and reliability.
+
+These are [internal identifiers](research/00-program-foundation/internal-product-definitions.md). The [vision](research/00-program-foundation/founder-vision-baseline.md) describes an ambition. No platform is operating here.
+
+## What research must establish
+
+Compare immersive participation with simpler alternatives across the global economy. Test repeat demand, legitimate net earnings, sustainable costs, rights and remedies, safety, accessible realism and continuity under failure. No industry, stack, MVP or financing has been selected. [Open assumptions](research/00-program-foundation/research-assumptions-register.csv) require direct evidence and active investigation of contrary results under the [evidence standards](research/00-program-foundation/evidence-standards.md).
+
+## Roadmap and directory guide
+
+[Phase 00 · Foundation](research/00-program-foundation/research-program-charter.md) · [Dependencies and charters](research/00-program-foundation/research-roadmap.md)
+
+- [01 · Founder vision and platform definition](research/01-founder-vision-platform-definition/README.md)
+- [02 · Global industry and application discovery](research/02-global-industry-application-discovery/README.md)
+- [03 · Competitors and historical outcomes](research/03-competitor-historical-research/README.md)
+- [04 · Consumer and business demand](research/04-consumer-business-demand/README.md)
+- [05 · Digital economy and employment](research/05-digital-economy-employment/README.md)
+- [06 · Business models and financial research](research/06-business-model-financial-research/README.md)
+- [07 · NexWorld](research/07-nexworld/README.md)
+- [08 · NexEngine](research/08-nexengine/README.md)
+- [09 · NexHousing](research/09-nexhousing/README.md)
+- [10 · NexNodes](research/10-nexnodes/README.md)
+- [11 · Graphics and performance](research/11-graphics-performance/README.md)
+- [12 · Cross-platform technology](research/12-cross-platform-technology/README.md)
+- [13 · Real-world integration](research/13-real-world-integration/README.md)
+- [14 · Security, safety and governance](research/14-security-safety-governance/README.md)
+- [15 · Technology selection and experiments](research/15-technology-selection-experiments/README.md)
+- [16 · Engineering team and funding](research/16-engineering-team-funding/README.md)
+- [17 · MVP and product development](research/17-mvp-product-development/README.md)
+- [18 · Founder study](research/18-founder-study/README.md)
+- [19 · Final research consolidation](research/19-final-research-consolidation/README.md)
+
+Within research, [architecture](research/architecture/flows.md) and [references](research/references/principles.md) preserve concepts. [Datasets](research/datasets/README.md), [evidence](research/evidence/README.md) and [experiments](research/experiments/README.md) preserve scoped historical records. The [learning directory](learning/README.md) defines the A–O framework and [one tracker](learning/progress-tracker.md). No study credit has been awarded.

@@ -1,9 +1,0 @@
-ID,offer,candidate_unit,cost_driver,protection,evidence
-P9-METERS01,Local software,Developer seat or version licence,Compatibility,Clarify machine transfers,K03
-P9-METERS02,Verification,Accepted batch or fixed delivery,Processing operations,Exclude failed retries,X01
-P9-METERS03,Storage,GB-month,Retained versions,Show backup multiplier,BZ01
-P9-METERS04,Restoration,Successful restore or API calls,Reads and network GB,No double charge for repair,BZ03
-P9-METERS05,World behavior,Active environment hour,CPU time and idle workers,Pause idle jobs,X06
-P9-METERS06,Synchronization,Concurrent environments or active users,Fan-out and transfer,Expose peaks and cap,B08
-P9-METERS07,AI,GPU time or processing units,Model and queue,Quota and local fallback,C19
-P9-METERS08,Managed service,Reserved capacity plus support window,Standby and on-call,Scope incidents and exit,B09

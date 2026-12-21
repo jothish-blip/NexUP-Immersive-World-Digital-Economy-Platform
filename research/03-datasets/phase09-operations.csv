@@ -1,6 +1,0 @@
-ID,scope,maintainer,routine,failure,support_and_exit,cost_driver,evidence
-P9-OPERATIONS01,Local tool,Tools lead,"Pin readers, check notices and update docs",Withdraw faulty release,"Redacted issue form, rollback and uninstall",Host versions,X01
-P9-OPERATIONS02,Managed,Reliability lead,"Monitor access, capacity, billing and backup age","Pause writes, isolate and reconcile receipts","Status updates, credits review, export and deletion",Standby and recovery,X10
-P9-OPERATIONS03,Enterprise,Account engineer,Agree support boundaries and private patches,Coordinate customer incident lead,"Escalation record, migration rehearsal and termination",Dedicated expertise,S16
-P9-OPERATIONS04,World,Experience operator,Curate releases and review reports,Hide harmful content and protect affected users,"Accessible appeal, refund review and takedown",Moderation and facilitation,S09
-P9-OPERATIONS05,Housing,Site custodian,"Review consent, references and revocations",Unbind and suppress unsafe placement,"Restore permitted view, delete maps and derivatives",Field support,S10

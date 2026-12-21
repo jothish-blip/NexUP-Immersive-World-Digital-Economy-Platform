@@ -1,9 +1,0 @@
-ID,category,application,incumbent,proposed_role,difficulty,requirement,security,operations,barrier,evidence
-P9-ENTERPRISE01,Industrial simulation,Repeat trial,Domain solver,Version diagnostics,Very high,Error bounds,Restrict models,Revalidate solver,Liability,X09
-P9-ENTERPRISE02,Workforce training,Repeat lesson,Unity,Verify lesson tag,Medium,Reader pins,Protect learner ID,Support releases,Bundled tool,X01
-P9-ENTERPRISE03,Education,Resume lab,LMS,Checked save,Medium,Accessible alternative,Minimize student data,Restore class,Safeguarding,X05
-P9-ENTERPRISE04,Architecture,Review model,CAD viewer,Observe metadata,High,Unit mapping,Project segregation,Retain versions,Format rights,C06
-P9-ENTERPRISE05,Engineering collaboration,Review assembly,Screen share,Controlled revisions,High,Conflict policy,Role separation,Repair disconnect,Integration cost,X10
-P9-ENTERPRISE06,Digital twins,View equipment state,Azure Digital Twins,Expose freshness,Very high,Source timestamps,Read only,Monitor stale feeds,Safety evidence,ND02
-P9-ENTERPRISE07,Workspaces,Restore desk,Shared folders,Filtered layout,High,Current directory,Revoke cached grants,Manage devices,Residency,X12
-P9-ENTERPRISE08,Manufacturing,Instruction preview,Existing work instructions,Check step labels,High,Approved revision,No machine control,Withdraw old copy,Qualification,X11

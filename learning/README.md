@@ -1,25 +1,27 @@
-# Founder learning
+# Founder study framework
 
-Begin with [Session 01 · Introduction to NexUP](00-getting-started.md) on 15 December 2026. Continue at your own pace. Return here to choose an area.
+[Program](../README.md) · [Phase 18](../research/18-founder-study/README.md) · [Progress](progress-tracker.md)
 
-**Record progress only in the [Founder learning tracker](../research/15-final-research-consolidation/founder-learning-tracker.md).** The old Phase 02 worksheet is historical. The [Consolidated founder curriculum](../research/15-final-research-consolidation/consolidated-founder-curriculum.md) maps the original course onto this sequence.
+This is a curriculum design. Begin with everyday language and worked examples in A–C, then follow systems and failure cases in D–I. Apply economic, human and governance reasoning in J–M before making resource and leadership decisions in N–O.
 
-## Seven areas
+| Area | Subject | Future assessment target |
+|---|---|---|
+| A | Virtual worlds and metaverse fundamentals | Explain persistence and voluntary exit |
+| B | Game development and computer graphics | Compare frame quality and responsiveness |
+| C | 3D modelling, assets and simulation | Trace a model through import and behavior |
+| D | Multiplayer and networking | Resolve conflicting actions under delay |
+| E | Cloud and distributed systems | Evaluate recovery and cost trade-offs |
+| F | NexWorld architecture | Map a return journey and privacy choices |
+| G | NexEngine and creator ecosystems | Assess publication and tool reuse |
+| H | NexHousing and digital property | Distinguish access, transfer and expiry |
+| I | NexNodes and backend engineering | Trace an authorized durable update |
+| J | Digital economies and employment | Reconcile income and dispute costs |
+| K | Global industries and business models | Challenge a coverage gap |
+| L | Consumer psychology and product development | Distinguish novelty from repeat value |
+| M | Cybersecurity, privacy and governance | Review misuse, intervention and appeals |
+| N | Finance, funding and company development | Challenge a cost sensitivity |
+| O | Engineering leadership and strategic decisions | Defend or reverse a product decision |
 
-[A · Spatial computing foundations](01-area-a-spatial-computing.md) — Distinguish AR, VR, MR and XR. Explain how a device senses position, how an operating system grants access and why a saved point may be stale.
+Each future lesson needs prerequisites, plain definitions, a technical explanation, real-world example, annotated architecture diagram, sourced case study, practical exercise, knowledge check with rubric and a founder decision with alternatives. Review sources and accessibility before release.
 
-[B · Spatial application development](02-area-b-spatial-development.md) — Follow a 3D asset through creation, rendering, physics, simulation, native tools and interoperability. Explain where an interaction can fail.
-
-[C · Computing and infrastructure](03-area-c-computing-infrastructure.md) — Decide what runs on the device, at the edge or in the cloud. Explain AI processing, databases, networking, distributed ownership, persistence and recovery.
-
-[D · Complete NexUP technology](04-area-d-nexup-technology.md) — Explain the four technologies, their independent roles, communication and optional dependencies. Trace an integrated application from input to return.
-
-[E · MVP and developer experience](05-area-e-mvp-developer-experience.md) — Connect developer problems and requirements to APIs, SDKs, integration choices and the three provisional offers. Explain setup, use, failure and exit.
-
-[F · Business and ecosystem](06-area-f-business-ecosystem.md) — Separate customer, user and buyer. Compare revenue models, competition, developer and enterprise ecosystems, pricing, licensing and sustainability.
-
-[G · Engineering and strategic decisions](07-area-g-engineering-strategy.md) — Compare building with integrating. Connect ownership, staffing, cost, technical risks, validation and decision authority.
-
-## Reference
-
-[Material and migration review](readiness.md) · [Master knowledge index](../research/15-final-research-consolidation/master-knowledge-index.md) · [Full file index](../research/FILE-INDEX.md) · [Project home](../README.md)
+Record a dated attempt and evidence link to begin. Require explanation in the founder's own words, a checked exercise and a reasoned decision for completion. Record reviewer, feedback and review date. Mark REVISION REQUIRED for gaps, schedule revision and reassess using a different case. Keep earlier evidence links. No progress follows from file migration.

@@ -1,8 +1,0 @@
-ID,model,purpose,advantage,limitation,workflow,security,resources,fit,evidence
-IF01,Local library,Call comparison inside app,Typed return in process,Host dependency coupling,Same-language tools,Restrict data and package provenance,"Low, version testing",Repeated embedded calls later,S13
-IF02,Command line,One build task reads files and emits result,Removable across languages,Process startup and errors,Pre-release check,"Isolated workspace, no network or secrets in arguments",One process and local disk,First MA option,X01 X14
-IF03,REST over HTTPS,Remote request for a revision,Shared access,Network outage and custody,Managed environment lookup,"Authenticate, scope tenant, minimize payload",Service and on-call team,Only for shared demand,Q06 Q19
-IF04,WebSocket,Receive live changes,Two-way session,"Reconnect, ordering, backpressure",Shared edits,Reauthorize reconnect and validate every message,"Connections, monitoring and load tests",Later collaboration,Q12 X10
-IF05,Event exchange,Propose or announce a change,Separate publisher from subscriber,Duplicate and late delivery,Scheduled effects,"Trusted source, durable operation ID and replay policy",Queue and retained history,MB extension only,V01 V02
-IF06,Engine plugin,Work inside editor,Immediate context,Host updates break hooks,Inspect selected object,Editor privileges and asset boundaries,Adapter owner per engine,MC after native comparison,RA08 X08
-IF07,Language SDK,Package a supported API and examples,Convenient types and error handling,Release matrix growth,Multiple clients in one language,"Version pinning, avoid stored credentials","Maintainer, docs and compatibility suite",Only repeated integration friction,X14

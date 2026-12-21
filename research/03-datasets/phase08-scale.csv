@@ -1,8 +1,0 @@
-ID,scenario,unit,driver,constraint,response,evidence
-SCALE01,Local app,One file,Peak asset and reader memory,Machine limits,Sequential bounded imports,X01
-SCALE02,Multiple apps,Three local clients,Concurrent memory and lock waits,Shared device contention,Serialize writes and budget workers,X05
-SCALE03,Hosted,Ten rooms,Sessions and reconnects,State service and recovery,Cap admission and stagger requests,X10
-SCALE04,Independent teams,Five tenants,Storage and concurrent jobs per tenant,Noisy neighbor,Quotas and isolation review,X13
-SCALE05,Shared room,20 users,Recipients per update,Hot object and outgoing traffic,Interest filters and single writer,X10
-SCALE06,Enterprise,Two organizational domains,Grant churn and audit history,Residency and revocation,Separate stores and key administration,X12
-SCALE07,Distributed,Two hypothetical regions,Replication lag and failover,Partitioned ownership,Fence or stop affected rooms,V03 X10

@@ -1,5 +1,0 @@
-ID,model,authority,data_path,benefit,failure,exit,reversal,evidence
-ALTERNATIVES01,Local file,Creator,Read-only copy to report,No hosted custody,Ambiguous input,Remove command,Need for in-app decisions,X01
-ALTERNATIVES02,Embedded,Application,Local calls to one transaction,Offline continuity,Device loss,Export accepted generation,Independent writers need agreement,X05
-ALTERNATIVES03,Managed,One owner per room,Authenticated requests plus filtered push,Common decisions,Outage or revoked membership,Export and rebind roles,Operational cost or native parity,X10
-ALTERNATIVES04,Distributed,Partition owners with controlled failover,Regional routing and recovery logs,Potential proximity,Split or delayed replication,Transfer ownership with old writer disabled,No proven single-region shortfall,X07 X10

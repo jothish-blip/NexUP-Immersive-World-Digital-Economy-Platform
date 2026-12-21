@@ -1,0 +1,61 @@
+ID,topic,existing_examples,prior_understanding,open_research,evidence
+08A.01,Cloud Computing Architecture,"AWS regions, Lambda",Managed sessions and short jobs differ,"Which residency, exit and cost constraints justify hosting?",R06 C21 NA01 S07
+08A.02,Edge Computing,"CloudFront, local runtime",A cache can reduce repeat downloads,Compare complete delay and stale responses across actual access networks,R06 Q22 C40 X07
+08A.03,Distributed Systems,"Managed room, replicated database",Partitioned copies can disagree,What happens when operators disagree during a handover?,X10 S07 Q12
+08A.04,Computing Resource Management,"Kubernetes, managed job queues",Compute budgets and queue delay constrain placement,How much work expires in bursts at equal cost?,C16 NA02 Q22
+08A.05,AI Infrastructure and Processing,"Nearest centroid classifier, remote inference",Tiny serial split lost to local classification,"Compare quality, disclosure, energy and full delay for real tasks",X07 Q20 S07
+08A.06,Spatial Data Storage,"SQLite, Firestore, spatial index",Ordinary stores are viable,Which authorized queries justify specialist indexing?,R07 X05 T02
+08A.07,Persistent Environments,"SQLite snapshot, event log",Local state and scheduled activity have distinct costs,How should migration and late events affect saves?,X05 X06 X13 V01 V02
+08A.08,Real-Time Networking,"HTTP, WebSocket, WebRTC",Transport and state repair solve different problems,Can ordinary channels handle losses and reconnects within task deadlines?,R07 Q12 C28
+08A.09,Data Synchronization,"Colyseus, Photon Fusion 2, Firestore",Equal revision disagreement persisted,How do concurrent moves and permission changes interact under outage?,X10 RC02 T02 NA04
+08A.10,System Recovery,"Database transactions, backups",Tail edits were missed before V03,Can restored history survive a privileged rollback or lost region?,X05 X06 V01 V02 V03
+08A.11,Infrastructure Security,"Scoped service identities, key vault",Public projections can leak identifiers,"Can support, backups and caches respect revocation across domains?",X12 X13 NA05
+08A.12,Scalability and Reliability,"Load balancing, managed replicas",Local traces cannot size a fleet,What real demand and recovery targets fund operations?,R06 X10 S07
+08B.01,Rendering,"Three.js, Babylon.js, Unity",Object fields were inspected without device rendering,Compare lighting and frame timing on declared targets,R05 X08 C01
+08B.02,Scene authoring,"Blender, glTF, OpenUSD",Exporters and readers expose selected fields,"Investigate duplicates, reparenting and units",RA18 C06 X01
+08B.03,Execution lifecycle,"Godot callbacks, native saves",Sparse updates reached the same end balance,Specify deadline delivery and late actions,X06 V01 V02 NB01
+08B.04,Rigid body simulation,"Godot Physics, Jolt, Unity PhysX",Many prior configurations failed accuracy bounds,Establish joint and collision reference cases,X09 NB02 NB03
+08B.05,Simulation fidelity,"NumPy, domain solvers",Repeatability coexisted with trajectory error,Investigate sensor uncertainty and validity intervals,Q21 X09
+08B.06,Object behavior,"Native handlers, Three.js, Babylon.js",Limited adapters agreed at extra cost,Compare authoring work across independent hosts,X08 S08 MP01
+08B.07,AI-assisted behavior,"Scripts, classifiers, model services",Small serial workload favored local placement,"Examine stale advice, consent and cancellation",X07 X12 X13
+08B.08,Asset management,"glTF Validator, Blender, OpenUSD",Seeded changes surfaced in controlled imports,Find consequential residual failures in matched pipelines,X01 RA17 RA18 C06
+08B.09,Engine structure,"Unity components, Godot nodes, Three.js",Previous strategy favored observation,"Investigate reload, undo and maintenance cost",S08 NB01 MP01 X08
+08B.10,Portability,"OpenXR, WebXR, native runtimes",Physical tests remain blocked,Resolve device access and input differences,X03 X04 B15 B20
+08B.11,Developer tooling,"CLI, editor plugin, native validation",No independent adoption proof,"Compare setup, removal and total maintenance",X01 X14 S13 K08
+08B.12,World event processing,"Python sched, host callbacks, durable queues",Corrections preserved tied events and receipts locally,"Define retention, ordering and recovery across writers",X06 V01 V02 NB04 X10
+08C.01,Virtual world architecture,Godot scenes and multiplayer,A world is a set of places with rules about who can see and change objects. A scene groups objects for loading and drawing.,Which room boundaries require atomic transfer?,WORLD R05 NC01
+08C.02,Persistence models,SQLite and scheduled jobs,Persistence lets earlier activity affect a later visit. A snapshot records a point in time. History records how it arrived there.,Which events must really occur during absence?,X05 X06 V02
+08C.03,Accessible interaction,OpenXR and Unity XR Interaction Toolkit,Interaction translates a physical action into an intent so different devices can perform the same task.,Can users complete every task without tracking?,D29 MP01 X04
+08C.04,Shared object authority,Godot high-level multiplayer,Presence describes who appears nearby. Authority decides which requested action changes a shared record.,What happens when the writer fails mid-claim?,NC01 X10 X12
+08C.05,Adaptive behavior,Native state machines and optional model services,A script follows explicit conditions. A learned model estimates a useful response from examples and context.,Do hints improve learning over fixed cues?,X07 BEHAVIOR X12
+08C.06,Collaboration,Shared documents and engine networking,Collaboration means completing a joint task. Shared presence alone does not record a decision.,Is a room better than a shared document?,INTERACT CV-03 D29
+08C.07,World authoring,Blender glTF and native editors,"Authoring assembles reusable assets, rules and metadata into a publishable environment.",Does template reuse outweigh maintenance?,RA18 X01 AUTHOR
+08C.08,Identity and personalization,Account directory and local preferences,A person signs in through an account. A room membership assigns rights. A profile controls the visible presentation.,How should recovery handle linked profiles?,X12 X13 RIGHTS
+08C.09,Content stewardship,Versioned blob storage and metadata database,"A content catalogue connects stored files with author, rights, version, audience and removal status.",When are withdrawn derivatives truly inaccessible?,X13 RIGHTS V03
+08C.10,Session continuity,Local checkpoints and server receipts,A session is one connected visit. Continuity links independent visits without treating an abandoned connection as active.,How long are receipts needed across devices?,X05 X10 V02
+08C.11,Accessibility and user safety,W3C XAUR and platform input settings,"Accessible interaction gives people multiple ways to perceive, act and leave. Safety also requires ways to interrupt abuse.",Who can staff accessible incident review?,D29 X02 X04
+08C.12,World operating economics,Hosted sessions and object stores,A persistent experience creates costs during visits and between them. The useful unit could be a completed group lesson.,Do repeated outcomes justify operating cost?,CV-06 B09 WORLD
+08D.01,Augmented reality,ARCore Depth,Device poses can change,Per-device visibility and interaction reliability,A12 A28 X03
+08D.02,Spatial mapping,RoomPlan and USD,Spatial maps support later matching,Independent geometry error across rescans,RA09 ND01 Q05
+08D.03,Scene understanding,ARKit mesh classification and ARCore Scene Semantics,Unknown classes and outdoor restrictions exist,False matches under changed lighting and occlusion,RE14 RE15 Q06
+08D.04,Digital twins,Azure Digital Twins,Operational data services exist,Who can attest each field and at what age,D34 ND02 S10
+08D.05,Physical-digital interaction,ARCore and engine selection,Spatial validity can lapse,Tolerance for changed surfaces and false selection,X11 X12 MP01
+08D.06,Personal arrangements,SQLite and host scene graph,Local saves work under limited conditions,Recurring advantage over saved layouts,S10 X05 X13
+08D.07,Possessions and entitlements,Transactional database,Sequential synthetic role outcomes exist,Disputes and simultaneous changes,S10 X12
+08D.08,Contextual assistance,On-device rules and optional inference,Local inference can be competitive,Whether extra context improves outcomes,X07 RE12 X13
+08D.09,Spatial anchors,ARKit world maps and ARCore Cloud Anchors,Provider-specific recovery routes exist,Calibrated two-device reference recovery,RA09 B28 C44 X03 X11
+08D.10,Spatial access,Identity provider and policy store,Sequential expiry and revocation cases exist,Concurrent revocations and offline recovery,ND04 X12 X13
+08D.11,Smart environments,Matter read interactions,Device interfaces distinguish actions,Device capabilities and separate site authorization,ND03 S10
+08D.12,Physical continuity,Native anchor resolver and versioned layout,Invalid numeric values were corrected locally,Wrong-room and moved-object rates against independent truth,X03 X11 V04 V05
+08E.01,System context,"Device OS, OpenXR, Godot and managed databases",Architecture assigns work and determines what can fail independently. A runtime connects a running application with device capabilities.,Which workloads require independent hosting?,R03 S01 DUAL
+08E.02,Communication contracts,"Library calls, HTTPS and WebSocket",A request asks for work. A response reports acceptance or failure. An event describes an accepted change so other components can react.,What retry windows are safe per action?,X10 V02 X13
+08E.03,Information architecture,"glTF, SQLite and PostgreSQL",A schema names fields and meanings. Stable identity lets a reference survive a rename. A revision distinguishes successive accepted changes.,Which schema changes preserve meaning?,R08 X11 X13
+08E.04,Developer integrations,"Command line, native plugin, SDK and HTTP API","An interface tells a caller what to supply, what comes back and how errors are represented. A kit adds tools and examples.",Can independent teams integrate and leave?,X14 S13 X01
+08E.05,Trust and privacy,"OS isolation, encrypted transport and managed keys",A trust boundary is a crossing where data or claims require fresh checks. Classification determines how carefully a record must be handled.,Can tenant isolation withstand independent review?,NA05 X02 X13
+08E.06,Identity and access,Account directory and OAuth access tokens,Authentication establishes who is acting. Authorization decides whether that actor may perform this action now.,How fast must revocation propagate?,NE02 X12 ND04
+08E.07,Capacity and scaling,"Queue, worker and partitioned rooms",Capacity means completing useful work within a time and resource budget. A queue holds pending work when arrivals outpace workers.,Where does contention first dominate?,R06 X10
+08E.08,Dependency ownership,"Engine plugins, storage providers and standards",Ownership here means responsibility for design and maintenance. External licences determine separately what may be redistributed.,Which provider contracts allow exit?,R08 R10 S15
+08E.09,Build versus integrate,"Validators, native components and adapters",An integration connects existing systems. A specialized component owns a missing behavior whose value merits maintenance.,Do native controls already suffice?,X01 S04 Q08
+08E.10,Engineering responsibilities,"Issue tracking, version control and runbooks","Engineering requires people who design a change, review its effects and recover failures. A runbook describes who does what during an incident.",Who independently covers each critical duty?,R13 S16
+08E.11,Resource accounting,"Local workstation, hosted compute and storage",A one-time cost establishes a capability. Recurring costs keep it usable. Economic cost includes the value of unpaid time.,What are actual usage and supplier terms?,R13 CV-06 S16
+08E.12,Conditional expansion,Plugin ecosystems and managed services,Expansion adds obligations when multiple users depend on a stable promise. Different capabilities can grow independently.,What separate evidence supports each expansion?,R14 DUAL X14
