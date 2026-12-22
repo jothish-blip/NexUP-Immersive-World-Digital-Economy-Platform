@@ -1,0 +1,42 @@
+candidate,scope,period,measure,unit,amount,basis,sources
+C19,Roblox,FY2024,Revenue,USD,3601979000,Consolidated,W03
+C19,Roblox,FY2025,Revenue,USD,4890551000,Consolidated,W03
+C19,Roblox,FY2025,Cost of revenue,USD,1072299000,Expense magnitude,W03
+C19,Roblox,FY2025,Developer exchange,USD,1503106000,Expense magnitude,W03
+C19,Roblox,FY2025,Infrastructure and trust,USD,1153454000,Combined expense,W36
+C19,Roblox,FY2025,Total costs and expenses,USD,6122893000,Includes preceding expenses,W36
+C19,Roblox,FY2025,Operating result,USD,-1232342000,Consolidated,W36
+C19,Roblox,FY2025,Net result,USD,-1071618000,Consolidated,W36
+C19,Roblox,FY2025,Daily active average,accounts,127000000,Activity,W03
+C19,Roblox,FY2025,Average daily payers,accounts,1800000,Approximate,W03
+C19,Roblox,FY2025,Engagement,hours,123900000000,Aggregate,W03
+C19,DevEx participants,TTM Jun 2025,Median payment,USD,1440,Selected population,W37
+C122,Upwork,FY2024,Revenue,USD,769325000,Consolidated,S16
+C122,Upwork,FY2025,Revenue,USD,787784000,Consolidated,S16
+C122,Upwork,FY2025,Marketplace revenue,USD,682883000,Component,S16
+C122,Upwork,FY2025,Cost of revenue,USD,174752000,Expense magnitude,S16
+C122,Upwork,FY2025,Net result,USD,115425000,Consolidated,S16
+C122,Upwork,FY2025,Service volume,USD,4028386000,Gross transaction measure,S16
+C122,Upwork,FY2025,Spending clients,clients,785000,Trailing twelve months,S16
+C122,Upwork,FY2024,Spending clients,clients,832000,Trailing twelve months,S16
+C11,Reality Labs,FY2025,Revenue,USD,2207000000,Segment,S18
+C11,Reality Labs,FY2025,Operating result,USD,-19193000000,Segment,S18
+C11,Reality Labs,FY2024,Operating result,USD,-17729000000,Segment,S18
+C9,VRChat,2019,Financing,USD,10000000,Series C report,W19
+C9,VRChat,2019 interview,Concurrent weekend,users,18000,Above. Anecdotal,W19
+C1,Second Life,2023-06,Monthly active,accounts,750000,Approximate,W01
+C1,Second Life,2023-06,Accounts created,accounts,73000000,Above cumulative,W01
+C10,Rec Room,2026 announcement,Players and creators,participants,150000000,Cumulative claim,W18
+C23,Mojang,2014,Acquisition,USD,2500000000,Agreement,W21
+C39,NAVER Z,2020,Financing,KRW,5000000000,JYP investment,W23
+C49,Pixowl,H1 2018,Revenue,USD,1800000,Company scope,X01
+C49,Pixowl,2018,Acquisition,USD,4875000,Upfront agreement,X01
+C49,Sandbox,2021,Financing,USD,93000000,Series B,X20
+C49,Sandbox,2024,Financing,USD,20000000,Notes,X19
+C49,Sandbox,2024,Wallet-linked,accounts,5700000,Above cumulative,X19
+C65,Labster,2022,Financing,USD,47000000,New capital,X06
+C65,Labster,2022,Students served,students,5000000,Above cumulative,X06
+C75,Obsess,2021,Financing,USD,10000000,Series A,X11
+C129,3DDV,2023,Financing,EUR,2480000,Investment agreement,X14
+C154,AjnaLens,2020,Financing,USD,1000000,Bridge reported,Y04
+C187,Metadome,2024,Financing,USD,6500000,Series A announcement,Z187

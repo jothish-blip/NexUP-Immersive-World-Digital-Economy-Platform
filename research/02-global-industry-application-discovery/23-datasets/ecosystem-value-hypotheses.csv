@@ -1,0 +1,11 @@
+id,mechanism,A_conventional,B_standalone,C_connected,D_persistent,primary_measure,applications,confidence
+H1,Identity,Account federation,Local avatar,Portable consent receipt,Persistent persona,Minutes to verified start,AP07 AP08,Low
+H2,Relationships,Group chat invite,Local room roster,Opt-in friend invitations,Shared neighborhood,Second activity attendance per invitation,AP08 AP12,Low
+H3,Property,Saved folder,Private design file,Linked furnished rooms,Persistent rented studio,Repeat productive sessions per occupied month,AP01 AP13,Low
+H4,Discovery,Search with filters,Curated scene links,Cross-venue referral,Walkable district,Incremental fulfilled orders per visitor,AP03 AP12,Low
+H5,Creator reuse,Shared image templates,Bespoke simulation,Licensed component registry,Common live asset library,Hours to accepted second deployment,AP02 AP05,Low
+H6,Complementary firms,Direct partner links,Single showroom,Connected installer appointment,Co-located service district,Completed bundles net of rework,AP13 AP06,Low
+H7,Employment,Multi-site freelancer profile,Single employer scenario,Portable evidence of skill,World labor exchange,Median net hourly receipts including search,AP05 AP15,Low
+H8,Settlement,Hosted checkout,Per-scene payment,Shared order reference,Unified wallet and dispute queue,Reconciled deliveries per support hour,AP14 AP16,Low
+H9,Infrastructure,Managed video and auth,Dedicated simulation stack,Shared session service,Always-on regional simulation,Total cost per successful task at low utilization,AP08 AP10,Low
+H10,Continuity,Shared annotated document,Saved lab state,Portable checkpoint,Persistent cohort workshop,Minutes to resume correctly after a week,AP05 AP02,Low

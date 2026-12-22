@@ -1,0 +1,17 @@
+id,application,party,event,amount_basis,period,record,scope_limit
+BX01,AP01,Birmingham,Framework award,GBP 2000000 ceiling,2024,UK2,No drawdown or immersive requirement
+BX02,AP05,Swansea,Award for seven VR modules,GBP 750000 notice,2023,UK1,No settlement or renewal shown
+BX03,AP05,UK MOD,UK5 proposed lease extension,GBP 600000 ex VAT estimated,2025,S27,Site hosting only for two training simulators
+BX04,AP05,MX Reality,Listed price,GBP 10000 per licence annually,Observed 2026,S28,Historical only. Listing absent at recheck. Negotiated price unknown
+BX05,AP02,BMW,Production planning rollout,OPEN,2025,S07,Collision checking documented. Projected savings are not realized returns
+BX06,AP03,3DDV and Secutix,Venue integration,OPEN,2024,X15,Ticket visualization does not certify physical accessibility
+BX07,AP05,Labster,Starting price,USD 5000 annually,Observed 2026,X07,Institutional offer only
+BX08,AP09,Roblox,Recognized consolidated revenue,USD 4890551000,FY2025,W36,Multi-product total cannot price a creation tool
+BX09,AP09,Roblox,Infrastructure and trust and safety expense,USD 1153454000,FY2025,W36,Combined expense. No per-world cost
+BX10,AP15,Upwork,Marketplace revenue,USD 682883000,FY2025,S16,Labor intermediation is a conventional comparator
+BX11,AP08,Rec Room,Closure decision,Costs exceed income per company,2026,W18,Loss breakdown open
+BX12,AP14,American Apparel,Store closure observed in Second Life,OPEN,2007,S24,Selected venue only
+BX13,AP05,University study,Pre-post knowledge gain,79 learners,2022,S10,No randomized nonimmersive comparison
+BX14,AP05,University experiment,Greater presence with worse learning,52 learners,2019,AC,Different tasks and comparator
+BX15,AP14,Roblox and Shopify,Physical checkout integration,OPEN,2025,W26,Incremental delivered orders unknown
+BX16,AP08,Meta Reality Labs,Segment operating loss,USD 19193000000 magnitude,FY2025,S18,Includes hardware and other initiatives

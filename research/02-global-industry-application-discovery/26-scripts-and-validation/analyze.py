@@ -368,7 +368,7 @@ save('negative-findings-register','application|risk|fallback|why',[[A(i),r[7],r[
 save('preliminary-commercial-screening','application|consumer|business|worker|creator|platform|social|technical|uncertainty|buyer|switch_trigger|maintenance|revenue_candidate',[[A(i),*r[19],'High',r[10],r[6],r[7],fee] for i,(r,fee) in enumerate(zip(apps,'Review license|Vendor seats|Venue subscription|Service contract|Course license|None|None|Member support|Distribution fee|Public contract|None|Admission share|Author tool|Merchant service|Employer contract|Site license|Curatorial contract'.split('|')),1)])
 paid={1:['2','University of Birmingham','Survey and BIM framework','GBP 2m framework value','UK','2024-03-06','UK2','No immersive requirement or verified drawdown'],5:['3','Swansea University','Seven VR learning modules','GBP 750k notice value','UK','2023-07-11','UK1','Bespoke curriculum. No realized payment or outcomes inferred']}
 for i,k in [(2,'BL4'),(4,'BL8'),(9,'BL9'),(12,'BL10'),(13,'BL7')]:
- paid[i]=['2','US employers in comparator occupation',apps[i-1][11]+' adjacent labor','See wage comparator','US','2025-05',k,'Paid occupation only. No software purchase inferred']
+ paid[i]=['2','US employers in comparator occupation',{2:'Drafting',4:'Customer service',9:'Animation',12:'Event planning',13:'Interior design'}[i]+' adjacent labor','See wage comparator','US','2025-05',k,'Paid occupation only. No software purchase inferred']
 save('willingness-to-pay-evidence','application|level|buyer|purchase|value_basis|country|date|source|scope_limit|confidence',[[A(i),*paid.get(i,['0' if i in (6,7,11) else '1',r[10],'OPEN','OPEN','OPEN','OPEN','OPEN',r[9]]),'Low transfer'] for i,r in enumerate(apps,1)])
 creator=rows("""Model survey|Measured plans|Scale|CAD
 Assembly author|Supplier drawings|Revision|CAD
@@ -475,3 +475,7 @@ sources.append(['FRED','https://fred.stlouisfed.org/series/ITCELSETSP2FJI','Mobi
 save('source-evidence-register','id|url|title|issuer_or_author|publication_or_period|geography|domain|scoped_claim|limitation|accessed|type|independence|verification|confidence',[[*r,'2026-12-14','experiment' if r[0]=='AC' else 'institutional source','Same series as WDI1' if r[0]=='FRED' else 'Buyer record' if r[0].startswith('UK') else 'External to NexUP','Content reviewed','Medium for scoped use'] for r in sources])
 save('country-evidence-register','id|country_code|country|year|internet_users_pct|source|mobile_per100|services_gdp_pct|labor_participation_15plus_pct|fixed_per100',[[*r,*[(s.get(r[1]) if s.get(r[1])!=None else 'OPEN') if r[3]=='2023' else 'OUTSIDE' for s in series]] for r in country])
 
+import sys
+sys.path.insert(0,"26-scripts-and-validation")
+import labor_geo
+labor_geo.tables()

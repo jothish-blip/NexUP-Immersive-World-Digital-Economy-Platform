@@ -31,3 +31,25 @@ The India and Kenya samples suggest testing a low-data route before requiring li
 The 2020 and 2023 snapshots allow checking sensitivity to year. Differences can include revisions and measurement changes. Do not infer growth in immersive demand from them. The internet extract advertises an update timestamp of 16 December 2026, later than the session date. It is retained transparently for inspection. Refresh this series before any decision.
 
 For each region seek local handset and shared-device profiles, prepaid cost relative to income, actual connection interruptions, merchant digitization, language preferences and accessible local support. Observe an accepted payment, reversal and worker withdrawal with permission before assuming payment fit. Compare private and family decision-making locally. Review regional restrictions on data, work and consumer remedies. These dimensions lack comparable direct measures in this sample. Recheck underserved communities independently of national averages.
+
+## Corrective review · coverage by region and income
+
+The [expanded 2023 comparison](../23-datasets/geographic-evidence-expansion.csv) retains all 217 economies with a geographic region in the [World Bank snapshot](../24-evidence/workforce-and-geography.md), including territories. The earlier 17 cases are illustrations. Region and income are separate views of the same rows. Each cell gives the unweighted economy median and observed count. Each measure drops its own missing values. Small economies carry equal weight. Income group uses the downloaded classification, which can differ from the observation year's group.
+
+| Stratum | Economies | Internet users % | Fixed lines / 100 | Output per person PPP $ | Gross tertiary % | Participation 15+ % |
+|---|---:|---:|---:|---:|---:|---:|
+| East Asia & Pacific | 37 | 83.0 (26) | 14.5 (25) | 14,703.2 (31) | 44.9 (23) | 64.7 (29) |
+| Europe & Central Asia | 58 | 91.0 (51) | 33.9 (50) | 48,154.3 (53) | 76.2 (48) | 60.5 (48) |
+| Latin America & Caribbean | 42 | 77.3 (33) | 17.5 (27) | 25,192.0 (37) | 33.3 (23) | 62.9 (31) |
+| Middle East, North Africa, Afghanistan & Pakistan | 23 | 87.0 (19) | 11.3 (20) | 16,838.4 (21) | 47.5 (13) | 45.2 (22) |
+| North America | 3 | 93.8 (2) | 40.3 (2) | 82,586.8 (3) | 46.8 (2) | 63.7 (2) |
+| South Asia | 6 | 55.7 (6) | 8.3 (6) | 12,199.1 (6) | 25.3 (6) | 57.8 (6) |
+| Sub-Saharan Africa | 48 | 36.0 (43) | 0.5 (40) | 4,051.1 (46) | 10.5 (19) | 64.6 (46) |
+| High income | 86 | 92.8 (66) | 35.4 (64) | 56,062.4 (73) | 76.5 (60) | 62.1 (63) |
+| Low income | 25 | 19.9 (19) | 0.1 (18) | 2,313.1 (20) | 7.7 (4) | 67.8 (24) |
+| Lower middle income | 47 | 58.1 (41) | 1.8 (42) | 6,819.6 (46) | 22.1 (29) | 57.9 (45) |
+| Upper middle income | 59 | 79.7 (54) | 16.6 (46) | 18,956.2 (58) | 46.8 (41) | 61.3 (52) |
+
+A larger gap between internet reach and fixed subscriptions warrants testing interrupted mobile sessions. Those measures have different denominators, so subtraction cannot identify mobile-only households. Compare completion on a shared phone, a campus machine and private hardware within each market. Gross enrolment can exceed 100% and cannot identify paying students. Participation misses the job mix, so interview workers in the specific trade.
+
+Before comparing regions, pair similar output levels across different access conditions and contrast cities within each economy. Obtain household spending and device inventories, jitter tests, local payment and refund records, merchant software use, language preferences, privacy review and evidence of repeat immersive use. These remain OPEN where local sources are absent. Server concentration and services output cannot establish business digitization or consumer expectations.

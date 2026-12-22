@@ -24,8 +24,13 @@ The review of Phase 01 found 24 requirements, 12 interpretation records, 16 prop
 
 F19 and T19 are addressed by canonical coverage and a geographic gap review. H12 and shared assumption A01 remain partially investigated. The screen identified tasks beyond founder examples but additional customer value remains unverified. F24 preserves the prohibition on premature product commitments.
 
-Phase 01's completion document states 14 December 2026. The checkout records commit b7df772 with 21 December 2026 metadata. These can describe different events and the latter is later than the session date. There is insufficient evidence for changing the report date. The historical report and personal learning tracker are unchanged.
+Phase 01's completion document states 14 December 2026. The checkout records commit b7df772 with 21 December 2026 metadata. These can describe different events and the latter is later than the original reported session date. There is insufficient evidence for changing the report date. The historical report and personal learning tracker are unchanged.
 
 ## Evidence boundaries
 
 The records separate official classifications, public purchasing, observed labor compensation, historical indicators, experiments and analytical scenarios. Only the first five supply external facts. The division notes are analytical tests, including in regulated fields. Named buyers, histories, local costs, prices, regional payment availability, legal duties and device readiness are unknown unless explicitly supported. No outreach, product test, independent peer review or software deployment was performed.
+
+
+## Corrective review · 22 December 2026
+
+Read the [findings](../28-final-reports/phase-02-corrective-findings.md) and [final coverage audit](../28-final-reports/phase-02-final-coverage-audit.md) for the current scope. Original inventory figures above describe the first pass. We added 95 detailed cases, reviewed 45 occupational assignments and compared 217 economies. No verified NexUP purchase. Phase 03 authorized. Founder review remains open.

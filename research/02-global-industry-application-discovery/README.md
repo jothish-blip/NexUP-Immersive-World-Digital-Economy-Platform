@@ -35,3 +35,8 @@ The screen compares a task with a simpler alternative. A positive class result d
 14. [phase 02 founder study guide](27-founder-study/phase-02-founder-study-guide.md)
 15. [phase 02 research coverage audit](28-final-reports/phase-02-research-coverage-audit.md)
 16. [phase 02 completion report](28-final-reports/phase-02-completion-report.md)
+
+
+## Corrective review · 22 December 2026
+
+Read the [findings](28-final-reports/phase-02-corrective-findings.md) and [final coverage audit](28-final-reports/phase-02-final-coverage-audit.md) for the current scope. Original inventory figures above describe the first pass. We added 95 detailed cases, reviewed 45 occupational assignments and compared 217 economies. No verified NexUP purchase. Phase 03 authorized. Founder review remains open.

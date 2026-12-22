@@ -1,0 +1,96 @@
+application_id,application,evidence_id,subindustry,workflow,family_problem,specific_application
+DAX001,AP10,IEV001,SS0112,WF01,PR10,Check plot boundaries with a contour overlay
+DAX002,AP10,IEV002,SS0210,WF02,PR10,Compare canopy loss proposals across parcel edges
+DAX003,AP16,IEV003,SS0322,WF03,PR16,Mark access pinch points for collection vehicles
+DAX004,AP05,IEV004,SS0510,WF05,PR05,Rehearse visitor orientation on a fictional site
+DAX005,AP10,IEV005,SS0610,WF06,PR10,Compare public landscape alternatives
+DAX006,AP10,IEV006,SS0710,WF07,PR10,Compare dated contours of restored land
+DAX007,AP13,IEV007,SS0810,WF08,PR13,Rotate slab orientation before cutting
+DAX008,AP15,IEV008,SS0910,WF09,PR15,Preview visitor facilities and accessible entrances
+DAX009,AP13,IEV009,SS1071,WF10,PR13,Compare centerpiece size to table dimensions
+DAX010,AP17,IEV010,SS1102,WF11,PR17,Compare collection routes through a heritage property
+DAX011,AP07,IEV011,SS1200,WF12,PR07,Keep controlled records searchable in plain forms
+DAX012,AP13,IEV012,SS1393,WF13,PR13,Inspect motif scale beneath furniture
+DAX013,AP13,IEV013,SS1410,WF14,PR13,Mark hem preference on a generic figure
+DAX014,AP13,IEV014,SS1512,WF15,PR13,Test rigid items against bag envelope
+DAX015,AP01,IEV015,SS1622,WF16,PR01,Review conflicting door swings
+DAX016,AP13,IEV016,SS1702,WF17,PR13,Fold label artwork around corners
+DAX017,AP09,IEV017,SS1811,WF18,PR09,Publish curved surface proofs for sign-off
+DAX018,AP07,IEV018,SS1920,WF19,PR07,Keep receipt matching in enterprise records
+DAX019,AP13,IEV019,SS2022,WF20,PR13,Compare finishes under disclosed lighting assumptions
+DAX020,AP07,IEV020,SS2100,WF21,PR07,Keep product identifiers in verified text
+DAX021,AP02,IEV021,SS2220,WF22,PR02,Check housing envelope against mating part
+DAX022,AP01,IEV022,SS2396,WF23,PR01,Slide slab seams across openings
+DAX023,AP02,IEV023,SS2431,WF24,PR02,Overlay external shape revisions before sampling
+DAX024,AP02,IEV024,SS2511,WF25,PR02,Compare connection volumes to surrounding space
+DAX025,AP02,IEV025,SS2620,WF26,PR02,Review rear connector clearance inside enclosure
+DAX026,AP01,IEV026,SS2740,WF27,PR01,Inspect obstruction and glare by viewpoint
+DAX027,AP02,IEV027,SS2813,WF28,PR02,Check access envelope in approved layout
+DAX028,AP03,IEV028,SS2910,WF29,PR03,Compare wheelchair space and boarding geometry
+DAX029,AP01,IEV029,SS3020,WF30,PR01,Review proposed carriage circulation
+DAX030,AP13,IEV030,SS3100,WF31,PR13,Check a cabinet through stair bends before sign-off
+DAX031,AP06,IEV031,SS3220,WF32,PR06,Defer instrument selection to audition
+DAX032,AP04,IEV032,SS3312,WF33,PR04,Point to equipment variant before dispatch
+DAX033,AP10,IEV033,SS3510,WF35,PR10,Compare views of proposed public easements
+DAX034,AP10,IEV034,SS3600,WF36,PR10,Review public service-area proposals
+DAX035,AP07,IEV035,SS3700,WF37,PR07,Publish temporary street notices with text alternatives
+DAX036,AP16,IEV036,SS3811,WF38,PR16,Compare loading bay access with bin positions
+DAX037,AP10,IEV037,SS3900,WF39,PR10,Compare historic and proposed public land surfaces
+DAX038,AP01,IEV038,SS4100,WF41,PR01,Inspect clearances before accepting plans
+DAX039,AP10,IEV039,SS4210,WF42,PR10,Compare proposed crossing views
+DAX040,AP01,IEV040,SS4322,WF43,PR01,Highlight competing ceiling space in revisions
+DAX041,AP04,IEV041,SS4520,WF45,PR04,Identify panel location and revision
+DAX042,AP02,IEV042,SS4653,WF46,PR02,Check implement width against property gates
+DAX043,AP14,IEV043,SS4759,WF47,PR14,Agree placement in shared room then order privately
+DAX044,AP03,IEV044,SS4911,WF49,PR03,Preview level changes on a dated map
+DAX045,AP03,IEV045,SS5011,WF50,PR03,Compare approved boarding paths
+DAX046,AP03,IEV046,SS5110,WF51,PR03,Compare seat approach paths for assigned cabin
+DAX047,AP16,IEV047,SS5210,WF52,PR16,Resolve staging area overlaps before a shift
+DAX048,AP07,IEV048,SS5320,WF53,PR07,Route delivery disputes through receipt history
+DAX049,AP03,IEV049,SS5510,WF55,PR03,Compare verified room type with mobility needs
+DAX050,AP01,IEV050,SS5621,WF56,PR01,Check queues against proposed seating
+DAX051,AP09,IEV051,SS5811,WF58,PR09,Rotate an annotated mechanical drawing inside a lesson
+DAX052,AP09,IEV052,SS5911,WF59,PR09,Rehearse blocking before studio hire
+DAX053,AP12,IEV053,SS6020,WF60,PR12,Invite audience responses into moderated studio
+DAX054,AP04,IEV054,SS6110,WF61,PR04,Match visible customer equipment to catalog picture
+DAX055,AP09,IEV055,SS6201,WF62,PR09,Review interactive behavior before accepting release
+DAX056,AP09,IEV056,SS6311,WF63,PR09,Compare asset load tiers before exhibition
+DAX057,AP07,IEV057,SS6419,WF64,PR07,Keep receipts and disputes private and searchable
+DAX058,AP04,IEV058,SS6512,WF65,PR04,Mark disputed damage location on a neutral outline
+DAX059,AP11,IEV059,SS6621,WF66,PR11,Discuss conflicting evidence in a private annotated call
+DAX060,AP03,IEV060,SS6820,WF68,PR03,Compare unit approach and room dimensions
+DAX061,AP07,IEV061,SS6920,WF69,PR07,Use secure document checklist for filings
+DAX062,AP11,IEV062,SS7020,WF70,PR11,Review organizational alternatives on shared board
+DAX063,AP01,IEV063,SS7110,WF71,PR01,Inspect alternate circulation plans from seated viewpoints
+DAX064,AP17,IEV064,SS7210,WF72,PR17,Explore terrain uncertainty with alternative views
+DAX065,AP14,IEV065,SS7310,WF73,PR14,Compare display placements with independent feedback
+DAX066,AP13,IEV066,SS7410,WF74,PR13,Sign off on finish combinations in context
+DAX067,AP06,IEV067,SS7500,WF75,PR06,Route appointment requests to physical examinations
+DAX068,AP02,IEV068,SS7730,WF77,PR02,Compare equipment footprint against entrance
+DAX069,AP15,IEV069,SS7810,WF78,PR15,Preview workplace movement before applying
+DAX070,AP03,IEV070,SS7912,WF79,PR03,Compare route obstacles across scheduled stops
+DAX071,AP15,IEV071,SS8010,WF80,PR15,Preview public reception duties only
+DAX072,AP01,IEV072,SS8130,WF81,PR01,Compare planting design across seasons
+DAX073,AP12,IEV073,SS8230,WF82,PR12,Test crowd circulation around stands
+DAX074,AP10,IEV074,SS8411,WF84,PR10,Invite public comments at alternative viewpoints
+DAX075,AP05,IEV075,SS8522,WF85,PR05,Identify spatial assembly conflicts then explain independently
+DAX076,AP05,IEV076,SS8610,WF86,PR05,Practise shift communication with fictional cases
+DAX077,AP03,IEV077,SS8730,WF87,PR03,Check common area access without real resident imagery
+DAX078,AP11,IEV078,SS8890,WF88,PR11,Offer voluntary private remote appointments
+DAX079,AP12,IEV079,SS9000,WF90,PR12,Let a moderated audience select scene cues
+DAX080,AP17,IEV080,SS9102,WF91,PR17,Explore hidden sides of a fragile artifact
+DAX081,AP07,IEV081,SS9200,WF92,PR07,Keep exclusion requests immediate and private
+DAX082,AP03,IEV082,SS9311,WF93,PR03,Compare seating sightlines against requirements
+DAX083,AP08,IEV083,SS9412,WF94,PR08,Return to a saved demonstration with peers
+DAX084,AP04,IEV084,SS9522,WF95,PR04,Compare appliance footprint before transport
+DAX085,AP13,IEV085,SS9602,WF96,PR13,Compare generic style references without facial capture
+DAX086,AP07,IEV086,SS9700,WF97,PR07,Keep appointment and references in private messages
+DAX087,AP08,IEV087,SS9810,WF98,PR08,Share an optional craft demonstration
+DAX088,AP08,IEV088,SS9900,WF99,PR08,Convene an interpreted workshop with shared artifacts
+DAX089,AP05,IEV089,SS8530,WF85,PR05,Explain a moving assembly from alternative views
+DAX090,AP05,IEV090,SS2813,WF28,PR05,Identify approved equipment variants in a mock workshop
+DAX091,AP05,IEV091,SS4100,WF41,PR05,Recognize approved site signs in fictional surroundings
+DAX092,AP05,IEV092,SS5110,WF51,PR05,Role-play a passenger accessibility request
+DAX093,AP05,IEV093,SS7020,WF70,PR05,Practise clarifying an ambiguous client request
+DAX094,AP05,IEV094,SS8220,WF82,PR05,Role-play an interrupted delivery escalation
+DAX095,AP05,IEV095,SS8542,WF85,PR05,Compare object silhouettes through rotating viewpoints

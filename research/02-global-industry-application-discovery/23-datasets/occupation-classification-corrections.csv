@@ -1,0 +1,46 @@
+id,origin,role,prior_major,reviewed_major,submajor,minor,unit,equivalent,pdf_page,duty,boundary,qualification
+OXAP01,AP01,Drafter,OC1,OC3,31,311,3118,Draughtspersons,185,Draw from dimensions or sketches,Check engineering approval separately,Conditional on stated duty
+OXAP02,AP02,Technical artist,OC7,OC2,21,216,2166,Graphic and multimedia designers,135,Create interactive audiovisual assets,Use software development if chiefly coding,Conditional on stated duty
+OXAP03,AP03,Access guide,OC8,OC5,51,511,5113,Travel guides,248,Accompany a tour and explain features,Does not qualify an accessibility assessor,Conditional on stated duty
+OXAP04,AP04,Support agent,OC5,OC4,42,422,4222,Contact centre information clerks,236,Answer client queries in a service queue,Technical troubleshooting may require 3512,Conditional on stated duty
+OXAP05,AP05,Instructor,OC2,OC2,24,242,2424,Training and staff development professionals,161,Design and evaluate workplace instruction,Verify teaching setting and learner age,Conditional on stated duty
+OXAP06,AP06,Practitioner,OC9,OPEN,OPEN,OPEN,OPEN,Unassigned,OPEN,Duties do not establish a unique occupation,Collect leading duties before coding,Example only: hands-on practitioner varies across occupations. Remove unsupported generic link.
+OXAP07,AP07,Case worker,OC4,OC4,42,422,4225,Enquiry clerks,237,Handle information requests on a case,Exclude benefit adjudication,Conditional on stated duty
+OXAP08,AP08,Moderator,OC5,OPEN,OPEN,OPEN,OPEN,Unassigned,OPEN,Duties do not establish a unique occupation,Collect leading duties before coding,No dedicated unit established for abuse moderation. Do not infer service work from venue.
+OXAP09,AP09,Animator,OC2,OC2,21,216,2166,Graphic and multimedia designers,135,Create interactive audiovisual assets,Use software development if chiefly coding,Conditional on stated duty
+OXAP10,AP10,Planner,OC1,OC2,21,216,2164,Town and traffic planners,134,Compare proposed land use and routes,Meeting facilitation alone differs,Conditional on stated duty
+OXAP11,AP11,Adviser,OC2,OC2,24,242,2421,Management and organization analysts,160,Review organizational workflows,Regulated professional advice needs a separate code,Conditional on stated duty
+OXAP12,AP12,Performer,OC2,OC2,26,265,2659,Other performing artists,179,Perform a live variety act,Classify musicians and actors separately,Conditional on stated duty
+OXAP13,AP13,Designer,OC7,OC2,21,216,2163,Product and garment designers,134,Design a manufactured variant,Room decoration is 3432,Conditional on stated duty
+OXAP14,AP14,Demonstrator,OC5,OC5,52,524,5242,Sales demonstrators,261,Demonstrate products,Contract negotiation may change classification,Conditional on stated duty
+OXAP15,AP15,Recruiter,OC1,OC3,33,333,3333,Employment agents and contractors,212,Match candidates to vacancies,In-house personnel policy may fit 2423,Conditional on stated duty
+OXAP16,AP16,Coordinator,OC8,OC4,43,432,4323,Transport clerks,241,Coordinate the timing of goods transfer,Exclude actual vehicle operation,Conditional on stated duty
+OXAP17,AP17,Curator,OC2,OC2,26,262,2621,Archivists and curators,171,Select and preserve collection items,Basic visitor tours differ,Conditional on stated duty
+OXWK01,WK01,Sales representative,OC5,OC5,52,524,5242,Sales demonstrators,261,Demonstrate products,Contract negotiation may change classification,Demonstration only. For commercial representation assess 3322.
+OXWK02,WK02,Support agent,OC4,OC4,42,422,4222,Contact centre information clerks,236,Answer client queries in a service queue,Technical troubleshooting may require 3512,Conditional on stated duty
+OXWK03,WK03,Teacher,OC2,OC2,23,233,2330,Secondary education teachers,151,Teach school subjects,Only for secondary teaching,Conditional on stated duty
+OXWK04,WK04,Trainer,OC2,OC2,24,242,2424,Training and staff development professionals,161,Design and evaluate workplace instruction,Verify teaching setting and learner age,Conditional on stated duty
+OXWK05,WK05,Tutor,OC2,OC2,23,235,2359,Other teaching professionals,156,Provide supplementary tutoring,Check subject and institution,Conditional on stated duty
+OXWK06,WK06,Consultant,OC2,OC2,24,242,2421,Management and organization analysts,160,Review organizational workflows,Regulated professional advice needs a separate code,Conditional on stated duty
+OXWK07,WK07,Receptionist,OC4,OC4,42,422,4226,Receptionists general,237,Welcome and route visitors,Distinguish from queue support,Conditional on stated duty
+OXWK08,WK08,Guide,OC5,OC5,51,511,5113,Travel guides,248,Accompany a tour and explain features,Does not qualify an accessibility assessor,Conditional on stated duty
+OXWK09,WK09,Event organizer,OC3,OC3,33,333,3332,Conference and event planners,212,Coordinate venue and suppliers,Exclude performance itself,Conditional on stated duty
+OXWK10,WK10,Digital architect,OC2,OC2,21,216,2166,Graphic and multimedia designers,135,Create interactive audiovisual assets,Use software development if chiefly coding,Digital scene maker. Physical building design would be 2161.
+OXWK11,WK11,Interior designer,OC2,OC3,34,343,3432,Interior designers and decorators,223,Plan interior appearance,Technical construction drawings differ,Conditional on stated duty
+OXWK12,WK12,3D artist,OC2,OC2,21,216,2166,Graphic and multimedia designers,135,Create interactive audiovisual assets,Use software development if chiefly coding,Conditional on stated duty
+OXWK13,WK13,Application developer,OC2,OC2,25,251,2512,Software developers,165,Design and implement software,Course authoring alone does not imply coding,Conditional on stated duty
+OXWK14,WK14,Simulation creator,OC2,OC2,24,242,2424,Training and staff development professionals,161,Design and evaluate workplace instruction,Verify teaching setting and learner age,Conditional on stated duty
+OXWK15,WK15,Avatar designer,OC2,OC2,21,216,2166,Graphic and multimedia designers,135,Create interactive audiovisual assets,Use software development if chiefly coding,Conditional on stated duty
+OXWK16,WK16,Clothing designer,OC2,OC2,21,216,2163,Product and garment designers,134,Design a manufactured variant,Room decoration is 3432,Conditional on stated duty
+OXWK17,WK17,Environment builder,OC3,OC2,21,216,2166,Graphic and multimedia designers,135,Create interactive audiovisual assets,Use software development if chiefly coding,Conditional on stated duty
+OXWK18,WK18,Community manager,OC1,OC2,24,243,2432,Public relations professionals,162,Manage communications with a member community,Personnel direction or abuse review differs,Communication remit only. No confirmed line management.
+OXWK19,WK19,Moderator,OC3,OPEN,OPEN,OPEN,OPEN,Unassigned,OPEN,Duties do not establish a unique occupation,Collect leading duties before coding,Mixed enforcement and abuse review. Check primary responsibilities locally.
+OXWK20,WK20,Translator,OC2,OC2,26,264,2643,Translators interpreters and linguists,176,Translate text or interpret speech,Separate written and live preparation,Conditional on stated duty
+OXWK21,WK21,Interpreter,OC2,OC2,26,264,2643,Translators interpreters and linguists,176,Translate text or interpret speech,Separate written and live preparation,Conditional on stated duty
+OXWK22,WK22,Business administrator,OC4,OC4,41,411,4110,General office clerks,231,Record and reconcile routine orders,Specialized payment accounting differs,Conditional on stated duty
+OXWK23,WK23,Property administrator,OC3,OPEN,OPEN,OPEN,OPEN,Unassigned,OPEN,Duties do not establish a unique occupation,Collect leading duties before coding,Only use 3334 for physical tenancy management. Virtual permissions alone unresolved.
+OXWK24,WK24,Content creator,OC2,OC2,21,216,2166,Graphic and multimedia designers,135,Create interactive audiovisual assets,Use software development if chiefly coding,Conditional on stated duty
+OXWK25,WK25,Entertainer,OC2,OC2,26,265,2659,Other performing artists,179,Perform a live variety act,Classify musicians and actors separately,Conditional on stated duty
+OXWK26,WK26,Independent adviser,OC2,OC2,24,242,2421,Management and organization analysts,160,Review organizational workflows,Regulated professional advice needs a separate code,Conditional on stated duty
+OXWK27,WK27,Access reviewer,OC3,OC3,31,311,3112,Civil engineering technicians,182,Compare measured paths with plans,Does not authorize compliance certification,Conditional on stated duty
+OXWK28,WK28,Model steward,OC3,OC3,31,311,3118,Draughtspersons,185,Draw from dimensions or sketches,Check engineering approval separately,Technical drawing correction only. Registry administration differs.

@@ -1,0 +1,68 @@
+date,organization,event,model,adoption,limit,implication,sources
+1961-11,MIT,Demonstrate CTSS shared computing,Research time sharing,Up to 30 remote users by 1963,Host sharing alone lacks social purpose,Measure simultaneous sessions separately from signups,S32
+1973,Community Memory organizers,Share and classify messages on public terminals,Public experiment,Two terminals described,No recurring user measure,Persistent messages can bridge different schedules,T07
+1978,Roy Trubshaw at Essex,Explore shared memory with text world MUD,University experiment,OPEN,No buyer evidence,Interaction can precede graphics,S20
+1985,Lucasfilm,Begin graphical shared environment Habitat,Online entertainment,OPEN,Designer retrospective,Plan for disputes over shared resources,S19
+1989,Baszucki and Cassel,Enable physics exploration through Interactive Physics,Educational software,Students described,No conversion bridge,Simple rules can support many creations,W41
+1995-09,Pierre Omidyar,Launch AuctionWeb for remote exchange,Online marketplace,Broken laser pointer sold,One trade,Compare spatial discovery with simple listings,T08
+1999,Linden Lab,Form company to build a shared world,Company formation,OPEN,No prototype timing,Separate formation from release,W20
+2003,Linden Lab,Open Second Life to resident activities,Resident economy,Later anniversary programming,Survival leaves distribution unknown,Tie place to a calendar,W01
+2004,Blizzard,World of Warcraft origin implied by 2024 anniversary,Later subscription events,20-year product history,No active count,Measure willingness to renew access to activities,T09
+2004,Roblox founders,Extend physics play into social creation,Venture origin,OPEN,Launch cohort unknown,Distinguish tool and audience development,W41
+2007-07-14,American Apparel in Second Life,Virtual shop reported closed,Brand presence,Empty storefront observed,No revenue series,Check repeat purchases after launch,S24
+2008-11-19,Google,Announce year-end Lively closure after July room launch,Labs experiment,Rooms reported,Budget unknown,Offer an exit route for participants,S21
+2009,Mojang,Offer PC building with limited blocks,Game,32 blocks in Classic reconstruction,Reconstruction scope,Bound the authoring vocabulary,W11 W46
+2011,Mojang,Full Minecraft release,Game,OPEN,Prototype timing unknown,Track revisions after first public use,W11
+2011,Pixowl,Found mobile world builder company,Game portfolio,OPEN,Corporate date only,Separate products in financial analysis,X01
+2012,Labster,Deploy first student simulation at DTU,Course deployment,DTU students,Payment unknown,Begin with an assigned task,X21
+2012,Mobile Media Content,Found Barcelona enterprise later supplying remote seat modeling,Venue services,OPEN,Method documented later,Preserve real seat identity,X14
+2013,Elance and oDesk,Incorporate combined work marketplace business,Professional exchange,OPEN,No original user cohort,Compare verified work without spatial navigation,S17
+2013-10-01,Rockstar,Launch GTA Online on two consoles,Bundled game access,GTA V owners eligible,Conversion unknown,Count the cost of acquiring a comparable audience,W48
+2014,AjnaLens,Start Indian XR venture,Hardware and training,Later supplier reach claims,No initial sales,Test institutional distribution locally,S14 S15
+2014,Labster and DTU,Study crime investigation simulation with molecular animation,Course evaluation,91 participants,Founder involvement,Measure transfer to practical work,X09
+2014-09-15,Microsoft,Agree to buy Mojang for USD 2.5 billion,Acquisition,Over 100 million PC downloads,Downloads overlap users,Separate buyer valuation from operating results,W21
+2015,Decentraland,Conceive user-controlled digital space,Protocol concept,OPEN,Idea precedes implementation,Separate title and practical control,S01
+2015-03-31,Sony,Announced PlayStation Home server end for Western regions,Console social service,OPEN,Regional report,Plan for store wind-down before service end,S22
+2016,Rec Room,Launch Vive social play via SteamVR,VR game,Later flat-screen expansion,No device cohort retention,Verify interaction parity,W44
+2017,Obsess,Build custom immersive shopping for brands,Business services,Early fashion labels,Incremental sales open,Verify cart handoff before district effects,X10 X13
+2017-06-05,Apple,Offer developers ARKit combining camera and motion information,Mobile framework,Eligible reach only,Actual adoption unknown,Test overlays against reference images,T05
+2017-10-04,Epic,Describe scaling Battle Royale play,Competitive game,100 players per contest,Session design,Do not extrapolate to persistent shared cities,W28 W28b
+2018,NAVER Z,Launch ZEPETO photo avatars,Social platform,Later brand partnerships,Early retention unknown,A portable appearance may outlast a shop,W23
+2018-08-27,Animoca Brands,Agree to acquire Pixowl for USD 4.875 million upfront,Acquisition,40 million mobile downloads,Predecessor audience,Measure migration into new economy,X01
+2019-09,VRChat,Founder interview following reported USD 10 million Series C,Venture funding,OPEN,Interview month only,Budget social and creation systems separately,W19
+2020,Decentraland,Launch public virtual space,Parcel economy,OPEN,Token demand may diverge from use,Observe occupied hours,S01 S26
+2020,NVIDIA,Open Omniverse beta for scene exchange,Design collaboration,OPEN,Integration work remains,Test data round trips,S06
+2020-04-01,VRChat,Introduce Udon visual scripting,Creator tooling,OPEN,Distribution open,Compare time to publish,W19
+2020-11,JYP Entertainment,Invest KRW 5 billion in ZEPETO business,Strategic investment,OPEN,Merchandise sales separate,Track brand renewals,W23
+2021-03-02,Microsoft,Demonstrate mixed reality presence via Mesh,Enterprise collaboration,Demonstration,No renewal metric,Compare with shared documents,S33
+2021-04-12,NVIDIA,Launch Omniverse Enterprise for design simulation,Enterprise software,BMW evaluation,No audited savings,Link scene accuracy to errors avoided,S05
+2021-06-29,Obsess,Announce USD 10 million Series A,Venture funding,Dermalogica storefront,No sales lift measure,Track returns as well as checkout,X11
+2021-11-02,The Sandbox,Disclose USD 93 million Series B,Venture funding,Lifetime merchandise value above USD 144 million,Trade volume differs from revenue,Track net creator proceeds,X20
+2021-12-09,Meta,Open Horizon Worlds to US and Canadian adults,Free headset social worlds,Regional access,Safety effectiveness open,Include an immediate private exit,W08
+2022-04-04,Labster,Raise USD 47 million for expansion,Venture funding,Over five million cumulative students,No active student counts,Measure repeated assignments,X06
+2023-02-08,CDTI and Caixa Capital Risc,Report EUR 2.48 million venue technology investment agreement,Co-investment,OPEN,Committed amounts,Look for deployments separately,X14
+2023-03-10,AltspaceVR,Scheduled sunset and shift to Mesh,Hosted community,Final events invited,Completion unverified,Provide data recovery before migration,T01
+2023-03-22,Epic,Introduce engagement allocations including first-party islands,40 percent eligible net pool,OPEN,No typical earnings,Check who competes for rewards,W49
+2023-06-22,Linden Lab,Anniversary with resident commerce and exhibitions,Creator economy,Nearly 500 merchants and creators in program,Participation differs from profit,Budget volunteer replacement,W01
+2023-08-11,Cfx.re,Team joins Rockstar,Integration,FiveM and RedM communities,Terms unknown,Check governance after integration,W35
+2023-11,The Sandbox,Public alpha opening as dated by operator,User-created experiences,Later wallet connections,Prior activity possible,Track actual visits,X19
+2023-12,Microsoft,Deprecate Windows Mixed Reality for removal in 24H2,System component,Conditional Steam continuity,Version specific,Maintain a fallback route,T03
+2024,3D Digital Venue,Model eight cricket venues for The Hundred,Ticketing partner,Approx. 174500 seats,Seat inventory only,Track view mismatch refunds,X15
+2024-02-02,Apple,Scheduled US Vision Pro availability with eyes hands and voice input,Spatial hardware and apps,OPEN,Announcement,Test tasks across input modes,T06
+2024-05-31,Mozilla,End Hubs hosted support,Hosted service,OPEN,Independent code survival separate,Budget maintenance for migration,S23
+2024-06-06,Bacasable Global,Announce USD 20 million financing,Convertible financing,Over 5.7 million wallet-linked accounts,No active cohort,Separate wallet and user counts,X19
+2025-01-23,Infinite Reality,Announce definitive agreement for Obsess,Acquisition,Over 400 launches claimed,Close date open,Review merchant dependence on supplier,X12 X18
+2025-03-17,Roblox,Announce Cube 3D mesh generation beta through Studio and Lua,AI creation tooling,OPEN,No acceptance rate,Measure correction time and rights checks,T04
+2025-05-15,Roblox,Connect physical retail to Shopify,Merchant commerce,Eligible US transactions,Incremental margin open,Reconcile delivered orders,W26
+2025-06,BMW,Describe virtual factory collision checking,Industrial digital twin,Factory rollout,Projected savings,Audit errors before and after deployment,S07
+2025-06,FTC,Report Fortnite refunds above USD 126 million,Purchase remediation,Refund round,No complaint denominator,Check authorization and reversal,W24
+2025-12-01,Microsoft,Retire standalone Mesh alongside Teams immersive events,Enterprise integration,OPEN,Migration unmeasured,Preserve event records across clients,S04
+2025-12-31,Roblox,FY2025 consolidated reporting boundary,Virtual economy,127 million average daily users,Consolidated net loss,Measure cost per paid participant,W03 W36
+2026-02-16,Meta,Scheduled Workrooms discontinuation with data deletion,Workplace app,Remote Desktop retained,Announcement only,Plan export before access ends,T02
+2026-03-17,Meta,Announce VR withdrawal plan for Horizon Worlds,Channel change,OPEN,Superseded within days,Version support commitments,W17
+2026-03-19,Meta,Preserve VR access for existing games under revised plan,Partial reversal,Existing catalogue,Future publication separate,Check rights for new work,W38
+2026-03-30,Rec Room,Announce shutdown citing costs above income,Memberships and tokens,Over 150 million lifetime participants claimed,No cost attribution,Reserve funds for settlement,W18
+2026-06-01,Rec Room,Scheduled end of hosted access,Service wind-down,OPEN,No post-event check,Separate announcement from execution,W18 W44
+2026-07-14,Rockstar,GTA Online updated on PC and multiple console generations,Game maintenance,Platform support,No retention data,Estimate cost per supported generation,W22
+2026-11,Microsoft,Conditional Steam support window ends on Windows 11 23H2 for Windows Mixed Reality,System retirement,OPEN,Support timetable,Plan hardware replacement cost,T03
+2026-11-12,Linden Lab,Process-credit fee terms documented,Cash-out service,OPEN,Terms alone,Compare costs on small balances,W02

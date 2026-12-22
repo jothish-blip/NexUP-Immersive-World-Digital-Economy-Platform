@@ -29,4 +29,9 @@ The preparation stage has closed for review. Collection is bounded to the cited 
 | 02.21 | Evidence | Source limitations and adverse findings | Refresh uncertain dates |
 | 02.22 | Founder and consolidation | Guide and decision exercises | Personal study pending |
 
-Resume at founder review of the adverse cases and the definition of an acceptable comparator. If a source changes, refresh its dependent table, then rerun the integrity checks. Phase 03 needs separate authorization.
+Resume at founder review of the adverse cases and the definition of an acceptable comparator. If a source changes, refresh its dependent table, then rerun the integrity checks. The founder subsequently authorized Phase 03.
+
+
+## Corrective review · 22 December 2026
+
+Read the [findings](28-final-reports/phase-02-corrective-findings.md) and [final coverage audit](28-final-reports/phase-02-final-coverage-audit.md) for the current scope. Original inventory figures above describe the first pass. We added 95 detailed cases, reviewed 45 occupational assignments and compared 217 economies. No verified NexUP purchase. Phase 03 authorized. Founder review remains open.

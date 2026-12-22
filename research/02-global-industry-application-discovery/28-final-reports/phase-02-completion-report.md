@@ -2,7 +2,7 @@
 
 [Discovery index](../README.md) · [Registers](../23-datasets/dictionary.md) · [Sources](../23-datasets/source-evidence-register.csv)
 
-**Phase 02 · Prepared for founder review** · 14 December 2026
+**Original review baseline** · 14 December 2026
 
 The screen covers the complete selected ISIC Rev. 4 frame. Read the [coverage audit](phase-02-research-coverage-audit.md) for denominators, exclusions, the earlier date discrepancy and the F19/T19/H12 reconciliation. The cases are comparative research hypotheses. Evidence gaps prevent any claim of universal coverage, validated demand, technical feasibility or profitability.
 
@@ -20,7 +20,7 @@ The screen covers the complete selected ISIC Rev. 4 frame. Read the [coverage au
 
 The local change set contains 87 new paths and nine edits. The validation run resolved 790 internal links and checked 3,340 unique named identifiers. Checks cover identity and parent relationships, class and division coverage, payment and immersion totals, register links, chart inputs, internal documentation links and reproducibility. These checks cannot verify judgment quality or generalize the external samples. The [study guide](../27-founder-study/phase-02-founder-study-guide.md) contains exercises. No personal progress was entered.
 
-Founder review is pending. Phase 03 is ready for separate authorization. No outreach, expenditure, implementation, commit or push.
+Founder review is pending. Phase 03 was subsequently authorized. No outreach, expenditure, implementation, commit or push.
 
 ## Directory tree
 
@@ -40,3 +40,8 @@ research/02-global-industry-application-discovery/
 ├── 27-founder-study/
 └── 28-final-reports/
 ```
+
+
+## Corrective review · 22 December 2026
+
+Read the [findings](../28-final-reports/phase-02-corrective-findings.md) and [final coverage audit](../28-final-reports/phase-02-final-coverage-audit.md) for the current scope. Original inventory figures above describe the first pass. We added 95 detailed cases, reviewed 45 occupational assignments and compared 217 economies. No verified NexUP purchase. Phase 03 authorized. Founder review remains open.

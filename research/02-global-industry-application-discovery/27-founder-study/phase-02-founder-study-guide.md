@@ -70,3 +70,12 @@ Market size describes a broad spending pool. Obtainable revenue depends on eligi
 7. A training buyer offers to fund content but cannot provide outcome data. What can this establish? What should the founder decline to claim?
 
 Review standard. Name a real comparator, separate users from payers, show the failure route and identify evidence that could overturn your answer. Distinguish a museum service from media production, an award from measured benefit and optional engagement from necessary interaction. In the cabinet example the contract and accepted version matter. Where those facts are missing, leave responsibility open. Keep the original attempt, correction and reviewer feedback. [Learning tracker](../../../learning/progress-tracker.md).
+
+
+## Corrective review · 22 December 2026
+
+Read the [findings](../28-final-reports/phase-02-corrective-findings.md) and [final coverage audit](../28-final-reports/phase-02-final-coverage-audit.md) for the current scope. Original inventory figures above describe the first pass. We added 95 detailed cases, reviewed 45 occupational assignments and compared 217 economies. No verified NexUP purchase. Phase 03 authorized. Founder review remains open.
+
+Exercise. Trace IEV001 to its case and family. Which observation is specific to a task, and what still requires a buyer? Explain why a duty code is conditional, why GXIND cannot price a workstation and how H10 could lose to a shared file.
+
+Answer key. The occupation describes a task. A buyer must confirm frequency and cost. Job titles hide responsibilities, national connectivity conceals equipment budgets, and a saved file can restore context without maintaining an always-on world.

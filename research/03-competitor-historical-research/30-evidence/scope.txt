@@ -1,0 +1,130 @@
+1 A1 secondlife.com Linden_Lab Persistent places and resident trade
+2 A2 activeworlds.com Activeworlds User-built connected environments
+3 A2 imvu.com Together_Labs Avatar goods and social rooms
+4 A2 there.com Makena_Technologies Shared spaces and economy
+5 A2 sansar.com Sansar Social events and creation
+6 A2 opensimulator.org OpenSimulator_project Independent grid governance
+7 A2 sinespace.com Sine_Wave Creator worlds
+9 A1 hello.vrchat.com VRChat Social identity and world creation
+10 G1 recroom.com Rec_Room Creator economy and sustainability
+11 A1 meta.com/horizon-worlds/ Meta Social worlds and distribution
+12 B2 spatial.io Spatial Experience publishing
+13 G2 highfidelity.com High_Fidelity Shift toward audio infrastructure
+14 G2 altvr.com Microsoft Hosted community retirement
+15 G2 hubs.mozilla.com Mozilla Hosted versus open software
+16 B2 neos.com Solirax Collaborative VR
+17 A2 resonite.com Yellow_Dog_Man_Studios Live collaborative building
+19 A1 corp.roblox.com Roblox Creator and commerce loop
+20 E2 create.roblox.com Roblox Integrated publishing tools
+21 A1 fortnite.com Epic_Games Experience distribution
+22 E1 dev.epicgames.com/documentation/en-us/fortnite/ Epic_Games Specialist creator pipeline
+23 A1 minecraft.net Mojang_Microsoft Shared building and servers
+24 B2 education.minecraft.net Microsoft Classroom distribution
+25 B2 coregames.com Manticore Creator platform
+26 B2 indreams.me Media_Molecule_Sony Console creation support lifecycle
+27 B2 gmod.facepunch.com Facepunch Player-authored modifications
+29 B1 rockstargames.com/gta-online Rockstar_Take-Two Persistent character activity
+30 B1 fivem.net Cfx.re_Rockstar Custom communities
+31 B2 redm.net Cfx.re_Rockstar Server customization
+32 B2 rockstargames.com/reddeadonline Rockstar_Take-Two Session and identity
+33 B2 robertsspaceindustries.com Cloud_Imperium Scope and funding
+36 B2 ea.com/games/the-sims Electronic_Arts Domestic simulation
+37 B2 inzoi.playinzoi.com Krafton Lifestyle realism
+38 B2 avakin.com Lockwood Mobile social lifestyle
+39 A1 zepeto.me NAVER_Z Creator fashion
+40 G2 ea.com/games/the-sims Electronic_Arts Historical social simulation
+42 B2 eveonline.com CCP Player production economy
+43 B2 entropiauniverse.com MindArk Cash-linked virtual goods
+48 A1 decentraland.org Decentraland_protocol Parcel governance
+49 A1 sandbox.game The_Sandbox Land and game publishing
+50 B2 somniumspace.com Somnium_Space VR land
+51 B2 otherside.xyz Yuga_Labs Token-linked communities
+52 B2 voxels.com Voxels Parcel creation
+53 B2 upland.me Upland_Me Mapped property exchange
+55 G1 microsoft.com/en-us/mesh Microsoft Enterprise retirement
+56 B1 microsoft.com/en-us/microsoft-teams/ Microsoft Connected workplace successor
+57 G2 forwork.meta.com Meta Meeting room lifecycle
+58 D2 gather.town Gather Distributed office presence
+59 B2 virbela.com Virbela Managed campuses
+60 B2 workadventu.re WorkAdventure Browser office
+62 B2 engagevr.io ENGAGE_XR Institutional environments
+63 B2 arthur.digital Arthur Enterprise presence
+65 B1 labster.com Labster Simulation procurement
+67 B2 victoryxr.com VictoryXR Campus model
+68 B2 classvr.com Avantis Classroom fleet
+69 B2 transfrinc.com Transfr Career simulation
+70 B2 strivr.com Strivr Workforce training
+71 B2 talespin.com Talespin Immersive learning
+75 B1 obsessar.com Obsess Virtual storefront
+76 B2 emperia.co.uk Emperia Branded shopping
+77 B2 byondxr.com ByondXR Retail visualization
+78 C2 shopify.com Shopify Commerce infrastructure
+79 B2 ikea.com/us/en/home-design/ IKEA Domestic configuration
+85 E1 nvidia.com/en-us/omniverse/ NVIDIA Industrial scene exchange
+86 E2 siemens.com Siemens Industrial workflows
+87 E2 bentley.com Bentley_Systems Infrastructure models
+88 E2 3ds.com Dassault_Systèmes Simulation platform
+89 E2 ptc.com PTC Enterprise product data
+90 E2 autodesk.com Autodesk Design authoring
+91 B2 matterport.com Matterport Building capture and tours
+94 E2 unrealengine.com Epic_Games High fidelity authoring
+95 E2 unity.com Unity Runtime and editor
+96 E2 godotengine.org Godot_project Open engine
+97 E3 cryengine.com Crytek Rendering alternative
+98 E3 o3de.org O3DE_project Open engine
+101 E3 playcanvas.com PlayCanvas Browser editor
+102 E3 babylonjs.com Babylon.js_project Web rendering
+103 E3 threejs.org Three.js_project Web library
+105 E2 blender.org Blender_Foundation Asset preparation
+106 E3 sketchup.com Trimble Building model
+107 E3 adobe.com/products/substance3d/ Adobe Material workflows
+108 E3 spline.design Spline Browser design
+109 E3 autodesk.com/products/maya/overview Autodesk Modeling and animation
+110 E3 autodesk.com/products/3ds-max/overview Autodesk Architectural assets
+111 E3 sidefx.com SideFX Procedural creation
+114 B2 wavexr.com Wave Music participation
+115 B2 fortnite.com Epic_Games Performance as event
+116 B2 corp.roblox.com Roblox Branded gathering
+121 D2 fiverr.com Fiverr Commissioned work
+122 D1 upwork.com Upwork Existing labor marketplace
+123 D3 linkedin.com LinkedIn Hiring network
+124 D3 freelancer.com Freelancer Project bidding
+128 F2 ticketmaster.com Ticketmaster Ticket authority
+129 B1 3ddigitalvenue.com Mobile_Media_Content Seat comparison
+130 D2 airbnb.com Airbnb Inventory and trust
+131 D3 booking.com Booking.com Accommodation confirmation
+136 D3 instagram.com Meta Discovery
+137 D3 whatsapp.com Meta Merchant chat
+138 D2 discord.com Discord Community continuity
+139 D3 youtube.com Google Video discovery
+140 D3 tiktok.com TikTok Short video distribution
+141 D3 telegram.org Telegram Group membership
+142 D3 zoom.com Zoom Familiar meeting
+143 D2 microsoft.com/en-us/microsoft-teams/ Microsoft Enterprise distribution
+144 D3 meet.google.com Google Browser meetings
+146 H2 apple.com/vision-pro/ Apple Device and store control
+147 H2 android.com/xr/ Google Platform access
+148 H2 meta.com/quest/ Meta Device and account distribution
+149 H3 microsoft.com Microsoft Enterprise bundle
+150 H3 samsung.com Samsung Hardware distribution
+154 B1 ajnalens.com AjnaLens India training
+155 B2 bharatbox.sandbox.game BharatBox Indian creator channel
+156 B2 onerare.io OneRare Food-linked virtual experiences
+162 G2 googleblog.blogspot.com/2008/11/lively-no-more.html Google Social experiment closure
+163 G2 playstation.com Sony Console social world
+164 G3 worldsaway.com Fujitsu Historical avatar community
+165 G2 neohabitat.org Lucasfilm Historical governance
+173 B2 cluster.mu Cluster Japan virtual gatherings
+174 B2 viverse.com HTC Taiwan browser worlds
+175 B2 rove.to Rove Browser spaces
+177 B2 virnect.com VIRNECT South Korean enterprise XR
+179 E2 readyplayer.me Ready_Player_Me Avatar portability
+180 B2 framevr.io Frame Web collaboration
+181 D3 preply.com Preply Teaching marketplace
+182 D3 calendly.com Calendly Appointment slot
+183 E3 fab.com Epic_Games Asset marketplace
+184 E3 meshy.ai Meshy AI asset authoring
+186 B2 immersivelabz.com Immersive_Labz India simulated laboratories
+187 B2 metadome.ai Metadome India commerce visualization
+188 B2 gmetri.com GMetri India authoring
+189 B2 8i.com 8i Volumetric capture

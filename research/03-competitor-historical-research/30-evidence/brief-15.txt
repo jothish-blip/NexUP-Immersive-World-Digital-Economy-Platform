@@ -1,0 +1,172 @@
+Second Life.
+Active Worlds.
+IMVU.
+There.
+Sansar.
+OpenSimulator.
+Sinespace.
+Other discovered persistent worlds.
+VRChat.
+Rec Room.
+Meta Horizon Worlds.
+Spatial.
+High Fidelity.
+AltspaceVR.
+Mozilla Hubs.
+Neos VR.
+Resonite.
+Other discovered social platforms.
+Roblox.
+Roblox Studio.
+Fortnite.
+Unreal Editor for Fortnite.
+Minecraft.
+Minecraft Education.
+Core.
+Dreams.
+Garry's Mod.
+Other creator ecosystems.
+Grand Theft Auto Online.
+FiveM.
+RedM.
+Red Dead Online.
+Star Citizen.
+Other persistent role-playing environments.
+Community-developed virtual societies.
+The Sims.
+inZOI.
+Avakin Life.
+ZEPETO.
+The Sims Online.
+Other lifestyle simulation platforms.
+EVE Online.
+Entropia Universe.
+Second Life.
+Relevant multiplayer marketplace economies.
+Documented creator-to-cash systems.
+Other virtual economic systems.
+Decentraland.
+The Sandbox.
+Somnium Space.
+Otherside.
+Voxels.
+Upland.
+Other virtual land platforms.
+Microsoft Mesh.
+Microsoft Teams immersive experiences.
+Horizon Workrooms.
+Gather.
+Virbela.
+WorkAdventure.
+Spatial.
+Engage.
+Arthur.
+Other virtual workplace services.
+Labster.
+ENGAGE.
+VictoryXR.
+ClassVR.
+Transfr.
+Strivr.
+Talespin.
+Relevant educational simulation providers.
+Virtual university initiatives.
+Professional immersive training platforms.
+Obsess.
+Emperia.
+ByondXR.
+Shopify immersive commerce capabilities.
+IKEA Kreativ.
+Virtual shopping malls.
+Interactive retail environments.
+Virtual product demonstration services.
+Live commerce platforms.
+Social shopping services.
+NVIDIA Omniverse.
+Siemens.
+Bentley Systems.
+Dassault Systemes.
+PTC.
+Autodesk.
+Matterport.
+Industrial simulation platforms.
+Architectural visualization services.
+Unreal Engine.
+Unity.
+Godot.
+CryEngine.
+Open 3D Engine.
+Roblox Studio.
+UEFN.
+PlayCanvas.
+Babylon.js.
+Three.js.
+Other relevant engines and frameworks.
+Blender.
+SketchUp.
+Adobe Substance.
+Spline.
+Maya.
+3ds Max.
+Houdini.
+AI-assisted 3D content tools.
+Asset marketplaces.
+Wave.
+Fortnite virtual concerts.
+Roblox virtual events.
+Virtual exhibition platforms.
+Virtual conference providers.
+Digital music experiences.
+Remote sports-viewing platforms.
+Fiverr.
+Upwork.
+LinkedIn.
+Freelancer.
+Online tutoring marketplaces.
+Remote consultation platforms.
+Professional creator marketplaces.
+Ticketmaster.
+3D Digital Venue.
+Airbnb.
+Booking.com.
+Virtual property tour platforms.
+Physical product configuration services.
+Appointment booking platforms.
+Other external service marketplaces.
+Instagram.
+WhatsApp.
+Discord.
+YouTube.
+TikTok.
+Telegram.
+Zoom.
+Microsoft Teams.
+Google Meet.
+Other digital community platforms.
+Apple.
+Google.
+Meta.
+Microsoft.
+Samsung.
+Relevant XR operating systems.
+Relevant headset ecosystems.
+Spatial application distribution platforms.
+AjnaLens.
+BharatBox.
+OneRare.
+Indian immersive education initiatives.
+Indian immersive enterprise startups.
+Indian virtual commerce initiatives.
+Indian virtual world and XR companies.
+Relevant regional startups discovered during research.
+Google Lively.
+PlayStation Home.
+WorldsAway.
+Habitat.
+There.
+Second Life historical initiatives.
+Previous virtual shopping experiments.
+Previous virtual university experiments.
+Discontinued virtual workplace services.
+Previous metaverse investments and cancellations.
+Other historical attempts identified during research.

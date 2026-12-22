@@ -1,0 +1,15 @@
+candidate,structure,documented_boundary,state,access,engineering_question,sources
+C48,Parcel map and realms,10000 triangles per parcel and 50 MB per file maximum,Parcel address,SDK7,Can friends reconnect in same realm under load,S02 Y07
+C9,Social worlds,100 KB each PlayerData and PlayerObject per player per world,World-specific save,Android and iOS documented,Does compressed state survive creator migration,W05 W42
+C21,Match,100 participants in historical Battle Royale implementation,Session,Client game,What happens when spectators and assets vary,W28b
+C30,Community server,424 unit OneSync Infinity focus zone,Ownership can migrate,GTA mod,Can authority move without duplicated actions,W14
+C23,Private shared server,18 month recovery after Realms subscription ends,World download,Subscription,Are external assets recoverable,W12
+C19,Experience network,127m FY25 daily average across platform,Shared service layer,Free client and Studio,What proportion reaches one shared activity,W03
+C49,LAND experiences,96 by 96 by 128 blocks per unit,Published experience,Game Maker,Does a larger plot increase authoring burden,X02
+C85,Collaborative digital twin,USD composition and change exchange,Scene revisions,RTX supported viewer at unveiling,Which edits require production approval,Y03 S06
+C56,Managed enterprise event,Tenant identity and Quest onboarding,Event access,Teams,What survives outside tenant,S04
+C65,Course simulation,May 2025 phone exclusion,Course assignment,Eligible laptops Chromebooks iPads,Which student devices complete the task,X08 X21
+C75,Web storefront,WebGL presentation linked to cart,Product variant,Browser,What is the cold load on mobile data,X13
+C129,Seat map,Panoramic view,Ticket selection,Sales portal,Who confirms seat availability,X16
+C39,Avatar worlds,Unity authoring,Avatar and purchased items,Studio,What assets degrade on older phones,W45 W15
+C95,Session service,Lobby matchmaking relay coordination,Session membership,Unity 6 SDK,What application data must outlive session,S31

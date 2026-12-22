@@ -1,0 +1,131 @@
+candidate,name,organization_lead,category,tier,reason,regional_search,status,evidence,sources,checked,source_period,public_record
+C1,Second Life,Linden Lab,A,1,Persistent places and resident trade,Outside regional subset,Published November 2026 fee schedule,Scoped source,W02,2026-12-22,2026-11-12,Process credit USD fees
+C2,Active Worlds,Activeworlds,A,2,User-built connected environments,Outside regional subset,Current operation OPEN,Scoped source,R2,2026-12-22,OPEN,Public Universe onboarding offers free account creation followed by a separate client download
+C3,IMVU,Together Labs,A,2,Avatar goods and social rooms,Outside regional subset,Current operation OPEN,Scoped source,R3,2026-12-22,2025-02-28,Submission costs credits and product availability depends on peer review. Authors set a profit component
+C4,There,Makena Technologies,A,2,Shared spaces and economy,Outside regional subset,Current operation OPEN,Scoped source,R4,2026-12-22,OPEN,Avatar and outfit onboarding leads into events and shared activities including decoration. Therebucks promotion accompanies the first visit
+C5,Sansar,Sansar,A,2,Social events and creation,Outside regional subset,Current operation OPEN,Scoped source,R5,2026-12-22,OPEN,Hosts can supply their own models or enlist Sansar to build spaces such as cinemas and showrooms
+C6,OpenSimulator,OpenSimulator project,A,2,Independent grid governance,Outside regional subset,Current operation OPEN,Scoped source,Z6,2026-12-22,OPEN,Independent world servers and HyperGrid travel
+C7,Sinespace,Sine Wave,A,2,Creator worlds,Outside regional subset,Current operation OPEN,Scoped source,Z7,2026-12-22,OPEN,Unity SDK supports avatar and region content
+C9,VRChat,VRChat,A,1,Social identity and world creation,Outside regional subset,World persistence documentation reviewed,Scoped source,W05,2026-12-22,undated,Per player world data limits
+C10,Rec Room,Rec Room,G,1,Creator economy and sustainability,Outside regional subset,Closure scheduled 2026-06-01,Scoped source,W18,2026-12-22,2026-03-30,Closure schedule and creator wind-down
+C11,Meta Horizon Worlds,Meta,A,1,Social worlds and distribution,Outside regional subset,VR plan revised March 2026,Scoped source,W38,2026-12-22,2026-03-19,Existing games VR exception
+C12,Spatial,Spatial,B,2,Experience publishing,Outside regional subset,Current operation OPEN,Scoped source,R12,2026-12-22,OPEN,Unity and C# publishing to web mobile and VR with synchronized objects and chat
+C13,High Fidelity,High Fidelity,G,2,Shift toward audio infrastructure,Outside regional subset,Current operation OPEN,Scoped source,Z13,2026-12-22,OPEN,Spatial audio for group voice applications
+C14,AltspaceVR,Microsoft,G,2,Hosted community retirement,Outside regional subset,Sunset scheduled 2023,Scoped source,T01,2026-12-22,2023-01-20,AltspaceVR end date and direction toward Mesh
+C15,Mozilla Hubs,Mozilla,G,2,Hosted versus open software,Outside regional subset,Hosted support ended 2024,Scoped source,S23,2026-12-21,OPEN,May 31 2024 hosted support end
+C16,Neos VR,Solirax,B,2,Collaborative VR,Outside regional subset,Current operation OPEN,Scoped source,Z16,2026-12-22,OPEN,Solirax listing for Neos VR
+C17,Resonite,Yellow Dog Man Studios,A,2,Live collaborative building,Outside regional subset,Current operation OPEN,Scoped source,Z17,2026-12-22,OPEN,Social creation including games and artwork
+C19,Roblox,Roblox,A,1,Creator and commerce loop,Outside regional subset,Operations documented FY2025,Scoped source,W03,2026-12-22,2026,"FY2025 daily activity, payers, hours, cloud and Studio"
+C20,Roblox Studio,Roblox,E,2,Integrated publishing tools,Outside regional subset,Current operation OPEN,Scoped source,W03,2026-12-22,2026,"FY2025 daily activity, payers, hours, cloud and Studio"
+C21,Fortnite,Epic Games,A,1,Experience distribution,Outside regional subset,Creator programme page reviewed,Scoped source,W09,2026-12-22,undated,Discover and engagement allocation
+C22,Unreal Editor for Fortnite,Epic Games,E,1,Specialist creator pipeline,Outside regional subset,Editor documentation reviewed,Scoped source,W53,2026-12-22,undated,Verse authoring and Fortnite client testing. Gameplay Blueprint restriction
+C23,Minecraft,Mojang Microsoft,A,1,Shared building and servers,Outside regional subset,Realms terms reviewed,Scoped source,W12,2026-12-22,undated,Subscription and world retrieval
+C24,Minecraft Education,Microsoft,B,2,Classroom distribution,Outside regional subset,Current operation OPEN,Scoped source,Z24,2026-12-22,OPEN,Artemis lesson includes multiplayer
+C25,Core,Manticore,B,2,Creator platform,Outside regional subset,Current operation OPEN,Scoped source,R25,2026-12-22,OPEN,Creators can reuse community scripts and publish experiences that visitors enter with persistent avatars and emotes
+C26,Dreams,Media Molecule Sony,B,2,Console creation support lifecycle,Outside regional subset,Support policy changed,Scoped source,Z26,2026-12-22,2023-04-11,Dreams live support discontinuation and server migration announced
+C27,Garry's Mod,Facepunch,B,2,Player-authored modifications,Outside regional subset,Current operation OPEN,Scoped source,R27,2026-12-22,OPEN,Modified Source engine supports a physics sandbox with online cooperative building
+C29,Grand Theft Auto Online,Rockstar Take-Two,B,1,Persistent character activity,Outside regional subset,July 2026 update reported,Scoped source,W22,2026-12-22,2026-11-09,July 2026 GTA Online update and platforms
+C30,FiveM,Cfx.re Rockstar,B,1,Custom communities,Outside regional subset,Server documentation reviewed,Scoped source,W14,2026-12-22,undated,OneSync entity scope
+C31,RedM,Cfx.re Rockstar,B,2,Server customization,Outside regional subset,Current operation OPEN,Scoped source,R31,2026-12-22,OPEN,Players can choose customized dedicated servers for Red Dead Redemption 2. Community hosts have a server setup route
+C32,Red Dead Online,Rockstar Take-Two,B,2,Session and identity,Outside regional subset,Current operation OPEN,Scoped source,R32,2026-12-22,OPEN,Camp creation with solo or posse play and trade and bounty activities. Steam lists 1 December 2020 for this release
+C33,Star Citizen,Cloud Imperium,B,2,Scope and funding,Outside regional subset,Current operation OPEN,Scoped source,R33,2026-12-22,2026-04-16,Normal live server entry uses an RSI account and game package. The checklist distinguishes the separate single-player campaign
+C36,The Sims,Electronic Arts,B,2,Domestic simulation,Outside regional subset,Current operation OPEN,Scoped source,R36,2026-12-22,OPEN,Online Gallery supports sharing and downloading households rooms and lots with search by account hashtag or item name
+C37,inZOI,Krafton,B,2,Lifestyle realism,Outside regional subset,Current operation OPEN,Scoped source,Z37,2026-12-22,2026-12-02,Windows and Mac builds listed for inZOI update
+C38,Avakin Life,Lockwood,B,2,Mobile social lifestyle,Outside regional subset,Current operation OPEN,Scoped source,Z38,2026-12-22,OPEN,One reviewer praised avatar clothes and requested different movement controls
+C39,ZEPETO,NAVER Z,A,1,Creator fashion,Outside regional subset,Studio payment guidance reviewed,Scoped source,W15,2026-12-22,undated,Payment schedule and monetization routes
+C40,The Sims Online,Electronic Arts,G,2,Historical social simulation,Outside regional subset,Shutdown scheduled 2008,Scoped source,Z40,2026-12-22,2008-04-29,EA-Land formerly The Sims Online scheduled to shut August 1
+C42,EVE Online,CCP,B,2,Player production economy,Outside regional subset,Current operation OPEN,Scoped source,Z42,2026-12-22,2024-02-07,January economic reporting
+C43,Entropia Universe,MindArk,B,2,Cash-linked virtual goods,Outside regional subset,Current operation OPEN,Scoped source,Z43,2026-12-22,OPEN,Own bank account required. Minimum 1000 PED. Fee 1% with 100 PED minimum plus possible bank fees
+C48,Decentraland,Decentraland protocol,A,1,Parcel governance,Outside regional subset,Foundation documentation reviewed,Scoped source,S01,2026-12-21,OPEN,2015 idea and 2020 launch. Foundation stewardship
+C49,The Sandbox,The Sandbox,A,1,Land and game publishing,Outside regional subset,Game Maker documentation reviewed,Scoped source,X02,2026-12-22,OPEN,Parcel dimensions for Game Maker
+C50,Somnium Space,Somnium Space,B,2,VR land,Outside regional subset,Current operation OPEN,Scoped source,Z50,2026-12-22,2022-01-24,Reported virtual parcel rentals and venue tour
+C51,Otherside,Yuga Labs,B,2,Token-linked communities,Outside regional subset,Current operation OPEN,Scoped source,P51,2026-12-22,OPEN,Otherside announced in 2022 and developed through demos and creator tools
+C52,Voxels,Voxels,B,2,Parcel creation,Outside regional subset,Current operation OPEN,Scoped source,P52,2026-12-22,OPEN,Voxels parcel scripting supports an optional hosted service for consistent interactions
+C53,Upland,Upland Me,B,2,Mapped property exchange,Outside regional subset,Current operation OPEN,Scoped source,P53,2026-12-22,OPEN,Developed properties attract simulated residents according to building type
+C55,Microsoft Mesh,Microsoft,G,1,Enterprise retirement,Outside regional subset,Retired 2025,Scoped source,S04,2026-12-22,2025-12-01,Mesh retirement and immersive Teams events with managed identity
+C56,Microsoft Teams immersive experiences,Microsoft,B,1,Connected workplace successor,Outside regional subset,Events GA 2025,Scoped source,S04,2026-12-22,2025-12-01,Mesh retirement and immersive Teams events with managed identity
+C57,Horizon Workrooms,Meta,G,2,Meeting room lifecycle,Outside regional subset,Retirement scheduled 2026,Scoped source,T02,2026-12-22,OPEN,Workrooms end and export policy. Remote Desktop remains
+C58,Gather,Gather,D,2,Distributed office presence,Outside regional subset,Current operation OPEN,Scoped source,P58,2026-12-22,OPEN,Walk-up conversations without a meeting link
+C59,Virbela,Virbela,B,2,Managed campuses,Outside regional subset,Current operation OPEN,Scoped source,P59,2026-12-22,OPEN,Offers both no-download meetings and persistent customizable campuses
+C60,WorkAdventure,WorkAdventure,B,2,Browser office,Outside regional subset,Current operation OPEN,Scoped source,P60,2026-12-22,OPEN,Virtual workplaces accommodate spontaneous conversations and scheduled meetings
+C62,Engage,ENGAGE XR,B,2,Institutional environments,Outside regional subset,Current operation OPEN,Scoped source,S36,2026-12-22,OPEN,Education and enterprise offerings
+C63,Arthur,Arthur,B,2,Enterprise presence,Outside regional subset,Current operation OPEN,Scoped source,P63,2026-12-22,OPEN,AI-led interviews collect and structure stakeholder input
+C65,Labster,Labster,B,1,Simulation procurement,Outside regional subset,Institutional offer reviewed,Scoped source,X07,2026-12-22,OPEN,"Institutional starting price, learner feedback and LMS"
+C67,VictoryXR,VictoryXR,B,2,Campus model,Outside regional subset,Current operation OPEN,Scoped source,P67,2026-12-22,2021-09-24,Faculty account of a digital twin campus created by VictoryXR for VR courses
+C68,ClassVR,Avantis,B,2,Classroom fleet,Outside regional subset,Current operation OPEN,Scoped source,P68,2026-12-22,OPEN,Education headsets paired with portal for real-time teacher oversight
+C69,Transfr,Transfr,B,2,Career simulation,Outside regional subset,Current operation OPEN,Scoped source,P69,2026-12-22,OPEN,Career previews include more than 50 VR simulations with English and Spanish and closed captions
+C70,Strivr,Strivr,B,2,Workforce training,Outside regional subset,Current operation OPEN,Scoped source,P70,2026-12-22,OPEN,Voice requests retrieve repair guidance from manuals and approved procedures
+C71,Talespin,Talespin,B,2,Immersive learning,Outside regional subset,Capabilities and team acquisition announced 2024,Scoped source,P71,2026-12-22,2024-03-19,Acquisition announcement covers Talespin XR capabilities and specialized team
+C75,Obsess,Obsess,B,1,Virtual storefront,Outside regional subset,Acquisition agreement announced 2025,Scoped source,X12,2026-12-22,2025-01-23,"Acquisition agreement, founder and store portfolio"
+C76,Emperia,Emperia,B,2,Branded shopping,Outside regional subset,Current operation OPEN,Scoped source,P76,2026-12-22,OPEN,Retail scenes connect to Shopify and Magento for product data and analytics
+C77,ByondXR,ByondXR,B,2,Retail visualization,Outside regional subset,Current operation OPEN,Scoped source,P77,2026-12-22,OPEN,Hosts testimonial describing a digital heritage experience for Kiehl’s
+C78,Shopify immersive commerce capabilities,Shopify,C,2,Commerce infrastructure,Outside regional subset,Current operation OPEN,Scoped source,P78,2026-12-22,OPEN,Supports GLB and USDZ models and optimizes geometry and textures above 15 MB
+C79,IKEA Kreativ,IKEA,B,2,Domestic configuration,Outside regional subset,Current operation OPEN,Scoped source,P79,2026-12-22,OPEN,Kreativ allows digital removal of furniture in room scans with options by scan type
+C85,NVIDIA Omniverse,NVIDIA,E,1,Industrial scene exchange,Outside regional subset,2025 customer rollout reported,Scoped source,S07,2026-12-22,2025-06,Factory deployment and collision checking
+C86,Siemens,Siemens,E,2,Industrial workflows,Outside regional subset,Current operation OPEN,Scoped source,Z86,2026-12-22,OPEN,Physics simulation for product and process scenarios
+C87,Bentley Systems,Bentley Systems,E,2,Infrastructure models,Outside regional subset,Current operation OPEN,Scoped source,Z87,2026-12-22,OPEN,Infrastructure twin APIs and services
+C88,Dassault Systemes,Dassault Systèmes,E,2,Simulation platform,Outside regional subset,Current operation OPEN,Scoped source,P88,2026-12-22,OPEN,Virtual twin offering combines physical representation and simulation of changing behavior
+C89,PTC,PTC,E,2,Enterprise product data,Outside regional subset,Current operation OPEN,Scoped source,P89,2026-12-22,OPEN,Windchill links engineering change control and product configuration management
+C90,Autodesk,Autodesk,E,2,Design authoring,Outside regional subset,Current operation OPEN,Scoped source,Z90,2026-12-22,OPEN,Revit BIM exchange including IFC and STEP
+C91,Matterport,Matterport,B,2,Building capture and tours,Outside regional subset,Current operation OPEN,Scoped source,P91,2026-12-22,OPEN,Advertises scan-derived sketches delivered directly to Cotality Claims Estimate
+C94,Unreal Engine,Epic Games,E,2,High fidelity authoring,Outside regional subset,Current operation OPEN,Scoped source,S29,2026-12-22,OPEN,Royalty conditions and seat distinctions
+C95,Unity,Unity,E,2,Runtime and editor,Outside regional subset,Current operation OPEN,Scoped source,S31,2026-12-22,OPEN,Session coordination for lobby matching and relay
+C96,Godot,Godot project,E,2,Open engine,Outside regional subset,Current operation OPEN,Scoped source,S30,2026-12-22,OPEN,MIT and attribution requirements
+C97,CryEngine,Crytek,E,3,Rendering alternative,Outside regional subset,Current operation OPEN,Scoped source,U97,2026-12-22,OPEN,"The engine groups Sandbox authoring with built-in physics, animation and audio tools"
+C98,Open 3D Engine,O3DE project,E,3,Open engine,Outside regional subset,Current operation OPEN,Scoped source,U98,2026-12-22,OPEN,Projects can add engine features through modular components called Gems
+C101,PlayCanvas,PlayCanvas,E,3,Browser editor,Outside regional subset,Current operation OPEN,Scoped source,U101,2026-12-22,OPEN,Open-source 3D engine with collaborative editor and Gaussian splat rendering
+C102,Babylon.js,Babylon.js project,E,3,Web rendering,Outside regional subset,Current operation OPEN,Scoped source,U102,2026-12-22,OPEN,Web rendering engine includes a node-based particle editor and animation retargeting
+C103,Three.js,Three.js project,E,3,Web library,Outside regional subset,Current operation OPEN,Scoped source,U103,2026-12-22,OPEN,WebGLRenderer uses WebGL 2 and discontinued WebGL 1 support from release r163
+C105,Blender,Blender Foundation,E,2,Asset preparation,Outside regional subset,Current operation OPEN,Scoped source,Z105,2026-12-22,OPEN,Free open-source modeling and animation suite
+C106,SketchUp,Trimble,E,3,Building model,Outside regional subset,Current operation OPEN,Scoped source,U106,2026-12-22,OPEN,SketchUp for Web enables browser modeling and sharing saved views with phone or tablet users
+C107,Adobe Substance,Adobe,E,3,Material workflows,Outside regional subset,Current operation OPEN,Scoped source,U107,2026-12-22,OPEN,Substance 3D Painter provides parametric brushes and fits decals to curved geometry
+C108,Spline,Spline,E,3,Browser design,Outside regional subset,Current operation OPEN,Scoped source,U108,2026-12-22,OPEN,Browser-based creation of interactive 3D for websites and apps with collaboration and export controls
+C109,Maya,Autodesk,E,3,Modeling and animation,Outside regional subset,Current operation OPEN,Scoped source,U109,2026-12-22,OPEN,Maya models environments and props and supports character rigging and animation
+C110,3ds Max,Autodesk,E,3,Architectural assets,Outside regional subset,Current operation OPEN,Scoped source,U110,2026-12-22,OPEN,3ds Max provides model construction plus rigging and animation tools
+C111,Houdini,SideFX,E,3,Procedural creation,Outside regional subset,Current operation OPEN,Scoped source,U111,2026-12-22,OPEN,Procedural workflows support multiple iterations and reuse. Houdini FX offers cloth and fluid simulation
+C114,Wave,Wave,B,2,Music participation,Outside regional subset,Current operation OPEN,Scoped source,Z114,2026-12-22,OPEN,Live virtual concerts for international audiences
+C115,Fortnite virtual concerts,Epic Games,B,2,Performance as event,Outside regional subset,Current operation OPEN,Scoped source,Z115,2026-12-22,OPEN,Fortnite Festival offers rhythm play for up to four
+C116,Roblox virtual events,Roblox,B,2,Branded gathering,Outside regional subset,Current operation OPEN,Scoped source,Z116,2026-12-22,2020-11-10,Announced Lil Nas X virtual concert on Roblox
+C121,Fiverr,Fiverr,D,2,Commissioned work,Outside regional subset,Current operation OPEN,Scoped source,Z121,2026-12-22,OPEN,Scope controls and package upgrades
+C122,Upwork,Upwork,D,1,Existing labor marketplace,Outside regional subset,Operations documented FY2025,Scoped source,S16,2026-12-21,FY2025,Revenue costs marketplace income and client movement
+C123,LinkedIn,LinkedIn,D,3,Hiring network,Outside regional subset,Current operation OPEN,Scoped source,V123,2026-12-22,OPEN,Recruiters can post positions and prioritize and manage applicants
+C124,Freelancer,Freelancer,D,3,Project bidding,Outside regional subset,Current operation OPEN,Scoped source,V124,2026-12-22,OPEN,Compare bids and portfolios then release payment after milestone review
+C128,Ticketmaster,Ticketmaster,F,2,Ticket authority,Outside regional subset,Current operation OPEN,Scoped source,Z128,2026-12-22,OPEN,Ticket sales listings for sports and music
+C129,3D Digital Venue,Mobile Media Content,B,1,Seat comparison,Outside regional subset,2024 partner portfolio reported,Scoped source,X15,2026-12-22,OPEN,The Hundred and Secutix project portfolio
+C130,Airbnb,Airbnb,D,2,Inventory and trust,Outside regional subset,Current operation OPEN,Scoped source,Z130,2026-12-22,OPEN,Homes and experiences share a discovery surface
+C131,Booking.com,Booking.com,D,3,Accommodation confirmation,Outside regional subset,Current operation OPEN,Scoped source,V131,2026-12-22,OPEN,FAQ describes downloading a PDF payment confirmation from booking email
+C136,Instagram,Meta,D,3,Discovery,Outside regional subset,Current operation OPEN,Scoped source,V136,2026-12-22,2020-08-05,Public accounts could submit Reels to Explore for wider discovery
+C137,WhatsApp,Meta,D,3,Merchant chat,Outside regional subset,Current operation OPEN,Scoped source,V137,2026-12-22,2020-12-08,WhatsApp carts support sending multiple catalog selections to a merchant by message
+C138,Discord,Discord,D,2,Community continuity,Outside regional subset,Current operation OPEN,Scoped source,Z138,2026-12-22,OPEN,Group chat for friends and gaming communities
+C139,YouTube,Google,D,3,Video discovery,Outside regional subset,Current operation OPEN,Scoped source,V139,2026-12-22,OPEN,YouTube Home feed recommends videos using viewer activity and preferences
+C140,TikTok,TikTok,D,3,Short video distribution,Outside regional subset,Current operation OPEN,Scoped source,V140,2026-12-22,2020-06-18,For You recommendations draw on selected interests and interactions such as shares and follows
+C141,Telegram,Telegram,D,3,Group membership,Outside regional subset,Current operation OPEN,Scoped source,V141,2026-12-22,OPEN,Invite links can impose expiry and participant limits and require administrative approval
+C142,Zoom,Zoom,D,3,Familiar meeting,Outside regional subset,Current operation OPEN,Scoped source,V142,2026-12-22,OPEN,Offers web browser access alongside the downloaded client for meetings
+C143,Microsoft Teams,Microsoft,D,2,Enterprise distribution,Outside regional subset,Current operation OPEN,Scoped source,S04,2026-12-22,2025-12-01,Mesh retirement and immersive Teams events with managed identity
+C144,Google Meet,Google,D,3,Browser meetings,Outside regional subset,Current operation OPEN,Scoped source,V144,2026-12-22,OPEN,Meet on computers accepts meeting codes for joining calls
+C146,Apple,Apple,H,2,Device and store control,Outside regional subset,Current operation OPEN,Scoped source,Z146,2026-12-22,OPEN,Vision Pro as a spatial computing device
+C147,Google,Google,H,2,Platform access,Outside regional subset,Current operation OPEN,Scoped source,Z147,2026-12-22,OPEN,Android XR operating system across device types
+C148,Meta,Meta,H,2,Device and account distribution,Outside regional subset,Current operation OPEN,Scoped source,Z148,2026-12-22,OPEN,India storefront lists Quest 3 and 3S
+C149,Microsoft,Microsoft,H,3,Enterprise bundle,Outside regional subset,Current operation OPEN,Scoped source,V149,2026-12-22,OPEN,Microsoft 365 business offerings include Teams chat calling meetings and webinars
+C150,Samsung,Samsung,H,3,Hardware distribution,Outside regional subset,Current operation OPEN,Scoped source,V150,2026-12-22,2025-10-21,Galaxy XR introduced as first product on Android XR built with Google and Qualcomm Technologies
+C154,AjnaLens,AjnaLens,B,1,India training,India,Institutional offering reviewed,Scoped source,S14,2026-12-21,OPEN,2014 founding and 800+ ITIs and institutions claimed
+C155,BharatBox,BharatBox,B,2,Indian creator channel,India,Current operation OPEN,Scoped source,Z155,2026-12-22,2023-02-28,Brinc and Sandbox announcement for India
+C156,OneRare,OneRare,B,2,Food-linked virtual experiences,India,Current operation OPEN,Scoped source,Z156,2026-12-22,2022-03-24,Foodverse proposed virtual restaurants and branded zones
+C162,Google Lively,Google,G,2,Social experiment closure,Outside regional subset,Year-end 2008 closure announced,Scoped source,S21,2026-12-21,2008-11-19,Lively July experiment and year-end closure decision
+C163,PlayStation Home,Sony,G,2,Console social world,Outside regional subset,2015 shutdown announced,Scoped source,S22,2026-12-21,2014-09,PlayStation Home server wind-down announced for March 31 2015
+C164,WorldsAway,Fujitsu,G,3,Historical avatar community,Outside regional subset,Current operation OPEN,Scoped source,V164,2026-12-22,2015-12-04,Fujitsu Cultural Technologies launched WorldsAway via CompuServe in September 1995 with a dedicated client and avatar customization
+C165,Habitat,Lucasfilm,G,2,Historical governance,Outside regional subset,Historical experiment,Scoped source,S19,2026-12-21,OPEN,Habitat development from 1985 and social governance
+C173,Cluster,Cluster,B,2,Japan virtual gatherings,Japan,Current operation OPEN,Scoped source,Z173,2026-12-22,OPEN,App listing describes event hosting and play across PC mobile and VR
+C174,VIVERSE,HTC,B,2,Taiwan browser worlds,Taiwan,Current operation OPEN,Scoped source,Z174,2026-12-22,OPEN,Browser play and creator video discovery
+C175,Rove,Rove,B,2,Browser spaces,Outside regional subset,Current operation OPEN,Scoped source,Z175,2026-12-22,2022-09-29,Reviewed customizable Rove meeting spaces
+C177,VIRNECT,VIRNECT,B,2,South Korean enterprise XR,South Korea,Current operation OPEN,Scoped source,Z177,2026-12-22,2026-03-20,Remote AR assistance and no-code authoring with Make
+C179,Ready Player Me,Ready Player Me,E,2,Avatar portability,Outside regional subset,Shutdown scheduled 2026,Scoped source,Z179,2026-12-22,2025-12-19,Netflix acquisition and service wind-down scheduled January 31 2026
+C180,Frame,Frame,B,2,Web collaboration,Outside regional subset,Current operation OPEN,Scoped source,Z180,2026-12-22,OPEN,Joint 2D or 3D tools and local AI agents
+C181,Preply,Preply,D,3,Teaching marketplace,Outside regional subset,Current operation OPEN,Scoped source,V181,2026-12-22,2026-08-20,Learners can book a trial lesson before committing to a tutor subscription
+C182,Calendly,Calendly,D,3,Appointment slot,Outside regional subset,Current operation OPEN,Scoped source,V182,2026-12-22,2026-10-16,Scheduling links expose appointment options based on available hours connected calendars and event settings
+C183,Fab,Epic Games,E,3,Asset marketplace,Outside regional subset,Current operation OPEN,Scoped source,U183,2026-12-22,OPEN,Fab offers Unity and Unreal formats and UEFN source projects. Published seller revenue share is 88 percent
+C184,Meshy,Meshy,E,3,AI asset authoring,Outside regional subset,Current operation OPEN,Scoped source,U184,2026-12-22,OPEN,Text and image inputs can produce models with optional texture generation and character rigging
+C186,Immersive Labz,Immersive Labz,B,2,India simulated laboratories,India,Current operation OPEN,Scoped source,Z186,2026-12-22,OPEN,Virtual dissection table for anatomy education
+C187,Metadome,Metadome,B,2,India commerce visualization,India,Current operation OPEN,Scoped source,Z187,2026-12-22,2024-08-20,Company describes immersive home decor and mobility offerings and announces USD 6.5 million Series A
+C188,GMetri,GMetri,B,2,India authoring,India,Current operation OPEN,Scoped source,Z188,2026-12-22,OPEN,No-code creation and monitoring of virtual spaces
+C189,8i,8i,B,2,Volumetric capture,Outside regional subset,Current operation OPEN,Scoped source,Z189,2026-12-22,OPEN,Volumetric video from multiple camera angles

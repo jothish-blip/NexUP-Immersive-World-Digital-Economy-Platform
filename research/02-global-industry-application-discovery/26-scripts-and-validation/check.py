@@ -52,7 +52,7 @@ bars('08 · Industry evidence confidence','Class-level confidence in incremental
 arrows('09 · Exchange','Model to proposed payer relationship to income basis.',[[r[1],r[4],r[5]] for r in get('business-model')])
 arrows('10 · Fulfilment','Intent through provider to proof. A failure takes the final route.',[[r[1],r[4],r[6],'if missing, '+r[7]] for r in get('real-world')])
 arrows('11 · Creation','Source to authoring task and maintenance trigger.',[[r[3],r[2],r[4]] for r in get('creator-')])
-arrows('12 · Compensation','Possible payer to role, verification and proposed pay basis.',[[r[5],r[1],r[6],r[7]] for r in get('employment')])
+arrows('12 · Compensation','Possible payer to role, verification and proposed pay basis.',[[r[5],r[1],r[6],r[7]] for r in get('employment-income')])
 bars('13 · Spaces','Proposed environments by grant.',count('virtual-',4))
 arrows('14 · System matrix','Each row lists only candidate responsibilities. W world, E creation, H property, N operations.',[[r[0],r[1],r[8]] for r in get('immersive')])
 bars('15 · Reuse','Distinct class links per capability. Overlap is intentional.',{r[1]:int(r[3]) for r in get('cross-ind')})
@@ -98,12 +98,12 @@ assert all(set(r[1:])<=set('EBONU') for r in get('technical'))
 assert all(len(r[1])==6 and set(r[1])<=set('YSN') for r in get('immersion'))
 assert all(r[1] in '0123' for r in get('willing'))
 assert all(r[7] in allids|{'OPEN'} for r in get('willing'))
-assert all(r[-1] in allids|{'OPEN'} for r in get('employment'))
+assert all(r[-1] in allids|{'OPEN'} for r in get('employment-income'))
 assert all(set(r[2].split())<=allids for r in get('cross-ind'))
-assert {r[2] for r in get('geographic')}=={r[1] for r in get('country-')}
+assert {r[2] for r in get('geographic-coverage')}=={r[1] for r in get('country-')}
 assert len(P('24-evidence/brief-coverage.txt').read_text().splitlines())==108
 assert len(re.findall('^## IS[0-9]{2} ',P('04-industry-investigations/divisions.md').read_text(),re.M))==88
-assert len(list(P('28-final-reports').glob('*.md')))==15
+assert len(list(P('28-final-reports').glob('*.md')))==17
 refs=0
 for f in P('../..').rglob('*.md'):
  if '.git' in f.parts:continue
@@ -111,7 +111,18 @@ for f in P('../..').rglob('*.md'):
   if target.startswith(('https:','http:','mailto:','#')):continue
   assert (f.parent/unquote(target.split('#')[0])).exists(),(f,target)
   refs+=1
-for i in range(3,20):assert 'NOT STARTED' in next(P('..').glob(f'{i:02}-*/README.md')).read_text()
+for i in range(4,20):assert 'NOT STARTED' in next(P('..').glob(f'{i:02}-*/README.md')).read_text()
 assert P('../../learning/progress-tracker.md').read_text().count('| NOT STARTED |')==15
 print('Resolved links',refs,'Phase documents',len(list(P('.').rglob('*.md'))))
 
+assert len(t)==55
+assert len(get('detailed'))==len(get('industry-specific'))==len(get('application-family'))==95
+assert len(set(r[1] for r in get('detailed')))==88 and len(set(r[2] for r in get('detailed')))==91
+assert {r[0] for r in get('application-family')}=={r[0] for r in get('detailed')}
+assert {(r[0],r[1],r[2]) for r in get('industry-specific')}=={(r[24],r[1],r[2]) for r in get('detailed')}
+assert {r[1] for r in get('application-family')}=={r[0] for r in get('immersive')}
+assert len(get('occupation-class'))==45 and count('occupation-class',4)['OPEN']==4
+assert len(get('employment-eco'))==28 and len(get('geographic-evidence'))==217
+for x in ['ecosystem-c','cross-industry-n','ecosystem-v']:
+ assert {r[0] for r in get(x)}=={'H'+str(i) for i in range(1,11)}
+assert len(get('commercial-p'))==16

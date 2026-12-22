@@ -1,0 +1,13 @@
+candidate,payer,recipient,rate_or_price,condition,risk,sources
+C1,Resident,USD balance holder,5%,USD 3 floor and 500 cap on payout,Small transfers cost more proportionally,W02
+C19,Platform,Eligible creators,Median USD 1440 TTM Jun 2025,13+ and 30000 Earned Robux plus other checks,Excludes many unpaid creators and production cost,W37 S38
+C21,Ecosystem,Eligible islands,40% of defined net in 2023 announcement,Pool includes Epic,Individual allocation variable,W49
+C39,Item buyer or fan,Eligible designer,5000 ZEM boundary ambiguous,Payoneer request window,First settlement delay,W15
+C122,Client,Freelancer,0–15% service fee,Per applicable contract,Unpaid acquisition and currency conversion,Y06
+C30,Player,Server operator,OPEN,Tebex requirement,Platform policy dependence,W50
+C23,Player,Approved partner,OPEN,Reviewed sales through Minecoins,Partner gate,W51
+C65,Institution,Labster,USD 5000 annually starting,Custom quotation,Seat utilization,X07
+C94,Developer,Epic,5% standard royalty above USD 1m,Covered product revenue subject to exceptions,Different seats and distribution terms,S29
+C96,Developer,Project,MIT permission,Retain required notices,Maintenance and dependency expense,S30
+C43,Participant,Eligible holder,1% minimum 100 PED,1000 PED minimum and own bank,Fee floor dominates small withdrawals,Z43
+C1,Region tenant,Operator,USD 349 setup plus 199 monthly,Full region schedule,Empty capacity,S42

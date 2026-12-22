@@ -1,0 +1,11 @@
+candidate,case,evidence,provider_record_needed,failure,recovery_to_test,measure,sources
+C19,Shopify physical item,Integration announcement,Merchant order and SKU,Refund after avatar grant,Reconcile benefit without duplicate charging,Delivered margin after returns,W26
+C75,Brand store,Cart integration,Variant and live quote,Stock changes during visit,Requote with buyer confirmation,Increment over product page,X13
+C129,The Hundred,Named deployment,Seat hold and ticket ID,Expired hold or obstructed access,Offer comparable seat and release hold,Completed suitable visits,X15
+C85,BMW,Named deployment,Approved plant revision,Outdated geometry,Withdraw superseded work instruction,Verified clashes avoided less model upkeep,S07
+C65,DTU,Educational study,Assessment and consent,High quiz score without skill,Blind practical reassessment,Retained safe transfer,X09
+C154,Indian training,Reported deployment,Instructor skill signoff,Equipment unavailable,Resume supervised practice,Passes per working station-day,S15
+C122,Paid contract,Reported marketplace,Accepted work and settlement,Delivery contested,Evidence review and appeal,Net receipts per all hours,S16 Y06
+C1,American Apparel,Observed exit,Campaign and store history,Empty location,Preserve customer support channel,Incremental sales per staffed hour,S24
+C91,Sansiri,Reported deployment,Current property specification,Preview omits defect,Require independent site check,Qualified visits after preview,S43
+C78,Rebecca Minkoff,Reported deployment,Product order,Scale misjudged,Standard return path,Kept orders per eligible visitor,S44

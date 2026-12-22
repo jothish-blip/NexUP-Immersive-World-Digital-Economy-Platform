@@ -1,18 +1,18 @@
 application,occupation,role
-AP01,OC1,Drafter
-AP02,OC7,Technical artist
-AP03,OC8,Access guide
-AP04,OC5,Support agent
+AP01,OC3,Drafter
+AP02,OC2,Technical artist
+AP03,OC5,Access guide
+AP04,OC4,Support agent
 AP05,OC2,Instructor
-AP06,OC9,Practitioner
+AP06,OPEN,Practitioner
 AP07,OC4,Case worker
-AP08,OC5,Moderator
+AP08,OPEN,Moderator
 AP09,OC2,Animator
-AP10,OC1,Planner
+AP10,OC2,Planner
 AP11,OC2,Adviser
 AP12,OC2,Performer
-AP13,OC7,Designer
+AP13,OC2,Designer
 AP14,OC5,Demonstrator
-AP15,OC1,Recruiter
-AP16,OC8,Coordinator
+AP15,OC3,Recruiter
+AP16,OC4,Coordinator
 AP17,OC2,Curator

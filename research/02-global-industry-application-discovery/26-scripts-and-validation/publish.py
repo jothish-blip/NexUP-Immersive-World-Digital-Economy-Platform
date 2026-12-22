@@ -148,7 +148,7 @@ The five numbers below are national observations for 2023, not regional estimate
 
 | Region | Sample | Internet % | Mobile | Services % | Labor % | Fixed | Test |
 |---|---|---:|---:|---:|---:|---:|---|
-"""+'\n'.join('| '+' | '.join([reg,country[k][2],*[fmt(country[k][j]) for j in [4,6,7,8,9]],case+' · '+test])+' |' for _,reg,k,case,test in get('geographic'))+"""
+"""+'\n'.join('| '+' | '.join([reg,country[k][2],*[fmt(country[k][j]) for j in [4,6,7,8,9]],case+' · '+test])+' |' for _,reg,k,case,test in get('geographic-coverage'))+"""
 
 The India and Kenya samples suggest testing a low-data route before requiring live sessions. Sweden and Australia offer contrasting high internet-use observations. Even there, aggregate access cannot indicate headset availability, willingness to attend or the proportion of firms able to update assets. In Fiji the unusually high subscription count appears in the [same World Bank series republished by FRED](https://fred.stlouisfed.org/series/ITCELSETSP2FJI). This is dependent corroboration of a transcription, not independent validation. Exclude it from readiness comparisons. No subscriptions series measures unique users.
 
@@ -343,7 +343,7 @@ The review of Phase 01 found 24 requirements, 12 interpretation records, 16 prop
 
 F19 and T19 are addressed by canonical coverage and a geographic gap review. H12 and shared assumption A01 remain partially investigated. The screen identified tasks beyond founder examples but additional customer value remains unverified. F24 preserves the prohibition on premature product commitments.
 
-Phase 01's completion document states 14 December 2026. The checkout records commit b7df772 with 21 December 2026 metadata. These can describe different events and the latter is later than the session date. There is insufficient evidence for changing the report date. The historical report and personal learning tracker are unchanged.
+Phase 01's completion document states 14 December 2026. The checkout records commit b7df772 with 21 December 2026 metadata. These can describe different events and the latter is later than the original reported session date. There is insufficient evidence for changing the report date. The historical report and personal learning tracker are unchanged.
 
 ## Evidence boundaries
 
@@ -411,7 +411,7 @@ The preparation stage has closed for review. Collection is bounded to the cited 
 |---|---|---|---|
 """+'\n'.join(f'| 02.{i:02} | '+s.replace('|',' | ')+' |' for i,s in enumerate(stages,1))+"""
 
-Resume at founder review of the adverse cases and the definition of an acceptable comparator. If a source changes, refresh its dependent table, then rerun the integrity checks. Phase 03 needs separate authorization.""")
+Resume at founder review of the adverse cases and the definition of an acceptable comparator. If a source changes, refresh its dependent table, then rerun the integrity checks. The founder subsequently authorized Phase 03.""")
 write('26-scripts-and-validation/README.md',"""# Reproduction and source handling
 
 Run at the Phase 02 directory in a disposable copy with Python 3.10 or later and PyMuPDF. Curl is used only for missing UN or Census files. No API key or paid service is needed. The bundled public data snapshots support offline recalculation. The report and validation scripts regenerate derived documents. Review local edits first.
@@ -450,7 +450,7 @@ The screen compares a task with a simpler alternative. A positive class result d
 ## Consolidated reading order
 
 """+'\n'.join(f'{i}. [{n.replace("-"," ").replace("nexup","NexUP")}]('+('27-founder-study/' if i==14 else F)+n+'.md)' for i,n in enumerate(names,1)))
-report(16,"""**Phase 02 · Prepared for founder review** · 14 December 2026
+report(16,"""**Original review baseline** · 14 December 2026
 
 The screen covers the complete selected ISIC Rev. 4 frame. Read the [coverage audit](phase-02-research-coverage-audit.md) for denominators, exclusions, the earlier date discrepancy and the F19/T19/H12 reconciliation. The cases are comparative research hypotheses. Evidence gaps prevent any claim of universal coverage, validated demand, technical feasibility or profitability.
 
@@ -468,7 +468,7 @@ The screen covers the complete selected ISIC Rev. 4 frame. Read the [coverage au
 
 The local change set contains 87 new paths and nine edits. The validation run resolved 790 internal links and checked 3,340 unique named identifiers. Checks cover identity and parent relationships, class and division coverage, payment and immersion totals, register links, chart inputs, internal documentation links and reproducibility. These checks cannot verify judgment quality or generalize the external samples. The [study guide](../27-founder-study/phase-02-founder-study-guide.md) contains exercises. No personal progress was entered.
 
-Founder review is pending. Phase 03 is ready for separate authorization. No outreach, expenditure, implementation, commit or push.
+Founder review is pending. Phase 03 was subsequently authorized. No outreach, expenditure, implementation, commit or push.
 
 ## Directory tree
 
@@ -489,3 +489,23 @@ research/02-global-industry-application-discovery/
 └── 28-final-reports/
 ```""")
 
+import sys
+sys.path.insert(0,"26-scripts-and-validation")
+import labor_geo
+labor_geo.publish()
+
+correction="""
+
+## Corrective review · 22 December 2026
+
+Read the [findings](28-final-reports/phase-02-corrective-findings.md) and [final coverage audit](28-final-reports/phase-02-final-coverage-audit.md) for the current scope. Original inventory figures above describe the first pass. We added 95 detailed cases, reviewed 45 occupational assignments and compared 217 economies. No verified NexUP purchase. Phase 03 authorized. Founder review remains open.
+"""
+for path in ["README.md","progress.md","28-final-reports/phase-02-completion-report.md","28-final-reports/phase-02-research-coverage-audit.md","28-final-reports/commercial-evidence-and-demand-gaps.md","27-founder-study/phase-02-founder-study-guide.md"]:
+ with open(path,"a") as f:
+  f.write(correction.replace("(28-", "(../28-") if "/" in path else correction)
+  if path.startswith("27"):
+   f.write("""
+Exercise. Trace IEV001 to its case and family. Which observation is specific to a task, and what still requires a buyer? Explain why a duty code is conditional, why GXIND cannot price a workstation and how H10 could lose to a shared file.
+
+Answer key. The occupation describes a task. A buyer must confirm frequency and cost. Job titles hide responsibilities, national connectivity conceals equipment budgets, and a saved file can restore context without maintaining an always-on world.
+""")

@@ -1,5 +1,7 @@
 # Research navigation
 
+[Phase 03 · Competitors, history and ecosystems](03-competitor-historical-research/README.md)
+
 [Phase 02 · Global industry and application discovery](02-global-industry-application-discovery/README.md)
 
 [Phase 01 · founder vision and platform definition](01-founder-vision-platform-definition/README.md)

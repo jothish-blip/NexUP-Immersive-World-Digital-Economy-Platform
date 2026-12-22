@@ -55,22 +55,22 @@ AP08                                   6  ██
 
 Illustrative role to application and ISCO family.
 
-- Drafter → AP01 → OC1
-- Technical artist → AP02 → OC7
-- Access guide → AP03 → OC8
-- Support agent → AP04 → OC5
+- Drafter → AP01 → OC3
+- Technical artist → AP02 → OC2
+- Access guide → AP03 → OC5
+- Support agent → AP04 → OC4
 - Instructor → AP05 → OC2
-- Practitioner → AP06 → OC9
+- Practitioner → AP06 → OPEN
 - Case worker → AP07 → OC4
-- Moderator → AP08 → OC5
+- Moderator → AP08 → OPEN
 - Animator → AP09 → OC2
-- Planner → AP10 → OC1
+- Planner → AP10 → OC2
 - Adviser → AP11 → OC2
 - Performer → AP12 → OC2
-- Designer → AP13 → OC7
+- Designer → AP13 → OC2
 - Demonstrator → AP14 → OC5
-- Recruiter → AP15 → OC1
-- Coordinator → AP16 → OC8
+- Recruiter → AP15 → OC3
+- Coordinator → AP16 → OC4
 - Curator → AP17 → OC2
 
 ## 05 · Activities

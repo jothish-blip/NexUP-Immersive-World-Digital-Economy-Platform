@@ -1,0 +1,17 @@
+capability,founder,class,closest,precedent,increment_to_test,significance,cost,copy_risk,uncertainty,phase,sources
+Persistent realism,F02 F20,C,C48,Parcel scenes,Maintain detail under load,Reliable return,Streaming and moderation,Medium,Crowded frame times,07 11,S02
+Employment,F14,A,C122,Paid contracts,Portable supervised proof,Reduce hiring errors,Review and appeals,High,Employer recognition,05,S16
+Physical commerce,F11,B,C19,Physical checkout,Reversible linked entitlement,Prevent orphan purchases,Inventory reconciliation,High,Returns and fraud,13,W26
+Physical services,F12,B,C129,Seat selection,Verify accessible route through attendance,Avoid wasted trip,Venue refresh and support,Medium,Provider liability,13,X15
+Creator applications,F06 F07 F16,A,C19,Studio publishing,Shared test fixtures for transactions,Reduce rework,Sandbox and compatibility,High,Adoption by small creators,08,W03
+Property management,F08,B,C48,Parcel rental,Recoverable tenancy and service continuity,Protect fit-out investment,Export and rights ledger,Medium,Interoperable licenses,09,S26
+Training,F17,B,C65,Virtual labs,Employer-recognized transfer,Reduce supervised retries,Validated curriculum,Medium,Skill transfer,04,X09
+Multiple activities,F01 F15,E,C1,Trade and social venues,Carry order to service and settlement,Reduce repeat setup,Partner integration,Medium,Cross-use frequency,06,W01
+Shared identity,F04 F10,A,C19,Account across experiences,Context-limited credentials,Avoid repeat verification,Revocation and isolation,High,Consent burden,14,W03
+Cross-sector participation,F05 F18 F23,D,C9,World communities,Optional invitations to relevant services,Reduce search,Safeguarding and relevance,High,Unwanted solicitation,04,W05
+Lower creation barriers,F06,F,C19,AI generation,Maintain accessible assets after edits,Reduce update labor,QA and licensing,High,Net hours saved,08,T04
+Affordable fidelity,F19 F21,H,C9,Mobile access,Preserve decision quality on low-end devices,Expand participation,Device testing and content variants,Medium,Comparable benchmarks missing,11 12,W42
+Integrated operations,F09 F13,E,C85,Shared production models,Trace approval through external providers,Reduce handoff errors,Connector support,Medium,Partner permission,10 13,S07
+Direct access,F03,A,C182,Scheduled entry,Return to correct object revision,Skip navigation,Link lifecycle,High,Increment over ordinary links,07,L182
+Trust controls,F22,F,C56,Managed identity,Portable consent and redress,Lower incident cost,Human review,Medium,Trust across organizations,14,S04
+Internal architecture,F24,H,C95,Services abstraction,Keep interfaces replaceable,Protect migration,Integration testing,High,Internal policy has no market comparison,15 16 17,S31

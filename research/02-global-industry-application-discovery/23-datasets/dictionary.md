@@ -10,22 +10,30 @@ Refresh official inputs only after version and license review. Keep source codes
 
 | Table | Rows | Ordered fields |
 |---|---:|---|
+| [application-family-relationships](application-family-relationships.csv) | 95 | application_id, application, evidence_id, subindustry, workflow, family_problem, specific_application |
 | [application-industry-mapping](application-industry-mapping.csv) | 385 | application, industry, workflow |
 | [application-occupation-mapping](application-occupation-mapping.csv) | 17 | application, occupation, role |
 | [business-model-register](business-model-register.csv) | 27 | id, model, industry, application, payer_and_value, revenue_basis, cost_or_barrier |
 | [business-needs-register](business-needs-register.csv) | 17 | id, application, candidate, comparator |
 | [business-workflow-register](business-workflow-register.csv) | 88 | id, industry, decision, application, constraint |
+| [commercial-purchase-evidence](commercial-purchase-evidence.csv) | 16 | id, application, party, event, amount_basis, period, record, scope_limit |
 | [consumer-needs-register](consumer-needs-register.csv) | 17 | id, application, candidate, comparator |
 | [contradictory-evidence-register](contradictory-evidence-register.csv) | 5 | id, application, positive_lead, counterweight, test |
 | [country-evidence-register](country-evidence-register.csv) | 34 | id, country_code, country, year, internet_users_pct, source, mobile_per100, services_gdp_pct, labor_participation_15plus_pct, fixed_per100 |
 | [creator-developer-opportunities](creator-developer-opportunities.csv) | 17 | id, application, craft, input, maintenance, existing_tool |
 | [cross-industry-capability-matrix](cross-industry-capability-matrix.csv) | 8 | id, capability, applications, classes, division_workflows, dependency, limit, confidence |
+| [cross-industry-network-effects](cross-industry-network-effects.csv) | 10 | hypothesis, supply, complement, proposed_feedback |
+| [detailed-industry-applications](detailed-industry-applications.csv) | 95 | id, division, industry, subindustry, workflow, family_problem, specific_problem, proposed_experience, user, customer, buyer, worker_analogue, creator, business, alternative, competing_route_to_check, immersion, persistence, interaction, physical_outcome, technical_requirement, beneficiary, revenue_hypothesis, commercial_requirement, evidence_id, counterargument, uncertainty, confidence |
+| [ecosystem-counterarguments](ecosystem-counterarguments.csv) | 10 | hypothesis, threat, control |
+| [ecosystem-value-hypotheses](ecosystem-value-hypotheses.csv) | 10 | id, mechanism, A_conventional, B_standalone, C_connected, D_persistent, primary_measure, applications, confidence |
 | [emerging-opportunity-register](emerging-opportunity-register.csv) | 5 | id, horizon, application, present, technology, behavior, economics, lead, countercase, indicator, stop |
+| [employment-economics-register](employment-economics-register.csv) | 28 | id, path, role, application, capability, training_equipment, employer, customer_or_users, possible_payer, possible_pay_basis, verification, comparable_unit, benchmark, occupation_only, geographic_variation, employment_status, preparation_time_unknown, waiting_time_unknown, worker_expenses, platform_expenses, recurrence_trigger, refusal_risk, automation_exposure, protection |
 | [employment-income-opportunities](employment-income-opportunities.csv) | 28 | id, role, application, occupation, skill_output, payer, verification, possible_pay_basis, comparator |
 | [enterprise-institutional-opportunities](enterprise-institutional-opportunities.csv) | 14 | id, workflow, application, budget_owner, purchase_test |
 | [existing-alternatives-register](existing-alternatives-register.csv) | 17 | application, incumbent, cost, advantage, limit |
 | [future-phase-traceability](future-phase-traceability.csv) | 24 | requirement, application, finding, next_phase, test |
 | [geographic-coverage-register](geographic-coverage-register.csv) | 17 | id, region, sample, hypothetical_workflow, local_test |
+| [geographic-evidence-expansion](geographic-evidence-expansion.csv) | 217 | id, iso3, economy, region, income_snapshot, year, internet_pct, mobile_per100, fixed_per100, gdp_ppp_per_capita_current_international_dollars, tertiary_gross_pct, participation_15plus_pct, services_gdp_pct, secure_servers_per_million |
 | [global-industry-taxonomy](global-industry-taxonomy.csv) | 766 | id, edition, code, activity_scope, parent, level, section, geography, source, inclusions_exclusions_reference, status |
 | [global-occupation-taxonomy](global-occupation-taxonomy.csv) | 10 | id, isco08_major, occupation, source |
 | [human-activity-register](human-activity-register.csv) | 32 | id, objective, application, current_method, frequency_trigger |
@@ -37,12 +45,14 @@ Refresh official inputs only after version and license review. Keep source codes
 | [industry-coverage-matrix](industry-coverage-matrix.csv) | 88 | industry, classes, screened, unresolved_fit, status |
 | [industry-division-research](industry-division-research.csv) | 88 | industry, scope, decision, countercase, application, source, confidence |
 | [industry-problem-register](industry-problem-register.csv) | 17 | id, application, candidate, comparator |
+| [industry-specific-evidence-register](industry-specific-evidence-register.csv) | 95 | id, division, industry, onet_soc, role, task_id, task_statement, task_type, task_date, task_origin, technology_category, technology_example, pressure_daily_pct, sample_n, pressure_date, crosswalk, naics2017, industry_proxy, naics_scope, isic_scope, establishments_2022, employment_2022, employment_noise, payroll_thousand_usd_2022, payroll_noise, geography, accessed, qualification |
 | [industry-subsector-register](industry-subsector-register.csv) | 419 | id, industry, workflow, specific_test |
 | [negative-findings-register](negative-findings-register.csv) | 17 | application, risk, fallback, why |
 | [nexengine-opportunity-mapping](nexengine-opportunity-mapping.csv) | 17 | application, scope, asset_work, data, change |
 | [nexhousing-opportunity-mapping](nexhousing-opportunity-mapping.csv) | 17 | application, scope, space, operator, grant |
 | [nexnodes-opportunity-mapping](nexnodes-opportunity-mapping.csv) | 17 | application, scope, service_intent, cost_driver, integration_comparator |
 | [nexworld-opportunity-mapping](nexworld-opportunity-mapping.csv) | 17 | application, scope, participants, interaction, space |
+| [occupation-classification-corrections](occupation-classification-corrections.csv) | 45 | id, origin, role, prior_major, reviewed_major, submajor, minor, unit, equivalent, pdf_page, duty, boundary, qualification |
 | [occupation-industry-mapping](occupation-industry-mapping.csv) | 10 | occupation, industry |
 | [occupational-task-register](occupational-task-register.csv) | 10 | occupation, task, workplace_tools, communication, scope, application, alternative, outcome_test |
 | [overlooked-industry-register](overlooked-industry-register.csv) | 26 | id, case, application, barrier, simpler_option |

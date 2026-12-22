@@ -1,0 +1,173 @@
+number,prompt,candidate,disposition
+1,Second Life.,C1,Individual
+2,Active Worlds.,C2,Individual
+3,IMVU.,C3,Individual
+4,There.,C4,Individual
+5,Sansar.,C5,Individual
+6,OpenSimulator.,C6,Individual
+7,Sinespace.,C7,Individual
+8,Other discovered persistent worlds.,C173,Category lead only
+9,VRChat.,C9,Individual
+10,Rec Room.,C10,Individual
+11,Meta Horizon Worlds.,C11,Individual
+12,Spatial.,C12,Individual
+13,High Fidelity.,C13,Individual
+14,AltspaceVR.,C14,Individual
+15,Mozilla Hubs.,C15,Individual
+16,Neos VR.,C16,Individual
+17,Resonite.,C17,Individual
+18,Other discovered social platforms.,C174,Category lead only
+19,Roblox.,C19,Individual
+20,Roblox Studio.,C20,Individual
+21,Fortnite.,C21,Individual
+22,Unreal Editor for Fortnite.,C22,Individual
+23,Minecraft.,C23,Individual
+24,Minecraft Education.,C24,Individual
+25,Core.,C25,Individual
+26,Dreams.,C26,Individual
+27,Garry's Mod.,C27,Individual
+28,Other creator ecosystems.,C183,Category lead only
+29,Grand Theft Auto Online.,C29,Individual
+30,FiveM.,C30,Individual
+31,RedM.,C31,Individual
+32,Red Dead Online.,C32,Individual
+33,Star Citizen.,C33,Individual
+34,Other persistent role-playing environments.,C30,Category lead only
+35,Community-developed virtual societies.,C6,Category lead only
+36,The Sims.,C36,Individual
+37,inZOI.,C37,Individual
+38,Avakin Life.,C38,Individual
+39,ZEPETO.,C39,Individual
+40,The Sims Online.,C40,Individual
+41,Other lifestyle simulation platforms.,C38,Category lead only
+42,EVE Online.,C42,Individual
+43,Entropia Universe.,C43,Individual
+44,Second Life.,C1,Alias
+45,Relevant multiplayer marketplace economies.,C42,Category lead only
+46,Documented creator-to-cash systems.,C19,Category lead only
+47,Other virtual economic systems.,C43,Category lead only
+48,Decentraland.,C48,Individual
+49,The Sandbox.,C49,Individual
+50,Somnium Space.,C50,Individual
+51,Otherside.,C51,Individual
+52,Voxels.,C52,Individual
+53,Upland.,C53,Individual
+54,Other virtual land platforms.,C52,Category lead only
+55,Microsoft Mesh.,C55,Individual
+56,Microsoft Teams immersive experiences.,C56,Individual
+57,Horizon Workrooms.,C57,Individual
+58,Gather.,C58,Individual
+59,Virbela.,C59,Individual
+60,WorkAdventure.,C60,Individual
+61,Spatial.,C12,Alias
+62,Engage.,C62,Individual
+63,Arthur.,C63,Individual
+64,Other virtual workplace services.,C180,Category lead only
+65,Labster.,C65,Individual
+66,ENGAGE.,C62,Alias
+67,VictoryXR.,C67,Individual
+68,ClassVR.,C68,Individual
+69,Transfr.,C69,Individual
+70,Strivr.,C70,Individual
+71,Talespin.,C71,Individual
+72,Relevant educational simulation providers.,C186,Category lead only
+73,Virtual university initiatives.,C67,Category lead only
+74,Professional immersive training platforms.,C69,Category lead only
+75,Obsess.,C75,Individual
+76,Emperia.,C76,Individual
+77,ByondXR.,C77,Individual
+78,Shopify immersive commerce capabilities.,C78,Individual
+79,IKEA Kreativ.,C79,Individual
+80,Virtual shopping malls.,C76,Category lead only
+81,Interactive retail environments.,C75,Category lead only
+82,Virtual product demonstration services.,C79,Category lead only
+83,Live commerce platforms.,C140,Category lead only
+84,Social shopping services.,C19,Category lead only
+85,NVIDIA Omniverse.,C85,Individual
+86,Siemens.,C86,Individual
+87,Bentley Systems.,C87,Individual
+88,Dassault Systemes.,C88,Individual
+89,PTC.,C89,Individual
+90,Autodesk.,C90,Individual
+91,Matterport.,C91,Individual
+92,Industrial simulation platforms.,C85,Category lead only
+93,Architectural visualization services.,C90,Category lead only
+94,Unreal Engine.,C94,Individual
+95,Unity.,C95,Individual
+96,Godot.,C96,Individual
+97,CryEngine.,C97,Individual
+98,Open 3D Engine.,C98,Individual
+99,Roblox Studio.,C20,Alias
+100,UEFN.,C22,Alias
+101,PlayCanvas.,C101,Individual
+102,Babylon.js.,C102,Individual
+103,Three.js.,C103,Individual
+104,Other relevant engines and frameworks.,C101,Category lead only
+105,Blender.,C105,Individual
+106,SketchUp.,C106,Individual
+107,Adobe Substance.,C107,Individual
+108,Spline.,C108,Individual
+109,Maya.,C109,Individual
+110,3ds Max.,C110,Individual
+111,Houdini.,C111,Individual
+112,AI-assisted 3D content tools.,C184,Category lead only
+113,Asset marketplaces.,C183,Category lead only
+114,Wave.,C114,Individual
+115,Fortnite virtual concerts.,C115,Individual
+116,Roblox virtual events.,C116,Individual
+117,Virtual exhibition platforms.,C12,Category lead only
+118,Virtual conference providers.,C56,Category lead only
+119,Digital music experiences.,C114,Category lead only
+120,Remote sports-viewing platforms.,C129,Category lead only
+121,Fiverr.,C121,Individual
+122,Upwork.,C122,Individual
+123,LinkedIn.,C123,Individual
+124,Freelancer.,C124,Individual
+125,Online tutoring marketplaces.,C181,Category lead only
+126,Remote consultation platforms.,C142,Category lead only
+127,Professional creator marketplaces.,C121,Category lead only
+128,Ticketmaster.,C128,Individual
+129,3D Digital Venue.,C129,Individual
+130,Airbnb.,C130,Individual
+131,Booking.com.,C131,Individual
+132,Virtual property tour platforms.,C91,Category lead only
+133,Physical product configuration services.,C79,Category lead only
+134,Appointment booking platforms.,C182,Category lead only
+135,Other external service marketplaces.,C122,Category lead only
+136,Instagram.,C136,Individual
+137,WhatsApp.,C137,Individual
+138,Discord.,C138,Individual
+139,YouTube.,C139,Individual
+140,TikTok.,C140,Individual
+141,Telegram.,C141,Individual
+142,Zoom.,C142,Individual
+143,Microsoft Teams.,C143,Individual
+144,Google Meet.,C144,Individual
+145,Other digital community platforms.,C138,Category lead only
+146,Apple.,C146,Individual
+147,Google.,C147,Individual
+148,Meta.,C148,Individual
+149,Microsoft.,C149,Individual
+150,Samsung.,C150,Individual
+151,Relevant XR operating systems.,C147,Category lead only
+152,Relevant headset ecosystems.,C148,Category lead only
+153,Spatial application distribution platforms.,C146,Category lead only
+154,AjnaLens.,C154,Individual
+155,BharatBox.,C155,Individual
+156,OneRare.,C156,Individual
+157,Indian immersive education initiatives.,C186,Category lead only
+158,Indian immersive enterprise startups.,C188,Category lead only
+159,Indian virtual commerce initiatives.,C187,Category lead only
+160,Indian virtual world and XR companies.,C154,Category lead only
+161,Relevant regional startups discovered during research.,C177,Category lead only
+162,Google Lively.,C162,Individual
+163,PlayStation Home.,C163,Individual
+164,WorldsAway.,C164,Individual
+165,Habitat.,C165,Individual
+166,There.,C4,Alias
+167,Second Life historical initiatives.,C1,Category lead only
+168,Previous virtual shopping experiments.,C1,Category lead only
+169,Previous virtual university experiments.,C67,Category lead only
+170,Discontinued virtual workplace services.,C55,Category lead only
+171,Previous metaverse investments and cancellations.,C11,Category lead only
+172,Other historical attempts identified during research.,C165,Category lead only
