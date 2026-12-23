@@ -10,6 +10,8 @@
 
 **Phase 04 · ACCEPTED FOR PROGRESSION (Desk complete · Primary pending)** · [Completion report](../04-consumer-business-demand/33-final-reports/phase-04-completion-report.md) · [Execution register](../04-consumer-business-demand/execution-progress.md)
 
-**Phase 05 · IN REVIEW** · [Research and verification](../05-digital-economy-employment/phase-05-completion-report.md) · [Founder findings](../05-digital-economy-employment/phase-05-consolidated-findings.md)
+**Phase 05 · ACCEPTED FOR PROGRESSION** · [Research and verification](../05-digital-economy-employment/phase-05-completion-report.md) · [Founder findings](../05-digital-economy-employment/phase-05-consolidated-findings.md)
 
-**Direct Phase 04 primary validation pending. Phases 06–19 · NOT STARTED.** No NexUP-specific customer demand (`D6–D8`), worker outcomes, property model, software selection, MVP, pricing, commercial viability, funding or production performance has been established for this program. External secondary evidence and competitor data supply research inputs only. [Founder progress](../../learning/progress-tracker.md) requires personal evidence.
+**Phase 06 · IN REVIEW (Desk feasibility complete · Validation pending)** · [Completion report](../06-business-model-financial-research/06-consolidated-findings-and-completion-report.md) · [Scenario analysis](../06-business-model-financial-research/04-financial-scenario-modelling-and-sensitivity.md)
+
+**Direct Phase 04 primary validation pending. Phases 07–19 · NOT STARTED.** No NexUP-specific customer demand (`D6–D8`), worker outcomes, property model, software selection, MVP, pricing, commercial viability, funding or production performance has been established for this program. External secondary evidence and competitor data supply research inputs only. [Founder progress](../../learning/progress-tracker.md) requires personal evidence.

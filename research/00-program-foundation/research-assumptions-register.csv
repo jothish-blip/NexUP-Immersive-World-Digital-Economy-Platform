@@ -2,7 +2,7 @@ ID,Phase,Assumption,Uncertainty,Evidence required,Validation method,Status,Phase
 A01,02,Shared presence matters across activities,Sector bias,Regional workflow records,Crosswalk and seek negative cases,OPEN,H12
 A02,04,People return voluntarily,Novelty effect,Consented repeat behavior,Compare against existing channels,OPEN,H02
 A03,05,Work creates legitimate net income,Unpaid time and disputes,Settlement and time records,Reconcile earnings after costs,OPEN,H03
-A04,06,Operating costs can be covered,Low occupancy,Price and cost observations,Stress zero growth,OPEN,H04
+A04,06,Operating costs and non-speculative space hosting can be covered at sustainable utilization,Low occupancy and cloud GPU streaming costs (>4% usage or <25% active room occupancy),Published GPU/CDN/R2 tariffs + paid renewal cohorts past Day 90 without resale appreciation,Stress zero growth and Approach D cloud GPU cost vs Approach C client WebGL,OPEN,H04
 A05,07,Continuity improves participation,Unwanted persistence,Return and exit journeys,Compare opt-out and restore behavior,OPEN,H02
 A06,08,Existing tools support creation,Lost semantics,Licensed round trips,Compare independently reviewed outputs,OPEN,H05
 A07,09,Space rights can be administered fairly,Revocation and transfers,Contract review and conflict cases,Walk through expiry and appeals,OPEN,H06
@@ -10,3 +10,6 @@ A08,10,Shared state can recover,Conflicting writers,Failure traces,Compare resto
 A09,11–12,Realism is broadly accessible,Device and bandwidth limits,Profiles across device tiers,Test reduced fidelity and accessibility,OPEN,H08 H09
 A10,13,External fulfilment can be reconciled,Duplicate charge,Provider receipts,Trace interrupted purchase and refund,OPEN,H10
 A11,14,Participants can obtain effective redress,Unequal harm,Reviewed abuse cases,Evaluate response and appeal paths,OPEN,H11
+A12,06,B2B merchants retain positive net contribution using own acquirer without NexUP acting as low-margin physical MoR,Attribution leakage and 3D SKU build/maintenance costs exceeding return savings (`P04-UQ02`),Controlled merchant A/B lift net of asset and support costs (`EXP-01`/`EXP-11`),Merchant-acquirer SaaS billing vs GTV processing stress test,OPEN,H04 H10
+A13,06,Client-rendered WebGL (<20MB) can remain viable across India PPP tiers (₹1499 B2B / ₹149 consumer) despite +20-28% regional cloud/CDN costs,Insufficient Indian SME SaaS density (`~3200+` orgs needed in S11) & high Razorpay/Section 194-O/TCS ops,Localized INR cohort trials plus Razorpay/UPI P2M settlement legal audit (`R05`/`R06`),India S11 sensitivity against rural/Tier-2 willingness to pay,OPEN,H08 H09
+A14,06,Corporate R&D and B2B CAC payback (`12-18 mo`) close cleanly before startup cash reserves exhaust,Enterprise sales cycles (`6-18 mo`) and post-2026 vendor-solvency churn (`ENGAGE XR` precedent),Buying-committee interviews (`SMP-06`) & verified Year-2 enterprise renewals (`D7->D8`),Pre-launch cash burn (`S01-S03`) and `S07` churn stress test,OPEN,H04

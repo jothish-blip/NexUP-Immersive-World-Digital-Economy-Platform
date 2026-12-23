@@ -1,6 +1,8 @@
 # Research navigation
 
-[Phase 05 · Digital economy and employment (in review)](05-digital-economy-employment/README.md)
+[Phase 06 · Business models, monetization and financial feasibility (in review)](06-business-model-financial-research/README.md)
+
+[Phase 05 · Digital economy and employment (accepted for progression)](05-digital-economy-employment/README.md)
 
 [Phase 04 · Global consumer and business demand (accepted for progression, primary pending)](04-consumer-business-demand/README.md)
 
