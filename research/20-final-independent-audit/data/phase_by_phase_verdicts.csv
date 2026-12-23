@@ -1,10 +1,10 @@
 phase,title,audit_verdict,primary_evidence_grade,unresolved_blockers_preserved
 00.0,Program foundation,COMPLETE,VERIFIED_PROVENANCE,Preserved historical lab X01-X14; 0 live demand/stack claims
 01,Founder vision and platform definition,APPROVED,FOUNDER_REQUIREMENT,"Founder commitment fixed; feasibility, demand, stack open"
-02,Global industry and application discovery,ACCEPTED FOR PROGRESSION,SECONDARY_TAXONOMY,All 419 incremental confidence grades Low; D6-D8 pending
+02,Global industry and application discovery,ACCEPTED FOR PROGRESSION (Frozen Pre-04 check.py L114 guard preserved),SECONDARY_TAXONOMY,All 419 incremental confidence grades Low; D6-D8 pending
 03,Competitors and historical outcomes,ACCEPTED FOR PROGRESSION,SECONDARY_COMPETITORS,99 entries originally OPEN -> resolved in Phase 04.00
-04,Consumer and business demand,ACCEPTED FOR PROGRESSION (Desk),SECONDARY_DESK_ONLY,0 human interviews conducted; 30 404 URLs/NPCI/Ofgem quarantined in P05; NexUP = D0
-05,Digital economy and employment,HISTORICAL_SNAPSHOT (Pre-06 verify assertion L103),MODELED_DESK_ECON,All 8 middle operator cases lose money pre-scale; worker time diaries unmeasured
+04,Consumer and business demand,ACCEPTED FOR PROGRESSION (Desk · Frozen Pre-05 verify check 21 guard preserved),SECONDARY_DESK_ONLY,0 human interviews conducted; 30 404 URLs/NPCI/Ofgem quarantined in P05; NexUP = D0
+05,Digital economy and employment,ACCEPTED FOR PROGRESSION (Frozen Pre-06 verify.py L103 guard preserved),MODELED_DESK_ECON,All 8 middle operator cases lose money pre-scale; worker time diaries unmeasured
 06,Business models and financial research,ACCEPTED FOR PROGRESSION,MODELED_HYPOTHETICAL,Client S05/S13 (+$389.7k/+$331.8k FCF) vs GPU S06 (-$6.54M) & S09 MoR (-$187.8k) hypothetical
 07,NexWorld,ACCEPTED FOR PROGRESSION,CONCEPT_UNEXECUTED,"All latency, participant caps & URL vs walk A/B tests unexecuted"
 08,NexEngine,ACCEPTED FOR PROGRESSION,CONCEPT_UNEXECUTED,Asset behavior loss (A06) & <30m SME creation unvalidated
@@ -18,4 +18,4 @@ phase,title,audit_verdict,primary_evidence_grade,unresolved_blockers_preserved
 16,Engineering team and funding,ACCEPTED FOR PROGRESSION,AUDITED_STAFFING_CASH,"0 hires, 0 investor calls; SISFS lag & B2B CAC payback unvalidated"
 17,MVP and product development,ACCEPTED FOR PROGRESSION,GATED_PRODUCT_PLAN,0 production software built; 0 external outreach; Ofgem excl synced cleanly (`P19-AUD-01`)
 18,Founder study,ACCEPTED FOR PROGRESSION,CURRICULUM_READY_ZERO_CREDIT,15/15 areas in learning/progress-tracker.md strictly NOT STARTED; personal attempts open
-19,Final research consolidation,ACCEPTED FOR PROGRESSION (Audited w/ AUD20-01..02 Repaired 2026-12-23),SYNTHESIS_DESK_ONLY,"AUD20-01/02 row arithmetic repaired; D6-D8 demand, mobile hardware, CI & external legal clearance open"
+19,Final research consolidation,ACCEPTED FOR PROGRESSION (Audited w/ AUD20-01..10 Reconciled 2026-12-23),SYNTHESIS_DESK_ONLY,"11 reconciled scenarios (`RES-00`..`S13/SWL-1M` split), `A01-A35 OPEN`, mobile hardware, CI & external legal clearance open"

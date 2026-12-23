@@ -20,8 +20,8 @@ Determine realistic engineering, content-pipeline, security, compliance, Trust &
 - [audit_and_phase15_reconciliation.csv](data/audit_and_phase15_reconciliation.csv) — `4` audit items (`P16-AUD-01..04`) reconciling Phases 06, 12, 14 & 15
 - [work_breakdown_and_effort.csv](data/work_breakdown_and_effort.csv) — `20` capability domains (`WBS-01..20`) separating founder learning from MVP & scale
 - [roles_and_hiring_sequence.csv](data/roles_and_hiring_sequence.csv) — `10` waved roles across India statutory (`1.168x`) vs US BLS (`1.4286x`) & external vendors
-- [resource_scenarios_and_runway.csv](data/resource_scenarios_and_runway.csv) — `6` resource archetypes (`RES-01..06`) from `$4.23k/mo` Solo Proof to `$469.0k/mo` Scale (`RES-02` `$24.0k/mo`, `$37.6k` setup)
-- [staged_cashflow_and_downside.csv](data/staged_cashflow_and_downside.csv) — `4` staged transitions (`CF-STAGE-0..3`) + `5` downside shocks (`DOWN-01..05`)
+- [resource_scenarios_and_runway.csv](data/resource_scenarios_and_runway.csv) — `7` resource archetypes (`RES-00-MINIMAL` `$144/mo` + `RES-01..06` `$4.23k/mo` Solo Proof to `$466.8k/mo` Scale matching `CF-STAGE-3`)
+- [staged_cashflow_and_downside.csv](data/staged_cashflow_and_downside.csv) — `4` staged transitions (`CF-STAGE-0..3`, Stage-1 dedup `$34.1k`) + `6` downside shocks (`DOWN-00` `$0`-rev `M1–20` `$665.7k` + `DOWN-01..05`)
 - [funding_sources_and_dilution.csv](data/funding_sources_and_dilution.csv) — `6` capital sources (`FND-01..06`) w/ eligibility, expiry cliffs & dilution math
 - [risks_contingency_and_p17_handoffs.csv](data/risks_contingency_and_p17_handoffs.csv) — `5` resource risk controls & mandatory Phase 17 pre-build criteria
 - [sources.csv](data/sources.csv) — `21` primary salary, statutory payroll, grant, credit, insurance & SAFE sources (`2026-12-23` verified)

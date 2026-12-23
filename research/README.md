@@ -1,8 +1,8 @@
 # Research navigation
 
-[Phase 19 · Final Research Consolidation: Integrated cross-program synthesis (`00.0–18`), `9` recomputed P&L/infra/safety scenarios (`AUD20-01..02` repaired), `CONF-01..12` resolutions, `A01–A35` traceability, conditional `DEC-01..08`, `VAL-01..06` roadmap & Phase 20 handoff (accepted for progression)](19-final-research-consolidation/05-founder-executive-summary-and-phase20-handoff.md)
+[Phase 19 · Final Research Consolidation: Integrated cross-program synthesis (`00.0–18`), `11` reconciled P&L/infra/safety scenarios (`RES-00..06`, `RES-05==CF-STAGE-3`, `2M` vs `480k` MAU split), `CONF-01..12` resolutions, `A01–A35` traceability, conditional `DEC-01..08`, parallel `VAL-01..06` & Phase 20 handoff (accepted for progression)](19-final-research-consolidation/05-founder-executive-summary-and-phase20-handoff.md)
 
-[Phase 20 · Independent Final Audit & Decision Readiness: `14` independent from-scratch recomputations (`MATH-01..14`), `AUD20-01..07` register, `102`-run `P15` `SHA-256` & `419`-ISIC audits, live `2026-12-23` URL checks, `4`-track readiness verdicts (`RDY-01..04`), & founder decision brief (in review)](20-final-independent-audit/04-founder-decision-brief-and-readiness-verdict.md)
+[Phase 20 · Independent Final Audit & Decision Readiness: `16` independent raw derivations (`WITHIN_TOLERANCE`), `AUD20-01..10` register, `419` exact ISIC ID symmetry, `111` `P07–11` sources, `17` warmup + `85` measured `P15` raw JSONL + `7/7` SHA-256 checks, `A01–A35` feasibility, `5`-track readiness verdicts (`RDY-01..04`), non-mutating wrapper & final founder summary (in review)](20-final-independent-audit/04-founder-decision-brief-and-readiness-verdict.md)
 
 [Phase 18 · Founder Study: Complete `A–O` curriculum across all `17` accepted phases (`P18-AUD-01..04` & `P19-AUD-01..03`), `5` safe local labs (`LAB-01..05`), unattempted assessments & rubrics, reading list, concept glossary & `Phase 19` handoffs — `learning/progress-tracker.md` stays `15/15 NOT STARTED` (accepted for progression)](18-founder-study/08-practical-labs-assessments-rubrics-and-glossary.md)
 

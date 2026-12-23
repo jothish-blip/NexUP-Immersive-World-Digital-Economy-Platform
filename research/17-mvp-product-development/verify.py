@@ -151,7 +151,7 @@ reports_ok = (
     and "AP06" in rep_text and "AP07" in rep_text and "419" in rep_text
     and "MS-0-STEP0-PROBES" in rep_text and "REQ-MVP-01..15" in rep_text
     and "CAND-00-NO-BUILD" in rep_text and "CAND-05-HYBRID-UNIFIED" in rep_text
-    and "$229,724.88" in rep_text and "$289,490.08" in rep_text
+    and "$226,224.88" in rep_text and "$289,490.08" in rep_text
     and "2026-12-23" in rep_text and "Phase 18" in rep_text and "Phase 19" in rep_text
     and ("Zero Fieldwork" in rep_text or "ZERO production product" in rep_text)
 )

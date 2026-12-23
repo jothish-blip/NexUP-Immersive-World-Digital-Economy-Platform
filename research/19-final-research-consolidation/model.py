@@ -89,8 +89,8 @@ def compute_program_ledger(up: dict) -> list[dict]:
         ("13", "Real-world integration", "research/13-real-world-integration/", "ACCEPTED FOR PROGRESSION", "419-ISIC routes, PS01-08 ($0 escrow vs MoR), API01-08, FLD01-16, REC-01-06, EXP_I01-10", "Zero Stripe/Razorpay/ONDC/LTI sandboxes or §194-O/RBI legal opinions run", "CONTRACT_AND_LEGAL_GATE"),
         ("14", "Security, safety and governance", "research/14-security-safety-governance/", "ACCEPTED FOR PROGRESSION", "TM01-22, SH01-16, PRIV01-12 KMS shred, JM01-12 LAW, SEC-OPS-01..10 ($49.1k 24/7; 322% minor), STEST-01..14", "Manual OWASP pentest, manual EAA audit & DPDP/COPPA/DSA counsel open", "COSTED_SAFETY_OPS"),
         ("15", "Technology selection and experiments", "research/15-technology-selection-experiments/", "ACCEPTED FOR PROGRESSION", "102 local host telemetry runs (-99.55% AOI, -ffp-contract=off, Buffer bypass, p95 vs max, R2 Zipf, WAL) + ADR-01..06", "Blocked: Go/Rust compilers, 4GB Android/WKWebView, WAN/GPU, EAA/legal", "MEASURED_LOCAL_SUBSET"),
-        ("16", "Engineering team and funding", "research/16-engineering-team-funding/", "ACCEPTED FOR PROGRESSION", "20-domain WBS (26-43.25 PM), RES-01..06 ($24.02k India vs $113.39k US), M1-20 $539.6k gap, DOWN-01..05, SISFS/SAFE", "0 hires, 0 investor calls; SISFS lag & B2B CAC payback unvalidated", "AUDITED_STAFFING_CASH"),
-        ("17", "MVP and product development", "research/17-mvp-product-development/", "ACCEPTED FOR PROGRESSION", "419/419 AP01-17 + exclusion audit, 11 slices x 5 profiles (CAND-00 -> CAND-05), 15 NFRs, MS-0..4, VPLAN-01..04", "0 production software built; 0 external outreach; Ofgem excl synced cleanly (`P19-AUD-01`)", "GATED_PRODUCT_PLAN"),
+        ("16", "Engineering team and funding", "research/16-engineering-team-funding/", "ACCEPTED FOR PROGRESSION", "20-domain WBS (26-43.25 PM), RES-00 ($144/mo) + RES-01..06 ($24.02k India vs $113.39k US), M1-20 $536.1k dedup ($665.7k $0-rev), RES-05==CF-STAGE-3, DOWN-00..05", "0 hires, 0 investor calls; SISFS lag & B2B CAC payback unvalidated", "AUDITED_STAFFING_CASH"),
+        ("17", "MVP and product development", "research/17-mvp-product-development/", "ACCEPTED FOR PROGRESSION", "419/419 AP01-17 (set-equal w/ P02/P07) + exclusion audit, 11 slices x 5 profiles (CAND-00 -> conditional CAND-05), 15 NFRs, MS-0..4, parallel VPLAN-01..04", "0 production software built; 0 external outreach; Ofgem excl synced cleanly (`P19-AUD-01`)", "GATED_PRODUCT_PLAN"),
         ("18", "Founder study", "research/18-founder-study/", "ACCEPTED FOR PROGRESSION", f"{ao_cnt}/15 A-O curriculum modules (02-07), 5 local labs (LAB-01..05), 30 checks/decisions, rubrics, glossary & zero fake progress", "15/15 areas in learning/progress-tracker.md strictly NOT STARTED; personal attempts open", "CURRICULUM_READY_ZERO_CREDIT"),
     ]
     cols = ["phase", "title", "directory", "status", "verified_scope_summary", "explicit_limitations_carried_forward", "dominant_epistemic_class"]
@@ -130,10 +130,11 @@ def compute_reconciled_economics(up: dict) -> list[dict]:
             cross_phase_conclusion=takeaway,
         )
 
-    s04_fcf_before_ts = float(p06["S04"]["free_cash_flow_monthly_usd"])
-    s04_sec_delta = float(p14["SEC-OPS-04"]["net_delta_vs_p06_p12_baseline_usd"])
-    s04_reconciled_fcf = round(s04_fcf_before_ts - s04_sec_delta, 2)  # -$4,686.62
+    s04_rev = float(p06["S04"]["recognized_rev_monthly_usd"])
+    s04_synced_burn = float(p16_cf["CF-STAGE-3-GROWTH"]["recurring_cash_burn_mo_usd"])  # Exact RES-05 == CF-STAGE-3 ($466,841.62)
+    s04_reconciled_fcf = float(p16_cf["CF-STAGE-3-GROWTH"]["net_monthly_cash_delta_usd"])  # Exact -$5,061.62/mo!
 
+    res00 = p16_res["RES-00-MINIMAL"]
     res01 = p16_res["RES-01"]
     res02 = p16_res["RES-02"]
     res03 = p16_res["RES-03"]
@@ -144,57 +145,79 @@ def compute_reconciled_economics(up: dict) -> list[dict]:
 
     return [
         make_row(
-            "P19-SCN-01-STAGE0", "Stage 0: Concierge Validation & Step-0 Device/CI Bench (RES-01)",
-            "0 orgs / 0 inst", 50, "Local Dev Hosts (~1-5 CCU)",
+            "P19-SCN-00-MINIMAL", "Stage 0 Floor: Founder-Only Existing-HW Prototype (RES-00-MINIMAL)",
+            "0 orgs / 0 inst", 10, "Local Personal Laptop/Phone",
+            0.0, 0.0, float(res00["monthly_cloud_tools_usd"]), float(res00["monthly_compliance_ins_secops_usd"]),
+            round(float(res00["total_monthly_gross_burn_usd"]) - float(res00["monthly_cloud_tools_usd"]) - float(res00["monthly_compliance_ins_secops_usd"]), 2),
+            -float(res00["total_monthly_gross_burn_usd"]),
+            f"${res00['total_12mo_zero_rev_cash_need_usd']}/yr ($0 setup on existing HW)",
+            "AUDITED_P16_MINIMAL_EXPLORATION (D0)",
+            "Lowest-cost exploration (~$143.75/mo): OSS local dev + consent discovery prep prior to $1.5k device lab or contractor spend",
+        ),
+        make_row(
+            "P19-SCN-01-STAGE0", "Stage 0: Concierge Validation & Step-0 Device/CI Bench (M1-4 · RES-01)",
+            "0 orgs / 0 inst", 50, "Local Hosts + $1.5k 4-Dev Bench",
             0.0, 0.0, float(res01["monthly_cloud_tools_usd"]), float(res01["monthly_compliance_ins_secops_usd"]),
             round(float(res01["total_monthly_gross_burn_usd"]) - float(res01["monthly_cloud_tools_usd"]) - float(res01["monthly_compliance_ins_secops_usd"]), 2),
             float(p16_cf["CF-STAGE-0-PROOF"]["net_monthly_cash_delta_usd"]),
-            f"${p16_cf['CF-STAGE-0-PROOF']['cumulative_cash_needed_over_stage_usd']} (Mo 1-4 incl. $3.5k setup)",
+            f"${p16_cf['CF-STAGE-0-PROOF']['cumulative_cash_needed_over_stage_usd']} (M1-4 incl. $3.5k setup)",
             "AUDITED_P16_STAGE_FLOOR (D0 Demand)",
-            "Cheapest empirical disproof gate (<$20.5k) on RES-01 ($800 legal + $3,152 payroll/GTM/cont); pre-launch SEC-OPS-01 ($3,025/mo) starts prior to Wave 1",
+            "Stage-0 substitutes $800/mo consent/legal instead of SEC-OPS-01 ($3,025); full $20,428 cap buys bench + Incorp once",
         ),
         make_row(
-            "P19-SCN-02-STAGE1-MVP", "Stage 1: Narrow Declarative Web Build (CAND-05 Core · RES-02 India · $0 Build Rev)",
+            "P19-SCN-02-STAGE1-MVP", "Stage 1: Narrow Declarative Web Build (CAND-05 · M5-12 · 5.5 FTE RES-02)",
             "0 paying beta orgs during 8-mo build", 50, "Staging Canary Only",
             0.0, 0.0, float(res02["monthly_cloud_tools_usd"]), float(res02["monthly_compliance_ins_secops_usd"]),
             round(float(res02["total_monthly_gross_burn_usd"]) - float(res02["monthly_cloud_tools_usd"]) - float(res02["monthly_compliance_ins_secops_usd"]), 2),
             float(p16_cf["CF-STAGE-1-MVP"]["net_monthly_cash_delta_usd"]),
-            f"${p16_cf['CF-STAGE-1-MVP']['cumulative_cash_needed_over_stage_usd']} (Mo 5-12 incl. $37.6k gates)",
+            f"${p16_cf['CF-STAGE-1-MVP']['cumulative_cash_needed_over_stage_usd']} (M5-12 dedup post-Stg0; $229.7k alone)",
             "AUDITED_P16_RES02 (4.31x cheaper than US RES-04)",
-            "Exact RES-02 burn ($850 tools + $2,450 AppSec/ins/CA + $20,715.61 payroll/GTM/cont) needs ~$230k vs $1.41M/yr under US BLS RES-04",
+            "Absorbs full SEC-OPS-01 ($1.61k AppSec + $1.85k counsel) + $400 CA; deducts Stage-0 $3.5k setup ($34.1k incremental CapEx)",
         ),
         make_row(
-            "P19-SCN-03-STAGE2-PILOT", "Stage 2: Closed Beta PS01 + LTI Pilot Cohort (Mo 13-20 · RES-03 + SEC-OPS-03)",
+            "P19-SCN-03-STAGE2-PILOT", "Stage 2: Closed Beta PS01 + LTI Pilot Cohort (M13-20 · RES-03 + SEC-OPS-03)",
             "25->120 B2B orgs; 2->8 LTI inst", 14500, "~200-500 peak CCU",
             float(p16_cf["CF-STAGE-2-PILOT"]["gross_receipts_gtv_mo_usd"]),
             float(p16_cf["CF-STAGE-2-PILOT"]["recognized_net_rev_mo_usd"]),
             float(res03["monthly_cloud_tools_usd"]), float(res03["monthly_compliance_ins_secops_usd"]),
             round(float(res03["total_monthly_gross_burn_usd"]) - float(res03["monthly_cloud_tools_usd"]) - float(res03["monthly_compliance_ins_secops_usd"]), 2),
             float(p16_cf["CF-STAGE-2-PILOT"]["net_monthly_cash_delta_usd"]),
-            f"${p16_cf['CF-STAGE-2-PILOT']['cumulative_cash_needed_over_stage_usd']} net gap ($539,642.96 cumul. M1-20)",
+            f"${p16_cf['CF-STAGE-2-PILOT']['cumulative_cash_needed_over_stage_usd']} gap ($536,143 w/ rev; $665,673 @ $0 rev)",
             "AUDITED_P16_P14_RECONCILED (D0 Pilot Target)",
-            "Proves a $500k pre-seed falls ~$40k short of M1-20 completion without DPIIT SISFS grant or annual B2B prepayments",
+            "Dedup M1-20 cash = $536,142.96 w/ pilot rev, OR $665,673.36 at $0 rev ($669,173.36 pre-dedup) -> exceeds $500k pre-seed",
         ),
         make_row(
-            "P19-SCN-04-S04-SEC04", "Growth Client-First Base C Reconciled (P06 S04 + P14 24/7 SEC-OPS-04 Cliff)",
+            "P19-SCN-04-S04-SEC04", "Growth Client-First Base C Synced (RES-05 == CF-STAGE-3 · M21-32)",
             "1,500 orgs; 45 inst", 250000, "1,500-3,500 est CCU (~1.1% active rooms)",
-            float(p06["S04"]["gtv_monthly_usd"]), float(p06["S04"]["recognized_rev_monthly_usd"]),
-            float(p06["S04"]["infra_cloud_monthly_usd"]), float(p14["SEC-OPS-04"]["p14_safety_gov_ops_total_usd"]),
-            round(float(p06["S04"]["recognized_rev_monthly_usd"]) - s04_reconciled_fcf - float(p06["S04"]["infra_cloud_monthly_usd"]) - float(p14["SEC-OPS-04"]["p14_safety_gov_ops_total_usd"]), 2),
-            s04_reconciled_fcf, "Requires >1,650 paying orgs to flip positive",
+            float(p06["S04"]["gtv_monthly_usd"]), s04_rev,
+            float(p06["S04"]["infra_cloud_monthly_usd"]),
+            round(float(p14["SEC-OPS-04"]["p14_safety_gov_ops_total_usd"]) + 375.0, 2),  # $49,110 SEC-OPS-04 + $375 Seed D&O
+            round(s04_synced_burn - float(p06["S04"]["infra_cloud_monthly_usd"]) - float(p14["SEC-OPS-04"]["p14_safety_gov_ops_total_usd"]) - 375.0, 2),
+            s04_reconciled_fcf, "Requires >~1,660 paying orgs to flip positive",
             "RECONCILED_P06_P14_P16_SOLVENCY_BOUND",
-            "Exact P06+P14 sync turns S04 +$11,834/mo FCF negative (-$4,687/mo) under 730 h/mo 24/7 moderation until >~1,650 orgs",
+            "Exact RES-05 == CF-STAGE-3 ($466,841.62 burn, -$5,061.62 FCF): deducts $2,125 EAA QA overlap & adds $375 Seed D&O cleanly",
         ),
         make_row(
-            "P19-SCN-05-S13-ARCH02", "Large Persistent World Client-Rendered D (P06 S13 + P10 ARCH-02/08 Infra Range)",
-            "8,000 orgs; 180 inst", 2000000, "SWL-1M 5,444.44 Little's CCU (~3.7k-10k rooms)",
+            "P19-SCN-05A-S13-2M-MAU", "Large Persistent World Client-Rendered D (`P06 S13 @ 2.0M MAU`, `~4.17x` SWL-1M)",
+            "8,000 orgs; 180 inst", 2000000, "Scaled ~4.17x SWL-1M (~22.7k mean CCU equ.)",
             float(p06["S13"]["gtv_monthly_usd"]), float(p06["S13"]["recognized_rev_monthly_usd"]),
             float(p06["S13"]["infra_cloud_monthly_usd"]), float(p06["S13"]["ts_support_monthly_usd"]),
             round(float(p06["S13"]["recognized_rev_monthly_usd"]) - float(p06["S13"]["free_cash_flow_monthly_usd"]) - float(p06["S13"]["infra_cloud_monthly_usd"]) - float(p06["S13"]["ts_support_monthly_usd"]), 2),
             round(float(p06["S13"]["free_cash_flow_monthly_usd"]), 2),
-            f"ARCH-02 ${p10_arch2['direct_infra_total_usd']}/mo vs ARCH-08 ${p10_arch8['direct_infra_total_usd']}/mo",
-            "HYPOTHETICAL_EQUIVALENT_D_SCALE",
-            "Client-rendered hibernated D achieves +$331.8k/mo FCF (S13 $228.7k T&S covers SEC-OPS-05 $217.1k w/ $13.8k buffer) once >=8k orgs & <5% GPU hold",
+            "P06 $138.8k/mo infra (~4.17x P10 SWL-1M ARCH-08..02 = $82k-$286k)",
+            "HYPOTHETICAL_EQUIVALENT_D_SCALE (2M MAU)",
+            "Pop-aligned to 2.0M MAU (~4.17x SWL-1M): client render + hibernation yields +$331.8k/mo FCF IF >=8k orgs & <5% GPU hold",
+        ),
+        make_row(
+            "P19-SCN-05B-SWL1M-480K-MAU", "Mid-Scale Backend Envelope (`P10 SWL-1M = 1M Reg / 480k MAU` Direct Cost)",
+            "8,000 orgs P10 env (~480k MAU)", 480000, "SWL-1M 5,444.44 Little's CCU (6,805.56 w/ 1.25x)",
+            0.0, float(p10_arch2["modeled_d0_rev_usd"]),
+            float(p10_arch2["direct_infra_total_usd"]), 49110.0,
+            float(p10_arch2["shared_sre_support_overhead_usd"]),
+            round(float(p10_arch2["modeled_d0_rev_usd"]) - float(p10_arch2["all_in_backend_cost_usd"]) - 49110.0, 2),
+            f"Direct ${p10_arch8['direct_infra_total_usd']}..${p10_arch2['direct_infra_total_usd']} (+$92k SRE) — Excl Co. G&A/S&M",
+            "MODELED_BACKEND_ONLY_TCO (480k MAU)",
+            "Separates 480k-MAU P10 backend TCO ($160.6k ARCH-02 all-in + SEC04 $49.1k) from full-company 2M-MAU P06 S13 P&L!",
         ),
         make_row(
             "P19-SCN-06-INDIA-PPP", "India Mobile-First PPP Tier (P06 S11: Rs 1,499 SMB + Rs 149/mo User @ Rs 85/$)",
@@ -252,9 +275,9 @@ def compute_conflicts_and_resolutions() -> list[dict]:
         ("CONF-05", "CDN Cache Hit Rate (`85%` Assumed vs `73.2%–84.9%` Simulated)", "Phase 10 modeled `85%` edge hit, whereas Phase 15 Zipf `a=1.05` runs missed `85%` on `4/5` repeats (`53.5%` on mutable URLs)", "MITIGATED_BY_R2_ARCH", "Default to immutable `SHA-256` URLs stored on **`Cloudflare R2` (`$0` origin egress `ADR-04`)**, neutralizing `+$175k–$298k/mo` S3 miss spikes", "Live Cloudflare PoP hit distribution unmeasured", "Stage `<$500` PoP canary (`EXP_B16`)"),
         ("CONF-06", "Network Telemetry Threshold (`p95` vs `p99/max` HoL Trap)", "Monitoring TCP `p95` missed `2–4.5%` drop cellular HoL freezes on `4/5` Phase 15 runs (`0.08ms p95` hiding `65.1ms max`)", "RESOLVED_POLICY_LOCK", "Mandated **`p99/max` tail alerting** + WebRTC UDP for transient motion separated from HTTPS/TCP checkout (`REQ-MVP-08`)", "Real carrier 4G RTT jitter untested", "Run Linux `tc/netem` + field test (`EXP_X03`)"),
         ("CONF-07", "Creator Sandbox Isolation (`V8 Heap` vs `Buffer.alloc`)", "Standard Node `worker_threads` heap caps (`24MB`) were bypassed completely by native C++ `Buffer.alloc(4MB)` until `169ms` timer kills", "RESOLVED_BY_DEFERRAL", "Excluded arbitrary user scripts from Day-1 MVP (`REQ-MVP-02`), permitting custom code ONLY later inside `Wasmtime` `MemoryLimiter` + Linux `cgroups` (`ADR-03`)", "Wasmtime host-call overhead unmeasured on CI", "Execute `STEST-01` under Linux cgroups"),
-        ("CONF-08", "Growth Solvency (`S04 +$11.83k` vs `-$4.69k` under `SEC-OPS-04`)", "Phase 06 `S04` showed `+$11,834/mo` FCF until Phase 14 priced `24/7` `730 h/mo` `SEC-OPS-04` (`$49.1k/mo`, `+$16.5k` delta)", "RESOLVED_SOLVENCY_THRESHOLD", "Recalculated growth FCF honestly to **`-$4,686.62/mo`** at `1,500` orgs -> shifted break-even threshold cleanly to **`>=1,650` paying orgs** (`PLT-GATE-3`)", "Assumed `4.0%/mo` B2B churn unvalidated (`A14`)", "Measure Day-90 cohort (`VPLAN-04`)"),
-        ("CONF-09", "Stage-1 Build Duration (`5-8 mo` vs `6-10 mo`) & Cumulative Cash (`$466k` vs `$539.6k`)", "Phase 16 initial text had `5–8 mo` + `$1.8k` build rev & overlapped `M11-18`; `26-43.25 PM` / `4.5` builders implied longer ramp", "RESOLVED_IN_P16_P17", "Repaired to **`6–10 mo` (`8-mo` mid)** at **`$0` build rev** + `$37.6k` setup + `$400/mo` CA -> `$20.4k + $229.7k + $289.5k = $539,642.96` (`M1-20`)", "Startup hiring churn & SISFS lag (`3-6 mo`)", "Lock grant/pre-seed BEFORE hiring Wave 1"),
-        ("CONF-10", "Stage-0 Pass Criteria (`<25%` vs `<20% / >=40%` & `5` Anchor Letters)", "Early `17/01` cited `<25%` halt while `VPLAN-01` used `<20% halt / >=40% pass` & `16` cited `5` anchor letters", "RESOLVED_IN_P17_P18", "Standardized everywhere: `>=5` initial anchor letters for PoC floor, then full `VPLAN-01` wave (`33-47` prospects): **`<20%` halt / `20-39%` iterate / `>=40%` Stage-1 advance**", "Qualitative conversion depends on non-leading discipline", "Founder mastery (`A35`) + Stage-0 trial"),
+        ("CONF-08", "Growth Solvency (`S04 +$11.83k` vs `-$5.06k` under `SEC-OPS-04` + `$375` D&O)", "Phase 06 `S04` showed `+$11,834/mo` FCF until Phase 14 priced `24/7` `SEC-OPS-04` (`$49.1k`) and Phase 16 showed a `$2,500` gap (`$2,125` EAA QA overlap + `$375` Seed D&O)", "RESOLVED_SOLVENCY_THRESHOLD", "Deducted `$2,125` EAA QA overlap in `RES-05` & added `$375` D&O cleanly to `CF-STAGE-3-GROWTH` (`$0.00` diff at `-$5,061.62/mo` FCF); break-even shifts cleanly to **`>=1,660` orgs**", "Assumed `4.0%/mo` B2B churn unvalidated (`A14`)", "Measure Day-90 cohort (`VPLAN-04`)"),
+        ("CONF-09", "Stage-1 Build Duration (`5-8 mo` vs `6-10 mo`), CapEx Dedup & Zero-Rev Cash", "Phase 16 initial text had `5–8 mo` + `$1.8k` build rev & overlapped `M11-18`; Stage 0 & 1 also double-counted `$3,500` Incorp+bench", "RESOLVED_IN_P16_P17_P20", "Synced **`M1-4 / M5-12 / M13-20 / M21-32`**, `$0` build rev, `$34.1k` dedup Stage-1 CapEx (`$226.2k` build; `$536.1k` M1-20 w/ rev; `$665.7k` @ `$0` rev vs `$669.2k` pre-dedup)", "Startup hiring churn & SISFS lag (`3-6 mo`)", "Lock Stage-1 cash BEFORE hiring Wave 1"),
+        ("CONF-10", "Stage-0 Pass Criteria (`<25%` vs `<20% / >=40%` & Parallel Discovery)", "Early `17/01` cited `<25%` halt & strict sequencing blocked interviews behind all `15` `A-O` modules (`~50h`)", "RESOLVED_IN_P17_P20", "Standardized `VPLAN-01` (`33-47` prospects + `>=5` anchor letters): `>=40%` advance / `20-39%` iterate once / `<20%` stop build & reassess/pivot (low-risk discovery runs in parallel w/ learning & `RES-00` once prep+consent+approval ready)", "Qualitative conversion depends on non-leading discipline", "Prep/consent + Stage-0 discovery"),
         ("CONF-11", "Web Renderer (`Babylon` vs `Three`) & Worker Runtime (`Go` vs `Rust/C++20`)", "Phase 15 C++20 beat Node (`1.26 ms` & `2.56 MB` vs `211.6 MB` max) yet lacked local Go/Rust compilers & real `4GB` Android VRAM telemetry", "OPEN_CONDITIONAL_GATES", "`ADR-01` (`Babylon` vs `Three`) & `ADR-02` (`Go` vs `Rust`) kept **explicitly UNDECIDED** until Step-0 physical Android & Linux CI benchmarks complete", "Premature lock risks mobile OOM or GC pause spikes", "Run Step-0 4-device + Linux CI bench (`MS-0`)"),
         ("CONF-12", "Phase 02 Case Count (`95` vs `105` DAX) & Study Progress (`0%` vs Curriculum Complete)", "Phase 02 initially added `95` cases (`Phase 04 +10 = 105`), and Phase 18 completed all `15` `A-O` modules without user attempts", "RESOLVED_PROVENANCE_LOCK", "Traced `95 -> 105 DAX` + exact `419` ISICs cleanly (`ap01_ap17_global_coverage.csv`) and locked `learning/progress-tracker.md` at `15/15 NOT STARTED`", "Curriculum utility unverified until founder completes attempts", "Founder completes `A-O` rubrics & `LAB-01..05`"),
     ]
@@ -333,10 +356,10 @@ def compute_conditional_decisions(up: dict) -> list[dict]:
         ("DEC-02-CLIENT-UI", "Client Delivery & Web Renderer", "Open Web/PWA (`CAD-01`) w/ mandatory `WCAG/EAA` 2D DOM parity & `<=22 MB` wire bundle", "`Babylon.js` vs `Three.js` for `<$145` `4GB` Android & Safari `WKWebView` Jetsam", "UNDECIDED_STEP0_GATE (`ADR-01`)", "Pick `Three.js` or pure `2D` HTML-first if Babylon crashes `>20%` of `4GB` devices (`MS-0` bench)"),
         ("DEC-03-BACKEND", "Stateful Simulation & Storage", "Single-Region Modular ACID `Postgres` + `Cloudflare R2` (`$0` egress) + `Wasmtime` deferred", "`Go` vs `Rust/C++20` hot worker runtime (`ADR-02`) & `CF SFU` vs `LiveKit` (`ADR-05` >`$3k/mo`)", "UNDECIDED_CI_GATE (`ADR-02/05`)", "Lock `Go` if Linux CI hits `<3 ms` p95 & `<25 MB`/worker; escalate to `Rust` ONLY on GC >15 ms"),
         ("DEC-04-PROPERTY", "Virtual Space Rights Model", "Non-speculative `5-layer` contractual license (`L1-L4`), cold hibernation & `.glb+CSV` safe exit", "Blockchain / NFT speculative land minting (`-89%/-95%` crashes)", "REJECTED_PRE_PMF (`P09/17`)", "N/A — blockchain optional research question only, never core property dependency"),
-        ("DEC-05-PAYMENTS", "Checkout & Institutional Settlement", "Merchant-Direct own-acquirer (`PS01` `$0` custody) + `LTI 1.3 SSO` (`PS07`)", "Pooled physical retail MoR escrow (`S09/RWI-02`) & third-party Connect splits (`CAND-07`)", "CONDITIONAL_PS01_GATE (`ADR-06`)", "Enable Stripe Connect / Razorpay Route (`PS03/05`) ONLY post-signed IN `§194-O`/RBI counsel memo"),
-        ("DEC-06-FIRST-SLICE", "Entry MVP Product Sequencing", f"1st: `{c00['candidate_id']}` Stage-0 (`#1` B/D) -> 2nd: `{c05['candidate_id']}` (`#1` A/C/E, `149` ISIC)", f"Cut single vertical (`CAND-01`/`03` or `CAND-02`) if sibling stalls; `{c10['candidate_id']}` `#11/11` rejected Day-1", "CONDITIONAL_TWO_STEP_GATE", "Halt build (`$0` Stage 1) if `VPLAN-01 <20%` pilots or `>=60%` 2D resolution"),
-        ("DEC-07-TEAM-CASH", "Staffing Footprint & Cash Envelope", "India-anchored lean core (`RES-02 $24.02k/mo`, `8-mo` `$229.7k`) + `$20.4k` Step-0 (`$539.6k` M1-20)", "US BLS Seed (`RES-04 $113.4k/mo`) & Dual Native Apps (`DOWN-05 $1.18M/yr`)", "CONDITIONAL_ON_FUNDING_AND_STAGE0", "Pause Wave 1 hiring completely if `$250k-$326k` Stage 1 cash (`SISFS`/SAFE) is uncommitted"),
-        ("DEC-08-SAFETY", "Audience, Minor Access & Pre-Launch Audits", "Strict Adult B2B (`PS01`) + Verified School `LTI 1.3 SSO` (`0` tracking) (`SEC-OPS-01..03`)", "Open anonymous minor social lobbies (`SEC-OPS-08` `322%` rev wipeout)", "HARD_BLOCKED_UNTIL_GATES", "Requires OWASP pentest (`$6.5k`), Manual NVDA EAA (`$5.5k`), & written IN/US/EU counsel (`$14k`)"),
+        ("DEC-05-PAYMENTS", "Checkout & Institutional Settlement", "Conditional Merchant-Direct own-acquirer (`PS01` `$0` custody) + `LTI 1.3 SSO` (`PS07`)", "Pooled physical retail MoR escrow (`S09/RWI-02`) & third-party Connect splits (`CAND-07`)", "CONDITIONAL_PS01_GATE (`ADR-06`)", "Enable `PS01` or Connect splits (`PS03/05`) strictly conditional on unit economics & signed IN `§194-O`/RBI/US/EU counsel memos"),
+        ("DEC-06-FIRST-SLICE", "Entry MVP Product Sequencing", f"1st: `{c00['candidate_id']}` Stage-0 (`#1` B/D) -> 2nd: Conditional `{c05['candidate_id']}` (`#1` A/C/E, `149` ISIC w/ single-vertical alternatives preserved)", f"`{c10['candidate_id']}` (`#11/11` Day-1 MVP) deferred to long-term vision; `CAND-01/02/03` remain ready single-vertical pivots", "CONDITIONAL_TWO_STEP_GATE", "Stop build (`$0` Stage 1) & reassess/pivot to 2D or winning vertical if `VPLAN-01 <20%` pilots or `>=60%` 2D resolution"),
+        ("DEC-07-TEAM-CASH", "Staffing Footprint & Cash Envelope", "Parallel `RES-00` (`$144/mo` existing HW) -> Stage-0 (`RES-01` `$20.4k`, `M1-4`) -> India-anchored `5.5 FTE` `RES-02` (`$226.2k` dedup build, `M5-12` -> `$536.1k` M1-20; `$665.7k` @ `$0` rev)", "US BLS Seed (`RES-04 $113.4k/mo`) & Dual Native Apps (`DOWN-05 $1.18M/yr`)", "CONDITIONAL_ON_FUNDING_AND_STAGE0", "Do NOT commit Wave 1 payroll until Stage-1 cash (`SISFS`/SAFE) + Step-0 hardware/CI + `VPLAN-01` clear cleanly"),
+        ("DEC-08-SAFETY", "Audience, Minor Access & Pre-Launch Audits", "Strict Adult B2B (`PS01`) + Verified School `LTI 1.3 SSO` (`0` tracking) w/ hypothetical modeled `SEC-OPS-01..03` bounds", "Open anonymous minor social lobbies under modeled `SEC-OPS-08` shock scenarios", "HARD_BLOCKED_UNTIL_GATES", "Requires OWASP pentest (`$6.5k`), Manual NVDA EAA (`$5.5k`), & written IN/US/EU counsel (`$14k`)"),
     ]
     cols = ["decision_id", "domain", "conditional_baseline_or_path", "rejected_or_undecided_alternative", "status", "explicit_reversal_or_unlock_rule"]
     return [dict(zip(cols, r)) for r in rows]
@@ -347,12 +370,12 @@ def compute_conditional_decisions(up: dict) -> list[dict]:
 # ==============================================================================
 def compute_validation_roadmap() -> list[dict]:
     rows = [
-        ("VAL-01-FOUNDER-STUDY", "Prior to Any Outreach or Spending", "Research + Founder (`A35`)", "0 (`Self-Study ~50h` + Local `LAB-01..05`)", "Write independent A-O answers, diagrams, `0/1/2` rubric defenses & second-case reviews inside `learning/progress-tracker.md`", "Zero progress awarded automatically; founder skips Stage-0 gate if unstudied"),
-        ("VAL-02-STEP0-BENCH", "Months 1-2 (`MS-0`, Pre-Hire)", "Founder / Systems + QA (~`$1.5k` Bench + `<$500` Canary)", "Physical `4GB` Android, Safari `WKWebView`, Smart TV + Linux CI `Go/Rust` + PoP/TURN Canary", "Pass `>=30 FPS / <220 MB RAM` on `<=22 MB` wire (`EXP_G01/X11`) & Linux CI `world_hash` `Go vs Rust` benchmark (`ADR-01/02`)", "If >20% `4GB` Android thermal crash -> lock pure `2D` HTML + light `Three.js`"),
-        ("VAL-03-STAGE0-CONCIERGE", "Months 1-4 (`PLT-GATE-0`, `$20.4k` RES-01)", "Founder (`VPLAN-01`, Zero Software Build)", "Ethics Consent + Non-Leading Interviews (`15-20` retail, `10-15` AEC, `8-12` faculty)", "`>=5` signed anchor pilot letters at PoC + `>=40%` scheduling genuine glTF Concierge pilots (`D6`)", "`<20%` commit OR `>=60%` 2D resolution = HALT software engineering permanently!"),
-        ("VAL-04-BUILD-USABILITY", "Months 5-11 (`MS-1..MS-2`, `$229.7k` RES-02)", "5.5 FTE India Lean Core (`CAND-05` Core)", "`EXP_E01/EXP-10` Cognitive Pretest (`n=5-8`) -> Usability (`n=15-20`) + `15` A11y/Android", "`>=75%` SMEs publish room `<30m`; `0` WCAG trap failures; `<5%` Android LMK crash", "`>30%` wizard abandonment -> simplify presets cleanly before beta"),
-        ("VAL-05-STATUTORY-GATES", "Month 12 (`MS-3` Hard Pre-Beta Lock)", "Accredited External Legal (`$14k`), OWASP (`$6.5k`), EAA (`$5.5k`)", "Signed Legal Memos (`LGATE-01..04`) + Manual `NVDA/VoiceOver` (`STEST-10`) + `STEST-01..07/13/14`", "`0` critical pentest flaws, signed `§194-O`/RBI/`DPDP`/COPPA/DSA memos & WAL PITR verify", "Any unresolved statutory block locks live commerce / `<18` access unconditionally"),
-        ("VAL-06-CLOSED-BETA-D8", "Months 13-20 (`MS-4 / PLT-GATE-2`, `$289.5k` Net Gap)", "7.0 FTE Pilot Pod + `SEC-OPS-02/03`", "Randomized `n>=400/arm` (`VPLAN-03`) & Live `25->120` Paid Orgs + `2-8` LTI (`VPLAN-04`)", "Positive net merchant kept-order lift post-SKU cost (`D7->D8`), churn `<=5.5%/mo`, `<=15%` voice+CDN", "`>40%` Day-60 churn (`EXP_H09`) or one stalling vertical -> isolate winner immediately"),
+        ("VAL-01-FOUNDER-STUDY", "Parallel Across Stage 0 (`Does NOT block low-risk interviews`)", "Founder (`A35`, Self-Paced `~50h` + Local `LAB-01..05`)", "Non-leading behavioral interview prep runs first; full `15`-module `A-O` completion runs alongside Stage 0 before hiring/build", "Write independent A-O answers, diagrams, `0/1/2` rubric defenses & second-case reviews in `learning/progress-tracker.md` before `PLT-GATE-1`", "Zero progress awarded automatically; complete prior to committing Wave 1 build payroll"),
+        ("VAL-02-LOW-RISK-DISCOVERY", "Months 1-4 Parallel Track (`RES-00` $144/mo -> `RES-01` Floor)", "Founder (`VPLAN-01`, Zero Build, Pre-Hardware Bench)", "Structured interviews (`15-20` retail, `10-15` AEC, `8-12` faculty) w/ interview prep, `AoIR/DPDP` consent & founder approval (`>=5` anchor letters floor)", "`>=40%` verified pain/spend & scheduled manual glTF Concierge trial (`D6`)", "`<20%` commit OR `>=60%` 2D resolution = stop MVP build & reassess/pivot (`20-39%` = iterate wedge once)"),
+        ("VAL-03-DEVICE-AND-CI-BENCH", "Months 1-4 Parallel Track (`MS-0`, `~$1.5k` Bench + `<$500` CI)", "Founder / Systems + QA (Triggered after minimal `RES-00` local probe)", "Physical `4GB` Android, Safari `WKWebView`, Smart TV + Linux CI `Go/Rust` + PoP/TURN Canary (`ADR-01/02`)", "Pass `>=30 FPS / <220 MB RAM` on `<=22 MB` wire (`EXP_G01/X11`) & Linux CI `Go vs Rust` benchmark parity", "If `>20%` `4GB` Android thermal crash -> lock pure `2D` HTML + lightweight `Three.js`"),
+        ("VAL-04-BUILD-USABILITY", "Months 5-12 (`MS-1..MS-2`, `$226.2k` Dedup `RES-02`)", "5.5 Total FTE India Core (`CAND-05` Conditional Build)", "`EXP_E01/EXP-10` Cognitive Pretest (`n=5-8`) -> Usability (`n=15-20`) + `15` A11y/Android testers", "`>=75%` SMEs publish room `<30m`; `0` WCAG trap failures; `<5%` Android LMK crash", "`>30%` wizard abandonment -> simplify templates cleanly or isolate winning vertical before beta"),
+        ("VAL-05-STATUTORY-GATES", "Month 12 (`MS-3` Hard Pre-Beta Lock · `$26k` Audit)", "Accredited External Legal (`$14k`), OWASP (`$6.5k`), EAA (`$5.5k`)", "Signed Legal Memos (`LGATE-01..04`) + Manual `NVDA/VoiceOver` (`STEST-10`) + `STEST-01..07/13/14`", "`0` critical pentest flaws, signed `§194-O`/RBI/`DPDP`/COPPA/DSA memos & WAL PITR verify", "Any unresolved statutory block locks live commerce / `<18` access behind 2D parity unconditionally"),
+        ("VAL-06-CLOSED-BETA-D8", "Months 13-20 (`MS-4 / PLT-GATE-2`, `$289.5k` Gap w/ Rev)", "7.0 Eff. FTE Pilot Pod + `SEC-OPS-02/03`", "Randomized `n>=400/arm` (`VPLAN-03`) & Live `25->120` Paid Orgs + `2-8` LTI (`VPLAN-04`)", "Positive net merchant kept-order lift post-SKU cost (`D7->D8`), churn `<=5.5%/mo`, `<=15%` voice+CDN", "`>40%` Day-60 churn (`EXP_H09`) or one stalling vertical -> isolate winner immediately"),
     ]
     cols = ["validation_step_id", "window_and_budget_gate", "owner_and_participants", "instruments_or_auditors", "passing_evidence_threshold", "hard_stop_or_pivot_rule"]
     return [dict(zip(cols, r)) for r in rows]

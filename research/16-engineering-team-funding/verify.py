@@ -114,19 +114,20 @@ p06_s04_fcf = float(up["p06"]["S04"]["free_cash_flow_monthly_usd"])
 p14_sec04_delta = float(up["p14"]["SEC-OPS-04"]["net_delta_vs_p06_p12_baseline_usd"])
 cf_map = {r["flow_id"]: r for r in cf}
 res_map = {r["scenario_id"]: r for r in res}
-expected_s04_reconciled_net = round(p06_s04_fcf - p14_sec04_delta, 2)
+expected_s04_reconciled_net = round(p06_s04_fcf - p14_sec04_delta - m.SEED_INSURANCE_MO_USD, 2)
 domain_ok = (
     len(audit) == 4
     and len(wbs) == 20
     and len(roles) == 10
-    and len(res) == 6
-    and len(cf) == 9
+    and len(res) == 7
+    and len(cf) == 10
     and len(fnd) == 6
     and len(rsk) == 5
+    and abs(res_map["RES-05"]["total_monthly_gross_burn_usd"] - cf_map["CF-STAGE-3-GROWTH"]["recurring_cash_burn_mo_usd"]) < 0.01
     and abs(cf_map["CF-STAGE-3-GROWTH"]["net_monthly_cash_delta_usd"] - expected_s04_reconciled_net) < 0.05
     and res_map["RES-04"]["total_12mo_zero_rev_cash_need_usd"] > 4.0 * res_map["RES-02"]["total_12mo_zero_rev_cash_need_usd"]
 )
-record("domain_and_math_reconcile", domain_ok, f"20 WBS, 10 roles, 6 scenarios, 9 cashflow/downside, 6 funding, 5 risk/gates; S04+SEC-OPS-04={expected_s04_reconciled_net} & US vs India 4.5x ratio verified")
+record("domain_and_math_reconcile", domain_ok, f"20 WBS, 10 roles, 7 scenarios, 10 cashflow/downside, 6 funding, 5 risk/gates; RES-05==CF-STAGE-3={cf_map['CF-STAGE-3-GROWTH']['recurring_cash_burn_mo_usd']} (net={expected_s04_reconciled_net}) & US vs India ratio verified")
 
 # 5. Consolidated reports & Mermaid diagrams
 req_mds = [

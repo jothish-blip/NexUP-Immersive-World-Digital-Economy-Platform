@@ -82,8 +82,8 @@ def compute_audit_reconciliation(up: dict) -> list[dict]:
             audit_id="P17-AUD-02",
             scope="Omitted Engineer Workstations, Recruiting & India CA Compliance Retainer",
             prior_claim="RES-02 one_time_setup originally included only $1.5k test bench (excluding dev laptops) and missed ongoing India Pvt Ltd CA/GST/ROC retainer",
-            corrected_reconciliation=f"Added $6,300 workstations + $1,800 recruiting ($37,600 RES-02 setup) + $400/mo statutory CA retainer (RES-02 burn ${res02['total_monthly_gross_burn_usd']}/mo)",
-            effect_on_phase17="Phase 17 Step-0 & Stage-1 pilot cash reserves use audited $20,428 Stage-0 + $229,725 Stage-1 = $250,153 true floor before Stage 2",
+            corrected_reconciliation=f"Added $6,300 workstations (4.5 hired FTE) + $1,800 recruiting ($37,600 standalone / $34,100 incremental post-Stage-0) + $400/mo statutory CA retainer (RES-02 burn ${res02['total_monthly_gross_burn_usd']}/mo)",
+            effect_on_phase17=f"Phase 17 Step-0 & Stage-1 pilot cash reserves use audited $20,428 Stage-0 + ${cf1['cumulative_cash_needed_over_stage_usd']} incremental Stage-1 ($246,653 combined pre-Stage-2)",
         ),
         dict(
             audit_id="P17-AUD-03",
@@ -130,7 +130,7 @@ CANDIDATE_SPECS = [
         external_demand_grade="N/A — Stage-0 Falsification Control (0 D6 NexUP until run)",
         effort_pm="0.5 - 2.0 PM (Stage 0 Founder RES-01 @ $4,232/mo)",
         explicit_non_goals="No user auth DB, no automated billing webhooks, no NexHousing editor, no scale hosting",
-        reversal_condition="Mandatory Gate: <20% pilot commitment or >=60% 2D resolution = HALT software build; 20-39% = narrow/iterate Concierge scope; >=40% w/ Step-0 lab clearance = advance to PLT-GATE-1",
+        reversal_condition="Mandatory Gate: <20% pilot commitment or >=60% 2D resolution = STOP commercial build & pivot/reassess (20-39% = narrow/iterate Concierge scope once; >=40% + Step-0 lab = advance to PLT-GATE-1)",
         ev=3.4, ue=4.8, ef=5.0, lx=1.5, lg=5.0,
         status="MANDATORY_PREREQUISITE_GATE_0",
     ),
@@ -462,19 +462,19 @@ def compute_milestones_and_approvals() -> list[dict]:
     return [
         dict(
             milestone_id="MS-0-STEP0-PROBES",
-            stage_window="Months 1-4 (`PLT-GATE-0`, RES-01 `$20.4k`)",
-            mapped_wbs_and_adr="WBS-08, WBS-10, WBS-11, WBS-15; `ADR-01` (Babylon vs Three) & `ADR-02` (Go vs Rust)",
-            target_environment="Local Docker Compose + Linux CI (`world_hash 1030e5aeeb472643`) + 4-device physical bench (`~$1.5k`)",
-            local_prototype_possible="YES: glTF/KTX2 asset budgets, Go vs Rust sim port, Wasm/cgroups tests, local WebGL/2D toggle mockup",
-            requires_separate_approval="FOUNDER AUTHORIZATION + HUMAN ETHICS/CONSENT: Recruiting & compensating `33-47` org interviewees (`VPLAN-01`), hardware bench spend (`$1.5k`)"
+            stage_window="Months 1-4 (`PLT-GATE-0`, `RES-00` $144/mo -> `RES-01` `$20.4k`)",
+            mapped_wbs_and_adr="Parallel: Safe discovery prep/interviews (`VPLAN-01`), local `RES-00` tech exploration, study modules (`A-O`), then physical bench (`WBS-08/10/11/15` `ADR-01/02`)",
+            target_environment="Existing laptop/phone (`RES-00`) for initial discovery + local OSS code; then ~$1.5k 4-device physical bench + Linux CI (`ADR-01/02`)",
+            local_prototype_possible="YES: `glTF/KTX2` budgets, `world_hash`, local WebGL/2D toggle mockup & interview prep (parallel to study, zero hardware purchase needed initially)",
+            requires_separate_approval="SEPARATED APPROVALS: (1) Written consent + Founder sign-off for low-risk discovery interviews; (2) ~$1.5k lab bench spend before commercial device commitments"
         ),
         dict(
             milestone_id="MS-1-CORE-FOUNDATION",
-            stage_window="Months 5-8 (`PLT-GATE-1` Half 1, RES-02)",
+            stage_window="Months 5-8 (`PLT-GATE-1` Half 1, `RES-02` 5.5 FTE)",
             mapped_wbs_and_adr="WBS-03, WBS-04, WBS-05, WBS-07, WBS-09, WBS-19; `ADR-04` (PG+R2) & `ADR-06` (`PS01`/`PS07`)",
             target_environment="Single-region OCI Mumbai Compose dev + PostgreSQL RLS + Cloudflare R2 + Stripe/Razorpay test sandboxes",
             local_prototype_possible="YES: Declarative Layer 1-4 RLS schema, double-entry `Debits==Credits` ledger, HMAC replay & LTI 1.3 localhost sandbox",
-            requires_separate_approval="FOUNDER BUDGET RELEASE (`$229.7k` total Stage-1) + WAVE 1 HIRING + IN/US/EU COUNSEL ENGAGEMENT (`$14k` memos)"
+            requires_separate_approval="FOUNDER BUDGET RELEASE (`$226,224.88` incremental Stage-1 post-Stage-0; `$229,724.88` standalone) + WAVE 1 HIRING + IN/US/EU COUNSEL ENGAGEMENT (`$14k` memos)"
         ),
         dict(
             milestone_id="MS-2-DECL-ENGINE-UI",
@@ -510,13 +510,13 @@ def compute_validation_plan() -> list[dict]:
     return [
         dict(
             val_plan_id="VPLAN-01-STAGE0-CONCIERGE",
-            method="Structured Problem Discovery + Wizard-of-Oz Concierge Pilot (Non-Build)",
-            target_sample="15-20 B2B merchants (AP13/14) + 10-15 AEC engineers (AP01/02) + 8-12 university faculty (AP05)",
+            method="Structured Low-Risk Discovery + Optional Concierge Pilot (Parallel to Learning / Pre-Bench Spend)",
+            target_sample="33-47 prospects (`15-20` B2B merchants AP13/14 + `10-15` AEC engineers AP01/02 + `8-12` faculty AP05); PoC floor >=5 initial letters",
             upstream_exp_anchor="Phase 04 Remote Interview Guide + EXP-05 (C vs D)",
-            consent_ethics_and_privacy="Plain-language written consent (`P17_ETHICS_AOIR`/`P17_INDIA_DPDP_CONSENT`); non-contingent fixed honoraria even if concept rejected; zero behavioral stealth tracking",
-            primary_measurement="Verified historical problem spend/return rate (D3/D4) + % agreeing to run an actual manual guided asset/room pilot (`D6`)",
-            pass_threshold=">=40% demonstrate verified current pain/spend & agree to concrete pilot schedule with actual catalog/lab syllabus",
-            stop_pivot_trigger="<20% pilot commitment OR >=60% confirm static 2D photos/PDFs solve task -> halt software build (20-39% = narrow/iterate Concierge scope once before halting)",
+            consent_ethics_and_privacy="Plain-language written consent (`P17_ETHICS_AOIR`/`P17_INDIA_DPDP_CONSENT`) + interview-guide prep & founder authorization (does NOT require finishing all 15 `A-O` study modules or `$1.5k` hardware bench first); non-contingent fixed honoraria",
+            primary_measurement="Verified historical problem spend/return rate (D3/D4) + % scheduling manual glTF/Concierge trial (`D6`)",
+            pass_threshold=">=40% demonstrate verified pain/spend & schedule concrete pilot with real catalog/syllabus (alongside >=5 initial anchor letters)",
+            stop_pivot_trigger="<20% pilot commitment OR >=60% confirm static 2D photos/PDFs solve task -> stop MVP build & pivot/reassess (`2D` tools, narrow alternate segment, or shelve; 20-39% = narrow/iterate Concierge once & re-evaluate)",
         ),
         dict(
             val_plan_id="VPLAN-02-COGNITIVE-AND-USABILITY",
@@ -565,17 +565,17 @@ def compute_pilot_budget_and_gates(up: dict) -> list[dict]:
     return [
         dict(
             gate_id="PLT-GATE-0-NO-BUILD",
-            phase_or_stage="Stage 0: Ethical Concierge & Step-0 Lab (Months 1-4)",
-            cash_budget_anchor=f"${cf0['cumulative_cash_needed_over_stage_usd']} total ($3,500 setup/lab + $4,232/mo RES-01)",
-            safety_and_ops_scope=f"SEC-OPS-01 (${sec01['p14_safety_gov_ops_total_usd']}/mo readiness; 0 public traffic; 0 unverified minors)",
-            required_evidence_to_advance=">=40% Concierge pilot commitment (`VPLAN-01`) + Step-0 4GB Android / Go-vs-Rust CI telemetry resolved + $250k-$326k Stage 1 capital",
-            hard_stop_or_pivot_rule="If Step-0 device fails >20% thermal crash or <20% buyer commitment, DO NOT hire Wave 1 team — pivot to 2D tools or halt",
+            phase_or_stage="Stage 0: Parallel Discovery, Minimal Prototype & Step-0 Lab (Months 1-4)",
+            cash_budget_anchor=f"${cf0['cumulative_cash_needed_over_stage_usd']} ceiling ($3,500 Incorp/bench + $4,232/mo RES-01; low-risk interviews & local tests start on existing HW $144/mo RES-00)",
+            safety_and_ops_scope=f"Stage-0 substitutes $800/mo consent/privacy legal (vs $3,025/mo SEC-OPS-01 `{sec01['p14_safety_gov_ops_total_usd']}` full pre-launch AppSec; 0 public traffic; 0 unverified minors)",
+            required_evidence_to_advance=">=40% Concierge pilot commitment (`VPLAN-01` across 33-47 interviews; >=5 anchor letters) + Step-0 4GB Android / Go-vs-Rust CI resolved + $226.2k-$325.8k Stage-1 capital",
+            hard_stop_or_pivot_rule="If Step-0 device fails >20% thermal crash or <20% buyer commitment, stop commercial MVP build — pivot to 2D tools, reassess narrow alternative, or shelve (never force sunk-cost build)",
         ),
         dict(
             gate_id="PLT-GATE-1-NARROW-BUILD",
-            phase_or_stage="Stage 1: Narrow Declarative Web MVP Build (`CAND-05` Core, 6-10 mo; 8-mo midpoint)",
-            cash_budget_anchor=f"${cf1['cumulative_cash_needed_over_stage_usd']} total ($37,600 workstations/gates + $24,015.61/mo RES-02 @ $0 build rev)",
-            safety_and_ops_scope=f"External OWASP pentest ($6.5k) + manual EAA NVDA/VoiceOver ($5.5k) + IN/US/EU counsel memos ($14k) + STEST-01..07/14 automated CI",
+            phase_or_stage="Stage 1: Narrow Declarative Web MVP Build (`CAND-05` Core, Months 5-12 = 8-mo mid, 5.5 Total FTE)",
+            cash_budget_anchor=f"${cf1['cumulative_cash_needed_over_stage_usd']} incremental post-Stage-0 ($34,100 dedup CapEx + $24,015.61/mo RES-02 @ $0 build rev; $229,724.88 if standalone w/o Stage 0)",
+            safety_and_ops_scope="External OWASP pentest ($6.5k) + manual EAA NVDA/VoiceOver ($5.5k) + IN/US/EU counsel memos ($14k) + STEST-01..07/14 CI (0.5x ROLE-06 + $1,850 counsel absorb SEC-OPS-01 cleanly)",
             required_evidence_to_advance="Zero critical pentest flaws, manual WCAG AA EAA sign-off, signed IN §194-O/RBI/DPDP memos, `EXP-10` <30m usability pass (`VPLAN-02`)",
             hard_stop_or_pivot_rule="Any blocking statutory counsel flag or unresolved 4GB Android OOM/WebGPU crash locks deployment cleanly behind feature flag/2D parity",
         ),

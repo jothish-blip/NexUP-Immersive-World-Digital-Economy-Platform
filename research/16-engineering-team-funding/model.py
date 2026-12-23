@@ -223,63 +223,79 @@ def compute_resource_scenarios(roles_list: list[dict], up: dict) -> list[dict]:
     us_r5 = rmap["ROLE-05"]["us_bls_loaded_monthly_usd"]
     us_r6 = rmap["ROLE-06"]["us_bls_loaded_monthly_usd"]
 
-    sec02 = float(up["p14"]["SEC-OPS-02"]["p14_safety_gov_ops_total_usd"])
+    s02 = float(up["p14"]["SEC-OPS-02"]["p14_safety_gov_ops_total_usd"])
     sec03 = float(up["p14"]["SEC-OPS-03"]["p14_safety_gov_ops_total_usd"])
     sec04 = float(up["p14"]["SEC-OPS-04"]["p14_safety_gov_ops_total_usd"])
+    p12_eaa_s04 = float(up["p14"]["SEC-OPS-04"]["p12_eaa_qa_share_in_qa_usd"])
     s04_rev = float(up["p06"]["S04"]["recognized_rev_monthly_usd"])
     s04_fcf = float(up["p06"]["S04"]["free_cash_flow_monthly_usd"])
     sec04_delta = float(up["p14"]["SEC-OPS-04"]["net_delta_vs_p06_p12_baseline_usd"])
 
     specs = [
         dict(
-            scenario_id="RES-01",
-            scenario_name="Bootstrapped Solo Founder + Micro-Contractors (Proof Only)",
-            team_composition="1 Founder ($0 cash draw) + fractional 3D template/UI contract bundle (~$2,200/mo)",
+            scenario_id="RES-00-MINIMAL",
+            scenario_name="Founder-Only Existing-Hardware Minimal Exploration Prototype",
+            team_composition="1.0 FTE Founder ($0 cash draw) using existing laptop/phone + free OSS tools (no paid contractors/hubs)",
             fte_headcount=1.0,
-            one_time_setup_usd=INCORP_IN_DELAWARE_USD + FOUR_DEVICE_LAB_USD,  # $3,500
+            one_time_setup_usd=0.0,  # Existing personal computer/phone; optional $1.5k bench deferred cleanly to device test stage
+            monthly_payroll_and_contract_usd=0.0,
+            monthly_cloud_tools_usd=50.0,  # Domain + minimal static/sandbox edge hosting only
+            monthly_insurance_legal_secops_usd=25.0,  # Consent form / privacy notice templates only ($0 multi-tenant SaaS)
+            monthly_sm_gtm_usd=50.0,  # Local discovery call / transport micro-spend
+            contingency_15pct_usd=18.75,
+            reconciled_upstream_anchor="Zero-Build Safe Desk/Local Prototype Floor (Pre-Hardware Bench & Pre-Incorporation)",
+            calendar_to_mvp_months="Non-commercial research prototype & initial safe discovery interviews only",
+            viability_verdict="MINIMUM SAFE EXPLORATION ENVELOPE: ~$143.75/mo ($1,725/yr @ $0 rev) using existing laptop/phone; preserves personal runway prior to paid vendor/hardware commitments",
+        ),
+        dict(
+            scenario_id="RES-01",
+            scenario_name="Bootstrapped Solo Founder + Micro-Contractors (Proof & Lab Bench)",
+            team_composition="1.0 Founder ($0 cash draw) + fractional 3D template/UI contract bundle (~$2,200/mo)",
+            fte_headcount=1.0,
+            one_time_setup_usd=INCORP_IN_DELAWARE_USD + FOUR_DEVICE_LAB_USD,  # $3,500 ($2k Incorp + $1.5k 4-device bench)
             monthly_payroll_and_contract_usd=2200.0,
             monthly_cloud_tools_usd=280.0,
-            monthly_insurance_legal_secops_usd=PRE_SEED_INSURANCE_MO_USD + 600.0,  # $800/mo fractional legal/domain/tax
+            monthly_insurance_legal_secops_usd=PRE_SEED_INSURANCE_MO_USD + 600.0,  # Replaces full SEC-OPS-01 ($3,025) w/ $800 consent/ins pre-SaaS
             monthly_sm_gtm_usd=400.0,
             contingency_15pct_usd=round((2200 + 280 + 800 + 400) * 0.15, 2),
-            reconciled_upstream_anchor="Pre-S01 Validation (Zero Commercial Traffic / Zero External Safety Plazas)",
+            reconciled_upstream_anchor="Stage 0 Concierge ($800/mo legal/ins replaces SEC-OPS-01 $3,025 during $0 public SaaS)",
             calendar_to_mvp_months="9-14 mo (Prototype / D6 pilot only; NOT commercial multi-tenant launch)",
-            viability_verdict="FEASIBLE FOR PROOF ONLY: ~$3.8k/mo cash burn; CANNOT fund $26k external pentest/EAA/counsel release gates cleanly without grant or angel pre-seed",
+            viability_verdict="FEASIBLE FOR PROOF + BENCH ONLY: $4,232/mo burn + $3.5k setup; CANNOT fund $26k external pentest/EAA/counsel release gates cleanly without grant or angel pre-seed",
         ),
         dict(
             scenario_id="RES-02",
             scenario_name="Lean India-Anchored Multidisciplinary Squad (Narrow Web MVP Core)",
-            team_composition="1 Founder ($1.8k draw) + ROLE-02 + ROLE-03 + ROLE-04 + ROLE-05 + 0.5x ROLE-06",
+            team_composition="5.5 Total FTE = 1.0 Founder ($1.8k draw) + 4.0 FTE (ROLE-02..05) + 0.5x ROLE-06 AppSec (4.5 hired)",
             fte_headcount=5.5,
-            one_time_setup_usd=INCORP_IN_DELAWARE_USD + FOUR_DEVICE_LAB_USD + PENTEST_MVP_USD + WCAG_EAA_AUDIT_USD + LEGAL_COUNSEL_TRI_JUR_USD + WORKSTATIONS_CAPEX_5FTE_USD + RECRUITING_ONBOARDING_USD,  # $37,600
+            one_time_setup_usd=INCORP_IN_DELAWARE_USD + FOUR_DEVICE_LAB_USD + PENTEST_MVP_USD + WCAG_EAA_AUDIT_USD + LEGAL_COUNSEL_TRI_JUR_USD + WORKSTATIONS_CAPEX_5FTE_USD + RECRUITING_ONBOARDING_USD,  # $37,600 standalone ($34,100 net after Stage 0!)
             monthly_payroll_and_contract_usd=round(1800.0 + in_r2 + in_r3 + in_r4 + in_r5 + 0.5 * in_r6, 2),
             monthly_cloud_tools_usd=850.0,
-            monthly_insurance_legal_secops_usd=PRE_SEED_INSURANCE_MO_USD + 1850.0 + CA_STATUTORY_RETAINER_MO_USD,  # SEC-OPS-01 legal/appsec $1,850 + $200 ins + $400 CA
+            monthly_insurance_legal_secops_usd=PRE_SEED_INSURANCE_MO_USD + 1850.0 + CA_STATUTORY_RETAINER_MO_USD,  # $1,850 counsel + 0.5x ROLE-06 ($1.6k) FULLY absorb SEC-OPS-01 ($3,025) + $200 ins + $400 CA!
             monthly_sm_gtm_usd=2500.0,
             contingency_15pct_usd=0.0,  # calculated below
-            reconciled_upstream_anchor="P06 S01 ($25,000/mo OpEx benchmark) + P14 SEC-OPS-01 ($3,025/mo) + P12 CPC-01 + P17-AUD-01/02",
+            reconciled_upstream_anchor="P06 S01 ($25k OpEx) + Full SEC-OPS-01 Absorbed (ROLE-06 $1.61k AppSec + $1.85k Counsel) + $400 CA (5.5 Total FTE)",
             calendar_to_mvp_months="6-10 mo (26-43.25 PM / 4.5 active builders = 5.8-9.6 mo ideal; ~7-11.5 mo w/ 20% Brooks ramp)",
-            viability_verdict="LEADING LEAN MVP ENVELOPE: Audited w/ $37.6k setup (+workstations/recruiting) & CA retainer -> fits Stage 1 @ $24,016/mo",
+            viability_verdict="LEADING LEAN MVP ENVELOPE: 5.5 Total FTE @ $24,015.61/mo; standalone setup $37,600 ($34,100 incremental post-Stage 0)",
         ),
         dict(
             scenario_id="RES-03",
             scenario_name="Closed Commercial Launch Pod (India Eng/QA + SEC-OPS-03 Compliance + Pilot GTM)",
-            team_composition="Founder ($2.4k) + ROLE-02..05 + ROLE-07 (Zero AppSec double-count: SEC-OPS-03 covers AppSec+T&S)",
+            team_composition="7.0 Effective FTE = 1.0 Founder ($2.4k) + 4.0 Eng/Art (ROLE-02..05) + 1.0 QA/A11y (ROLE-07) + ~1.0 AppSec/T&S in SEC-OPS-03",
             fte_headcount=7.0,
-            one_time_setup_usd=INCORP_IN_DELAWARE_USD + FOUR_DEVICE_LAB_USD + PENTEST_MVP_USD + WCAG_EAA_AUDIT_USD + LEGAL_COUNSEL_TRI_JUR_USD + WORKSTATIONS_CAPEX_5FTE_USD + RECRUITING_ONBOARDING_USD + 4400.0,  # $42,000 incl extra QA/onboarding
+            one_time_setup_usd=INCORP_IN_DELAWARE_USD + FOUR_DEVICE_LAB_USD + PENTEST_MVP_USD + WCAG_EAA_AUDIT_USD + LEGAL_COUNSEL_TRI_JUR_USD + WORKSTATIONS_CAPEX_5FTE_USD + RECRUITING_ONBOARDING_USD + 4400.0,  # $42,000 standalone ($3,000 incremental post-Stage 1!)
             monthly_payroll_and_contract_usd=round(2400.0 + in_r2 + in_r3 + in_r4 + in_r5 + in_r7, 2),
             monthly_cloud_tools_usd=1850.0,
             monthly_insurance_legal_secops_usd=round(SEED_INSURANCE_MO_USD + sec03 + CA_STATUTORY_RETAINER_MO_USD, 2),
             monthly_sm_gtm_usd=10000.0,
             contingency_15pct_usd=0.0,
-            reconciled_upstream_anchor=f"P06 S03 ($28.7k rev / $72k OpEx) + P14 SEC-OPS-03 (${sec03:,.2f}/mo, zero double-count) + CPC-01 + P17-AUD-02",
+            reconciled_upstream_anchor=f"P06 S03 ($28.7k rev / $72k OpEx) + P14 SEC-OPS-03 (${sec03:,.2f}/mo covers AppSec+T&S, 0 double-count) + CA ($400)",
             calendar_to_mvp_months="7-10 mo MVP + 3-6 mo commercial ramp (120 B2B orgs target)",
-            viability_verdict="REVEALS S02/S03 FUNDING GAP (P16-AUD-02): Adding mandatory SEC-OPS-03 compliance + CA retainer + S&M requires Seed reserve pre-120 orgs",
+            viability_verdict="REVEALS S02/S03 FUNDING GAP (P16-AUD-02): Adding mandatory SEC-OPS-03 compliance + CA retainer + S&M ($52,002.56/mo) requires Seed/grant reserve pre-120 orgs",
         ),
         dict(
             scenario_id="RES-04",
             scenario_name="US / Western Loaded Seed Core (Exact Same 5.5 FTE Build @ BLS Wage Parity)",
-            team_composition="1 Founder ($9k/mo) + 4 US BLS Loaded Eng/Art + 0.5 AppSec + Ins/Legal",
+            team_composition="5.5 Total FTE = 1.0 Founder ($9k/mo) + 4.5 US BLS Loaded Eng/Art/AppSec",
             fte_headcount=5.5,
             one_time_setup_usd=45000.0,  # US Delaware legal, pentest, VPAT, SOC2 prep
             monthly_payroll_and_contract_usd=round(9000.0 + us_r2 + us_r3 + us_r4 + us_r5 + 0.5 * us_r6, 2),
@@ -288,23 +304,23 @@ def compute_resource_scenarios(roles_list: list[dict], up: dict) -> list[dict]:
             monthly_sm_gtm_usd=8000.0,
             contingency_15pct_usd=0.0,
             reconciled_upstream_anchor="US BLS May 2025 ($135,980) x 1.4286 ECEC vs Phase 06 S12 ($418k/mo high-WTP cohort)",
-            calendar_to_mvp_months="5-8 mo build; $500k YC-style check lasts only ~4.3 months!",
+            calendar_to_mvp_months="5-8 mo build; $500k YC-style check lasts ~4.0 months post-setup!",
             viability_verdict="HIGH-BURN RISK FOR UNVALIDATED DEMAND: Requires $2.5M-$3.5M priced Seed before Day-1 demand proof (D6-D8) exists",
         ),
         dict(
             scenario_id="RES-05",
-            scenario_name="Growth Scale Organization (Reconciling Exact Phase 06 S04 + Phase 14 SEC-OPS-04)",
-            team_composition="P06 S04 R&D ($135k) + G&A ($52k) + COGS/Tax/CapEx excl T&S/Infra ($88.3k) + Continuous 24/7 SEC-OPS-04 ($49.1k) + S&M ($135k)",
+            scenario_name="Growth Scale Organization (Reconciling Exact Phase 06 S04 + P14 SEC-OPS-04 + Seed D&O)",
+            team_composition="P06 S04 R&D+G&A excl EAA QA ($187k-$2,125=$184,875) + COGS/Infra/CapEx/Tax ($97,482) + SEC-OPS-04 ($49,110) + Seed Ins ($375) + S&M ($135k)",
             fte_headcount=20.0,
-            one_time_setup_usd=65000.0,
-            monthly_payroll_and_contract_usd=187000.0,  # P06 S04 R&D ($135k) + G&A ($52k)
+            one_time_setup_usd=65000.0,  # Incremental Stage-3 SOC2 Type II prep + ~15 FTE expansion laptops/setup (non-overlapping w/ Stage 0-2)
+            monthly_payroll_and_contract_usd=round(187000.0 - p12_eaa_s04, 2),  # Deduct $2,125 p12_eaa_qa_share so SEC-OPS-04 does NOT double-count EAA QA!
             monthly_cloud_tools_usd=round(9157.08 + 65702.70 + 15233.94 + 4050.0 + 3337.90, 2),  # Infra + Creator COGS + Proc + CapEx + Tax = $97,481.62
-            monthly_insurance_legal_secops_usd=round(SEED_INSURANCE_MO_USD + sec04, 2),  # $375 ins + $49,110 SEC-OPS-04 = $49,485
+            monthly_insurance_legal_secops_usd=round(SEED_INSURANCE_MO_USD + sec04, 2),  # $375 Seed D&O/Cyber + $49,110 SEC-OPS-04 = $49,485
             monthly_sm_gtm_usd=135000.0,  # Exact P06 S04 S&M
             contingency_15pct_usd=0.0,
-            reconciled_upstream_anchor=f"P06 S04 ($461.8k rev / +${s04_fcf:,.0f} FCF) -> P14 SEC-OPS-04 (+${sec04_delta:,.0f}/mo squeeze; exact zero double-count)",
-            calendar_to_mvp_months="Month 18-30 growth tier (1,500 orgs, 45 inst)",
-            viability_verdict="CRITICAL SOLVENCY BOUNDARY: Exact P06 S04 + P14 SEC-OPS-04 reconciliation drops S04 +$11.83k/mo FCF down to negative BEFORE 15% buffer -> needs >1,650 orgs",
+            reconciled_upstream_anchor=f"Exact Zero-Diff Match to CF-STAGE-3-GROWTH ($466,841.62/mo): Deducted $2,125 EAA QA overlap & synced $375 Seed D&O!",
+            calendar_to_mvp_months="Month 21-32 growth tier (1,500 orgs, 45 inst)",
+            viability_verdict="EXACT SOLVENCY BOUNDARY ($0.00 DIFF VS CF-STAGE-3): Reconciled P06 S04 + P14 SEC-OPS-04 + $375 D&O gives -$5,061.62/mo FCF -> needs >1,650 orgs",
         ),
         dict(
             scenario_id="RES-06",
@@ -358,61 +374,79 @@ def compute_resource_scenarios(roles_list: list[dict], up: dict) -> list[dict]:
 def compute_staged_cashflow(res_list: list[dict], up: dict) -> list[dict]:
     rmap = {r["scenario_id"]: r for r in res_list}
     res02_burn = rmap["RES-02"]["total_monthly_gross_burn_usd"]
-    res02_setup = rmap["RES-02"]["one_time_setup_usd"]
+    res02_setup = rmap["RES-02"]["one_time_setup_usd"]  # $37,600 standalone
+    # Dedup Stage 1 incremental CapEx cleanly when chained after Stage 0 ($3,500 already spent on Incorp+4-device lab!)
+    stage1_inc_capex = round(res02_setup - rmap["RES-01"]["one_time_setup_usd"], 2)  # $34,100.00!
     res03_burn = rmap["RES-03"]["total_monthly_gross_burn_usd"]
-    res04_burn = rmap["RES-04"]["total_monthly_gross_burn_usd"]
-    res04_setup = rmap["RES-04"]["one_time_setup_usd"]
+    res05_burn = rmap["RES-05"]["total_monthly_gross_burn_usd"]  # $466,841.62 exact sync!
     s02_rev = float(up["p06"]["S02"]["recognized_rev_monthly_usd"])  # $3,665
     s03_rev = float(up["p06"]["S03"]["recognized_rev_monthly_usd"])  # $28,717.6
     s04_rev = float(up["p06"]["S04"]["recognized_rev_monthly_usd"])  # $461,780
     sec04_delta = float(up["p14"]["SEC-OPS-04"]["net_delta_vs_p06_p12_baseline_usd"])
     cpc07_infra_delta = 219382.80  # CPC-07 vs CPC-01 exact P12 delta
+    stage0_cum = round(rmap["RES-01"]["one_time_setup_usd"] + 4 * rmap["RES-01"]["total_monthly_gross_burn_usd"], 2)
+    stage1_cum_dedup = round(stage1_inc_capex + 8.0 * res02_burn, 2)  # $226,224.88
+    stage2_pilot_rev_mid = round((s02_rev + s03_rev) / 2.0, 2)  # $16,191.30
+    stage2_cum_with_rev = round(3000.0 + 8.0 * (res03_burn - stage2_pilot_rev_mid), 2)  # $289,490.08
+    stage2_cum_zero_rev = round(3000.0 + 8.0 * res03_burn, 2)  # $419,020.48
 
     cases = [
-        # Staged Timeline (0 -> 24 months under India-Anchored RES-02/03 path + Seed $750k case)
+        # Staged Timeline (Months 1-32 under India-Anchored RES-00/01/02/03/05 path)
         dict(
             flow_id="CF-STAGE-0-PROOF",
-            stage_or_shock="Stage 0: Founder Prototype & Hardware Verification (Months 1-4 · $0 Rev)",
+            stage_or_shock="Stage 0: Founder Prototype, Concierge & Hardware Bench (Months 1-4 · $0 Rev)",
             gross_receipts_gtv_mo_usd=0.0,
             recognized_net_rev_mo_usd=0.0,
             recurring_cash_burn_mo_usd=rmap["RES-01"]["total_monthly_gross_burn_usd"],
             one_time_milestone_capex_usd=rmap["RES-01"]["one_time_setup_usd"],
             net_monthly_cash_delta_usd=-rmap["RES-01"]["total_monthly_gross_burn_usd"],
-            cumulative_cash_needed_over_stage_usd=round(rmap["RES-01"]["one_time_setup_usd"] + 4 * rmap["RES-01"]["total_monthly_gross_burn_usd"], 2),
-            milestone_exit_gate="Passes Phase 17 Step-0 4-device frame/thermal telemetry + Go/Rust benchmark parity + 5 B2B/Edu D6 pilot letters",
+            cumulative_cash_needed_over_stage_usd=stage0_cum,  # $20,428.00
+            milestone_exit_gate="RES-01 ceiling incl. $2k Incorp + $1.5k bench (or $143.75/mo RES-00 existing-HW mode); VPLAN-01 >=40% commit + Step-0 CI",
         ),
         dict(
             flow_id="CF-STAGE-1-MVP",
-            stage_or_shock="Stage 1: Narrow Web MVP Build (Months 5-12 = 8 mo midpoint · RES-02 India Core · $0 Pre-Launch Rev per P17-AUD-03)",
+            stage_or_shock="Stage 1: Narrow Web MVP Build (Months 5-12 = 8-mo mid · RES-02 · Dedup CapEx $34.1k · $0 Rev)",
             gross_receipts_gtv_mo_usd=0.0,
             recognized_net_rev_mo_usd=0.0,
             recurring_cash_burn_mo_usd=res02_burn,
-            one_time_milestone_capex_usd=res02_setup,
+            one_time_milestone_capex_usd=stage1_inc_capex,  # Deducts $3,500 already bought in Stage 0! ($226,224.88 net vs $229,724.88 standalone)
             net_monthly_cash_delta_usd=-res02_burn,
-            cumulative_cash_needed_over_stage_usd=round(res02_setup + 8.0 * res02_burn, 2),
-            milestone_exit_gate="8-mo build midpoint (P17-AUD-01/03) + external pentest ($6.5k), manual EAA NVDA/VoiceOver ($5.5k), IN/US/EU counsel ($14k), STEST-01..07/14",
+            cumulative_cash_needed_over_stage_usd=stage1_cum_dedup,
+            milestone_exit_gate="8-mo build ($226,224.88 inc. post-Stage 0; $229,724.88 standalone) + OWASP ($6.5k), EAA ($5.5k), counsel ($14k), laptops ($6.3k), recruit ($1.8k)",
         ),
         dict(
             flow_id="CF-STAGE-2-PILOT",
-            stage_or_shock="Stage 2: Closed PS01 + LTI Pilot Cohort (Months 13-20 · S02->S03 Transition)",
+            stage_or_shock="Stage 2: Closed PS01 + LTI Pilot Cohort (Months 13-20 = 8 mo · S02->S03 Transition)",
             gross_receipts_gtv_mo_usd=275400.0,
-            recognized_net_rev_mo_usd=round((s02_rev + s03_rev) / 2.0, 2),  # Ramp midpoint ~$16.19k/mo
+            recognized_net_rev_mo_usd=stage2_pilot_rev_mid,
             recurring_cash_burn_mo_usd=res03_burn,
-            one_time_milestone_capex_usd=3000.0,
-            net_monthly_cash_delta_usd=round(((s02_rev + s03_rev) / 2.0) - res03_burn, 2),
-            cumulative_cash_needed_over_stage_usd=round(3000.0 + 8 * (res03_burn - ((s02_rev + s03_rev) / 2.0)), 2),
-            milestone_exit_gate="Proves Day-90 net merchant margin uplift (EXP_I09), <30-min creation (EXP_E01) & Day-30 voluntary return (EXP_N06)",
+            one_time_milestone_capex_usd=3000.0,  # ROLE-07 laptop + onboarding only (ZERO duplicate Stage-1 legal/pentest/lab!)
+            net_monthly_cash_delta_usd=round(stage2_pilot_rev_mid - res03_burn, 2),
+            cumulative_cash_needed_over_stage_usd=stage2_cum_with_rev,
+            milestone_exit_gate="Dedup M1-20 cumulative w/ midpoint pilot rev = $536,142.96 ($20,428 + $226,224.88 + $289,490.08)",
         ),
         dict(
             flow_id="CF-STAGE-3-GROWTH",
-            stage_or_shock="Stage 3: Commercial Expansion (Months 21-32 · P06 S04 + P14 SEC-OPS-04 Net Cash)",
+            stage_or_shock="Stage 3: Commercial Expansion (Months 21-32 · Synced RES-05 == P06 S04 + SEC-OPS-04 + Seed D&O)",
             gross_receipts_gtv_mo_usd=4901250.0,
             recognized_net_rev_mo_usd=s04_rev,
-            recurring_cash_burn_mo_usd=round(s04_rev - float(up["p06"]["S04"]["free_cash_flow_monthly_usd"]) + sec04_delta, 2),  # Exact rev minus reconciled FCF
-            one_time_milestone_capex_usd=65000.0,
-            net_monthly_cash_delta_usd=round(float(up["p06"]["S04"]["free_cash_flow_monthly_usd"]) - sec04_delta, 2),  # -$4,686.62/mo!
-            cumulative_cash_needed_over_stage_usd=round(65000.0 + 12 * max(0.0, sec04_delta - float(up["p06"]["S04"]["free_cash_flow_monthly_usd"])), 2),
-            milestone_exit_gate="Needs >~1,600 paying orgs OR +$15/org ARPU lift to cover 24/7 SEC-OPS-04 (+$16.5k delta) & sustain self-funded FCF+",
+            recurring_cash_burn_mo_usd=res05_burn,  # EXACT $466,841.62 == RES-05 (0.00 diff! Adds $375 Seed D&O cleanly; deducts $2,125 EAA QA overlap in RES-05)
+            one_time_milestone_capex_usd=65000.0,  # Incremental SOC2 Type II + ~15 FTE expansion laptops/setup (distinct from Stages 0-2)
+            net_monthly_cash_delta_usd=round(s04_rev - res05_burn, 2),  # Exact -$5,061.62/mo!
+            cumulative_cash_needed_over_stage_usd=round(65000.0 + 12.0 * max(0.0, res05_burn - s04_rev), 2),
+            milestone_exit_gate="Exact 0-diff match w/ RES-05 ($466,841.62/mo; FCF -$5,061.62/mo); needs >~1,660 paying orgs to fund 24/7 SEC-OPS-04 + D&O cleanly",
+        ),
+        # Explicit Downside & Complete Zero-Revenue Sensitivity Stress Cases
+        dict(
+            flow_id="DOWN-00-STAGE0-2-ZERO-REV",
+            stage_or_shock="Zero-Rev Stress Stages 0-2 (Full 20 Mo @ $0 Revenue · Dedup vs Unadjusted $669.2k)",
+            gross_receipts_gtv_mo_usd=0.0,
+            recognized_net_rev_mo_usd=0.0,
+            recurring_cash_burn_mo_usd=round((stage0_cum + stage1_cum_dedup + stage2_cum_zero_rev) / 20.0, 2),  # $33,283.67/mo avg
+            one_time_milestone_capex_usd=round(rmap["RES-01"]["one_time_setup_usd"] + stage1_inc_capex + 3000.0, 2),  # $40,600 true dedup M1-20 CapEx
+            net_monthly_cash_delta_usd=-round((stage0_cum + stage1_cum_dedup + stage2_cum_zero_rev) / 20.0, 2),
+            cumulative_cash_needed_over_stage_usd=round(stage0_cum + stage1_cum_dedup + stage2_cum_zero_rev, 2),  # $665,673.36 dedup ($669,173.36 pre-dedup)
+            milestone_exit_gate=f"True dedup M1-20 $0-rev cash = ${round(stage0_cum + stage1_cum_dedup + stage2_cum_zero_rev, 2):,.2f} (pre-dedup $669,173.36 less $3,500 dup setup)",
         ),
         # Explicit Downside Shock Cases
         dict(

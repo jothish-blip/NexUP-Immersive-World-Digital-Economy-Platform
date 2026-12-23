@@ -1,52 +1,61 @@
-# 04 — Founder Decision Brief and Four-Track Readiness Verdict
+# 04 — Final Consolidated Founder Summary and Decision Readiness
 
-**For:** Founder (NexUP Program) · **From:** Independent Phase 20 Research Audit · **Date:** `2026-12-23`  
-**Audit Coverage:** Full `20`-phase desk corpus (`00.0–19`), `14` independent recomputations, `102` `SHA-256`-hashed local runs, live `2026-12-23` source checks, `35/35` `OPEN` assumptions.
-
----
-
-## 1. Executive Audit Answer to the Founder
-
-**Can NexUP become a sustainable digital world & economy? — Only if built in strict, evidence-gated sequence (`CAND-00` -> `CAND-05` -> gradual expansion).** Building the full consumer metaverse upfront (`CAND-10`, cloud GPU streaming `S06`, 24/7 unhibernated worlds `HS02`, MoR retail escrow `S09`, or open under-18 social `SEC-OPS-08`) is **mathematically disproved on desk economics (`-$229k` to `-$6.54M/mo` cash bleed)**. Conversely, a client-rendered, hibernated, seller-direct architecture (`PS01` + closed school `LTI 1.3`) is **structurally coherent on desk math (`$24.02k/mo` India Stage-1 burn)** — yet **zero real-world customers, mobile phones, Linux servers, or tax/legal authorities have tested it yet**.
+**Program:** NexUP Global Immersive World and Digital Economy Research (`Phases 00.0–20`) · **Date:** `2026-12-23`
+**Audit Role Statement:** Prepared by the Automated Phase 20 Audit Execution (`not independent human audit, external peer review, statutory legal clearance, or founder sign-off`).
 
 ---
 
-## 2. Independent Four-Track Readiness Classification
+## 1. What NexUP Is
 
-| Track | Readiness Verdict | Exact Reasoning | Mandatory Gate Before Advancing |
-| :--- | :--- | :--- | :--- |
-| **`RDY-01` Local Research Prototype** (`macOS / Linux Sandbox`) | **`CONDITIONAL_READY`** | Safe for local study, `LAB-01..05`, `world_hash`, & deterministic schema work (`$0` prod claims). Cannot extrapolate Apple M5 CPU numbers to Android/Linux | Founder personal budget approval (~`$1.5k` 4-device hardware bench + `<$500` Linux CI) |
-| **`RDY-02` Human User Discovery / Paid Pilot** (`VPLAN-01..04`) | **`NOT_READY`** | `0` humans interviewed (`D0`), `35/35` assumptions `OPEN`, & unverified founder study risks confirmation bias / DPDP breaches | Pass `VAL-01` (`learning/` `A–O`), written ethics/consent forms, `VAL-02` Step-0 bench, & `>=40%` Stage-0 commitment before `PLT-GATE-2` |
-| **`RDY-03` External Funding / Grant Discussion** | **`PARTIAL_DESK_CASE_ONLY`** | Unit burn (`RES-02 $325.8k/12mo` vs `RES-04 $1.41M/12mo`), `SISFS` eligibility & `$539.6k M1–20` need are transparent — **but zero `D6–D8` validation exists** | Present transparently as a desk research blueprint; clear Stage-0 `VPLAN-01` (`>=5` LOIs & `>=40%` commitment) before diluting equity |
-| **`RDY-04` Full Production Engineering & Hiring** | **`NOT_READY / DO_NOT_START`** | Unproven customer ROI (`A01–03`), unlocked `ADR-01/02/05`, untested `<$145` Android / `WKWebView` / TV, unissued `§194-O`/RBI/DPDP/COPPA legal memos | Sequential clearance of **`VAL-01` -> `VAL-02` -> `VAL-03` (`$20.4k`) -> `PLT-GATE-1` -> `$250k–$326k` Stage 1 -> `VAL-05` (`$26k`)** |
+NexUP is a proposed company and persistent, interconnected, realistic `3D` digital world and economic ecosystem designed to connect virtual environments cleanly with physical reality—so individuals, merchants, workers, creators, educators, and institutions can collaborate, learn, transact, hold digital space rights, earn real-world income, and leave freely without dark-pattern lock-in ([Founder Vision](../01-founder-vision-platform-definition/01-founder-vision/nexup-complete-founder-vision.md)).
 
----
+## 2. What Each of the Four Internal Systems Does
 
-## 3. Capital Reality & Mandatory Sequential Gates (`M1–M20`)
+- **NexWorld (`Phase 07`):** The user-facing persistent world of avatars, regional districts, commercial showrooms, classrooms, workplaces, instant direct URLs (`alongside optional spatial travel`), spatial voice, voluntary exit (`FB12`), and personal privacy controls.
+- **NexEngine (`Phase 08`):** The creation and application pipeline turning `glTF 2.0` (`KTX2/Meshopt`) assets and no-code `<30`-minute declarative templates into validated, version-controlled spaces and interactive business/learning tools (deferring untrusted custom scripts cleanly to isolated runtimes).
+- **NexHousing (`Phase 09`):** The virtual space administration system governing non-speculative contractual occupancy, `5-layer` isolation (`Creator L1 -> Operator L2 -> Tenant L3 -> Customer Data L4`), `11-role` permissions, cold hibernation when empty, and safe `.glb + CSV` export upon lease expiry.
+- **NexNodes (`Phase 10`):** Exclusively NexUP's internal distributed backend uniting identity/revocation, durable state snapshots, spatial `3×3` AOI WebRTC sync, `Debits==Credits` order/ledger outboxes, own-acquirer webhooks, object storage, and observability.
 
-Reconciled against Phases 14, 16, 17, and 19 (post-`AUD20-01/02` fix):
+## 3. What Research Has Established vs What Remains Unproven
 
-1. **`Stage 0 · Proof Before Engineering` (`M1–3`, `$20,428` cash):** Manual `CAND-00-NO-BUILD` Concierge discovery (`VPLAN-01` across retail/B2B merchants & schools) + physical `<$145` `4 GB` Android / `iOS WKWebView` + Linux Go-vs-Rust benchmarks (`ADR-01/02`) + founder `learning/` completion (`A–O`). **Stop/Pivot Gate (`PLT-GATE-0/1`):** `<40%` Concierge Stage-0 conversion or mobile failure stops all Stage-1 hiring.
-2. **`Stage 1 · Narrow Verified MVP` (`M4–11`, `$229,724.88` cash):** India `RES-02` team (`5.0` FTE @ `$20,715.61/mo` + `$2,450/mo` contingency + `$850/mo` infra + `$37,600` setup) builds **`CAND-05-HYBRID-UNIFIED`** (`AP01/02/05/13/14` only, seller-direct `PS01`, semantic **EU EAA** `2D` fallback), capped by explicit `$26,000` external clearance (`$6.5k` manual `OWASP`, `$5.5k` manual `NVDA/VoiceOver EAA`, `$14k` IN/US/EU counsel).
-3. **`Stage 2 · Pilot Growth & Revenue Validation` (`M12–20`, `$289,490.08` cash):** Controlled pilot expansion (`M1–20` cumulative capital = **`$539,642.96`** — proving why a `$500k` single check falls `~$40k` short without revenue or staggered tranches/grants).
+| Established Across Phases `00.0–20` (`Desk & Local Measured`) | Strictly Unproven (`Open Blockers: A01–A35`) |
+| :--- | :--- |
+| • Global `419`-ISIC sector coverage (`149` shortlist / `156` stay `2D`/physical / `114` deferred; identical IDs across `P02/07/13/17`).<br>• Client-first + cold hibernation outperforms `S06` (`45%` L4 GPU + `25%` always-on = `-$6.54M/mo`) & `HS02` (`54.75×` idle warm RAM) in modeled scenarios.<br>• `PS01` own-acquirer (`$0` escrow) avoids modeled `S09` `18%–20%` RTO deficits (`-$229k/mo`) **subject to unit ROI & counsel**.<br>• Hypothetical `SEC-OPS` modeling flags `24/7` `SEC-OPS-04` (`~1,660` org break-even) and unverified minor floods (`322.4%` rev in `SEC-OPS-08`).<br>• `85` local Apple M5 runs (`17` warmup excluded, `7/7` SHA matched): `-99.55%` AOI bytes, `C++20 1.27ms` vs `Node 2.20ms`, `65.12ms` TCP HoL stall, `169.04ms` Buffer watchdog, `-87.13%` mesh bytes, `2.96ms` SQLite wake. | • **`D6–D8` Customer/Employer Demand (`ALL = D0`):** `0` humans interviewed, `0` signed pilots, unproven Day-90 merchant net lift, unproven B2B `<=5.5%/mo` churn, & unproven net worker hourly pay.<br>• **Missing Client Hardware & Compilers:** `0` physical `<$145` `4GB` Android (`EXP_G01`), `iOS WKWebView` Jetsam, Smart TV, WAN TURN, or `Go/Rust`/`Wasmtime`/`Docker` Linux CI runs (`not installed` on dev host).<br>• **External Security, A11y & Law (`$26k`):** `0` manual OWASP pentests (`$6.5k`), `0` manual `NVDA/VoiceOver` EU EAA checks (`$5.5k`), `0` signed IN (`§194-O`/RBI/DPDP), US (`COPPA`/tax), & EU (`DSA`/`DAC7`) counsel memos (`$14k`).<br>• **Founder Study (`A35`):** `15/15` areas in `learning/progress-tracker.md` remain `NOT STARTED`. |
 
-> [!CAUTION]
-> **`DO NOT LAUNCH` Anti-Patterns:** Never offer free `24/7` warm personal spaces without hibernation (`54.75x` cost spike), never deploy unrequested cloud L4 GPU streaming to all users (`-$6.54M/mo`), never act as MoR holding retail funds (`S09/SEC-OPS-10 -$229k/mo`), and never open unverified `<18` consumer social rooms sub-scale (`SEC-OPS-08` `322.41%` T&S cost wipeout).
+## 4. Recommended Conditional Technology Choices (`ADR-01..06` — None Permanently Locked)
 
----
+Open Web/PWA (`CAD-01`) with mandatory semantic **`WCAG 2.2` / `EU EAA` `2D` HTML DOM parity** (`ADR-01`: `Babylon.js` vs `Three.js` **UNDECIDED** pre-mobile test); `Cloudflare R2` `$0` origin egress + immutable `SHA-256` `glTF/KTX2/Meshopt` bundles (`<=22 MB` provisional wire target); modular single-region `PostgreSQL` ACID outbox + `WebRTC` AOI grid + `Go` vs `Rust` simulation worker (**UNDECIDED** pre-Linux CI `ADR-02`); `Wasmtime + Linux cgroups` deferred to Stage 3+ UGC; `Cloudflare Realtime` early / `LiveKit` post-`$3k/mo` (`ADR-05`); `PS01` own-acquirer + `LTI 1.3 SSO` (`ADR-06`) conditional on statutory memos.
 
-## 4. Founder Decision Options & Explicit Approvals Required
+## 5. Potential Revenue and Participant Earning Models
 
-Because an automated audit **cannot make business, legal, or financial decisions**, the founder should select **one** intentional path forward:
+- **NexUP Platform Models (`All Hypothetical D0`):** B2B SaaS merchant/AEC subscriptions (`₹1,499` / `$39–$99/mo` tiers), `NexHousing` structured commercial/event space licenses, institutional `LTI 1.3` university contracts, optional post-counsel managed Connect brief commissions (`PS03`), & creator asset marketplace fees (`Stage 3+ CAND-07`). **Unviable Pre-PMF:** consumer paywalls in India PPP tiers (`S11`) or ad-tracked youth rooms (`DPDP §9` / `SEC-OPS-08`).
+- **Participant Earnings:** Merchant net order/return improvement net of `3D` SKU setup (`PS01`), freelance/salaried B2B asset & industrial support retainers (`only net-positive once wait-time/dispatch is employer-funded — P05 support_bridge`), & template sales once buyer tenant density exceeds cold-start (`>500` orgs).
 
-- **Option A — Zero-Hype Stage-0 Bootstrap (`Recommended Pre-Check Commitment` · `~$20.4k` over 3 mo):** Start with `learning/` Areas `A–O`, buy a `~$1.5k` 4-device test bench, resolve `ADR-01/02` in Linux/Android CI, and run `VPLAN-01` (`25–40` non-leading buyer interviews + `CAND-00` Concierge storefront tests) before hiring anyone.
-- **Option B — Study & Architecture Lock First (`~$1.5k–$2.0k` bench only):** Complete `learning/progress-tracker.md` (`15/15`) and mobile/WAN hardware proofs before approaching any customer or angel/grant panel (`DPIIT SISFS` max `₹20L` grant / `₹50L` convertible).
-- **Option C — Grant / Angel Funded India Runway (`~$250k–$326k` Stage-1 Capital, post-`PLT-GATE-1`):** Execute Option A first; approach India grants / angels **only after** capturing `>=40%` verified Stage-0 commitment (`D6/D7`) so equity is not diluted prematurely to prove basic demand.
-- **Option D — Strategic Hold / Archive:** Retain all 20 phases cleanly as an open-source / internal research corpus (`0` active capital risk).
+## 6. Development Complexity & Reconciled `5`-Tier Resource Scenarios
 
-### Explicit Human Approvals Needed Before Any Next Step Begins
+`20`-domain WBS spans **`26.0 – 43.25 PM`** for Narrow Web MVP (`4.5` active builders = `6–10 mo`, `8`-mo mid). **Five Distinct Cost Tiers Reconciled (`$0.00` diff between `RES-05` & `CF-STAGE-3-GROWTH`):**
 
-1. **Founder Selection:** Choose Decision Option (`A`, `B`, `C`, or `D`) and authorize `Stage-0` cash ceiling (`$20,428`) + physical test bench (`~$1.5k`).
-2. **Ethics & Interview Sign-Off:** Review interview scripts & `DPDP 2023` / `Belmont` consent notices before sending the first customer message (`RDY-02`).
-3. **Licensed Counsel & Auditors:** Retain Indian (`§194-O`/RBI-PA/DPDP), US (`COPPA`/tax), & EU (`DSA`/`EAA`) legal counsel plus manual `OWASP` & accessibility specialists (`$26k` gate) **prior** to any public commercial beta (`RDY-04`).
-4. **Founder Personal Sign-Off:** Complete [`learning/progress-tracker.md`](../../learning/progress-tracker.md) personally before claiming `A35` or Phase 18 mastery.
+1. **Minimum Safe Exploration (`RES-00-MINIMAL`, Existing Laptop/Phone):** **`$143.75/mo` (`$1,725/yr`, `$0` setup)** for local OSS exploration, study, & discovery prep pre-contractors/hardware.
+2. **Stage 0 Proof & Bench (`CF-STAGE-0-PROOF`, `Months 1–4`):** **`$20,428.00`** ceiling (`$2,000` Incorp + `$1,500` 4-device lab + `4 × $4,232/mo` `RES-01` w/ `$800/mo` consent legal replacing `SEC-OPS-01 $3,025`).
+3. **Stage 1 Narrow Web MVP (`CF-STAGE-1-MVP`, `Months 5–12`, `5.5 Total FTE` India `RES-02`):** **`$226,224.88`** incremental post-Stage-0 (`$34,100` dedup CapEx incl. workstations, OWASP, EAA, & `$14k` counsel + `8 × $24,015.61/mo` absorbing `SEC-OPS-01` fully; `$229,724.88` if standalone vs `4.31×` costlier `$1.41M/yr` US BLS `RES-04`).
+4. **Stage 2 Closed Beta Pilot (`CF-STAGE-2-PILOT`, `Months 13–20`, `7.0 Eff. FTE` `RES-03` + `SEC-OPS-03`):** **`$289,490.08`** net of `$16,191/mo` pilot rev (`$419,020.48` at `$0` rev). **Dedup `M1–20` Total:** **`$536,142.96`** w/ pilot rev, OR **`$665,673.36`** complete **`$0`-revenue stress** (`$669,173.36` prior to removing `$3,500` Stage-0 dup CapEx).
+5. **Production Infrastructure & Full Vision (`Stage 3 M21–32` -> `S13`):** Growth `RES-05 == CF-STAGE-3-GROWTH` = **`$466,841.62/mo`** (`-$5,061.62/mo` FCF `<1,660` orgs; `480k MAU SWL-1M` backend `$19.7k–$68.6k/mo` direct + `$92k` SRE); long-term `2M MAU S13` modeled `~$3.10M/mo` ops vs `$3.43M` rev.
+
+## 7. Conditional MVP Recommendation, Alternatives & Validation Sequence
+
+- **Conditional Path:** **`Stage-0 CAND-00` Concierge -> Conditional `Stage-1 CAND-05-HYBRID-UNIFIED` (`AP01/02/05/13/14`)**. Preserves **`CAND-01` (Retail Fit)**, **`CAND-02` (LTI Labs)**, and **`CAND-03` (AEC CAD)** as instant single-vertical pivots, keeping `CAND-10` walkable consumer world out of MVP while preserving the full long-term ecosystem vision.
+- **Separated Parallel Validation & Study Sequence:**
+  - *Immediate Safe Parallel Tracks (`M1–4`, pre-bench):* **(1) Founder Learning [`A–O`](../../learning/README.md)** (`15/15 NOT STARTED` — interview prep starts first, full `~50h` self-study finishes prior to Wave 1 hiring); **(2) Minimal Local Exploration (`RES-00` `$144/mo`)**; **(3) Low-Risk Discovery Interviews (`VPLAN-01` `33–47` prospects)** once non-leading guide + written `AoIR/DPDP` consent + founder approval exist (**NOT blocked on `50h` A–O or `$1.5k` hardware**!). **`VPLAN-01` Gates:** `>=40%` scheduled manual glTF pilots (`>=5` anchor letters floor) advances to `PLT-GATE-1`; `20–39%` narrows/iterates wedge once; `<20%` OR `>=60%` `2D` resolution stops MVP software build to reassess or pivot cleanly (`no permanent blind halt`).
+  - *Pre-Hire Hardware Gate:* **(4) Physical 4-Device & Linux Go/Rust CI (`VAL-03` `$1.5k + <$500`)** clears before committing Stage-1 commercial engineering (**5**), which precedes third-party `$26k` `OWASP`/`EAA`/counsel gates (`VAL-05`) and disclosed closed paid pilots (**6** `VPLAN-04`).
+
+## 8. Five-Track Independent Readiness Verdict & Practical Next Steps
+
+| Track | Classification | Practical Immediate Next Step (Requires Explicit Founder Action) |
+| :--- | :--- | :--- |
+| `RDY-01` Minimal Desk/Local Prototype (`RES-00`) | **`CONDITIONAL_READY`** | Safe immediately on existing laptop; no mobile/WAN claims |
+| `RDY-02A` Low-Risk `VPLAN-01` Discovery Interviews | **`READY_WITH_PREP_AND_CONSENT`** | Approve consent form & interview guide; run first small wave pre-hardware spend |
+| `RDY-02B` Commercial MVP & Closed Paid Pilot | **`NOT_READY`** | Wait for `VPLAN-01 >=40%`, Step-0 hardware/CI, `A–O` completion, `$226.2k` funding & `$26k` audits |
+| `RDY-03` External Funding / Grant Discussion | **`PARTIAL_DESK_CASE_ONLY`** | Share strictly as transparent desk plan (`$536.1k/$665.7k`); prove `D6` via `VPLAN-01` pre-equity dilution |
+| `RDY-04` Full Production Dev & Public Scale | **`NOT_READY / DO_NOT_START`** | Hard blocked on `VAL-01..06` & licensed external legal/pentest/EAA approvals |
+
+**Practical Next Action Check:** (1) Review Phase 20 & select your Stage-0 path (`Option A` parallel `RES-00` + `VPLAN-01` w/ consent + `A–O` prep); (2) Authorize git commit/push separately when ready to publish the completed research baseline.

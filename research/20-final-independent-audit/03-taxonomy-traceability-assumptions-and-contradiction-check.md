@@ -1,44 +1,38 @@
-# 03 — Taxonomy Conservation, Traceability, Assumptions, and Contradiction Audit
+# 03 — Taxonomy Conservation, Assumptions Feasibility (`A01–A35`), and Contradiction Check
 
-**Dataset Links:** [`data/claim_epistemic_ledger.csv`](data/claim_epistemic_ledger.csv) · [`data/recomputed_decision_math.csv`](data/recomputed_decision_math.csv)  
-**Cross-Checked Governance Artifacts:** [`research-assumptions-register.csv`](../00-program-foundation/research-assumptions-register.csv) · [`learning/progress-tracker.md`](../../learning/progress-tracker.md)
-
----
-
-## 1. Global ISIC Taxonomy Conservation Check (`419` Classes)
-
-An end-to-end conservation audit verified that Phase 02's global industry discovery did **not** leak, double-count, or silently drop ISIC classes across the 18-phase program:
-
-1. **Exact Global Partition Verified (`419 = 149 + 156 + 114`):** Summing `isic_class_count` across all `17` **AP01–AP17** application families in [`ap01_ap17_global_coverage.csv`](../17-mvp-product-development/data/ap01_ap17_global_coverage.csv) reproduces **`419`** ISIC Rev.4 classes byte-for-byte (`MATH-01-ISIC-SUM` = `EXACT_MATCH`), matching Phase 02 (`419` classes / `88` divisions), Phase 07 (`385` core-mapped classes + `34` unmapped residuals = `419`), and Phase 13 (`419` classes mapped across payment/integration rails).
-2. **Scoped Stage-1 Discipline Preserved:** Phase 17's Stage-1 candidate **`CAND-05-HYBRID-UNIFIED`** intentionally targets **5 families only** (`AP01` Retail Showrooms, `AP02` Services/Freelance, `AP05` Closed LTI Classrooms, `AP13` Creators/Templates, `AP14` Digital Showcases — `55` core shortlist classes) while keeping the remaining **12 families** deferred behind Stage-2/3 evidence gates (`AP03/04/06/07/08/09/10/11/12/15/16/17`). Crucially, social plazas (`AP10`) and open youth spaces (`AP16`) remain **explicitly out of Day-1 unverified consumer launch** (`AUD20-03`/`CLM-03`).
+**Datasets:** [`data/a01_a35_resolution_feasibility.csv`](data/a01_a35_resolution_feasibility.csv) · [`data/claim_epistemic_ledger.csv`](data/claim_epistemic_ledger.csv) · [`data/recomputed_decision_math.csv`](data/recomputed_decision_math.csv)
+**Cross-Checked Anchors:** [`research-assumptions-register.csv`](../00-program-foundation/research-assumptions-register.csv) · [`learning/progress-tracker.md`](../../learning/progress-tracker.md)
 
 ---
 
-## 2. Claim Epistemic Audit Ledger (`CLM-01..12`)
+## 1. Unique-ID ISIC Set & `AP01–AP17` Conservation (`419` Classes)
 
-Every major cross-program assertion inside Phases `00–19` was audited and placed into one of four mutually exclusive truth buckets inside [`data/claim_epistemic_ledger.csv`](data/claim_epistemic_ledger.csv):
+Beyond total counts, Phase 20 verified **set identity** across Phases `02`, `07`, `13`, and `17`:
 
-| Bucket | Claim IDs | Verified Program Statements |
+- **Exact `419` Class ID Set (`sym_diff = 0`):** Extracting `level == "class"` from Phase 02's [`global-industry-taxonomy.csv`](../02-global-industry-application-discovery/23-datasets/global-industry-taxonomy.csv) yields `419` unique IDs (`IS0111`..`IS9900`), matching Phase 07's [`isic_419_crosswalk.csv`](../07-nexworld/data/isic_419_crosswalk.csv) byte-for-byte with **zero missing or duplicate class identifiers**.
+- **Exact `AP01–AP17` Family Set Symmetry:** Phases `07`, `13`, and `17` cover identical `AP01–AP17` (`385` mapped links) plus explicit `34`-class residual tracking (`UNMAPPED_NO_WORKFLOW_LINK` / `AP18_UNMAPPED` / `OTHER-34-ISIC` = `419` total), preserving the complete global landscape while conditionally grouping `149` classes (`AP01/02/05/13/14`) into `CAND-05` (`with single-vertical alternatives preserved`).
+
+---
+
+## 2. Calibrated Epistemic Claim Ledger (`CLM-01..12` — Modeled vs Proven)
+
+Every material program statement inside [`data/claim_epistemic_ledger.csv`](data/claim_epistemic_ledger.csv) is strictly bounded by its evidence type (never elevating modeled or local results into universal laws):
+
+| Category | Claim IDs | Carefully Scoped Program Statements |
 | :--- | :--- | :--- |
-| **`EVIDENCE_BACKED`** *(Desk/Local Verified)* | `CLM-01..04` | (1) Unbounded cloud GPU streaming (`S06 -$6.54M/mo`) & warm memory (`HS02 54.75x`) force **client-first + cold hibernation**; (2) Seller-direct **`PS01` (`$0` custody)** avoids `18–20%` MoR RTO (`S09`) & store/PA traps; (3) Sub-scale `<18` unverified social causes **`322.41%`** T&S wipeout (`SEC-OPS-08`); (4) `p95` metrics hide `65.12 ms` TCP HoL spikes (`0.0663 ms` UDP `p95`), and Node external `Buffer` bypasses (`169.04 ms` watchdog) require OS `cgroups`/Wasm isolation (`C++20 1.27 ms` vs `Node 2.20 ms` / `Python 6.96 ms` `p95` @ `1k` rooms) |
-| **`PROVISIONAL_RECOMMENDATION`** *(Awaiting Validation)* | `CLM-05..06` | (5) Sequence `CAND-00` (`$20.4k`) -> Narrow `CAND-05` (`$229.7k` India `RES-02`) w/ semantic **EU EAA** `2D` HTML parity; (6) Provisional targets (`<=22 MB` wire cap, `<2 s` wake, `<5 s` revoke, `~45%` mall occupancy boundary) |
-| **`REJECTED_CLAIM`** *(Disproved on Desk Math)* | `CLM-07..08` | (7) Launching monolithic walkable city Day 1 (`CAND-10` ranked `#11/11` in every P17 sensitivity sweep); (8) US Day-1 Seed (`RES-04 $113.4k/mo` empties `$500k` in `4 mo`), premature Dual Native (`DOWN-05`), or blockchain land (`-89%/-95%` crashes) |
-| **`UNRESOLVED_DECISION`** *(Hard Open Gates)* | `CLM-09..12` | (9) Actual `D6–D8` demand, Day-90 kept-order ROI, B2B `<=5.5%/mo` churn & net wages (`D0`); (10) `ADR-01/02` locks on real `<$145` Android, `WKWebView`, TV & Go/Rust CI; (11) `OWASP` (`$6.5k`), `EAA` (`$5.5k`) & IN/US/EU legal opinions (`$14k`); (12) Founder study (`0/15`) |
+| **`MODELED_SCENARIO_CONCLUSION`** | `CLM-01` | In modeled scenarios (`S06`: `45%` L4 GPU streaming + `25%` always-on occupancy = `-$6.54M/mo`; `HS02`: `54.75×` idle RAM), unconstrained cloud streaming / warm hosts cause severe deficits within NexUP's target pricing—without claiming every possible cloud-streaming niche model fails. |
+| **`CONDITIONAL_ARCHITECTURE_CHOICE`** | `CLM-02` | Own-acquirer billing (`PS01 $0` custody) avoids modeled retail MoR RTO/clawback deficits (`S09 -$229k/mo`; `RWI-02 -$10.17/order`), yet remains strictly **conditional on net merchant ROI (`A12`) and signed jurisdictional legal counsel** (`§194-O`/RBI/DPDP/tax). |
+| **`HYPOTHETICAL_SCENARIO_MODEL`** | `CLM-03` | Hypothetical `SEC-OPS-01..10` scenario calculations (using Roblox `24%` & IBM `$4.44M` comparators) yield `322.41%` T&S cost bleed under unverified free `<18` social surges (`SEC-OPS-08`), recommending adult `PS01` + closed `LTI 1.3 SSO` until moderated economics & legal memos are verified. |
+| **`MEASURED_LOCAL_HOST_EVIDENCE`** | `CLM-04` | Directly verified on **`85` measured Apple M5 JSONL runs** (`17` warmup separated, `diff = 0.0`): TCP `p95` hid `65.12 ms` HoL tail spikes (`0.0663 ms` UDP `p95`); Node `Buffer` bypassed V8 heap (`169.04 ms` watchdog); `C++20` ran `1.27 ms` vs `Node 2.20 ms` / `Python 6.96 ms` (`1k` rooms); `Go/Rust`, `Wasmtime`, `cgroups`, & `WAN` await Linux CI. |
+| **`CONDITIONAL_CANDIDATE_WITH_VISION`** | `CLM-05..06` | `Stage-0 CAND-00` (`+ parallel VPLAN-01`) -> conditional `CAND-05` (`AP01/02/05/13/14`, `$226.2k` dedup `RES-02`, semantic `2D` parity) preserves `CAND-01/02/03`, explicit stop/reassess/pivot triggers, the complete 4-system vision, & provisional telemetry caps (`<=22 MB`, `<2 s`, `<5 s`, `~45%` mall fill). |
+| **`REJECTED_PRE_PMF_SCOPE`** | `CLM-07..08` | Monolithic walkable consumer city as Day-1 MVP (`CAND-10` ranked `#11/11`, `2026` shutdowns), Day-1 US Seed burn (`RES-04 $113.39k/mo`), premature Dual Native (`DOWN-05 $1.18M/yr`), & blockchain speculative land (`-89%/-95%`) are rejected pre-PMF (preserving open worlds in long-term vision). |
+| **`UNRESOLVED_DECISION`** | `CLM-09..12` | `D6–D8` demand & Day-90 ROI (`D0`); `ADR-01/02` on physical `4GB` Android / `WKWebView` / TV & `Go/Rust` CI; external `OWASP` (`$6.5k`), `EAA` (`$5.5k`) & IN/US/EU counsel (`$14k`); and Founder `learning/` (`15/15 NOT STARTED`). |
 
 ---
 
-## 3. Contradiction Resolution Check (`CONF-01..12`)
+## 3. Remaining Feasible Desk Audit Across `A01–A35` & Learning Integrity
 
-Re-auditing Phase 19's `12` cross-phase contradictions (`CONF-01..12`) confirms that all prior numerical and architectural inconsistencies are cleanly resolved across active phases:
+Following Section 5, Phase 20 audited every single assumption **`A01–A35`** inside [`data/a01_a35_resolution_feasibility.csv`](data/a01_a35_resolution_feasibility.csv):
 
-- **Resolved cleanly:** `HS02` warm state (`54.75x`), `S04` net of 24/7 `SEC-OPS-04` (`-$4,686.62/mo`), `S09` MoR RTO shock (`-$229,049.64/mo`), `Ofgem £600k` exclusion (`AUD20-03`), Jan 2027 R2 pricing qualification (`$0.0185` vs `$0.015`), and Stage 0–2 cumulative capital requirement (`$539,642.96` > `$500,000` single pre-seed check).
-- **Repaired in Phase 20 (`AUD20-01/02`):** Stage-0/1 staffing buckets (`$3,152` & `$20,715.61`) and `P19-SCN-09` (`-$586,994.97/mo`) now tie byte-for-byte back to raw Phase 06, 10, 14, and 16 CSVs.
-
----
-
-## 4. Assumptions (`A01–A35`) and Founder Learning Integrity Check
-
-Direct inspection verified zero premature promotions or inflated completions anywhere in governance files:
-
-- **[`research-assumptions-register.csv`](../00-program-foundation/research-assumptions-register.csv):** **All `35/35` rows (`A01..A35`) retain strict `OPEN` status** covering demand/WTP (`A01–03`), `300+` room packing (`A04`), asset portability (`A06`), `<30m` SME authoring (`A07`), `<=22 MB` / `4 GB` Android FPS (`A08–10`), worker net income (`A12–13`), B2B retention (`A14`), `10` core legal/tax memos (`A20, A25–28`), Go/Rust CI (`A29–30`), Stage-2 CAC (`A33–34`), and founder self-study mastery (`A35`).
-- **[`learning/progress-tracker.md`](../../learning/progress-tracker.md):** **All `15/15` Curriculum Areas (`Area A` through `Area O`) strictly report `NOT STARTED`** alongside `0/5` hands-on labs (`LAB-01..05`). Phase 18 delivered a complete verified study curriculum; **zero personal mastery has been claimed on the founder's behalf**.
+- **What desk & local analysis genuinely settled:** Updated stale figures in `A31`, `A32`, `A33`, and `A35` inside [`research-assumptions-register.csv`](../00-program-foundation/research-assumptions-register.csv) (`RES-00` `$143.75/mo`, `$34.1k` dedup Stage-1 CapEx -> `$536.1k` / `$665.7k` dedup `M1–20` cash, `RES-05 == CF-STAGE-3 -$5,061.62`, `2M` vs `480k` MAU split, parallel low-risk discovery `VPLAN-01`), verified live statute PDFs (`DPDP`, `WCAG`, `LTI 1.3`, `R2`, `SISFS`), and confirmed `85` measured Phase 15 Apple M5 runs (`0.0` diff).
+- **What strictly stays `OPEN` (`35/35` rows untouched as `OPEN`, ZERO fabrications):** Host checks verified **`go`, `rustc`, `cargo`, `docker`, and `wasmtime` are `NOT_INSTALLED`**, preventing local `Go/Rust` or `cgroups` experiments; physical `<$145` `4GB` Android / `WKWebView` / TV captures, WAN TURN, third-party `$26k` audits/counsel, and `D6–D8` interviews/pilots have zero real-world runs; and [`learning/progress-tracker.md`](../../learning/progress-tracker.md) strictly stays **`15/15 NOT STARTED`**.

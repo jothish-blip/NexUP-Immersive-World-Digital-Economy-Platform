@@ -112,14 +112,18 @@ assumps = read_dicts(DATA / "assumption_and_vision_traceability.csv")
 decs = read_dicts(DATA / "conditional_decisions_summary.csv")
 vals = read_dicts(DATA / "prioritized_validation_roadmap.csv")
 p17_cand_txt = (RESEARCH / "17-mvp-product-development/01-phase16-audit-and-global-entry-slice-comparison.md").read_text(encoding="utf-8")
-expected_s04_fcf = round(float(up["p06_scn"]["S04"]["free_cash_flow_monthly_usd"]) - float(up["p14_ops"]["SEC-OPS-04"]["net_delta_vs_p06_p12_baseline_usd"]), 2)
+expected_s04_fcf = float(up["p16_cf"]["CF-STAGE-3-GROWTH"]["net_monthly_cash_delta_usd"])  # Exact RES-05 == CF-STAGE-3 (-$5,061.62/mo)
 row_balance_ok = all(
     abs((float(r["recognized_net_rev_usd"]) - float(r["infra_usd"]) - float(r["safety_gov_sec_ops_usd"]) - float(r["staffing_and_other_opex_usd"])) - float(r["reconciled_net_cash_fcf_mo_usd"])) <= 0.02
     for r in scns.values()
 )
 program_ok = (
     len(ledger) == 19
-    and len(scns) == 9
+    and len(scns) == 11
+    and "P19-SCN-00-MINIMAL" in scns
+    and "P19-SCN-05A-S13-2M-MAU" in scns and "P19-SCN-05B-SWL1M-480K-MAU" in scns
+    and scns["P19-SCN-05A-S13-2M-MAU"]["monthly_active_users"] == "2000000"
+    and scns["P19-SCN-05B-SWL1M-480K-MAU"]["monthly_active_users"] == "480000"
     and row_balance_ok
     and abs(float(scns["P19-SCN-04-S04-SEC04"]["reconciled_net_cash_fcf_mo_usd"]) - expected_s04_fcf) < 0.05
     and len(confs) == 12
@@ -130,7 +134,7 @@ program_ok = (
     and "Ofgem" not in p17_cand_txt
     and "Ofgem £600k" not in (RESEARCH / "17-mvp-product-development/data/candidate_entry_slices.csv").read_text(encoding="utf-8")
 )
-record("program_reconcile_math", program_ok, f"19 phases (00.0-18), 9 scenarios (S04+SEC04={expected_s04_fcf}), 12 conflicts, 35 OPEN A-rows, 8 decisions, 6 validation steps & Ofgem cleanup verified")
+record("program_reconcile_math", program_ok, f"19 phases (00.0-18), 11 scenarios (RES-05==S04+SEC04+D&O={expected_s04_fcf}; 2M vs 480k MAU split), 12 conflicts, 35 OPEN A-rows verified")
 
 # 5. Consolidated reports, Mermaid architecture diagrams & executive summary
 req_mds = [
@@ -149,7 +153,7 @@ reports_ok = (
     and "P19-AUD-01" in rep_text and "P19-AUD-03" in rep_text
     and "CONF-01" in rep_text and "CONF-12" in rep_text
     and "Phase 20" in rep_text
-    and "$539,643" in rep_text and "419" in rep_text
+    and "$536,143" in rep_text and "419" in rep_text
     and "NOT STARTED" in rep_text
 )
 record("reports_and_diagrams", reports_ok, f"5/5 Phase 19 reports + README, {mermaid_cnt} Mermaid architecture diagram & P19 audit/conflict/Phase 20 handoff verified")

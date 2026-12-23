@@ -23,16 +23,20 @@ xychart-beta
 
 Every cash projection keeps **Merchant GTV** (`buyer-to-merchant own acquirer`), **Recognized NexUP Net Revenue** (`SaaS + LTI + cleared brief fees`), and **Net Monthly Cash Delta** strictly distinct (`P17-AUD-03` removes optimistic pre-launch Stage 1 revenue cleanly):
 
-| Stage / Adverse Shock ID | Duration | Merchant GTV / mo (`Off-Book`) | Recognized Net Rev / mo | Gross Outflow Burn / mo | One-Time Gate CapEx | Net Cash Delta / mo | Stage Net Cash Required |
+| Stage / Adverse Shock ID | Duration | Merchant GTV / mo (`Off-Book`) | Recognized Net Rev / mo | Gross Outflow Burn / mo | One-Time Incremental CapEx | Net Cash Delta / mo | Stage Net Cash Required |
 |---|---|---:|---:|---:|---:|---:|---:|
-| **`CF-STAGE-0-PROOF`** (`Mo 1–4`) | `4 mo` | `$0` | `$0` | `$4,232` | `$3,500` | `-$4,232` | **`$20,428`** |
-| **`CF-STAGE-1-MVP`** (`8 mo` midpoint) | `8 mo` | `$0` | **`$0`** *(build only)* | **`$24,016`** | **`$37,600`** | `-$24,016` | **`$229,725`** |
-| **`CF-STAGE-2-PILOT`** (`Closed Beta`) | `8 mo` | `$275,400` | `$16,191` *(S02–03 mid)* | `$52,003` | `$3,000` | `-$35,811` | **`$289,490`** |
-| **`CF-STAGE-3-GROWTH`** (`P06 S04`) | `12 mo` | `$4,901,250` | `$461,780` *(S04)* | `$466,467` | `$65,000` | **`-$4,687`** | **`$121,239`** *(needs >1,650 orgs)* |
+| **`CF-STAGE-0-PROOF`** (`Mo 1–4`) | `4 mo` | `$0` | `$0` | `$4,232` | `$3,500` *(Incorp + Bench)* | `-$4,232` | **`$20,428`** *(or `$144/mo` `RES-00`)* |
+| **`CF-STAGE-1-MVP`** (`Mo 5–12` `8`-mo mid) | `8 mo` | `$0` | **`$0`** *(build only)* | **`$24,016`** | **`$34,100`** *(dedup post-Stage 0; `$37.6k` alone)* | `-$24,016` | **`$226,225`** *(dedup)* |
+| **`CF-STAGE-2-PILOT`** (`Mo 13–20` Closed Beta) | `8 mo` | `$275,400` | `$16,191` *(S02–03 mid)* | `$52,003` | `$3,000` *(`ROLE-07` setup only)* | `-$35,811` | **`$289,490`** |
+| **`CF-STAGE-3-GROWTH`** (`Mo 21–32` Synced `RES-05`) | `12 mo` | `$4,901,250` | `$461,780` *(S04)* | **`$466,842`** | `$65,000` | **`-$5,062`** | **`$125,739`** *(needs >1,660 orgs)* |
+| **`DOWN-00-STAGE0-2-ZERO-REV`** (`Mo 1–20` `$0` Rev) | `20 mo` | `$0` | `$0` | `$33,284` *(avg)* | `$40,600` *(dedup CapEx)* | `-$33,284` | **`$665,673.36`** *(`$669,173.36` pre-dedup)* |
 | **`DOWN-01-ZERO-REV-12M`** | `12 mo` | `$0` | `$0` | `$24,016` | `$37,600` | `-$24,016` | **`$325,787`** (`RES-04 US = $1.41M`) |
 | **`DOWN-02-SLOW-ADOPTION`** | `12 mo` | `$137,700` | `$14,359` *(-50% S03)* | `$52,003` | `$0` | `-$37,644` | **`$451,725`** (`12-mo shortfall`) |
 | **`DOWN-03-REG-TS-SURGE`** | `4 mo` | `$0` | `$3,665` | `$86,524` | `$25,000` | `-$82,859` | **`$356,434`** (`SEC-OPS-04 triggered early`) |
 | **`DOWN-04-GPU-FALLBACK`** | `6 mo` | `$4,901,250` | `$461,780` | `$669,328` | `$0` | `-$207,548` | **`$1,245,291`** (`10% L4 P12 CPC-07 fail`) |
 | **`DOWN-05-DUAL-NATIVE`** | `12 mo` | `$275,400` | `$28,718` | `$125,809` | `$12,000` | `-$97,092` | **`$1,177,101`** (`Play+iOS CPC-03 bloat`) |
 
-**Audited Cash-Flow Conclusion (`P17-AUD-01..03`):** Summing `Stage 0` (`$20.4k`) + `Stage 1` (`$229.7k` over `8` months build `@ $0` pre-launch rev + `$37.6k` setup) + `Stage 2` (`$289.5k` net of `$16.2k/mo` pilot midpoint) across `20` months totals **`$539,643`** — showing that even a `$500k` pre-seed misses Stage 2 completion cleanly without DPIIT grant assistance or staged B2B prepayments, while `DOWN-02` (`$451.7k/yr`) or `DOWN-03` (`-$82.9k/mo`) triggers headcount freeze or bridge risk. Under `CF-STAGE-3-GROWTH`, Phase 14's `24/7` `SEC-OPS-04` desk (`+$16,521/mo` delta over `S04`) keeps net FCF negative (`-$4,687/mo`) until paying B2B density exceeds `~1,650` orgs.
+**Audited Cash-Flow & Double-Count Elimination Conclusion (`AUD20` Sync):**
+1. **No CapEx or `SEC-OPS` Double-Counting:** Deducting Stage 0's already-spent `$3,500` (`$2,000` incorporation + `$1,500` 4-device lab) from Stage 1 lowers Stage-1 incremental CapEx from `$37,600 -> $34,100` (`$226,224.88` over `M5–12`). Stage 2 adds only `$3,000` (`ROLE-07` laptop/recruiting, never repeating pentest/EAA/counsel memos), while Stage 1's `0.5x ROLE-06` (`$1,608`) + `$1,850` counsel fully absorbs `SEC-OPS-01` (`$3,025/mo`), and Stage 0 substitutes `$800/mo` fractional legal/ins (`saving $2,225/mo`).
+2. **Resolved `$2,500/mo` `RES-05` vs `CF-STAGE-3-GROWTH` Gap:** Deducting `P12` EAA QA overlap (`$2,125/mo`) from `S04` R&D/G&A and syncing `$375/mo` Seed D&O/Cyber insurance across both models eliminates the `$2,500.00/mo` difference cleanly (**`$466,841.62/mo`** gross outflow, **`-$5,061.62/mo`** net cash delta in both).
+3. **Complete Stages 0–2 Capital & Zero-Revenue Stress (`Months 1–20`):** Summing `Stage 0` (`$20,428.00`) + deduplicated `Stage 1` (`$226,224.88`) + `Stage 2` (`$289,490.08` net of `$16,191/mo` pilot midpoint) requires **`$536,142.96`** (`$539,642.96` pre-dedup). Under a strict **`$0`-revenue stress across all 20 months** (`DOWN-00`), cumulative burn totals **`$665,673.36`** (`$669,173.36` before Stage-0 CapEx deduplication).
