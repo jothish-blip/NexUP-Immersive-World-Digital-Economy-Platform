@@ -1,27 +1,19 @@
 # 08 · NexEngine
 
-**NOT STARTED** · [Roadmap](../00-program-foundation/research-roadmap.md) · [Evidence rules](../00-program-foundation/evidence-standards.md)
+**IN REVIEW · Desk Research & Creation Ecosystem Architecture Prepared 23 December 2026.** Phases `00–07` accepted for progression (preserving open behavioral, latency, legal, and payment limitations); Phases `09–19` remain `NOT STARTED`. Zero final MVP, engine choice, software stack, pricing, creator revenue split, prototype build, or customer outreach has occurred. [Roadmap](../00-program-foundation/research-roadmap.md) · [Program Status](../00-program-foundation/research-status.md) · [Assumptions Register](../00-program-foundation/research-assumptions-register.csv)
 
-## Purpose and scope
+Start with the [consolidated findings & 12 Founder Q&As](07-consolidated-findings-and-completion-report.md) and [technology & build-vs-reuse comparison](03-existing-technology-comparison-and-build-vs-reuse.md).
 
-Compare accessible creation, scripting, import and publishing paths.
+## Seven consolidated research reports & eight normalized datasets (`data/`)
 
-## Research questions
+| Report | Supporting datasets (`data/`) |
+|---|---|
+| [01 · NexEngine foundational definition & creator ecosystem](01-nexengine-foundational-definition-and-creator-ecosystem.md) | [12 creator segments (`CS01–CS12`)](data/creator_segments.csv) · [Phase 01 `CR01–CR28`](../01-founder-vision-platform-definition/15-datasets/creator-capability-register.csv) |
+| [02 · Creation tools, application development & scripting](02-creation-tools-application-development-and-scripting.md) | [Authoring & scripting capabilities (`CAP01–CAP14`)](data/authoring_and_scripting_capabilities.csv) |
+| [03 · Existing technology comparison & build-vs-reuse](03-existing-technology-comparison-and-build-vs-reuse.md) | [15 platforms/engines (`TECH01–TECH15`)](data/technology_comparison.csv) · [5 build-vs-reuse options (`OPT1–OPT5`)](data/build_vs_reuse_options.csv) |
+| [04 · 3D asset pipeline, interoperability & AI creation](04-asset-pipeline-interoperability-and-ai-creation.md) | [Formats & exit pipeline (`FMT01–FMT10`)](data/asset_pipeline_formats.csv) · [9 AI capabilities (`AI01–AI09`)](data/ai_generation_and_workflows.csv) |
+| [05 · Industry workflows, publishing & marketplace governance](05-industry-workflows-publishing-and-marketplace-architecture.md) | [9 industry workflows (`WF01–WF09`)](data/ai_generation_and_workflows.csv) · [8 pub stages & takedowns (`PUB01–08`)](data/publishing_economics_validation.csv) |
+| [06 · Creator economics, cross-system integration & validation](06-creator-economics-integration-and-validation.md) | [Interfaces (`XSYS01–03`), `ECON01` & 10 unexecuted experiments (`EXP_E01–10`)](data/publishing_economics_validation.csv) |
+| [07 · Consolidated findings & completion report (`12` Q&As)](07-consolidated-findings-and-completion-report.md) | [16 verified canonical primary sources (`NE01–NE16`)](data/sources.csv) |
 
-Can existing tools preserve intended behavior? What requires custom work?
-
-## Dependencies
-
-Review accepted findings and open limitations from 07 before opening this investigation.
-
-## Expected deliverables
-
-Creator workflow, tool comparison and publication controls.
-
-## Evidence requirements
-
-Licensed examples, engine documentation and creator observations. Record conflicts and the strongest alternative explanation.
-
-## Completion criteria
-
-Include rollback, compatibility, moderation and a reuse alternative. Submit supporting records and unresolved questions for review.
+Run non-mutating verification: `python3 -B research/08-nexengine/verify.py`. All authoring, pipeline, red-team, and WTP experiments (`EXP_E01–EXP_E10`) remain **PROPOSED / NOT EXECUTED (`D0`)**.

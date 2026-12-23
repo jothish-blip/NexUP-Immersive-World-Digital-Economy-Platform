@@ -1,6 +1,8 @@
 # Research navigation
 
-[Phase 07 · NexWorld: Persistent world & human experience architecture (in review)](07-nexworld/README.md)
+[Phase 08 · NexEngine: Creation platform, scripting & content pipeline (in review)](08-nexengine/README.md)
+
+[Phase 07 · NexWorld: Persistent world & human experience architecture (accepted for progression)](07-nexworld/README.md)
 
 [Phase 06 · Business models, monetization and financial feasibility (accepted for progression)](06-business-model-financial-research/README.md)
 

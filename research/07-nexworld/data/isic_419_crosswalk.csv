@@ -1,0 +1,420 @@
+isic_id,division_id,isic_code,activity_scope,screening_potential,screening_comparison_route,mapped_ap_family,mapped_workflow,dax_case_links,nexworld_class_verdict
+IS0111,IS01,0111,"Growing of cereals (except rice), leguminous crops and oil seeds",Conditional potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0112,IS01,0112,Growing of rice,Direct potential,AP10,AP10,WF01,DAX001,NEXWORLD_CANDIDATE
+IS0113,IS01,0113,"Growing of vegetables and melons, roots and tubers",Conditional potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0114,IS01,0114,Growing of sugar cane,Limited potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0115,IS01,0115,Growing of tobacco,Limited potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0116,IS01,0116,Growing of fibre crops,Conditional potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0119,IS01,0119,Growing of other non-perennial crops,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS0121,IS01,0121,Growing of grapes,Conditional potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0122,IS01,0122,Growing of tropical and subtropical fruits,Conditional potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0123,IS01,0123,Growing of citrus fruits,Conditional potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0124,IS01,0124,Growing of pome fruits and stone fruits,Conditional potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0125,IS01,0125,Growing of other tree and bush fruits and nuts,Conditional potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0126,IS01,0126,Growing of oleaginous fruits,Conditional potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0127,IS01,0127,Growing of beverage crops,Limited potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0128,IS01,0128,"Growing of spices, aromatic, drug and pharmaceutical crops",Conditional potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0129,IS01,0129,Growing of other perennial crops,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS0130,IS01,0130,Plant propagation,Conditional potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0141,IS01,0141,Raising of cattle and buffaloes,Conditional potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0142,IS01,0142,Raising of horses and other equines,Conditional potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0143,IS01,0143,Raising of camels and camelids,Limited potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0144,IS01,0144,Raising of sheep and goats,Conditional potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0145,IS01,0145,Raising of swine/pigs,Conditional potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0146,IS01,0146,Raising of poultry,Conditional potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0149,IS01,0149,Raising of other animals,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS0150,IS01,0150,Mixed farming,Conditional potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0161,IS01,0161,Support activities for crop production,Supporting potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0162,IS01,0162,Support activities for animal production,Supporting potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0163,IS01,0163,Post-harvest crop activities,Limited potential,AP10,AP10,WF01,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0164,IS01,0164,Seed processing for propagation,No clear additional value,AP07,AP07,WF01,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS0170,IS01,0170,"Hunting, trapping and related service activities",No clear additional value,AP07,AP07,WF01,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS0210,IS02,0210,Silviculture and other forestry activities,Conditional potential,AP10,AP10,WF02,DAX002,NEXWORLD_CANDIDATE
+IS0220,IS02,0220,Logging,Limited potential,AP06,AP06,WF02,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS0230,IS02,0230,Gathering of non-wood forest products,Limited potential,AP06,AP06,WF02,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS0240,IS02,0240,Support services to forestry,Supporting potential,AP10,AP10,WF02,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0311,IS03,0311,Marine fishing,Limited potential,AP06,AP06,WF03,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS0312,IS03,0312,Freshwater fishing,Limited potential,AP06,AP06,WF03,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS0321,IS03,0321,Marine aquaculture,Conditional potential,AP16,AP16,WF03,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS0322,IS03,0322,Freshwater aquaculture,Conditional potential,AP16,AP16,WF03,DAX003,UNSUITABLE_2D_OR_PHYSICAL
+IS0510,IS05,0510,Mining of hard coal,Supporting potential,AP05,AP05,WF05,DAX004,NEXWORLD_CANDIDATE
+IS0520,IS05,0520,Mining of lignite,Limited potential,AP06,AP06,WF05,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS0610,IS06,0610,Extraction of crude petroleum,Supporting potential,AP10,AP10,WF06,DAX005,NEXWORLD_CANDIDATE
+IS0620,IS06,0620,Extraction of natural gas,Supporting potential,AP10,AP10,WF06,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS0710,IS07,0710,Mining of iron ores,Conditional potential,AP10,AP10,WF07,DAX006,NEXWORLD_CANDIDATE
+IS0721,IS07,0721,Mining of uranium and thorium ores,No clear additional value,AP07,AP07,WF07,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS0729,IS07,0729,Mining of other non-ferrous metal ores,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS0810,IS08,0810,"Quarrying of stone, sand and clay",Direct potential,AP13,AP13,WF08,DAX007,CONDITIONAL_OR_WIDGET
+IS0891,IS08,0891,Mining of chemical and fertilizer minerals,Limited potential,AP13,AP13,WF08,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS0892,IS08,0892,Extraction of peat,Limited potential,AP06,AP06,WF08,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS0893,IS08,0893,Extraction of salt,No clear additional value,AP07,AP07,WF08,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS0899,IS08,0899,Other mining and quarrying n.e.c.,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS0910,IS09,0910,Support activities for petroleum and natural gas extraction,Supporting potential,AP15,AP15,WF09,DAX008,CONDITIONAL_OR_WIDGET
+IS0990,IS09,0990,Support activities for other mining and quarrying,Supporting potential,AP15,AP15,WF09,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS1010,IS10,1010,Processing and preserving of meat,Limited potential,AP06,AP06,WF10,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS1020,IS10,1020,"Processing and preserving of fish, crustaceans and molluscs",Limited potential,AP06,AP06,WF10,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS1030,IS10,1030,Processing and preserving of fruit and vegetables,Limited potential,AP06,AP06,WF10,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS1040,IS10,1040,Manufacture of vegetable and animal oils and fats,Limited potential,AP13,AP13,WF10,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS1050,IS10,1050,Manufacture of dairy products,Limited potential,AP06,AP06,WF10,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS1061,IS10,1061,Manufacture of grain mill products,Limited potential,AP13,AP13,WF10,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS1062,IS10,1062,Manufacture of starches and starch products,No clear additional value,AP07,AP07,WF10,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS1071,IS10,1071,Manufacture of bakery products,Conditional potential,AP13,AP13,WF10,DAX009,CONDITIONAL_OR_WIDGET
+IS1072,IS10,1072,Manufacture of sugar,No clear additional value,AP07,AP07,WF10,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS1073,IS10,1073,"Manufacture of cocoa, chocolate and sugar confectionery",Limited potential,AP06,AP06,WF10,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS1074,IS10,1074,"Manufacture of macaroni, noodles, couscous and similar farinaceous products",Limited potential,AP13,AP13,WF10,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS1075,IS10,1075,Manufacture of prepared meals and dishes,Conditional potential,AP13,AP13,WF10,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS1079,IS10,1079,Manufacture of other food products n.e.c.,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS1080,IS10,1080,Manufacture of prepared animal feeds,Limited potential,AP13,AP13,WF10,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS1101,IS11,1101,"Distilling, rectifying and blending of spirits",Limited potential,AP14,AP14,WF11,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS1102,IS11,1102,Manufacture of wines,Conditional potential,AP14,AP14,WF11,DAX010,NEXWORLD_CANDIDATE
+IS1103,IS11,1103,Manufacture of malt liquors and malt,Limited potential,AP14,AP14,WF11,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS1104,IS11,1104,Manufacture of soft drinks; production of mineral waters and other bottled waters,Conditional potential,AP14,AP14,WF11,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS1200,IS12,1200,Manufacture of tobacco products,No clear additional value,AP07,AP07,WF12,DAX011,UNSUITABLE_2D_OR_PHYSICAL
+IS1311,IS13,1311,Preparation and spinning of textile fibres,Limited potential,AP13,AP13,WF13,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS1312,IS13,1312,Weaving of textiles,Direct potential,AP13,AP13,WF13,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS1313,IS13,1313,Finishing of textiles,Limited potential,AP06,AP06,WF13,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS1391,IS13,1391,Manufacture of knitted and crocheted fabrics,Conditional potential,AP13,AP13,WF13,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS1392,IS13,1392,"Manufacture of made-up textile articles, except apparel",Conditional potential,AP13,AP13,WF13,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS1393,IS13,1393,Manufacture of carpets and rugs,Direct potential,AP13,AP13,WF13,DAX012,CONDITIONAL_OR_WIDGET
+IS1394,IS13,1394,"Manufacture of cordage, rope, twine and netting",Limited potential,AP06,AP06,WF13,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS1399,IS13,1399,Manufacture of other textiles n.e.c.,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS1410,IS14,1410,"Manufacture of wearing apparel, except fur apparel",Conditional potential,AP13,AP13,WF14,DAX013,CONDITIONAL_OR_WIDGET
+IS1420,IS14,1420,Manufacture of articles of fur,Limited potential,AP06,AP06,WF14,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS1430,IS14,1430,Manufacture of knitted and crocheted apparel,Conditional potential,AP13,AP13,WF14,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS1511,IS15,1511,Tanning and dressing of leather; dressing and dyeing of fur,Limited potential,AP06,AP06,WF15,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS1512,IS15,1512,"Manufacture of luggage, handbags and the like, saddlery and harness",Conditional potential,AP13,AP13,WF15,DAX014,CONDITIONAL_OR_WIDGET
+IS1520,IS15,1520,Manufacture of footwear,Conditional potential,AP13,AP13,WF15,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS1610,IS16,1610,Sawmilling and planing of wood,Limited potential,AP01,AP01,WF16,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS1621,IS16,1621,Manufacture of veneer sheets and wood-based panels,Conditional potential,AP01,AP01,WF16,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS1622,IS16,1622,Manufacture of builders' carpentry and joinery,Direct potential,AP01,AP01,WF16,DAX015,NEXWORLD_CANDIDATE
+IS1623,IS16,1623,Manufacture of wooden containers,Conditional potential,AP01,AP01,WF16,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS1629,IS16,1629,"Manufacture of other products of wood; manufacture of articles of cork, straw and plaiting materials",Conditional potential,AP01,AP01,WF16,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS1701,IS17,1701,"Manufacture of pulp, paper and paperboard",No clear additional value,AP07,AP07,WF17,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS1702,IS17,1702,Manufacture of corrugated paper and paperboard and of containers of paper and paperboard,Direct potential,AP13,AP13,WF17,DAX016,CONDITIONAL_OR_WIDGET
+IS1709,IS17,1709,Manufacture of other articles of paper and paperboard,Limited potential,AP13,AP13,WF17,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS1811,IS18,1811,Printing,Conditional potential,AP09,AP09,WF18,DAX017,CONDITIONAL_OR_WIDGET
+IS1812,IS18,1812,Service activities related to printing,Supporting potential,AP09,AP09,WF18,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS1820,IS18,1820,Reproduction of recorded media,No clear additional value,AP07,AP07,WF18,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS1910,IS19,1910,Manufacture of coke oven products,No clear additional value,AP07,AP07,WF19,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS1920,IS19,1920,Manufacture of refined petroleum products,No clear additional value,AP07,AP07,WF19,DAX018,UNSUITABLE_2D_OR_PHYSICAL
+IS2011,IS20,2011,Manufacture of basic chemicals,No clear additional value,AP07,AP07,WF20,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS2012,IS20,2012,Manufacture of fertilizers and nitrogen compounds,No clear additional value,AP07,AP07,WF20,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS2013,IS20,2013,Manufacture of plastics and synthetic rubber in primary forms,Limited potential,AP13,AP13,WF20,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS2021,IS20,2021,Manufacture of pesticides and other agrochemical products,No clear additional value,AP07,AP07,WF20,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS2022,IS20,2022,"Manufacture of paints, varnishes and similar coatings, printing ink and mastics",Conditional potential,AP13,AP13,WF20,DAX019,CONDITIONAL_OR_WIDGET
+IS2023,IS20,2023,"Manufacture of soap and detergents, cleaning and polishing preparations, perfumes and toilet preparations",Limited potential,AP13,AP13,WF20,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS2029,IS20,2029,Manufacture of other chemical products n.e.c.,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS2030,IS20,2030,Manufacture of man-made fibres,Limited potential,AP13,AP13,WF20,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS2100,IS21,2100,"Manufacture of pharmaceuticals, medicinal chemical and botanical products",No clear additional value,AP07,AP07,WF21,DAX020,UNSUITABLE_2D_OR_PHYSICAL
+IS2211,IS22,2211,Manufacture of rubber tyres and tubes; retreading and rebuilding of rubber tyres,Conditional potential,AP02,AP02,WF22,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2219,IS22,2219,Manufacture of other rubber products,Direct potential,AP02,AP02,WF22,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2220,IS22,2220,Manufacture of plastics products,Direct potential,AP02,AP02,WF22,DAX021,NEXWORLD_CANDIDATE
+IS2310,IS23,2310,Manufacture of glass and glass products,Conditional potential,AP01,AP01,WF23,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2391,IS23,2391,Manufacture of refractory products,Conditional potential,AP01,AP01,WF23,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2392,IS23,2392,Manufacture of clay building materials,Direct potential,AP01,AP01,WF23,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2393,IS23,2393,Manufacture of other porcelain and ceramic products,Conditional potential,AP01,AP01,WF23,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2394,IS23,2394,"Manufacture of cement, lime and plaster",No clear additional value,AP07,AP07,WF23,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS2395,IS23,2395,"Manufacture of articles of concrete, cement and plaster",Direct potential,AP01,AP01,WF23,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2396,IS23,2396,"Cutting, shaping and finishing of stone",Direct potential,AP01,AP01,WF23,DAX022,NEXWORLD_CANDIDATE
+IS2399,IS23,2399,Manufacture of other non-metallic mineral products n.e.c.,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS2410,IS24,2410,Manufacture of basic iron and steel,Limited potential,AP02,AP02,WF24,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2420,IS24,2420,Manufacture of basic precious and other non-ferrous metals,No clear additional value,AP07,AP07,WF24,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS2431,IS24,2431,Casting of iron and steel,Direct potential,AP02,AP02,WF24,DAX023,NEXWORLD_CANDIDATE
+IS2432,IS24,2432,Casting of non-ferrous metals,Conditional potential,AP02,AP02,WF24,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2511,IS25,2511,Manufacture of structural metal products,Direct potential,AP02,AP02,WF25,DAX024,NEXWORLD_CANDIDATE
+IS2512,IS25,2512,"Manufacture of tanks, reservoirs and containers of metal",Conditional potential,AP02,AP02,WF25,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2513,IS25,2513,"Manufacture of steam generators, except central heating hot water boilers",Supporting potential,AP02,AP02,WF25,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2520,IS25,2520,Manufacture of weapons and ammunition,No clear additional value,AP07,AP07,WF25,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS2591,IS25,2591,"Forging, pressing, stamping and roll-forming of metal; powder metallurgy",Conditional potential,AP02,AP02,WF25,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2592,IS25,2592,Treatment and coating of metals; machining,Limited potential,AP06,AP06,WF25,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS2593,IS25,2593,"Manufacture of cutlery, hand tools and general hardware",Conditional potential,AP02,AP02,WF25,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2599,IS25,2599,Manufacture of other fabricated metal products n.e.c.,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS2610,IS26,2610,Manufacture of electronic components and boards,Conditional potential,AP02,AP02,WF26,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2620,IS26,2620,Manufacture of computers and peripheral equipment,Direct potential,AP02,AP02,WF26,DAX025,NEXWORLD_CANDIDATE
+IS2630,IS26,2630,Manufacture of communication equipment,Conditional potential,AP02,AP02,WF26,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2640,IS26,2640,Manufacture of consumer electronics,Conditional potential,AP02,AP02,WF26,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2651,IS26,2651,"Manufacture of measuring, testing, navigating and control equipment",Supporting potential,AP02,AP02,WF26,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2652,IS26,2652,Manufacture of watches and clocks,Conditional potential,AP02,AP02,WF26,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2660,IS26,2660,"Manufacture of irradiation, electromedical and electrotherapeutic equipment",Supporting potential,AP02,AP02,WF26,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2670,IS26,2670,Manufacture of optical instruments and photographic equipment,Conditional potential,AP02,AP02,WF26,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2680,IS26,2680,Manufacture of magnetic and optical media,No clear additional value,AP07,AP07,WF26,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS2710,IS27,2710,"Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus",Direct potential,AP01,AP01,WF27,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2720,IS27,2720,Manufacture of batteries and accumulators,Conditional potential,AP01,AP01,WF27,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2731,IS27,2731,Manufacture of fibre optic cables,Limited potential,AP01,AP01,WF27,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2732,IS27,2732,Manufacture of other electronic and electric wires and cables,Limited potential,AP01,AP01,WF27,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2733,IS27,2733,Manufacture of wiring devices,Conditional potential,AP01,AP01,WF27,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2740,IS27,2740,Manufacture of electric lighting equipment,Direct potential,AP01,AP01,WF27,DAX026,NEXWORLD_CANDIDATE
+IS2750,IS27,2750,Manufacture of domestic appliances,Direct potential,AP01,AP01,WF27,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2790,IS27,2790,Manufacture of other electrical equipment,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS2811,IS28,2811,"Manufacture of engines and turbines, except aircraft, vehicle and cycle engines",Direct potential,AP02,AP02,WF28,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2812,IS28,2812,Manufacture of fluid power equipment,Conditional potential,AP02,AP02,WF28,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2813,IS28,2813,"Manufacture of other pumps, compressors, taps and valves",Direct potential,AP02,AP02,WF28,DAX090;DAX027,NEXWORLD_CANDIDATE
+IS2814,IS28,2814,"Manufacture of bearings, gears, gearing and driving elements",Direct potential,AP02,AP02,WF28,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2815,IS28,2815,"Manufacture of ovens, furnaces and furnace burners",Conditional potential,AP02,AP02,WF28,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2816,IS28,2816,Manufacture of lifting and handling equipment,Direct potential,AP02,AP02,WF28,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2817,IS28,2817,Manufacture of office machinery and equipment (except computers and peripheral equipment),Conditional potential,AP02,AP02,WF28,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2818,IS28,2818,Manufacture of power-driven hand tools,Limited potential,AP06,AP06,WF28,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS2819,IS28,2819,Manufacture of other general-purpose machinery,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS2821,IS28,2821,Manufacture of agricultural and forestry machinery,Conditional potential,AP02,AP02,WF28,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2822,IS28,2822,Manufacture of metal-forming machinery and machine tools,Direct potential,AP02,AP02,WF28,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2823,IS28,2823,Manufacture of machinery for metallurgy,Conditional potential,AP02,AP02,WF28,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2824,IS28,2824,"Manufacture of machinery for mining, quarrying and construction",Direct potential,AP02,AP02,WF28,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2825,IS28,2825,"Manufacture of machinery for food, beverage and tobacco processing",Direct potential,AP02,AP02,WF28,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2826,IS28,2826,"Manufacture of machinery for textile, apparel and leather production",Direct potential,AP02,AP02,WF28,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2829,IS28,2829,Manufacture of other special-purpose machinery,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS2910,IS29,2910,Manufacture of motor vehicles,Direct potential,AP02,AP02,WF29,DAX028,NEXWORLD_CANDIDATE
+IS2920,IS29,2920,Manufacture of bodies (coachwork) for motor vehicles; manufacture of trailers and semi-trailers,Direct potential,AP02,AP02,WF29,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS2930,IS29,2930,Manufacture of parts and accessories for motor vehicles,Conditional potential,AP02,AP02,WF29,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS3011,IS30,3011,Building of ships and floating structures,Direct potential,AP02,AP02,WF30,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS3012,IS30,3012,Building of pleasure and sporting boats,Conditional potential,AP02,AP02,WF30,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS3020,IS30,3020,Manufacture of railway locomotives and rolling stock,Direct potential,AP02,AP02,WF30,DAX029,NEXWORLD_CANDIDATE
+IS3030,IS30,3030,Manufacture of air and spacecraft and related machinery,Direct potential,AP02,AP02,WF30,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS3040,IS30,3040,Manufacture of military fighting vehicles,No clear additional value,AP07,AP07,WF30,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS3091,IS30,3091,Manufacture of motorcycles,Limited potential,AP06,AP06,WF30,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS3092,IS30,3092,Manufacture of bicycles and invalid carriages,Conditional potential,AP02,AP02,WF30,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS3099,IS30,3099,Manufacture of other transport equipment n.e.c.,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS3100,IS31,3100,Manufacture of furniture,Direct potential,AP13,AP13,WF31,DAX030,CONDITIONAL_OR_WIDGET
+IS3211,IS32,3211,Manufacture of jewellery and related articles,Conditional potential,AP13,AP13,WF32,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS3212,IS32,3212,Manufacture of imitation jewellery and related articles,Limited potential,AP13,AP13,WF32,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS3220,IS32,3220,Manufacture of musical instruments,Limited potential,AP06,AP06,WF32,DAX031,UNSUITABLE_2D_OR_PHYSICAL
+IS3230,IS32,3230,Manufacture of sports goods,Conditional potential,AP13,AP13,WF32,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS3240,IS32,3240,Manufacture of games and toys,Conditional potential,AP13,AP13,WF32,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS3250,IS32,3250,Manufacture of medical and dental instruments and supplies,Supporting potential,AP13,AP13,WF32,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS3290,IS32,3290,Other manufacturing n.e.c.,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS3311,IS33,3311,Repair of fabricated metal products,Conditional potential,AP04,AP04,WF33,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS3312,IS33,3312,Repair of machinery,Direct potential,AP04,AP04,WF33,DAX032,CONDITIONAL_OR_WIDGET
+IS3313,IS33,3313,Repair of electronic and optical equipment,Conditional potential,AP04,AP04,WF33,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS3314,IS33,3314,Repair of electrical equipment,Conditional potential,AP04,AP04,WF33,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS3315,IS33,3315,"Repair of transport equipment, except motor vehicles",Conditional potential,AP04,AP04,WF33,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS3319,IS33,3319,Repair of other equipment,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS3320,IS33,3320,Installation of industrial machinery and equipment,Direct potential,AP04,AP04,WF33,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS3510,IS35,3510,"Electric power generation, transmission and distribution",Conditional potential,AP10,AP10,WF35,DAX033,NEXWORLD_CANDIDATE
+IS3520,IS35,3520,Manufacture of gas; distribution of gaseous fuels through mains,Limited potential,AP10,AP10,WF35,DAX098(AP05) [DIV],NEXWORLD_CANDIDATE
+IS3530,IS35,3530,Steam and air conditioning supply,Conditional potential,AP10,AP10,WF35,DAX098(AP05) [DIV],NEXWORLD_CANDIDATE
+IS3600,IS36,3600,"Water collection, treatment and supply",Conditional potential,AP10,AP10,WF36,DAX034,NEXWORLD_CANDIDATE
+IS3700,IS37,3700,Sewerage,Limited potential,AP10,AP10,WF37,DAX035,NEXWORLD_CANDIDATE
+IS3811,IS38,3811,Collection of non-hazardous waste,Conditional potential,AP16,AP16,WF38,DAX036,UNSUITABLE_2D_OR_PHYSICAL
+IS3812,IS38,3812,Collection of hazardous waste,No clear additional value,AP07,AP07,WF38,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS3821,IS38,3821,Treatment and disposal of non-hazardous waste,Limited potential,AP06,AP06,WF38,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS3822,IS38,3822,Treatment and disposal of hazardous waste,No clear additional value,AP07,AP07,WF38,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS3830,IS38,3830,Materials recovery,Conditional potential,AP16,AP16,WF38,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS3900,IS39,3900,Remediation activities and other waste management services,Conditional potential,AP10,AP10,WF39,DAX037,NEXWORLD_CANDIDATE
+IS4100,IS41,4100,Construction of buildings,Direct potential,AP01,AP01,WF41,DAX091;DAX038,NEXWORLD_CANDIDATE
+IS4210,IS42,4210,Construction of roads and railways,Direct potential,AP10,AP10,WF42,DAX039,NEXWORLD_CANDIDATE
+IS4220,IS42,4220,Construction of utility projects,Conditional potential,AP10,AP10,WF42,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS4290,IS42,4290,Construction of other civil engineering projects,Conditional potential,AP10,AP10,WF42,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS4311,IS43,4311,Demolition,Supporting potential,AP01,AP01,WF43,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS4312,IS43,4312,Site preparation,Conditional potential,AP01,AP01,WF43,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS4321,IS43,4321,Electrical installation,Conditional potential,AP01,AP01,WF43,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS4322,IS43,4322,"Plumbing, heat and air-conditioning installation",Direct potential,AP01,AP01,WF43,DAX040,NEXWORLD_CANDIDATE
+IS4329,IS43,4329,Other construction installation,Conditional potential,AP01,AP01,WF43,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS4330,IS43,4330,Building completion and finishing,Direct potential,AP01,AP01,WF43,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS4390,IS43,4390,Other specialized construction activities,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS4510,IS45,4510,Sale of motor vehicles,Conditional potential,AP04,AP04,WF45,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS4520,IS45,4520,Maintenance and repair of motor vehicles,Conditional potential,AP04,AP04,WF45,DAX041,CONDITIONAL_OR_WIDGET
+IS4530,IS45,4530,Sale of motor vehicle parts and accessories,Limited potential,AP04,AP04,WF45,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS4540,IS45,4540,"Sale, maintenance and repair of motorcycles and related parts and accessories",Limited potential,AP06,AP06,WF45,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS4610,IS46,4610,Wholesale on a fee or contract basis,Limited potential,AP02,AP02,WF46,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS4620,IS46,4620,Wholesale of agricultural raw materials and live animals,Limited potential,AP06,AP06,WF46,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS4630,IS46,4630,"Wholesale of food, beverages and tobacco",Limited potential,AP06,AP06,WF46,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS4641,IS46,4641,"Wholesale of textiles, clothing and footwear",Conditional potential,AP02,AP02,WF46,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS4649,IS46,4649,Wholesale of other household goods,Conditional potential,AP02,AP02,WF46,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS4651,IS46,4651,"Wholesale of computers, computer peripheral equipment and software",Conditional potential,AP02,AP02,WF46,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS4652,IS46,4652,Wholesale of electronic and telecommunications equipment and parts,No clear additional value,AP07,AP07,WF46,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS4653,IS46,4653,"Wholesale of agricultural machinery, equipment and supplies",Direct potential,AP02,AP02,WF46,DAX042,NEXWORLD_CANDIDATE
+IS4659,IS46,4659,Wholesale of other machinery and equipment,Direct potential,AP02,AP02,WF46,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS4661,IS46,4661,"Wholesale of solid, liquid and gaseous fuels and related products",No clear additional value,AP07,AP07,WF46,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS4662,IS46,4662,Wholesale of metals and metal ores,No clear additional value,AP07,AP07,WF46,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS4663,IS46,4663,"Wholesale of construction materials, hardware, plumbing and heating equipment and supplies",Direct potential,AP02,AP02,WF46,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS4669,IS46,4669,Wholesale of waste and scrap and other products n.e.c.,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS4690,IS46,4690,Non-specialized wholesale trade,Limited potential,AP02,AP02,WF46,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS4711,IS47,4711,"Retail sale in non-specialized stores with food, beverages or tobacco predominating",No clear additional value,AP07,AP07,WF47,DAX096(AP13);DAX103(AP14) [DIV],UNSUITABLE_2D_OR_PHYSICAL
+IS4719,IS47,4719,Other retail sale in non-specialized stores,Limited potential,AP14,AP14,WF47,DAX096(AP13);DAX103(AP14) [DIV],NEXWORLD_CANDIDATE
+IS4721,IS47,4721,Retail sale of food in specialized stores,Limited potential,AP06,AP06,WF47,DAX096(AP13);DAX103(AP14) [DIV],UNSUITABLE_2D_OR_PHYSICAL
+IS4722,IS47,4722,Retail sale of beverages in specialized stores,Limited potential,AP14,AP14,WF47,DAX096(AP13);DAX103(AP14) [DIV],NEXWORLD_CANDIDATE
+IS4723,IS47,4723,Retail sale of tobacco products in specialized stores,No clear additional value,AP07,AP07,WF47,DAX096(AP13);DAX103(AP14) [DIV],UNSUITABLE_2D_OR_PHYSICAL
+IS4730,IS47,4730,Retail sale of automotive fuel in specialized stores,No clear additional value,AP07,AP07,WF47,DAX096(AP13);DAX103(AP14) [DIV],UNSUITABLE_2D_OR_PHYSICAL
+IS4741,IS47,4741,"Retail sale of computers, peripheral units, software and telecommunications equipment in specialized stores",Conditional potential,AP14,AP14,WF47,DAX096(AP13);DAX103(AP14) [DIV],NEXWORLD_CANDIDATE
+IS4742,IS47,4742,Retail sale of audio and video equipment in specialized stores,Conditional potential,AP14,AP14,WF47,DAX096(AP13);DAX103(AP14) [DIV],NEXWORLD_CANDIDATE
+IS4751,IS47,4751,Retail sale of textiles in specialized stores,Conditional potential,AP14,AP14,WF47,DAX096(AP13);DAX103(AP14) [DIV],NEXWORLD_CANDIDATE
+IS4752,IS47,4752,"Retail sale of hardware, paints and glass in specialized stores",Direct potential,AP14,AP14,WF47,DAX096(AP13);DAX103(AP14) [DIV],NEXWORLD_CANDIDATE
+IS4753,IS47,4753,"Retail sale of carpets, rugs, wall and floor coverings in specialized stores",Direct potential,AP14,AP14,WF47,DAX096(AP13);DAX103(AP14) [DIV],NEXWORLD_CANDIDATE
+IS4759,IS47,4759,"Retail sale of electrical household appliances, furniture, lighting equipment and other household articles in specialized stores",Direct potential,AP14,AP14,WF47,DAX043,NEXWORLD_CANDIDATE
+IS4761,IS47,4761,"Retail sale of books, newspapers and stationary in specialized stores",No clear additional value,AP07,AP07,WF47,DAX096(AP13);DAX103(AP14) [DIV],UNSUITABLE_2D_OR_PHYSICAL
+IS4762,IS47,4762,Retail sale of music and video recordings in specialized stores,No clear additional value,AP07,AP07,WF47,DAX096(AP13);DAX103(AP14) [DIV],UNSUITABLE_2D_OR_PHYSICAL
+IS4763,IS47,4763,Retail sale of sporting equipment in specialized stores,Conditional potential,AP14,AP14,WF47,DAX096(AP13);DAX103(AP14) [DIV],NEXWORLD_CANDIDATE
+IS4764,IS47,4764,Retail sale of games and toys in specialized stores,Conditional potential,AP14,AP14,WF47,DAX096(AP13);DAX103(AP14) [DIV],NEXWORLD_CANDIDATE
+IS4771,IS47,4771,"Retail sale of clothing, footwear and leather articles in specialized stores",Conditional potential,AP14,AP14,WF47,DAX096(AP13);DAX103(AP14) [DIV],NEXWORLD_CANDIDATE
+IS4772,IS47,4772,"Retail sale of pharmaceutical and medical goods, cosmetic and toilet articles in specialized stores",No clear additional value,AP07,AP07,WF47,DAX096(AP13);DAX103(AP14) [DIV],UNSUITABLE_2D_OR_PHYSICAL
+IS4773,IS47,4773,Other retail sale of new goods in specialized stores,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,DAX096(AP13);DAX103(AP14) [DIV],UNMAPPED_INSUFFICIENT_EVIDENCE
+IS4774,IS47,4774,Retail sale of second-hand goods,Conditional potential,AP14,AP14,WF47,DAX096(AP13);DAX103(AP14) [DIV],NEXWORLD_CANDIDATE
+IS4781,IS47,4781,"Retail sale via stalls and markets of food, beverages and tobacco products",Limited potential,AP06,AP06,WF47,DAX096(AP13);DAX103(AP14) [DIV],UNSUITABLE_2D_OR_PHYSICAL
+IS4782,IS47,4782,"Retail sale via stalls and markets of textiles, clothing and footwear",Limited potential,AP14,AP14,WF47,DAX096(AP13);DAX103(AP14) [DIV],NEXWORLD_CANDIDATE
+IS4789,IS47,4789,Retail sale via stalls and markets of other goods,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,DAX096(AP13);DAX103(AP14) [DIV],UNMAPPED_INSUFFICIENT_EVIDENCE
+IS4791,IS47,4791,Retail sale via mail order houses or via Internet,Conditional potential,AP14,AP14,WF47,DAX096(AP13);DAX103(AP14) [DIV],NEXWORLD_CANDIDATE
+IS4799,IS47,4799,"Other retail sale not in stores, stalls or markets",Limited potential,AP14,AP14,WF47,DAX096(AP13);DAX103(AP14) [DIV],NEXWORLD_CANDIDATE
+IS4911,IS49,4911,"Passenger rail transport, interurban",Direct potential,AP03,AP03,WF49,DAX044,CONDITIONAL_OR_WIDGET
+IS4912,IS49,4912,Freight rail transport,Conditional potential,AP03,AP03,WF49,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS4921,IS49,4921,Urban and suburban passenger land transport,Conditional potential,AP03,AP03,WF49,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS4922,IS49,4922,Other passenger land transport,Limited potential,AP03,AP03,WF49,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS4923,IS49,4923,Freight transport by road,Conditional potential,AP03,AP03,WF49,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS4930,IS49,4930,Transport via pipeline,No clear additional value,AP07,AP07,WF49,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS5011,IS50,5011,Sea and coastal passenger water transport,Conditional potential,AP16,AP16,WF50,DAX045,UNSUITABLE_2D_OR_PHYSICAL
+IS5012,IS50,5012,Sea and coastal freight water transport,Conditional potential,AP16,AP16,WF50,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS5021,IS50,5021,Inland passenger water transport,Conditional potential,AP16,AP16,WF50,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS5022,IS50,5022,Inland freight water transport,Limited potential,AP16,AP16,WF50,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS5110,IS51,5110,Passenger air transport,Direct potential,AP03,AP03,WF51,DAX092;DAX046,CONDITIONAL_OR_WIDGET
+IS5120,IS51,5120,Freight air transport,Conditional potential,AP03,AP03,WF51,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS5210,IS52,5210,Warehousing and storage,Direct potential,AP16,AP16,WF52,DAX047,UNSUITABLE_2D_OR_PHYSICAL
+IS5221,IS52,5221,Service activities incidental to land transportation,Conditional potential,AP16,AP16,WF52,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS5222,IS52,5222,Service activities incidental to water transportation,Conditional potential,AP16,AP16,WF52,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS5223,IS52,5223,Service activities incidental to air transportation,Direct potential,AP16,AP16,WF52,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS5224,IS52,5224,Cargo handling,Direct potential,AP16,AP16,WF52,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS5229,IS52,5229,Other transportation support activities,Limited potential,AP16,AP16,WF52,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS5310,IS53,5310,Postal activities,No clear additional value,AP07,AP07,WF53,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS5320,IS53,5320,Courier activities,No clear additional value,AP07,AP07,WF53,DAX048,UNSUITABLE_2D_OR_PHYSICAL
+IS5510,IS55,5510,Short term accommodation activities,Direct potential,AP03,AP03,WF55,DAX049,CONDITIONAL_OR_WIDGET
+IS5520,IS55,5520,"Camping grounds, recreational vehicle parks and trailer parks",Conditional potential,AP03,AP03,WF55,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS5590,IS55,5590,Other accommodation,Conditional potential,AP03,AP03,WF55,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS5610,IS56,5610,Restaurants and mobile food service activities,Limited potential,AP06,AP06,WF56,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS5621,IS56,5621,Event catering,Direct potential,AP01,AP01,WF56,DAX050,NEXWORLD_CANDIDATE
+IS5629,IS56,5629,Other food service activities,Limited potential,AP01,AP01,WF56,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS5630,IS56,5630,Beverage serving activities,Limited potential,AP01,AP01,WF56,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS5811,IS58,5811,Book publishing,Conditional potential,AP09,AP09,WF58,DAX051,CONDITIONAL_OR_WIDGET
+IS5812,IS58,5812,Publishing of directories and mailing lists,No clear additional value,AP07,AP07,WF58,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS5813,IS58,5813,"Publishing of newspapers, journals and periodicals",Limited potential,AP09,AP09,WF58,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS5819,IS58,5819,Other publishing activities,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS5820,IS58,5820,Software publishing,Direct potential,AP09,AP09,WF58,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS5911,IS59,5911,"Motion picture, video and television programme production activities",Direct potential,AP09,AP09,WF59,DAX052,CONDITIONAL_OR_WIDGET
+IS5912,IS59,5912,"Motion picture, video and television programme post-production activities",Direct potential,AP09,AP09,WF59,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS5913,IS59,5913,"Motion picture, video and television programme distribution activities",No clear additional value,AP07,AP07,WF59,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS5914,IS59,5914,Motion picture projection activities,Conditional potential,AP09,AP09,WF59,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS5920,IS59,5920,Sound recording and music publishing activities,Limited potential,AP06,AP06,WF59,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS6010,IS60,6010,Radio broadcasting,No clear additional value,AP07,AP07,WF60,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS6020,IS60,6020,Television programming and broadcasting activities,Conditional potential,AP12,AP12,WF60,DAX053,NEXWORLD_CANDIDATE
+IS6110,IS61,6110,Wired telecommunications activities,Supporting potential,AP05,AP05,WF61,DAX054,NEXWORLD_CANDIDATE
+IS6120,IS61,6120,Wireless telecommunications activities,Supporting potential,AP05,AP05,WF61,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS6130,IS61,6130,Satellite telecommunications activities,Limited potential,AP05,AP05,WF61,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS6190,IS61,6190,Other telecommunications activities,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS6201,IS62,6201,Computer programming activities,Direct potential,AP09,AP09,WF62,DAX055,CONDITIONAL_OR_WIDGET
+IS6202,IS62,6202,Computer consultancy and computer facilities management activities,Conditional potential,AP09,AP09,WF62,DAX097(AP08) [DIV],CONDITIONAL_OR_WIDGET
+IS6209,IS62,6209,Other information technology and computer service activities,Limited potential,AP09,AP09,WF62,DAX097(AP08) [DIV],CONDITIONAL_OR_WIDGET
+IS6311,IS63,6311,"Data processing, hosting and related activities",Supporting potential,AP09,AP09,WF63,DAX056,CONDITIONAL_OR_WIDGET
+IS6312,IS63,6312,Web portals,Conditional potential,AP09,AP09,WF63,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS6391,IS63,6391,News agency activities,Limited potential,AP09,AP09,WF63,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS6399,IS63,6399,Other information service activities n.e.c.,No clear additional value,AP07,AP07,WF63,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS6411,IS64,6411,Central banking,No clear additional value,AP07,AP07,WF64,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS6419,IS64,6419,Other monetary intermediation,No clear additional value,AP07,AP07,WF64,DAX057,UNSUITABLE_2D_OR_PHYSICAL
+IS6420,IS64,6420,Activities of holding companies,No clear additional value,AP07,AP07,WF64,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS6430,IS64,6430,"Trusts, funds and similar financial entities",No clear additional value,AP07,AP07,WF64,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS6491,IS64,6491,Financial leasing,Limited potential,AP07,AP07,WF64,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS6492,IS64,6492,Other credit granting,No clear additional value,AP07,AP07,WF64,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS6499,IS64,6499,"Other financial service activities, except insurance and pension funding activities, n.e.c.",Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS6511,IS65,6511,Life insurance,No clear additional value,AP07,AP07,WF65,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS6512,IS65,6512,Non-life insurance,Conditional potential,AP11,AP11,WF65,DAX058,UNSUITABLE_2D_OR_PHYSICAL
+IS6520,IS65,6520,Reinsurance,No clear additional value,AP07,AP07,WF65,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS6530,IS65,6530,Pension funding,No clear additional value,AP07,AP07,WF65,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS6611,IS66,6611,Administration of financial markets,No clear additional value,AP07,AP07,WF66,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS6612,IS66,6612,Security and commodity contracts brokerage,No clear additional value,AP07,AP07,WF66,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS6619,IS66,6619,Other activities auxiliary to financial service activities,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS6621,IS66,6621,Risk and damage evaluation,Conditional potential,AP11,AP11,WF66,DAX059,UNSUITABLE_2D_OR_PHYSICAL
+IS6622,IS66,6622,Activities of insurance agents and brokers,Limited potential,AP11,AP11,WF66,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS6629,IS66,6629,Other activities auxiliary to insurance and pension funding,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS6630,IS66,6630,Fund management activities,No clear additional value,AP07,AP07,WF66,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS6810,IS68,6810,Real estate activities with own or leased property,Direct potential,AP03,AP03,WF68,DAX104(AP01) [DIV],CONDITIONAL_OR_WIDGET
+IS6820,IS68,6820,Real estate activities on a fee or contract basis,Direct potential,AP03,AP03,WF68,DAX060,CONDITIONAL_OR_WIDGET
+IS6910,IS69,6910,Legal activities,Limited potential,AP11,AP11,WF69,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS6920,IS69,6920,"Accounting, bookkeeping and auditing activities; tax consultancy",No clear additional value,AP07,AP07,WF69,DAX061,UNSUITABLE_2D_OR_PHYSICAL
+IS7010,IS70,7010,Activities of head offices,Limited potential,AP11,AP11,WF70,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS7020,IS70,7020,Management consultancy activities,Conditional potential,AP11,AP11,WF70,DAX093;DAX062,UNSUITABLE_2D_OR_PHYSICAL
+IS7110,IS71,7110,Architectural and engineering activities and related technical consultancy,Direct potential,AP01,AP01,WF71,DAX063,NEXWORLD_CANDIDATE
+IS7120,IS71,7120,Technical testing and analysis,Limited potential,AP06,AP06,WF71,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS7210,IS72,7210,Research and experimental development on natural sciences and engineering,Conditional potential,AP17,AP17,WF72,DAX064,NEXWORLD_CANDIDATE
+IS7220,IS72,7220,Research and experimental development on social sciences and humanities,Limited potential,AP17,AP17,WF72,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS7310,IS73,7310,Advertising,Conditional potential,AP14,AP14,WF73,DAX065,NEXWORLD_CANDIDATE
+IS7320,IS73,7320,Market research and public opinion polling,Conditional potential,AP14,AP14,WF73,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS7410,IS74,7410,Specialized design activities,Direct potential,AP13,AP13,WF74,DAX066,CONDITIONAL_OR_WIDGET
+IS7420,IS74,7420,Photographic activities,Conditional potential,AP13,AP13,WF74,DAX099(AP09) [DIV],CONDITIONAL_OR_WIDGET
+IS7490,IS74,7490,"Other professional, scientific and technical activities n.e.c.",Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,DAX099(AP09) [DIV],UNMAPPED_INSUFFICIENT_EVIDENCE
+IS7500,IS75,7500,Veterinary activities,Limited potential,AP06,AP06,WF75,DAX067,UNSUITABLE_2D_OR_PHYSICAL
+IS7710,IS77,7710,Renting and leasing of motor vehicles,Conditional potential,AP02,AP02,WF77,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS7721,IS77,7721,Renting and leasing of recreational and sports goods,Conditional potential,AP02,AP02,WF77,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS7722,IS77,7722,Renting of video tapes and disks,No clear additional value,AP07,AP07,WF77,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS7729,IS77,7729,Renting and leasing of other personal and household goods,Limited potential,AP02,AP02,WF77,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS7730,IS77,7730,"Renting and leasing of other machinery, equipment and tangible goods",Direct potential,AP02,AP02,WF77,DAX068,NEXWORLD_CANDIDATE
+IS7740,IS77,7740,"Leasing of intellectual property and similar products, except copyrighted works",No clear additional value,AP07,AP07,WF77,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS7810,IS78,7810,Activities of employment placement agencies,Conditional potential,AP15,AP15,WF78,DAX069,CONDITIONAL_OR_WIDGET
+IS7820,IS78,7820,Temporary employment agency activities,Limited potential,AP15,AP15,WF78,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS7830,IS78,7830,Other human resources provision,No clear additional value,AP07,AP07,WF78,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS7911,IS79,7911,Travel agency activities,Conditional potential,AP03,AP03,WF79,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS7912,IS79,7912,Tour operator activities,Direct potential,AP03,AP03,WF79,DAX070,CONDITIONAL_OR_WIDGET
+IS7990,IS79,7990,Other reservation service and related activities,No clear additional value,AP07,AP07,WF79,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS8010,IS80,8010,Private security activities,Supporting potential,AP15,AP15,WF80,DAX071,CONDITIONAL_OR_WIDGET
+IS8020,IS80,8020,Security systems service activities,No clear additional value,AP07,AP07,WF80,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS8030,IS80,8030,Investigation activities,No clear additional value,AP07,AP07,WF80,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS8110,IS81,8110,Combined facilities support activities,Conditional potential,AP01,AP01,WF81,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS8121,IS81,8121,General cleaning of buildings,Limited potential,AP01,AP01,WF81,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS8129,IS81,8129,Other building and industrial cleaning activities,Conditional potential,AP01,AP01,WF81,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS8130,IS81,8130,Landscape care and maintenance service activities,Direct potential,AP01,AP01,WF81,DAX072,NEXWORLD_CANDIDATE
+IS8211,IS82,8211,Combined office administrative service activities,No clear additional value,AP07,AP07,WF82,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS8219,IS82,8219,"Photocopying, document preparation and other specialized office support activities",No clear additional value,AP07,AP07,WF82,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS8220,IS82,8220,Activities of call centres,Conditional potential,AP12,AP12,WF82,DAX094,NEXWORLD_CANDIDATE
+IS8230,IS82,8230,Organization of conventions and trade shows,Direct potential,AP12,AP12,WF82,DAX073,NEXWORLD_CANDIDATE
+IS8291,IS82,8291,Activities of collection agencies and credit bureaus,No clear additional value,AP07,AP07,WF82,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS8292,IS82,8292,Packaging activities,Conditional potential,AP12,AP12,WF82,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS8299,IS82,8299,Other business support service activities n.e.c.,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS8411,IS84,8411,General public administration activities,Conditional potential,AP10,AP10,WF84,DAX074,NEXWORLD_CANDIDATE
+IS8412,IS84,8412,"Regulation of the activities of providing health care, education, cultural services and other social services, excluding social security",Limited potential,AP10,AP10,WF84,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS8413,IS84,8413,Regulation of and contribution to more efficient operation of businesses,No clear additional value,AP07,AP07,WF84,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS8421,IS84,8421,Foreign affairs,Limited potential,AP10,AP10,WF84,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS8422,IS84,8422,Defence activities,No clear additional value,AP07,AP07,WF84,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS8423,IS84,8423,Public order and safety activities,Supporting potential,AP10,AP10,WF84,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS8430,IS84,8430,Compulsory social security activities,No clear additional value,AP07,AP07,WF84,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS8510,IS85,8510,Pre-primary and primary education,Conditional potential,AP05,AP05,WF85,DAX101(AP05);DAX105(AP05) [DIV],NEXWORLD_CANDIDATE
+IS8521,IS85,8521,General secondary education,Conditional potential,AP05,AP05,WF85,DAX101(AP05);DAX105(AP05) [DIV],NEXWORLD_CANDIDATE
+IS8522,IS85,8522,Technical and vocational secondary education,Direct potential,AP05,AP05,WF85,DAX075,NEXWORLD_CANDIDATE
+IS8530,IS85,8530,Higher education,Direct potential,AP05,AP05,WF85,DAX089,NEXWORLD_CANDIDATE
+IS8541,IS85,8541,Sports and recreation education,Limited potential,AP06,AP06,WF85,DAX101(AP05);DAX105(AP05) [DIV],UNSUITABLE_2D_OR_PHYSICAL
+IS8542,IS85,8542,Cultural education,Conditional potential,AP05,AP05,WF85,DAX095,NEXWORLD_CANDIDATE
+IS8549,IS85,8549,Other education n.e.c.,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,DAX101(AP05);DAX105(AP05) [DIV],UNMAPPED_INSUFFICIENT_EVIDENCE
+IS8550,IS85,8550,Educational support activities,No clear additional value,AP07,AP07,WF85,DAX101(AP05);DAX105(AP05) [DIV],UNSUITABLE_2D_OR_PHYSICAL
+IS8610,IS86,8610,Hospital activities,Supporting potential,AP05,AP05,WF86,DAX076,NEXWORLD_CANDIDATE
+IS8620,IS86,8620,Medical and dental practice activities,Limited potential,AP06,AP06,WF86,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS8690,IS86,8690,Other human health activities,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS8710,IS87,8710,Residential nursing care facilities,Conditional potential,AP03,AP03,WF87,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS8720,IS87,8720,"Residential care activities for mental retardation, mental health and substance abuse",Limited potential,AP03,AP03,WF87,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS8730,IS87,8730,Residential care activities for the elderly and disabled,Conditional potential,AP03,AP03,WF87,DAX077,CONDITIONAL_OR_WIDGET
+IS8790,IS87,8790,Other residential care activities,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS8810,IS88,8810,Social work activities without accommodation for the elderly and disabled,Limited potential,AP11,AP11,WF88,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS8890,IS88,8890,Other social work activities without accommodation,Limited potential,AP11,AP11,WF88,DAX078,UNSUITABLE_2D_OR_PHYSICAL
+IS9000,IS90,9000,"Creative, arts and entertainment activities",Direct potential,AP12,AP12,WF90,DAX079,NEXWORLD_CANDIDATE
+IS9101,IS91,9101,Library and archives activities,Conditional potential,AP17,AP17,WF91,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS9102,IS91,9102,Museums activities and operation of historical sites and buildings,Direct potential,AP17,AP17,WF91,DAX080,NEXWORLD_CANDIDATE
+IS9103,IS91,9103,Botanical and zoological gardens and nature reserves activities,Conditional potential,AP17,AP17,WF91,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS9200,IS92,9200,Gambling and betting activities,No clear additional value,AP07,AP07,WF92,DAX081,UNSUITABLE_2D_OR_PHYSICAL
+IS9311,IS93,9311,Operation of sports facilities,Direct potential,AP03,AP03,WF93,DAX082,CONDITIONAL_OR_WIDGET
+IS9312,IS93,9312,Activities of sports clubs,Conditional potential,AP03,AP03,WF93,DAX100(AP03) [DIV],CONDITIONAL_OR_WIDGET
+IS9319,IS93,9319,Other sports activities,Conditional potential,AP03,AP03,WF93,DAX100(AP03) [DIV],CONDITIONAL_OR_WIDGET
+IS9321,IS93,9321,Activities of amusement parks and theme parks,Conditional potential,AP03,AP03,WF93,DAX100(AP03) [DIV],CONDITIONAL_OR_WIDGET
+IS9329,IS93,9329,Other amusement and recreation activities n.e.c.,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,DAX100(AP03) [DIV],UNMAPPED_INSUFFICIENT_EVIDENCE
+IS9411,IS94,9411,Activities of business and employers membership organizations,Conditional potential,AP08,AP08,WF94,DAX102(AP08) [DIV],NEXWORLD_CANDIDATE
+IS9412,IS94,9412,Activities of professional membership organizations,Conditional potential,AP08,AP08,WF94,DAX083,NEXWORLD_CANDIDATE
+IS9420,IS94,9420,Activities of trade unions,Limited potential,AP08,AP08,WF94,DAX102(AP08) [DIV],NEXWORLD_CANDIDATE
+IS9491,IS94,9491,Activities of religious organizations,Conditional potential,AP08,AP08,WF94,DAX102(AP08) [DIV],NEXWORLD_CANDIDATE
+IS9492,IS94,9492,Activities of political organizations,No clear additional value,AP07,AP07,WF94,DAX102(AP08) [DIV],UNSUITABLE_2D_OR_PHYSICAL
+IS9499,IS94,9499,Activities of other membership organizations n.e.c.,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,DAX102(AP08) [DIV],UNMAPPED_INSUFFICIENT_EVIDENCE
+IS9511,IS95,9511,Repair of computers and peripheral equipment,Conditional potential,AP04,AP04,WF95,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS9512,IS95,9512,Repair of communication equipment,Limited potential,AP04,AP04,WF95,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS9521,IS95,9521,Repair of consumer electronics,Conditional potential,AP04,AP04,WF95,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS9522,IS95,9522,Repair of household appliances and home and garden equipment,Conditional potential,AP04,AP04,WF95,DAX084,CONDITIONAL_OR_WIDGET
+IS9523,IS95,9523,Repair of footwear and leather goods,Limited potential,AP06,AP06,WF95,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS9524,IS95,9524,Repair of furniture and home furnishings,Conditional potential,AP04,AP04,WF95,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS9529,IS95,9529,Repair of other personal and household goods,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS9601,IS96,9601,Washing and (dry-) cleaning of textile and fur products,No clear additional value,AP07,AP07,WF96,NONE_CLASS_LEVEL,UNSUITABLE_2D_OR_PHYSICAL
+IS9602,IS96,9602,Hairdressing and other beauty treatment,Conditional potential,AP13,AP13,WF96,DAX085,CONDITIONAL_OR_WIDGET
+IS9603,IS96,9603,Funeral and related activities,Limited potential,AP13,AP13,WF96,NONE_CLASS_LEVEL,CONDITIONAL_OR_WIDGET
+IS9609,IS96,9609,Other personal service activities n.e.c.,Insufficient evidence,OPEN,UNMAPPED_NO_WORKFLOW_LINK,NO_DETAILED_WORKFLOW_MAPPED,NONE_CLASS_LEVEL,UNMAPPED_INSUFFICIENT_EVIDENCE
+IS9700,IS97,9700,Activities of households as employers of domestic personnel,No clear additional value,AP07,AP07,WF97,DAX086,UNSUITABLE_2D_OR_PHYSICAL
+IS9810,IS98,9810,Undifferentiated goods-producing activities of private households for own use,Conditional potential,AP08,AP08,WF98,DAX087,NEXWORLD_CANDIDATE
+IS9820,IS98,9820,Undifferentiated service-producing activities of private households for own use,Limited potential,AP08,AP08,WF98,NONE_CLASS_LEVEL,NEXWORLD_CANDIDATE
+IS9900,IS99,9900,Activities of extraterritorial organizations and bodies,Conditional potential,AP10,AP10,WF99,DAX088,NEXWORLD_CANDIDATE

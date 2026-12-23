@@ -13,8 +13,8 @@ Phase 00 covers foundation work under 00.0. Numbering defines the review sequenc
 | 04 | [Consumer and business demand](../04-consumer-business-demand/README.md) | 02,03 | ACCEPTED FOR PROGRESSION |
 | 05 | [Digital economy and employment](../05-digital-economy-employment/README.md) | 04 | ACCEPTED FOR PROGRESSION |
 | 06 | [Business models and financial research](../06-business-model-financial-research/README.md) | 04,05 | ACCEPTED FOR PROGRESSION |
-| 07 | [NexWorld](../07-nexworld/README.md) | 01,04,05 | IN REVIEW |
-| 08 | [NexEngine](../08-nexengine/README.md) | 07 | NOT STARTED |
+| 07 | [NexWorld](../07-nexworld/README.md) | 01,04,05 | ACCEPTED FOR PROGRESSION |
+| 08 | [NexEngine](../08-nexengine/README.md) | 07 | IN REVIEW |
 | 09 | [NexHousing](../09-nexhousing/README.md) | 05,07,08 | NOT STARTED |
 | 10 | [NexNodes](../10-nexnodes/README.md) | 07,08,09 | NOT STARTED |
 | 11 | [Graphics and performance](../11-graphics-performance/README.md) | 07,08,10 | NOT STARTED |

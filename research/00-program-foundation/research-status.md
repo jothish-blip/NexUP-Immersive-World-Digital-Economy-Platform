@@ -14,6 +14,8 @@
 
 **Phase 06 · ACCEPTED FOR PROGRESSION (Corrected desk feasibility · Validation pending)** · [Completion report](../06-business-model-financial-research/06-consolidated-findings-and-completion-report.md) · [Scenario analysis](../06-business-model-financial-research/04-financial-scenario-modelling-and-sensitivity.md)
 
-**Phase 07 · IN REVIEW (NexWorld architecture & human experience desk research)** · [NexWorld](../07-nexworld/README.md)
+**Phase 07 · ACCEPTED FOR PROGRESSION (Corrected NexWorld architecture · Behavioral/device/legal tests pending)** · [NexWorld](../07-nexworld/06-consolidated-findings-and-completion-report.md)
 
-**Direct Phase 04 primary validation pending. Phases 08–19 · NOT STARTED.** No NexUP-specific customer demand (`D6–D8`), worker outcomes, property model, software selection, MVP, pricing, commercial viability, funding or production performance has been established for this program. External secondary evidence and competitor data supply research inputs only. [Founder progress](../../learning/progress-tracker.md) requires personal evidence.
+**Phase 08 · IN REVIEW (NexEngine authoring, interoperability, AI & creator ecosystem research)** · [NexEngine](../08-nexengine/README.md)
+
+**Direct Phase 04 primary validation pending. Phases 09–19 · NOT STARTED.** No NexUP-specific customer demand (`D6–D8`), worker outcomes, property model, software selection, MVP, pricing, commercial viability, funding or production performance has been established for this program. External secondary evidence and competitor data supply research inputs only. [Founder progress](../../learning/progress-tracker.md) requires personal evidence.
