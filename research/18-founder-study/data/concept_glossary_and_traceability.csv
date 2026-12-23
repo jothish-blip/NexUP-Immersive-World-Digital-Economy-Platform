@@ -1,0 +1,21 @@
+term,domain,concise_definition_and_metric,source_phases,evidence_status
+4-Plane Decoupling,Architecture,"Separating durable snapshots, active sim rooms, AOI sync & client rendering so idle worlds burn $0 GPU",07 / 10 / 11,planning -> tech design
+Little's Law True CCU,Capacity Math,"`avg_ccu = (monthly_sessions * avg_min) / 43,200` (`5,444.44` @ `SWL-1M` before explicit headroom)",10 (`P10-AUD-01`),verified formula
+Opus+VAD+TURN Derivation,Voice Networking,Effective `0.6003 MB/min` = `48kbps` (`0.36 MB/min`) x `1.45` VAD speaker weight + `15%` TURN relay,10 (`P10-AUD-02`),verified derivation
+Spatial Grid AOI,Networking,Culling updates to local `3x3` cells instead of $O(N^2)$ crowd broadcast (`-99.55%` bytes tested),10 / 15,experimental obs (local)
+Tail HoL Trap (`p95 vs max`),Observability,Moderate `2-4.5%` loss keeps TCP `p95` normal (`<0.1ms`) while stalling `max` `65.1ms` (`375x-515x` > UDP),15 (`P15-EXP-NET-LOSS`),experimental obs (local)
+FP Contraction Drift (`-ffp-contract=off`),Determinism,Compiler FMA instructions alter floating-point simulation hashes across builds unless disabled,15 (`X09` ext),experimental obs (local)
+Zipf Cache Miss Amplification,CDN / Storage,Small PoP working sets (`73.2-84.9%` hits) trigger `2-3x` origin egress bills unless stored on R2 (`$0` egress),10 / 15,experimental obs (local)
+Single-Flight Hydration,Reliability,Mutex coalescing `50` simultaneous cold room wake threads into `1` durable load without DB stampede,10 / 15 (`EXP_B06`),experimental obs (local)
+Revocation WAL DR Replay,Security / Recovery,Replaying post-backup access revocations strictly BEFORE opening restored DB traffic (`0/5` zombie logins),10 / 14 / 15 (`STEST-02`),experimental obs (local)
+Buffer.alloc Heap Bypass,Sandbox Security,Node `worker_threads` V8 heap caps miss C++ native `ArrayBuffer` sprays; mandates Wasmtime + OS `cgroups`,15 (`WARN-P15-V8-BUFFER`),experimental obs (local)
+Single-Resolve DNS Pinning,SSRF Security,Checking target IP against private CIDRs once and connecting to that pinned IP to kill DNS rebinding,14 / 15 (`STEST-13`),experimental obs (local)
+Per-User KMS Crypto-Shredding,Privacy & Tax,Deleting personal DEK keys for GDPR/DPDP erasure while keeping anonymous `Debits==Credits` tax totals intact,14 / 15 (`STEST-07`),experimental obs + legal pending
+5-Layer Housing Split (`L1-L4`),Property Rights,"Segregating Creator template (`L1`), Operator (`L2`), Tenant SKUs (`L3`) & Buyer Receipts (`L4`) cleanly",09 / 14,conceptual legal architecture
+Merchant-Direct Own Acquirer (`PS01`),Payments / Compliance,"Physical checkout settles directly to seller's PSP/acquirer (`$0` NexUP escrow custody, avoiding MoR RTO losses)",06 / 13 / 17,verified unit contrast
+Double-Entry Outbox + Fencing,Transactions,`Debits==Credits` ledger + `idempotency_key` + monotonic DB token (`never wall clocks`) blocking double spend,10 / 13 / 15,experimental obs (local)
+EU EAA (`June 2025`) DOM Parity,Accessibility,"Putting every price, checkout, hazard prompt & `FB12` exit inside semantic HTML DOM outside `<canvas>`",12 / 14 / 17,primary statutory req
+Demand Hierarchy (`D0-D8`),Customer Evidence,"Strictly separating hypothesis (`D0`), interest (`D1`) & competitor comps (`D4-5`) from NexUP renewals (`D7-8`)",04 / 17,verified evidentiary standard
+Stage-0 Concierge Gate (`CAND-00`),Validation Craft,Non-build Wizard-of-Oz discovery (`$20.4k`) halting engineering (`<20%`) before `$229.7k` `CAND-05` build,17 (`PLT-GATE-0`),conditional decision rule
+Loaded Labor Multiplier,Finance & Ops,Total employer burn over base salary (`1.168x` India EPF/Gratuity vs `1.4286x` US BLS Sep 2026 ECEC),16 (`RES-02/04`),primary statutory/BLS data
+Continuous `24/7` `SEC-OPS-04` Cliff,Solvency Economics,"Funding `730 h/mo` human moderation (`$49.1k/mo`) turns `S04` `+$11.83k` FCF negative (`-$4.69k`) pre-1,650 orgs",14 / 16 (`RES-05`),audited cross-phase model

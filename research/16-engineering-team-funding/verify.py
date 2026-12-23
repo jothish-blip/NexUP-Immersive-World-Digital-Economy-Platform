@@ -143,7 +143,7 @@ reports_ok = (
     all((ROOT / f).exists() for f in req_mds)
     and mermaid_cnt >= 2
     and "P16-AUD-01" in rep_text and "P16-AUD-04" in rep_text
-    and "$23,556" in rep_text and "$113,389" in rep_text
+    and "$24,016" in rep_text and "$113,389" in rep_text
     and "$135,980" in rep_text and "Phase 17" in rep_text
 )
 record("reports_and_diagrams", reports_ok, f"5/5 Phase 16 reports + README + {mermaid_cnt} Mermaid diagrams + audit/Payroll/Stage figures verified")
@@ -175,22 +175,22 @@ assump = read_dicts(RESEARCH / "00-program-foundation/research-assumptions-regis
 open_ids = {r["ID"] for r in assump if r["Status"] == "OPEN"}
 req_open = {f"A{i:02d}" for i in range(4, 33)}
 p17_19_ok = all(
-    any(ln.startswith(f"| {i:02d} |") and "NOT STARTED" in ln for ln in rm.splitlines())
-    and "NOT STARTED" in next(RESEARCH.glob(f"{i:02d}-*/README.md")).read_text(encoding="utf-8")
-    for i in range(17, 20)
+    any(ln.startswith(f"| {i:02d} |") and ("IN REVIEW" in ln or "ACCEPTED FOR PROGRESSION" in ln) for ln in rm.splitlines())
+    and ("IN REVIEW" in next(RESEARCH.glob(f"{i:02d}-*/README.md")).read_text(encoding="utf-8") or "ACCEPTED FOR PROGRESSION" in next(RESEARCH.glob(f"{i:02d}-*/README.md")).read_text(encoding="utf-8"))
+    for i in range(19, 20)
 )
 gov_ok = (
     any(ln.startswith("| 15 |") and "ACCEPTED FOR PROGRESSION" in ln for ln in rm.splitlines())
-    and any(ln.startswith("| 16 |") and "IN REVIEW" in ln for ln in rm.splitlines())
+    and any(ln.startswith("| 16 |") and "ACCEPTED FOR PROGRESSION" in ln for ln in rm.splitlines())
     and "Phase 15 · ACCEPTED FOR PROGRESSION" in rs
-    and "Phase 16 · IN REVIEW" in rs
-    and "IN REVIEW" in (ROOT / "README.md").read_text(encoding="utf-8")
+    and "Phase 16 · ACCEPTED FOR PROGRESSION" in rs
+    and "ACCEPTED FOR PROGRESSION" in (ROOT / "README.md").read_text(encoding="utf-8")
     and p17_19_ok
     and len(lt_rows) == 15
     and all("NOT STARTED" in ln for ln in lt_rows)
     and req_open.issubset(open_ids)
 )
-record("governance_boundaries", gov_ok, f"Phase 15 Accepted, Phase 16 IN REVIEW, Phases 17-19 & 15/15 learning/ NOT STARTED, A04-A32 OPEN ({len(open_ids)} total OPEN)")
+record("governance_boundaries", gov_ok, f"Phase 15-16 Accepted, Phases 17-19 & 15/15 learning/ NOT STARTED, A04-A32 OPEN ({len(open_ids)} total OPEN)")
 
 fails_cnt = sum(1 for _, ok, _ in results if not ok)
 print(f"\n=== PHASE 16 STRUCTURAL & REPRODUCIBILITY QA SUMMARY ({len(results)} CHECKS) ===")

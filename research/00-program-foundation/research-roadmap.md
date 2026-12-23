@@ -22,7 +22,8 @@ Phase 00 covers foundation work under 00.0. Numbering defines the review sequenc
 | 13 | [Real-world integration](../13-real-world-integration/README.md) | 05,09,10,12 | ACCEPTED FOR PROGRESSION |
 | 14 | [Security, safety and governance](../14-security-safety-governance/README.md) | 07,08,09,10,13 | ACCEPTED FOR PROGRESSION |
 | 15 | [Technology selection and experiments](../15-technology-selection-experiments/README.md) | 10,11,12,13,14 | ACCEPTED FOR PROGRESSION |
-| 16 | [Engineering team and funding](../16-engineering-team-funding/README.md) | 06,14,15 | IN REVIEW |
-| 17 | [MVP and product development](../17-mvp-product-development/README.md) | 04,06,13,14,15,16 | NOT STARTED |
-| 18 | [Founder study](../18-founder-study/README.md) | 01,17 | NOT STARTED |
-| 19 | [Final research consolidation](../19-final-research-consolidation/README.md) | 01–18 | NOT STARTED |
+| 16 | [Engineering team and funding](../16-engineering-team-funding/README.md) | 06,14,15 | ACCEPTED FOR PROGRESSION |
+| 17 | [MVP and product development](../17-mvp-product-development/README.md) | 04,06,13,14,15,16 | ACCEPTED FOR PROGRESSION |
+| 18 | [Founder study](../18-founder-study/README.md) | 01,17 | ACCEPTED FOR PROGRESSION |
+| 19 | [Final research consolidation](../19-final-research-consolidation/README.md) | 01–18 | ACCEPTED FOR PROGRESSION |
+| 20 | [Independent final audit and decision readiness](../20-final-independent-audit/README.md) | 00–19 | IN REVIEW |

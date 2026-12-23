@@ -48,6 +48,9 @@ WCAG_EAA_AUDIT_USD = 5500.0        # Manual NVDA/VoiceOver assistive screen-read
 LEGAL_COUNSEL_TRI_JUR_USD = 14000.0  # Initial India (§194-O/RBI/DPDP) + US (COPPA) + EU (DSA/EAA) written memos
 PRE_SEED_INSURANCE_MO_USD = 200.0  # ~$2,400/yr startup Cyber/Tech E&O/CGL pre-seed bundle
 SEED_INSURANCE_MO_USD = 375.0      # ~$4,500/yr Cyber+E&O+GL + $1M D&O post-seed board coverage
+WORKSTATIONS_CAPEX_5FTE_USD = 6300.0  # 4.5 active technical hires x $1,400 workstation laptop+monitor CapEx (P17-AUD-02)
+RECRUITING_ONBOARDING_USD = 1800.0    # Background checks, contractor placement & onboarding admin fee (P17-AUD-02)
+CA_STATUTORY_RETAINER_MO_USD = 400.0  # India Pvt Ltd GST/TDS/ROC bookkeeping + payroll compliance retainer (P17-AUD-02)
 
 
 def load_upstream_anchors() -> dict:
@@ -248,30 +251,30 @@ def compute_resource_scenarios(roles_list: list[dict], up: dict) -> list[dict]:
             scenario_name="Lean India-Anchored Multidisciplinary Squad (Narrow Web MVP Core)",
             team_composition="1 Founder ($1.8k draw) + ROLE-02 + ROLE-03 + ROLE-04 + ROLE-05 + 0.5x ROLE-06",
             fte_headcount=5.5,
-            one_time_setup_usd=INCORP_IN_DELAWARE_USD + FOUR_DEVICE_LAB_USD + PENTEST_MVP_USD + WCAG_EAA_AUDIT_USD + LEGAL_COUNSEL_TRI_JUR_USD,  # $29,500
+            one_time_setup_usd=INCORP_IN_DELAWARE_USD + FOUR_DEVICE_LAB_USD + PENTEST_MVP_USD + WCAG_EAA_AUDIT_USD + LEGAL_COUNSEL_TRI_JUR_USD + WORKSTATIONS_CAPEX_5FTE_USD + RECRUITING_ONBOARDING_USD,  # $37,600
             monthly_payroll_and_contract_usd=round(1800.0 + in_r2 + in_r3 + in_r4 + in_r5 + 0.5 * in_r6, 2),
             monthly_cloud_tools_usd=850.0,
-            monthly_insurance_legal_secops_usd=PRE_SEED_INSURANCE_MO_USD + 1850.0,  # SEC-OPS-01 legal/appsec $1,850 + $200 ins
+            monthly_insurance_legal_secops_usd=PRE_SEED_INSURANCE_MO_USD + 1850.0 + CA_STATUTORY_RETAINER_MO_USD,  # SEC-OPS-01 legal/appsec $1,850 + $200 ins + $400 CA
             monthly_sm_gtm_usd=2500.0,
             contingency_15pct_usd=0.0,  # calculated below
-            reconciled_upstream_anchor="P06 S01 ($25,000/mo OpEx benchmark) + P14 SEC-OPS-01 ($3,025/mo) + P12 CPC-01",
-            calendar_to_mvp_months="5-8 mo to gated PS01 B2B + University LTI closed pilot",
-            viability_verdict="LEADING LEAN MVP ENVELOPE: India product payroll fits tightly inside Phase 06 S01-S02 scale with ~$29.5k gated release readiness",
+            reconciled_upstream_anchor="P06 S01 ($25,000/mo OpEx benchmark) + P14 SEC-OPS-01 ($3,025/mo) + P12 CPC-01 + P17-AUD-01/02",
+            calendar_to_mvp_months="6-10 mo (26-43.25 PM / 4.5 active builders = 5.8-9.6 mo ideal; ~7-11.5 mo w/ 20% Brooks ramp)",
+            viability_verdict="LEADING LEAN MVP ENVELOPE: Audited w/ $37.6k setup (+workstations/recruiting) & CA retainer -> fits Stage 1 @ $24,016/mo",
         ),
         dict(
             scenario_id="RES-03",
             scenario_name="Closed Commercial Launch Pod (India Eng/QA + SEC-OPS-03 Compliance + Pilot GTM)",
             team_composition="Founder ($2.4k) + ROLE-02..05 + ROLE-07 (Zero AppSec double-count: SEC-OPS-03 covers AppSec+T&S)",
             fte_headcount=7.0,
-            one_time_setup_usd=INCORP_IN_DELAWARE_USD + FOUR_DEVICE_LAB_USD + PENTEST_MVP_USD + WCAG_EAA_AUDIT_USD + LEGAL_COUNSEL_TRI_JUR_USD + 3000.0,  # $32,500
+            one_time_setup_usd=INCORP_IN_DELAWARE_USD + FOUR_DEVICE_LAB_USD + PENTEST_MVP_USD + WCAG_EAA_AUDIT_USD + LEGAL_COUNSEL_TRI_JUR_USD + WORKSTATIONS_CAPEX_5FTE_USD + RECRUITING_ONBOARDING_USD + 4400.0,  # $42,000 incl extra QA/onboarding
             monthly_payroll_and_contract_usd=round(2400.0 + in_r2 + in_r3 + in_r4 + in_r5 + in_r7, 2),
             monthly_cloud_tools_usd=1850.0,
-            monthly_insurance_legal_secops_usd=round(SEED_INSURANCE_MO_USD + sec03, 2),
+            monthly_insurance_legal_secops_usd=round(SEED_INSURANCE_MO_USD + sec03 + CA_STATUTORY_RETAINER_MO_USD, 2),
             monthly_sm_gtm_usd=10000.0,
             contingency_15pct_usd=0.0,
-            reconciled_upstream_anchor=f"P06 S03 ($28.7k rev / $72k OpEx) + P14 SEC-OPS-03 (${sec03:,.2f}/mo, zero double-count) + CPC-01",
-            calendar_to_mvp_months="6-9 mo MVP + 3-6 mo commercial ramp (120 B2B orgs target)",
-            viability_verdict="REVEALS S02/S03 FUNDING GAP (P16-AUD-02): Adding mandatory SEC-OPS-03 compliance + S&M consumes ~$23.5k/mo net cash deficit even at $28.7k S03 revenue -> needs Seed capital",
+            reconciled_upstream_anchor=f"P06 S03 ($28.7k rev / $72k OpEx) + P14 SEC-OPS-03 (${sec03:,.2f}/mo, zero double-count) + CPC-01 + P17-AUD-02",
+            calendar_to_mvp_months="7-10 mo MVP + 3-6 mo commercial ramp (120 B2B orgs target)",
+            viability_verdict="REVEALS S02/S03 FUNDING GAP (P16-AUD-02): Adding mandatory SEC-OPS-03 compliance + CA retainer + S&M requires Seed reserve pre-120 orgs",
         ),
         dict(
             scenario_id="RES-04",
@@ -380,18 +383,18 @@ def compute_staged_cashflow(res_list: list[dict], up: dict) -> list[dict]:
         ),
         dict(
             flow_id="CF-STAGE-1-MVP",
-            stage_or_shock="Stage 1: Narrow Web MVP Build (Months 5-10 · RES-02 India Core · $0-$3.7k Rev)",
-            gross_receipts_gtv_mo_usd=15000.0,
-            recognized_net_rev_mo_usd=1800.0,
+            stage_or_shock="Stage 1: Narrow Web MVP Build (Months 5-12 = 8 mo midpoint · RES-02 India Core · $0 Pre-Launch Rev per P17-AUD-03)",
+            gross_receipts_gtv_mo_usd=0.0,
+            recognized_net_rev_mo_usd=0.0,
             recurring_cash_burn_mo_usd=res02_burn,
             one_time_milestone_capex_usd=res02_setup,
-            net_monthly_cash_delta_usd=round(1800.0 - res02_burn, 2),
-            cumulative_cash_needed_over_stage_usd=round(res02_setup + 6 * (res02_burn - 1800.0), 2),
-            milestone_exit_gate="Passes external pentest ($6.5k), manual EAA NVDA/VoiceOver ($5.5k), IN/US/EU counsel memos ($14k), STEST-01..07/14",
+            net_monthly_cash_delta_usd=-res02_burn,
+            cumulative_cash_needed_over_stage_usd=round(res02_setup + 8.0 * res02_burn, 2),
+            milestone_exit_gate="8-mo build midpoint (P17-AUD-01/03) + external pentest ($6.5k), manual EAA NVDA/VoiceOver ($5.5k), IN/US/EU counsel ($14k), STEST-01..07/14",
         ),
         dict(
             flow_id="CF-STAGE-2-PILOT",
-            stage_or_shock="Stage 2: Closed PS01 + LTI Pilot Cohort (Months 11-18 · S02->S03 Transition)",
+            stage_or_shock="Stage 2: Closed PS01 + LTI Pilot Cohort (Months 13-20 · S02->S03 Transition)",
             gross_receipts_gtv_mo_usd=275400.0,
             recognized_net_rev_mo_usd=round((s02_rev + s03_rev) / 2.0, 2),  # Ramp midpoint ~$16.19k/mo
             recurring_cash_burn_mo_usd=res03_burn,
@@ -402,7 +405,7 @@ def compute_staged_cashflow(res_list: list[dict], up: dict) -> list[dict]:
         ),
         dict(
             flow_id="CF-STAGE-3-GROWTH",
-            stage_or_shock="Stage 3: Commercial Expansion (Months 19-30 · P06 S04 + P14 SEC-OPS-04 Net Cash)",
+            stage_or_shock="Stage 3: Commercial Expansion (Months 21-32 · P06 S04 + P14 SEC-OPS-04 Net Cash)",
             gross_receipts_gtv_mo_usd=4901250.0,
             recognized_net_rev_mo_usd=s04_rev,
             recurring_cash_burn_mo_usd=round(s04_rev - float(up["p06"]["S04"]["free_cash_flow_monthly_usd"]) + sec04_delta, 2),  # Exact rev minus reconciled FCF

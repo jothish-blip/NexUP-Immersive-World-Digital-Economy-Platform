@@ -1,6 +1,6 @@
 # 16 · Engineering team and funding
 
-**IN REVIEW (Audited Phase 15 · Complete 20-domain WBS, BLS/India sourced staffing, staged cash-flow & downside models, grant/SAFE/Seed dilution analysis & Phase 17 gate prerequisites · Zero fundraising outreach, hiring commitments or product build authorization)** · [Roadmap](../00-program-foundation/research-roadmap.md) · [Status](../00-program-foundation/research-status.md) · [Assumptions register](../00-program-foundation/research-assumptions-register.csv)
+**ACCEPTED FOR PROGRESSION (Internal Research Review, 2026-12-23 · Audited `P16-AUD-01..04` & `P17-AUD-01..05` · Complete 20-domain WBS, BLS/India sourced staffing w/ workstation/CA/ramp fixes, staged cash-flow & downside models, grant/SAFE/Seed dilution analysis & Phase 17 gate prerequisites · Zero fundraising outreach, hiring commitments or product build authorization)** · [Roadmap](../00-program-foundation/research-roadmap.md) · [Status](../00-program-foundation/research-status.md) · [Assumptions register](../00-program-foundation/research-assumptions-register.csv)
 
 ## Purpose and scope
 
@@ -20,7 +20,7 @@ Determine realistic engineering, content-pipeline, security, compliance, Trust &
 - [audit_and_phase15_reconciliation.csv](data/audit_and_phase15_reconciliation.csv) — `4` audit items (`P16-AUD-01..04`) reconciling Phases 06, 12, 14 & 15
 - [work_breakdown_and_effort.csv](data/work_breakdown_and_effort.csv) — `20` capability domains (`WBS-01..20`) separating founder learning from MVP & scale
 - [roles_and_hiring_sequence.csv](data/roles_and_hiring_sequence.csv) — `10` waved roles across India statutory (`1.168x`) vs US BLS (`1.4286x`) & external vendors
-- [resource_scenarios_and_runway.csv](data/resource_scenarios_and_runway.csv) — `6` resource archetypes (`RES-01..06`) from `$4.23k/mo` Solo Proof to `$469.0k/mo` Scale
+- [resource_scenarios_and_runway.csv](data/resource_scenarios_and_runway.csv) — `6` resource archetypes (`RES-01..06`) from `$4.23k/mo` Solo Proof to `$469.0k/mo` Scale (`RES-02` `$24.0k/mo`, `$37.6k` setup)
 - [staged_cashflow_and_downside.csv](data/staged_cashflow_and_downside.csv) — `4` staged transitions (`CF-STAGE-0..3`) + `5` downside shocks (`DOWN-01..05`)
 - [funding_sources_and_dilution.csv](data/funding_sources_and_dilution.csv) — `6` capital sources (`FND-01..06`) w/ eligibility, expiry cliffs & dilution math
 - [risks_contingency_and_p17_handoffs.csv](data/risks_contingency_and_p17_handoffs.csv) — `5` resource risk controls & mandatory Phase 17 pre-build criteria

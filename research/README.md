@@ -1,6 +1,14 @@
 # Research navigation
 
-[Phase 16 · Engineering Team & Funding: `20`-domain WBS (`26–43 PM` MVP), India (`1.168x`) vs US BLS (`1.4286x`) payroll scenarios (`RES-01..06`: `$23.6k/mo` India MVP vs `$113.4k/mo` US Seed), staged cash flows + 5 downsides (`DOWN-01..05`), `SISFS`/MeitY/credits/SAFE dilution & Phase 17 gates (in review)](16-engineering-team-funding/05-risks-operational-capacity-and-phase17-handoffs.md)
+[Phase 19 · Final Research Consolidation: Integrated cross-program synthesis (`00.0–18`), `9` recomputed P&L/infra/safety scenarios (`AUD20-01..02` repaired), `CONF-01..12` resolutions, `A01–A35` traceability, conditional `DEC-01..08`, `VAL-01..06` roadmap & Phase 20 handoff (accepted for progression)](19-final-research-consolidation/05-founder-executive-summary-and-phase20-handoff.md)
+
+[Phase 20 · Independent Final Audit & Decision Readiness: `14` independent from-scratch recomputations (`MATH-01..14`), `AUD20-01..07` register, `102`-run `P15` `SHA-256` & `419`-ISIC audits, live `2026-12-23` URL checks, `4`-track readiness verdicts (`RDY-01..04`), & founder decision brief (in review)](20-final-independent-audit/04-founder-decision-brief-and-readiness-verdict.md)
+
+[Phase 18 · Founder Study: Complete `A–O` curriculum across all `17` accepted phases (`P18-AUD-01..04` & `P19-AUD-01..03`), `5` safe local labs (`LAB-01..05`), unattempted assessments & rubrics, reading list, concept glossary & `Phase 19` handoffs — `learning/progress-tracker.md` stays `15/15 NOT STARTED` (accepted for progression)](18-founder-study/08-practical-labs-assessments-rubrics-and-glossary.md)
+
+[Phase 17 · MVP & Product Development: `419`-ISIC `AP01–AP17` map + `11` global entry slices (`CAND-00..10`), 5-profile sensitivity (`Stage-0 Concierge -> Conditional Web CAND-05`), `BP-01..06` blueprint, `REQ-MVP-01..15` specs, `MS-0..4` local-vs-gated WBS, ethical `D6–D8` validation (`VPLAN-01..04`) & `PLT-GATE-0..3` stop/pivot rules (accepted for progression)](17-mvp-product-development/05-pilot-budgets-safety-gates-and-phase18-19-handoffs.md)
+
+[Phase 16 · Engineering Team & Funding: `20`-domain WBS (`26–43 PM` MVP), India (`1.168x`) vs US BLS (`1.4286x`) payroll scenarios (`RES-01..06`: `$24.0k/mo` India MVP vs `$113.4k/mo` US Seed), staged cash flows + 5 downsides (`DOWN-01..05`), `SISFS`/MeitY/credits/SAFE dilution & Phase 17 gates (accepted for progression)](16-engineering-team-funding/05-risks-operational-capacity-and-phase17-handoffs.md)
 
 [Phase 15 · Technology Selection & Experiments: `102` local runs (`C++20 -ffp-contract=off`/Node/Python, SQLite DR WAL, Wasm watchdog, loopback ledger/UDP-TCP, Zipf CDN edge), preserved `X01–X14` history, `15`-category build-vs-buy TCO & conditional `ADR-01..06` w/ undecided hardware/compiler/SFU gates (accepted for progression)](15-technology-selection-experiments/05-conditional-decision-records-reversals-and-handoffs.md)
 
@@ -26,11 +34,11 @@
 
 [Phase 04 · Global consumer and business demand (accepted for progression, primary pending)](04-consumer-business-demand/README.md)
 
-[Phase 03 · Competitors, history and ecosystems](03-competitor-historical-research/README.md)
+[Phase 03 · Competitors, history and ecosystems (accepted for progression)](03-competitor-historical-research/README.md)
 
-[Phase 02 · Global industry and application discovery](02-global-industry-application-discovery/README.md)
+[Phase 02 · Global industry and application discovery (accepted for progression)](02-global-industry-application-discovery/README.md)
 
-[Phase 01 · founder vision and platform definition](01-founder-vision-platform-definition/README.md)
+[Phase 01 · Founder vision and platform definition (approved)](01-founder-vision-platform-definition/README.md)
 
 [Program home](../README.md) · [All phase charters](00-program-foundation/research-roadmap.md) · [Status](00-program-foundation/research-status.md)
 

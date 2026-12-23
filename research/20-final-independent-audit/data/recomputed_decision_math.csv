@@ -1,0 +1,15 @@
+check_id,metric_domain,formula_from_raw_inputs,independent_recomputed_value,reported_program_value,verification_status
+MATH-01-ISIC-SUM,Phase 02/07/13/17 `419` ISIC Conservation,149 shortlist + 156 excl + 114 deferred,419,419,EXACT_MATCH
+MATH-02-CCU-LITTLE,Phase 10 `SWL-1M` Little's Law True CCU,"8,400,000 sessions * 28 min / 43,200 min",5444.44,5444.44,EXACT_MATCH (1.25x=6805.56)
+MATH-03-VOICE-RATE,Phase 10 `Opus+VAD+TURN` Effective MB/min & 1M SFU GB,0.36 MB/min * 1.45 VAD * 1.15 TURN (* 70.56M mins),0.6003 (42357.168 GB),0.6003 (42357.168 GB),EXACT_MATCH (`vs 2.7 no-VAD max`)
+MATH-04-SCENE-WIRE,Phase 10/11 Initial Scene Wire Cap,25.0 MB raw * (1 - 0.12 local cache),22.0,22.0,EXACT_MATCH (Provisional <=22 MB)
+MATH-05-S04-SEC04,Phase 06 S04 Reconciled w/ 24/7 `SEC-OPS-04`,11834.3792 - 16521.0,-4686.62,-4686.62,"EXACT_MATCH (`-$4,686.62/mo FCF`)"
+MATH-06-MINOR-SURGE,Phase 14 `SEC-OPS-08` Free Minor Rev Drain %,(145084.0 / 45000) * 100,322.41%,322.41%,EXACT_MATCH (Adverse Disproof)
+MATH-07-GPU-COLLAPSE,Phase 06 S06 45% L4 Cloud GPU FCF Collapse,From `company_scenarios.csv` S06 FCF,-6538320.8,-6538320.8,EXACT_MATCH (`-$6.54M/mo`)
+MATH-08-MOR-ESCROW,Phase 06 S09 + Phase 14 `SEC-OPS-10` MoR FCF,-187809.559 - 41240.08,-229049.64,-229049.64,"EXACT_MATCH (`-$229,049.64/mo`)"
+MATH-09-RES02-VS-04,Phase 16 12-Mo Zero-Rev Burn Ratio US vs India,1405667.76 / 325787.32,4.31x,4.31x,EXACT_MATCH (`$1.41M vs $325.8k`)
+MATH-10-STAGE1-BUILD,Phase 16 `RES-02` 8-Mo Build Midpoint Cash,37600.0 + 8 * 24015.61,229724.88,229724.88,"EXACT_MATCH (`$229,724.88`)"
+MATH-11-M1-20-CUM,Cumulative Cash Stage 0 + Stage 1 + Stage 2,"20,428 + 229,724.88 + 289,490.08",539642.96,539642.96,EXACT_MATCH (`Exceeds $500k Pre-Seed`)
+MATH-12-ARCH02-08,Phase 10 Direct Infra Client-First @ 1M Users,ARCH-08 OCI+R2 vs ARCH-02 AWS+R2,19658.55..68621.55,19658.55..68621.55,EXACT_MATCH (`Excl SRE $92k-$104k`)
+MATH-13-HS02-WARM,Phase 09 Warm 24/7 vs Cold Hibernate Home Cost,"424,108.60 / 7,746.55",54.75x,54.75x,"EXACT_MATCH (`7,746.55 hibernated`)"
+MATH-14-P15-RAW-SHA,Phase 15 `p15_exp_lang_pack.jsonl` SHA-256 Prefix,sha256sum of raw 72-run telemetry file,d72bc4016c8a7fcf,d72bc4016c8a7fcf,VERIFIED_IMMUTABLE_BYTE_MATCH

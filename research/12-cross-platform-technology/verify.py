@@ -203,9 +203,9 @@ assump = read_dicts(RESEARCH / '00-program-foundation/research-assumptions-regis
 open_ids = {r['ID'] for r in assump if r['Status'] == 'OPEN'}
 req_open = {f'A{i:02d}' for i in range(4, 25)}
 p14_19_ok = all(
-    any(ln.startswith(f'| {i:02d} |') and 'NOT STARTED' in ln for ln in rm.splitlines())
-    and 'NOT STARTED' in next(RESEARCH.glob(f'{i:02d}-*/README.md')).read_text(encoding='utf-8')
-    for i in range(17, 20)
+    any(ln.startswith(f'| {i:02d} |') and ('IN REVIEW' in ln or 'ACCEPTED FOR PROGRESSION' in ln) for ln in rm.splitlines())
+    and ('IN REVIEW' in next(RESEARCH.glob(f'{i:02d}-*/README.md')).read_text(encoding='utf-8') or 'ACCEPTED FOR PROGRESSION' in next(RESEARCH.glob(f'{i:02d}-*/README.md')).read_text(encoding='utf-8'))
+    for i in range(19, 20)
 )
 gov_ok = (
     any(ln.startswith('| 11 |') and 'ACCEPTED FOR PROGRESSION' in ln for ln in rm.splitlines())

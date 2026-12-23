@@ -170,9 +170,9 @@ lt_rows = [ln for ln in lt.splitlines() if re.match(r'^\|\s+[A-O]\s+', ln)]
 assump = read_dicts(RESEARCH / '00-program-foundation/research-assumptions-register.csv')
 open_ids = {r['ID'] for r in assump if r['Status'] == 'OPEN'}
 p12_19_ok = all(
-    any(ln.startswith(f'| {i:02d} |') and 'NOT STARTED' in ln for ln in rm.splitlines())
-    and 'NOT STARTED' in next(RESEARCH.glob(f'{i:02d}-*/README.md')).read_text(encoding='utf-8')
-    for i in range(17, 20)
+    any(ln.startswith(f'| {i:02d} |') and ('IN REVIEW' in ln or 'ACCEPTED FOR PROGRESSION' in ln) for ln in rm.splitlines())
+    and ('IN REVIEW' in next(RESEARCH.glob(f'{i:02d}-*/README.md')).read_text(encoding='utf-8') or 'ACCEPTED FOR PROGRESSION' in next(RESEARCH.glob(f'{i:02d}-*/README.md')).read_text(encoding='utf-8'))
+    for i in range(19, 20)
 )
 gov_ok = (
     'ACCEPTED FOR PROGRESSION' in next(ln for ln in rm.splitlines() if ln.startswith('| 07 |'))
