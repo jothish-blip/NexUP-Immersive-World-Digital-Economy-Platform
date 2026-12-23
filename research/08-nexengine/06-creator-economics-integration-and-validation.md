@@ -1,17 +1,17 @@
 # 06 · Creator Economics, Cross-System Integration, Validation, and Safety Guardrails
 
-**Phase 08 · 23 December 2026 · Commercial Feasibility, Interfaces & Unexecuted Validation Plan.** Synthesizes creator sustainability limits without setting pricing or revenue-split ratios, extends cross-system contracts `INT01/02/08/09` (`XSYS01–03`), frames preliminary performance & security guardrails for Phases `11–14`, and designs **10 strictly UNEXECUTED validation experiments (`EXP_E01–EXP_E10`)**.
+**Phase 08 · 23 December 2026 (Corrected Review Edition) · Commercial Hypotheses, Interfaces & Unexecuted Validation Plan.** Preserves creator monetization strictly as **unvalidated `D0` hypotheses** without selecting pricing or revenue-split ratios (`88/12` and `30.7%` kept as external comparators), extends cross-system contracts `INT01/02/08/09` (`XSYS01–03`), frames security/device targets honestly (pending red-team/benchmarking — zero guarantees), and specifies **10 strictly UNEXECUTED validation experiments (`EXP_E01–EXP_E10`)**.
 
 [Validation, Lifecycle & Econ CSV](data/publishing_economics_validation.csv) · [Phase 05 Worker & Creator Data](../05-digital-economy-employment/phase-05-consolidated-findings.md) · [Phase 06 Business Models](../06-business-model-financial-research/01-global-business-models-and-monetization.md)
 
 ---
 
-## 1. Creator Economics & Commercial Feasibility Guardrails (`ECON01` — Strictly Non-Prescriptive)
+## 1. Creator Economics as Unvalidated Hypotheses (`ECON01` · `D0`)
 
-Reconciling Phase 05 (`E01–E16`) and Phase 06 (`BM02`, `BM06`, `BM07`, `F02`, `F04`) yields clear economic constraints for NexEngine **without selecting any NexUP price point, commission rate, or creator split percentage**:
-1. **Do Not Build an Economy Around Passive Storefront Lottery Dreams:** Roblox DevEx paid a median of **`~$1,500/yr` across `42,000+` creators (`E01`)** while top-tier skew masked losses (`-$1.07B` GAAP net loss `F02`), and Unity spent **`50.3%` of revenue on R&D (`F04`, `-$479M` OpLoss)**. Passive uncommissioned templates rarely pay living wages in an early ecosystem (`RK02`, `RK04`).
-2. **Sustainable Creator Pathways (`BM02/03/06/07/08` Hypotheses):** Creators, agencies, and studios justify effort when anchored to **funded B2B commissioning briefs** (`retail showrooms`, `custom CAD twins`, `university labs`), **institutionally procured authoring seats** (`Coursera Enterprise 69.8%` seg GM vs `61.4%` consumer `F05`), **optional Pro AI/automation SaaS (`BM07` *Meshy* `>$100M` demand signal, capped carefully against GPU inference cost)**, and **portable reusable component licensing** (*Fab `88/12` `E07` & Unity `80/20`/`70/30` cited strictly as external market comparators, NOT approved NexUP splits*).
-3. **Trust & Anti-Expropriation Guarantees (`FPT-04`, `RK08`):** Retroactive pricing/licensing shocks (`Unity` Runtime Fee backlash) or sudden portal/vendor shutdowns (`Rec Room`, `ENGAGE XR`, `Spatial` 2026) destroy third-party ecosystem supply faster than any bug. Immutable license terms per published version + non-locked open exports (`FMT10`) lower creator adoption risk.
+Reconciling Phase 05 (`E01–E16`) and Phase 06 (`BM02`, `BM06`, `BM07`, `F02`, `F04`) frames boundary conditions **strictly as unvalidated `D0` commercial hypotheses requiring Phase `04/06/16` primary validation and controlled DCE (`EXP_E10`)**:
+1. **Uncertain Discovery-Lottery Viability:** Roblox DevEx reported a median of **`~$1,500/yr` across `42,000+` creators (`E01`)** alongside heavy top-decile skew and GAAP platform net losses (`-$1.07B` `F02`), while Unity spent **`50.3%` of revenue on R&D (`F04`, `-$479M` OpLoss)**. Passive template uploads cannot be assumed to sustain creator livelihoods in an unscaled platform (`RK02`, `RK04`).
+2. **Hypothesized Sustainable Creator Pathways (`D0`):** Whether creators, agencies, and studios earn net positive incomes sustainably via **commissioned B2B briefs** (`custom CAD twins`, `retail rooms`, `university labs`), **institutional authoring SaaS (`BM03/08` comparable external margin signals `F05`)**, **optional Pro AI automation (`BM07`, capped against inference cost)**, and **portable reusable component licensing (`Fab 88/12` `E07` external comparator only — NOT an approved split)** remains completely unverified until live B2B pilots and primary creator interviews run.
+3. **Trust & Anti-Expropriation Design Premises (`FPT-04`, `RK08`):** Historical creator trust shocks (`Unity` 2023 Runtime Fee & `2026` platform closures) motivate immutable version-locked terms and open asset export, subject to buyer willingness-to-pay tests (`EXP_E10`).
 
 ---
 

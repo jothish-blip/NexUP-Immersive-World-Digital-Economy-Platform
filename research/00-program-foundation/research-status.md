@@ -16,6 +16,8 @@
 
 **Phase 07 · ACCEPTED FOR PROGRESSION (Corrected NexWorld architecture · Behavioral/device/legal tests pending)** · [NexWorld](../07-nexworld/06-consolidated-findings-and-completion-report.md)
 
-**Phase 08 · IN REVIEW (NexEngine authoring, interoperability, AI & creator ecosystem research)** · [NexEngine](../08-nexengine/README.md)
+**Phase 08 · ACCEPTED FOR PROGRESSION (Corrected NexEngine architecture · Authoring/sandbox/WTP tests pending)** · [NexEngine](../08-nexengine/07-consolidated-findings-and-completion-report.md)
 
-**Direct Phase 04 primary validation pending. Phases 09–19 · NOT STARTED.** No NexUP-specific customer demand (`D6–D8`), worker outcomes, property model, software selection, MVP, pricing, commercial viability, funding or production performance has been established for this program. External secondary evidence and competitor data supply research inputs only. [Founder progress](../../learning/progress-tracker.md) requires personal evidence.
+**Phase 09 · IN REVIEW (NexHousing virtual property, occupancy, rights & dispute research complete · Legal & live occupancy trials pending)** · [NexHousing completion report](../09-nexhousing/07-consolidated-findings-and-completion-report.md) · [Occupancy scenarios](../09-nexhousing/05-property-economics-commercial-feasibility-and-competitors.md)
+
+**Direct Phase 04 primary validation pending. Phases 10–19 · NOT STARTED.** No NexUP-specific customer demand (`D6–D8`), worker outcomes, property model, software selection, MVP, pricing, commercial viability, funding or production performance has been established for this program. External secondary evidence and competitor data supply research inputs only. [Founder progress](../../learning/progress-tracker.md) requires personal evidence.

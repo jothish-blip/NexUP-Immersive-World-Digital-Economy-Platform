@@ -1,6 +1,8 @@
 # Research navigation
 
-[Phase 08 · NexEngine: Creation platform, scripting & content pipeline (in review)](08-nexengine/README.md)
+[Phase 09 · NexHousing: Virtual property, occupancy rights & spaces (in review)](09-nexhousing/07-consolidated-findings-and-completion-report.md)
+
+[Phase 08 · NexEngine: Creation platform, scripting & content pipeline (accepted for progression)](08-nexengine/README.md)
 
 [Phase 07 · NexWorld: Persistent world & human experience architecture (accepted for progression)](07-nexworld/README.md)
 

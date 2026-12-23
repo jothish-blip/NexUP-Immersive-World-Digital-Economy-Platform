@@ -1,0 +1,18 @@
+sweep_id,dimension,param_setting,revenue_usd,infra_usd,dispute_support_usd,net_housing_margin_usd,infra_pct_of_rev,breakeven_note
+SW-HIB-5,Hibernated Commercial Store Active Hours vs Util % (HS03 Base),5% occ / 6.0h active,85947.5,116.4686,10791.9525,43039.0789,0.1355,BE=661 spaces (D0 hypothesis)
+SW-HIB-15,Hibernated Commercial Store Active Hours vs Util % (HS03 Base),15% occ / 18.0h active,85947.5,221.4284,10791.9525,42934.1191,0.2576,BE=662 spaces (D0 hypothesis)
+SW-HIB-35,Hibernated Commercial Store Active Hours vs Util % (HS03 Base),35% occ / 42.0h active,85947.5,431.3481,10791.9525,42724.1995,0.5019,BE=664 spaces (D0 hypothesis)
+SW-HIB-60,Hibernated Commercial Store Active Hours vs Util % (HS03 Base),60% occ / 80.0h active,85947.5,763.7208,10791.9525,42391.8268,0.8886,BE=667 spaces (D0 hypothesis)
+SW-HIB-90,Hibernated Commercial Store Active Hours vs Util % (HS03 Base),90% occ / 140.0h active,85947.5,1288.5197,10791.9525,41867.0278,1.4992,BE=672 spaces (D0 hypothesis)
+SW-FREE-RATIO-5X,Free Personal Homes Per Paid Merchant (Hibernated HS01 vs 24/7 Memory HS02),"5:1 (7,750 free rooms)",0.0,103.568,31525.9081,85812.932,0.1205,"24/7 non-hibernated cost would be $31,526/mo vs hibernated $104/mo"
+SW-FREE-RATIO-25X,Free Personal Homes Per Paid Merchant (Hibernated HS01 vs 24/7 Memory HS02),"25:1 (38,750 free rooms)",0.0,522.44,157634.1406,85270.06,0.6079,"24/7 non-hibernated cost would be $157,634/mo vs hibernated $522/mo"
+SW-FREE-RATIO-100X,Free Personal Homes Per Paid Merchant (Hibernated HS01 vs 24/7 Memory HS02),"100:1 (155,000 free rooms)",0.0,2093.21,630540.0125,83234.29,2.4355,"24/7 non-hibernated cost would be $630,540/mo vs hibernated $2,093/mo"
+SW-FREE-RATIO-250X,Free Personal Homes Per Paid Merchant (Hibernated HS01 vs 24/7 Memory HS02),"250:1 (387,500 free rooms)",0.0,5234.75,1576351.7563,79162.75,6.0906,"24/7 non-hibernated cost would be $1,576,352/mo vs hibernated $5,235/mo"
+SW-MALL-VAC-10,"20-Booth Mall Operator Margin vs Vacancy Rate (@$35/booth, 15% comm, $199 host)",10% vacant (18/20 occupied),630.0,199.0,134.5,296.5,31.5873,Operator breaks even on $199+$40 fixed at ~9 occupied booths (45% occ) BEFORE moderation/curation labor!
+SW-MALL-VAC-25,"20-Booth Mall Operator Margin vs Vacancy Rate (@$35/booth, 15% comm, $199 host)",25% vacant (15/20 occupied),525.0,199.0,118.75,207.25,37.9048,Operator breaks even on $199+$40 fixed at ~9 occupied booths (45% occ) BEFORE moderation/curation labor!
+SW-MALL-VAC-40,"20-Booth Mall Operator Margin vs Vacancy Rate (@$35/booth, 15% comm, $199 host)",40% vacant (12/20 occupied),420.0,199.0,103.0,118.0,47.381,Operator breaks even on $199+$40 fixed at ~9 occupied booths (45% occ) BEFORE moderation/curation labor!
+SW-MALL-VAC-60,"20-Booth Mall Operator Margin vs Vacancy Rate (@$35/booth, 15% comm, $199 host)",60% vacant (8/20 occupied),280.0,199.0,82.0,-1.0,71.0714,Operator breaks even on $199+$40 fixed at ~9 occupied booths (45% occ) BEFORE moderation/curation labor!
+SW-MALL-VAC-75,"20-Booth Mall Operator Margin vs Vacancy Rate (@$35/booth, 15% comm, $199 host)",75% vacant (5/20 occupied),175.0,199.0,66.25,-90.25,113.7143,Operator breaks even on $199+$40 fixed at ~9 occupied booths (45% occ) BEFORE moderation/curation labor!
+SW-DISP-1,Commercial Tenancy Margin vs Dispute & Refund Rate (HS03 Base),1% space dispute/refund rate,85947.5,221.4284,11369.715,42356.3565,0.2576,BE=668
+SW-DISP-5,Commercial Tenancy Margin vs Dispute & Refund Rate (HS03 Base),5% space dispute/refund rate,85947.5,221.4284,18978.665,34747.4065,0.2576,BE=744
+SW-DISP-15,Commercial Tenancy Margin vs Dispute & Refund Rate (HS03 Base),15% space dispute/refund rate,85947.5,221.4284,38001.04,15725.0315,0.2576,BE=1040

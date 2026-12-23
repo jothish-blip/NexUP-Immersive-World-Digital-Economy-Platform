@@ -21,12 +21,12 @@ flowchart LR
   SCAN -->|1-Click Creator Exit| EXIT["Creator Migration Bundle (`FMT10`)\nOpen glTF/OpenUSD + Readable Script Source"]
 ```
 
-### Critical Portability Boundary: Appearance Geometry vs. Application Behavior
+### Verified Interoperability Standards vs. Hypothetical Pipeline Parity (`FMT01–FMT10`)
 
-**Importing a 3D file cleanly NEVER automatically preserves application logic (`Section 8`, `A06`):**
-- **Highly Portable (`glTF 2.0 / GLB` `NE08`, `OpenUSD` `NE11`):** Triangle meshes, PBR baseColor/metallic-roughness textures, skeletal joints, keyframe animations, camera anchors, and standardized units travel reliably across Blender, Babylon.js, Three.js, Godot, and mobile viewers when compressed via **Draco** and **KTX2/BasisU**.
-- **Partially Portable (`IFC` / `STEP` / `KHR_physics` `NE09/11`):** Rigid-body boxes (`KHR_physics_rigid_bodies`), BIM wall/door class names (`IFC` -> `IfcOpenShell`), and NURBS cad shells require explicit translation rules so metadata doesn't flatten silently (`NE11`) and multi-million-poly engineering assemblies tessellate safely for web delivery (`FMT05`).
-- **Non-Portable Across Engines Without Translation (`A06`):** Custom HLSL/GLSL shaders, Unity C# Monobehaviours, Unreal Blueprints, proprietary Python Omniverse scripts, and platform-specific multiplayer netcode **fail silently or abort** across boundaries. Only restricted declarative behavior graphs (**`KHR_interactivity`** pattern `NE09`) run cross-platform safely; full imperative code targeting NexUP's runtime exports as readable creator source (`FMT10`) paired with transparent documentation rather than claiming magical zero-edit cross-engine execution.
+**Importing a 3D file never establishes portable behavior automatically, and Phase 08 explicitly separates published specification guarantees from unexecuted NexEngine portability hypotheses (`A06`, `EXP_E03–04`):**
+- **Verified Published Appearance Standards (`NE08`, `NE11`):** Base `glTF 2.0` (`GLB`) defines standardized PBR metallic-roughness materials, skeletal joints, camera anchors, and metric scaling across supporting engines (`NE08`), while `OpenUSD` defines non-destructive layered composition across industrial pipelines (`NE11`).
+- **Partially Adopted / Unvalidated Behavior & Semantic Extensions (`NE09`, `NE11`):** Rigid-body extensions (`KHR_physics_rigid_bodies`), declarative interactivity graphs (`KHR_interactivity` `NE09`), and buildingSMART `IFC`-to-USD semantics (`NE11`) show active industry alignment **but uneven cross-engine fidelity**. Achieving `>=95%` round-trip preservation (`EXP_E03/04`) and mobile-safe auto-LOD decimation (`EXP_E05`, without distorting instrument gauges `O67`) remain **unvalidated engineering targets**!
+- **Non-Portable Imperative Code (`A06`):** Custom HLSL/GLSL shaders, Unity C# scripts, Unreal Blueprints, and platform netcode do **not** translate automatically across engines. Imperative app scripts targeting NexUP's SDK export honestly via readable source bundles (`FMT10`) requiring re-binding if migrated out (`zero magical drop-in runtime promises`).
 
 ---
 
