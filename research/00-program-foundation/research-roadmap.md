@@ -27,3 +27,4 @@ Phase 00 covers foundation work under 00.0. Numbering defines the review sequenc
 | 18 | [Founder study](../18-founder-study/README.md) | 01,17 | ACCEPTED FOR PROGRESSION |
 | 19 | [Final research consolidation](../19-final-research-consolidation/README.md) | 01–18 | ACCEPTED FOR PROGRESSION |
 | 20 | [Independent final audit and decision readiness](../20-final-independent-audit/README.md) | 00–19 | IN REVIEW |
+| 21 | [Global consumer demand, digital lifestyle and immersive economy validation](../21-global-consumer-demand-validation/README.md) | 04,05,06,19,20 | IN REVIEW |

@@ -1,0 +1,7 @@
+stage_id,funnel_stage,active_gamer_survival_rate,mainstream_non_gamer_survival_rate,high_consideration_shopper_survival_rate,enrolled_stem_student_survival_rate,primary_attrition_driver
+STG-01,Exposed Target Audience Reaches Web/App Link,1.0,1.0,1.0,1.0,100% baseline impression/invite click before load.
+STG-02,Passes Device/Browser/Speed Threshold (>=4GB RAM + >=15Mbps),0.72,0.48,0.58,0.78,Mobile non-gamers & budget Android suffer WebGL/data/thermal drop-offs.
+STG-03,Proceeds Past Onboarding Without Account/Avatar Friction Drop,0.46,0.16,0.44,0.52,Forced avatar/signup prior to value causes massive mainstream abandonment.
+STG-04,Completes Meaningful First Activity (Tour/Preview/Room/Lab),0.28,0.08,0.31,0.41,B2B high-consideration link & LMS-embedded labs outperform general social roaming.
+STG-05,Day-30 Voluntary Organic Return Rate (Without Employer/School Mandate),0.055,0.012,0.035,0.045,Incumbent friend graph on WhatsApp/Discord & 2D Amazon speed curb repeat consumer returns.
+STG-06,12-Month Net Payer / SaaS Conversion of Initial Exposed Cohort,0.008,0.001,0.014,0.022,Only B2B/Edu cohorts retain consistent multi-month revenue; solo consumer social pays weakly.
