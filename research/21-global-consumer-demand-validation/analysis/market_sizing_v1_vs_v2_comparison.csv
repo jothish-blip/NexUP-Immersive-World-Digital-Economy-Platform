@@ -1,0 +1,4 @@
+scenario,v1_tam_net_rev_usd_m,v2_tam_net_rev_usd_m,v1_sam_net_rev_usd_m,v2_sam_net_rev_usd_m,v1_som_yr5_net_rev_usd_m,v2_som_yr5_net_rev_usd_m,v2_vs_v1_som_delta_usd_m,structural_change_summary
+Conservative,624.0,934.152,138.552,104.114,0.54,0.399,-0.141,Replaced uniform 6.15B TAM w/ independent per-segment Geo-PPP bases & separated event organizers + inst seats.
+Base,2034.3,2076.503,625.95,360.454,7.194,3.96,-3.234,Replaced uniform 6.15B TAM w/ independent per-segment Geo-PPP bases & separated event organizers + inst seats.
+Optimistic,6015.6,4698.254,2411.792,1131.716,70.878,29.91,-40.968,Replaced uniform 6.15B TAM w/ independent per-segment Geo-PPP bases & separated event organizers + inst seats.

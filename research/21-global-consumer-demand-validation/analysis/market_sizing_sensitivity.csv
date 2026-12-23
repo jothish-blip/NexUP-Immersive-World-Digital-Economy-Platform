@@ -1,7 +1,7 @@
 sensitivity_id,case_name,driver_mechanism,base_sam_net_rev_usd_m,adjusted_sam_net_rev_usd_m,base_som_yr5_net_rev_usd_m,adjusted_som_yr5_net_rev_usd_m,delta_vs_base_som_pct
-SENS-01,Baseline (Base Scenario),No parameter shock,625.95,625.95,7.194,7.194,0.0
-SENS-02,Budget Android & Mobile Data Drop-Off (-35% consumer SAM),Heavy mobile/WebGL friction trims SEG-01/02/03 SAM,625.95,426.807,7.194,5.086,-29.3
-SENS-03,Zero Friend-Graph Migration (-60% Social SOM Capture),Friends remain on Discord/WhatsApp/Roblox; consumer social stalls,625.95,625.95,7.194,5.17,-28.14
-SENS-04,Mandatory 3D Avatar Friction in Commerce (-55% SEG-03 Capture),Mainstream shoppers reject login/avatar gating on retail preview links,625.95,576.338,7.194,5.129,-28.71
-SENS-05,Strong B2B & Institutional Lab Breakout (+85% SEG-03/04 Capture),Verified 3D return drop & university LTI expansion without social bloat,625.95,662.961,7.194,11.749,63.32
-SENS-06,Emerging-Market PPP Pricing Compression (-40% Consumer ARPPU),Heavy India/SEA/LATAM mix compresses SEG-01/02/05 pricing tiers,625.95,446.4,7.194,5.545,-22.92
+SENS-01,Baseline (v2 Geo-PPP Base Scenario),Unshocked v2 Base trajectory,360.454,360.454,3.96,3.96,0.0
+SENS-02,Budget Android & LMI Connectivity Drop (-35% consumer/creator SAM),Severe 4GB RAM & <22MB mobile drop in GEO-LMI,360.454,252.689,3.96,2.897,-26.85
+SENS-03,Zero Friend-Graph Migration (-60% SEG-01 Capture),Consumers stay inside Discord/WhatsApp/Roblox clubs,360.454,360.454,3.96,2.888,-27.06
+SENS-04,Mandatory 3D Avatar Gate on Retail Links (-55% SEG-02 Capture),Shoppers bounce when retail previews require avatar login,360.454,330.008,3.96,2.96,-25.25
+SENS-05,Verified B2B 3D ROI & LTI University Breakout (+75% SEG-02/03),Strong Day-90 merchant & university lab retention expansion,360.454,386.939,3.96,6.339,60.08
+SENS-06,Steeper GEO-LMI / India Mix Shift (-30% blended PPP realization),Greater share of India/SEA users lowers effective global ARPU,360.454,266.834,3.96,3.045,-23.11

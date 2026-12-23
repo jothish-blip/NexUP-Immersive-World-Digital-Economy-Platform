@@ -1,0 +1,46 @@
+scenario,segment_id,customer_type,geo_tier_id,tier_share_used,ppp_price_index,device_or_org_readiness_pass,ppp_adjusted_annual_rev_per_unit_usd,geo_tam_eligible_entities_m,geo_tam_eligible_seats_m,geo_tam_net_rev_usd_m,geo_sam_net_rev_usd_m,geo_som_yr5_net_rev_usd_m
+Conservative,SEG-01,Individual Consumers,GEO-HI,0.22,1.0,0.84,30.0,528.0,0.0,396.0,46.57,0.1164
+Conservative,SEG-01,Individual Consumers,GEO-UMI,0.28,0.38,0.58,11.4,672.0,0.0,191.52,15.551,0.0389
+Conservative,SEG-01,Individual Consumers,GEO-LMI,0.5,0.15,0.32,4.5,1200.0,0.0,135.0,6.048,0.0151
+Conservative,SEG-02,Commercial Merchants,GEO-HI,0.45,1.0,0.78,900.0,1.44,0.0,103.68,19.409,0.1165
+Conservative,SEG-02,Commercial Merchants,GEO-UMI,0.3,0.38,0.52,342.0,0.96,0.0,26.266,3.278,0.0197
+Conservative,SEG-02,Commercial Merchants,GEO-LMI,0.25,0.15,0.34,135.0,0.8,0.0,8.64,0.705,0.0042
+Conservative,SEG-03,Educational Institutions,GEO-HI,0.45,1.0,0.78,16.0,0.0081,38.7,37.152,7.534,0.0603
+Conservative,SEG-03,Educational Institutions,GEO-UMI,0.3,0.38,0.52,6.08,0.0054,25.8,9.412,1.272,0.0102
+Conservative,SEG-03,Educational Institutions,GEO-LMI,0.25,0.15,0.34,2.4,0.0045,21.5,3.096,0.274,0.0022
+Conservative,SEG-04,Event Organizers,GEO-HI,0.45,1.0,0.78,360.0,0.36,0.0,7.776,1.213,0.0049
+Conservative,SEG-04,Event Organizers,GEO-UMI,0.3,0.38,0.52,136.8,0.24,0.0,1.97,0.205,0.0008
+Conservative,SEG-04,Event Organizers,GEO-LMI,0.25,0.15,0.34,54.0,0.2,0.0,0.648,0.044,0.0002
+Conservative,SEG-05,Creator Businesses & Service Providers,GEO-HI,0.45,1.0,0.78,180.0,0.675,0.0,9.72,1.668,0.0083
+Conservative,SEG-05,Creator Businesses & Service Providers,GEO-UMI,0.3,0.38,0.52,68.4,0.45,0.0,2.462,0.282,0.0014
+Conservative,SEG-05,Creator Businesses & Service Providers,GEO-LMI,0.25,0.15,0.34,27.0,0.375,0.0,0.81,0.061,0.0003
+Base,SEG-01,Individual Consumers,GEO-HI,0.22,1.0,0.84,38.0,597.96,0.0,818.009,151.168,1.1338
+Base,SEG-01,Individual Consumers,GEO-UMI,0.28,0.38,0.58,14.44,761.04,0.0,395.619,50.481,0.3786
+Base,SEG-01,Individual Consumers,GEO-LMI,0.5,0.15,0.32,5.7,1359.0,0.0,278.867,19.632,0.1472
+Base,SEG-02,Commercial Merchants,GEO-HI,0.45,1.0,0.78,1200.0,1.89,0.0,272.16,72.177,1.1548
+Base,SEG-02,Commercial Merchants,GEO-UMI,0.3,0.38,0.52,456.0,1.26,0.0,68.947,12.19,0.195
+Base,SEG-02,Commercial Merchants,GEO-LMI,0.25,0.15,0.34,180.0,1.05,0.0,22.68,2.622,0.0419
+Base,SEG-03,Educational Institutions,GEO-HI,0.45,1.0,0.78,22.0,0.0099,45.0,99.0,27.799,0.556
+Base,SEG-03,Educational Institutions,GEO-UMI,0.3,0.38,0.52,8.36,0.0066,30.0,25.08,4.695,0.0939
+Base,SEG-03,Educational Institutions,GEO-LMI,0.25,0.15,0.34,3.3,0.0055,25.0,8.25,1.01,0.0202
+Base,SEG-04,Event Organizers,GEO-HI,0.45,1.0,0.78,520.0,0.5625,0.0,29.25,6.388,0.0703
+Base,SEG-04,Event Organizers,GEO-UMI,0.3,0.38,0.52,197.6,0.375,0.0,7.41,1.079,0.0119
+Base,SEG-04,Event Organizers,GEO-LMI,0.25,0.15,0.34,78.0,0.3125,0.0,2.438,0.232,0.0026
+Base,SEG-05,Creator Businesses & Service Providers,GEO-HI,0.45,1.0,0.78,260.0,1.08,0.0,36.504,9.111,0.1276
+Base,SEG-05,Creator Businesses & Service Providers,GEO-UMI,0.3,0.38,0.52,98.8,0.72,0.0,9.248,1.539,0.0215
+Base,SEG-05,Creator Businesses & Service Providers,GEO-LMI,0.25,0.15,0.34,39.0,0.6,0.0,3.042,0.331,0.0046
+Optimistic,SEG-01,Individual Consumers,GEO-HI,0.22,1.0,0.84,48.0,682.0,0.0,1702.272,428.973,7.7215
+Optimistic,SEG-01,Individual Consumers,GEO-UMI,0.28,0.38,0.58,18.24,868.0,0.0,823.281,143.251,2.5785
+Optimistic,SEG-01,Individual Consumers,GEO-LMI,0.5,0.15,0.32,7.2,1550.0,0.0,580.32,55.711,1.0028
+Optimistic,SEG-02,Commercial Merchants,GEO-HI,0.45,1.0,0.78,1600.0,2.475,0.0,712.8,250.193,9.0069
+Optimistic,SEG-02,Commercial Merchants,GEO-UMI,0.3,0.38,0.52,608.0,1.65,0.0,180.576,42.255,1.5212
+Optimistic,SEG-02,Commercial Merchants,GEO-LMI,0.25,0.15,0.34,240.0,1.375,0.0,59.4,9.088,0.3272
+Optimistic,SEG-03,Educational Institutions,GEO-HI,0.45,1.0,0.78,30.0,0.0126,54.0,259.2,97.044,4.367
+Optimistic,SEG-03,Educational Institutions,GEO-UMI,0.3,0.38,0.52,11.4,0.0084,36.0,65.664,16.39,0.7375
+Optimistic,SEG-03,Educational Institutions,GEO-LMI,0.25,0.15,0.34,4.5,0.007,30.0,21.6,3.525,0.1586
+Optimistic,SEG-04,Event Organizers,GEO-HI,0.45,1.0,0.78,750.0,0.855,0.0,96.188,28.51,0.7127
+Optimistic,SEG-04,Event Organizers,GEO-UMI,0.3,0.38,0.52,285.0,0.57,0.0,24.367,4.815,0.1204
+Optimistic,SEG-04,Event Organizers,GEO-LMI,0.25,0.15,0.34,112.5,0.475,0.0,8.016,1.036,0.0259
+Optimistic,SEG-05,Creator Businesses & Service Providers,GEO-HI,0.45,1.0,0.78,380.0,1.62,0.0,123.12,42.255,1.3522
+Optimistic,SEG-05,Creator Businesses & Service Providers,GEO-UMI,0.3,0.38,0.52,144.4,1.08,0.0,31.19,7.136,0.2284
+Optimistic,SEG-05,Creator Businesses & Service Providers,GEO-LMI,0.25,0.15,0.34,57.0,0.9,0.0,10.26,1.535,0.0491

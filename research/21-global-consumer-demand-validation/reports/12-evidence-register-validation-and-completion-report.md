@@ -1,53 +1,40 @@
-# Report 12 — Evidence Register, Reproducible Validation and Completion Report
+# Report 12 — Evidence Register, Corrective Audit & Founder Readiness Verdict (Corrected v2)
 
-> **Audit Scope (Sections 21, 22, 24 & 25):** Certifies complete Phase 21 execution inside `research/21-global-consumer-demand-validation/`, verifies all source traceability, confirms strict isolation of Phases `00–20` and frozen `00-program-foundation/research-assumptions-register.csv`, and states exact readiness boundaries.
-
----
-
-## 1. Evidence Inventory & Source Register Summary (`SRC21-01..SRC21-32`)
-
-All `32` consolidated source entries live in [sources.csv](../sources/sources.csv) alongside qualitative audit boundaries in [source-quality-and-limitations.md](../sources/source-quality-and-limitations.md):
-- **Tier 1 Official Filings, Regulators & Statistical Censuses (`16` rows):** `Roblox` FY25 10-K / Q3 2026 10-Q, `Take-Two` FY26/FY27 outlook, `Krafton` FY25/Q3 26 releases, `Sea Limited / Garena` Q2/Q3 2026 filings, `Meta` Q3 2026 release, `Spotify` FY25 / `Netflix` 2025 corporate disclosures, `TRAI` Oct 2026 / `NPCI` UPI / `ESA 2026` / `UKIE` / `Video Games Europe` / `CADPA China 2025` / `GSMA` / `Guinness Travis Scott` / `DataReportal Digital 2026` global & 10-country benchmarks / `YouGov 2025 US Metaverse Survey`.
-- **Tier 2/3 Industry Analysts, App Intelligence, Telemetry & Market Indexes (`16` rows):** `Newzoo 2025–2026`, `Niko Partners 2026`, `Lumikai Post-RMG India`, `e-Conomy SEA / Bain`, `Sensor Tower`, `Shopify 3D/AR`, `Labster / Frontiers 2025`, `Steam VRChat & Valve Hardware Survey`, `Linden Lab / Second Life`, `Metaverse Properties Land Index`, `Resourcera Discord Estimate`, `StatCounter OS/Tablet Share`, plus `Phase 04/20` internal baselines (`WTP-01..10`, `A01–A35`).
-- **URL Integrity:** Zero search-proxy redirect URLs exist in `sources.csv` or any Phase 21 report. All claims cleanly separate `Measured Official Disclosure`, `Industry Estimate`, `Survey / Stated`, `D5 Comparator`, and `D0 Hypothetical Model`.
+> **Audit Scope:** Summarizes the complete Phase 21 Final Consumer Demand Research Correction ([`phase21_correction_register.csv`](../data/phase21_correction_register.csv)), documents preserved `v1` baseline lineage, validates zero mutation across `Phases 00–20`, and delivers a plain-language **Founder Decision Assessment (`Established / Promising / Unproven`)**.
 
 ---
 
-## 2. Phase 21 Assumptions Extension & Upstream Crosswalk
+## 1. Phase 21 Correction Register Summary (`P21-CORR-01..10`)
 
-Per Phase 21 Rule 8 (`Do not modify or delete previous completed research phases`) and `Phase 19/20` verification locks on `research/00-program-foundation/research-assumptions-register.csv` (`35/35 OPEN`), Phase 21 records `10` empirical consumer-demand validation assumptions ([phase21_assumptions_register.csv](../data/phase21_assumptions_register.csv)) cross-walked directly to existing open foundation assumptions `A01–A35`:
+All prior `v1` baselines remain preserved untouched for transparent side-by-side audit comparison ([`sources_v1_preserved.csv`](../sources/sources_v1_preserved.csv), [`market_sizing_v1_preserved.csv`](../data/market_sizing_v1_preserved.csv), [`market_sizing_and_demand_model_v1_preserved.py`](../analysis/market_sizing_and_demand_model_v1_preserved.py)):
 
-| `P21 ID` | Linked `00-foundation` IDs | Core Consumer Demand Question | Gate Status |
-|---|---|---|---|
-| `P21-A01` | `A01;A02;A05` | Mainstream daily persistent avatar consolidation outside gaming | **OPEN (`D0`)** |
-| `P21-A02` | `A09;A16;A23` | `4GB` budget Android `<22 MB` onboarding survival | **OPEN (`D0`)** |
-| `P21-A03` | `A15;A19` | Virtual walking mall vs direct `1-click` 3D retail URL | **OPEN (`D0`)** |
-| `P21-A04` | `A12;A19;A25` | Net merchant contribution after 3D SKU build & RTO/returns | **OPEN (`D0/D4`)** |
-| `P21-A05` | `A17;A27;A34` | University/vocational LTI lab SaaS renewal past free `PhET` | **OPEN (`D0/D5`)** |
-| `P21-A06` | `A07;A19` | Non-speculative private club / commercial tenancy past Day 90 | **OPEN (`D0`)** |
-| `P21-A07` | `A03;A06;A18` | Creator & worker net real-world income pre-liquidity | **OPEN (`D0/D4`)** |
-| `P21-A08` | `A01;A02;A15` | Gamer migration once combat/ranking objectives removed | **OPEN (`D0`)** |
-| `P21-A09` | `A26;A27` | Safety & moderation cost containment without minor plaza risks | **OPEN (`D0`)** |
-| `P21-A10` | `A13;A31` | India consumer (`₹149/mo`) & SME (`₹1,499/mo`) actual paid tolerance | **OPEN (`D0/D4`)** |
+1. **Removed Repeated `6,150.0M` TAM Placeholder (`P21-CORR-01/02`):** Reconstructed `5` distinct buyer segments independently (`2,718M` adult interactive consumers, `4.20M` dimensional merchants, `22k` STEM institutions / `100.0M` seats, `1.25M` event organizers, `2.40M` monetizing creators/service businesses in Base) separating Active Individuals, Paying Individuals, Paying Organizations, and Institutional Seats.
+2. **Added Explicit `3`-Tier Geo-PPP Stratification (`P21-CORR-03`):** Separated `GEO-HI (1.00x price / 84%–78% pass)`, `GEO-UMI (0.38x PPP / 58%–52% pass)`, and `GEO-LMI (0.15x PPP / 32%–34% pass)`, trimming Base Year-5 SOM from `\$7.194M (v1)` to **`\$3.9599M (v2)`**.
+3. **Linked Full Commercial P&L & Stakeholder Waterfall (`P21-CORR-04`):** Built [`commercial_unit_economics_model.py`](../analysis/commercial_unit_economics_model.py) separating `\$21.51M` Base GMV (`\$17.55M` retained by merchants/organizers/creators) -> `\$3.96M` Platform Gross Rev -> payment/refunds (`-\$0.28M`), hosting/moderation (`-\$0.76M`), CAC (`-\$1.47M`) -> **`\$1.445M` Contribution Margin** -> **`-\$0.705M` Operating Deficit** vs `\$2.15M` Fixed OpEx (`-\$1.030M` Conservative loss vs `+\$8.376M` Optimistic surplus).
+4. **Unbundled Sources Into `55` Individual Records (`P21-CORR-05..09`):** Split `32` v1 rows into `55` cleanly cited single-document rows (`SRC21-01..55`), correcting Take-Two's official `\$3.79B / 32.5M` *GTA VI* launch attribution (`ir.take2games.com/node/32701`), disclosing Roblox's `-\$1.065B` FY25 GAAP Net Loss & `144M` Q4 DAU (`10-K`), adding `Visuality.fr`'s critique of Shopify `+94%`, upgrading Labster to peer-reviewed `Hedges' g 0.40–0.78`, and separating *Second Life* `~25k–45k` independent CCU telemetry from operator GDP.
+5. **Hardened Unexecuted Methodology (`P21-CORR-10`):** Separated all 5 pathways (`PW-GAMER`, `PW-NONGAMER`, `PW-MERCH`, `PW-INST`, `PW-CREATOR`), neutralized Likert phrasing, and enforced `ZERO PRIMARY FIELDWORK EXECUTED`.
 
 ---
 
-## 3. Reproducible Datasets & Calculations Inventory (`data/` + `analysis/`)
+## 2. Final Founder Assessment: What Is Established, Promising, and Unproven
 
-1. [market_sizing_and_demand_model.py](../analysis/market_sizing_and_demand_model.py) — Deterministic, `--out-dir`-safe Python calculation engine enforcing zero population double-counting and Net Recognized Platform Revenue (`Ex-GMV`):
-   - **Conservative:** `233.7M` SAM Users | `0.5843M` Yr-5 Active | TAM `\$624.0M` -> SAM `\$138.552M` -> Yr-5 SOM **`\$0.540M`**
-   - **Base:** `492.0M` SAM Users | `3.690M` Yr-5 Active | TAM `\$2,034.3M` -> SAM `\$625.950M` -> Yr-5 SOM **`\$7.194M`**
-   - **Optimistic:** `915.12M` SAM Users | `18.3024M` Yr-5 Active | TAM `\$6,015.6M` -> SAM `\$2,411.792M` -> Yr-5 SOM **`\$70.878M`**
-   - **Sensitivity Range (`Base SOM`):** `-29.30%` (`\$5.086M` budget Android shortfall) to `+63.32%` (`\$11.749M` B2B/Lab breakout).
-2. Ten curated empirical & matrix datasets (`gaming_platforms_demand.csv`, `digital_lifestyle_benchmarks.csv`, `persistent_world_and_social.csv`, `virtual_property_economy.csv`, `commerce_edu_events_demand.csv`, `global_market_segmentation.csv`, `device_accessibility_matrix.csv`, `consumer_dissatisfaction_barriers.csv`, `consumer_wtp_and_monetization.csv`, `phase21_assumptions_register.csv`), plus [adoption_migration_funnel.csv](../analysis/adoption_migration_funnel.csv) and [market_sizing_sensitivity.csv](../analysis/market_sizing_sensitivity.csv).
+### A. What Is Established (`Measured D3–D5 Comparators & Structural Limits`)
+- Global consumers spend heavily inside **dedicated digital ecosystems** (`\$216.9B` games 2026; *GTA VI* `\$3.79B` day-one retail; `Spotify 290M paid`; `Netflix 315M–325M paid`), **not** because they want 3D avatars for routine banking or text messaging.
+- **Scale alone does not guarantee platform profitability:** Roblox generated `\$6.79B` FY25 bookings yet still lost **`\$1.065B` GAAP net income** under infra, DevEx, R&D, and minor-safety costs; Meta Reality Labs accumulated `~\$95B` in operating deficits.
+- **Artificial land scarcity fails (`Decentraland / The Sandbox -90% to -95%`)**, and **forced virtual-mall / VR standup clones fail** organic retention.
+- **Purchasing-power gaps constrain consumer pricing globally (`GEO-LMI 0.15x PPP`)**, putting `~74%–77%` of early Net Revenue inside `GEO-HI` unless India SME/institutional SaaS stays lean.
+
+### B. What Is Promising (`Strongest Utility Hypotheses Under Option B`)
+- **Direct-Link Dimensional 3D Retail Previews (`COM-03`, `53.7%` modeled lane contribution):** Merchants retain `92%` of order GMV via own acquirers (`PS01`) while zero-login 3D views attack high physical return costs.
+- **Institutional Higher-Ed & Vocational STEM Labs (`COM-04`, `60.5%` contribution, `82%` Base retention):** Peer-reviewed meta-analyses confirm `Hedges' g 0.40–0.78` learning uplift when LMS-embedded around hazardous or scarce physical equipment.
+- **Hibernated Private Group Hosting & Creator SaaS (`COM-02` `42.3%`, `COM-06` `50.0%`):** Small friend/club rooms (`Minecraft Realms` precedent) and fair-split (`87.5%` payout) B2B-backed asset ecosystems work *without crypto speculation*.
+
+### C. What Remains Completely Unproven (`Strict D0 — Requires Primary Fieldwork`)
+- **Zero verified NexUP demand (`D6–D8` = `0`):** No consumer interview, merchant pilot, refundable deposit, or prototype telemetry has been executed (`ZERO PRIMARY FIELDWORK EXECUTED`).
+- Whether Shopify-style 3D lift (`Visuality` bias caveats) reproduces cleanly on NexUP web bundles under `<22 MB` / `4GB` Android hardware limits (`A23`, `EXP-01`).
+- Whether `B2B` merchants (`>=₹1,499/mo` India / `\$100/mo` HI) and university LTI departments renew past Day 90 without heavy manual concierge support, and whether optional `NexWorld` interconnection converts users without triggering `SENS-04` (`-25.25%` drop if avatars block entry).
 
 ---
 
-## 4. Verification Status & Boundary Compliance
-
-This desk investigation is verified cleanly by [verify.py](../analysis/verify.py) checking:
-- Zero mutation of `Phases 00–20` or frozen `research/00-program-foundation/research-assumptions-register.csv`.
-- Exact floating-point reproducibility of `market_sizing_tam_sam_som.csv`, `adoption_migration_funnel.csv`, and `market_sizing_sensitivity.csv` from `market_sizing_and_demand_model.py`.
-- Zero search-proxy redirect URLs, `100%` valid internal relative Markdown links and CSV headers, strict absence of fabricated primary interview/survey counts (`0` D6–D8 rows claimed), and exact upstream preservation of `research/20-final-independent-audit/current_state_verify_wrapper.py`.
-
-**Completion Verdict:** **Phase 21 Desk Demand Investigation is COMPLETE (`Ready for Founder Review`)** — while **real-world NexUP demand (`D6–D8`) remains UNVALIDATED** until authorized primary fieldwork (`INST-01..06` aligned with Phase 17 `VPLAN-01..04`) is executed.
+## 3. Repository Verification Result
+Verified cleanly via [`verify.py`](../analysis/verify.py) (reproducing all 5 v2 sizing, Geo-PPP, v1-vs-v2 comparison, funnel, sensitivity, stakeholder breakdown, and consolidated P&L tables inside isolated temp directories) plus [`current_state_verify_wrapper.py`](../../20-final-independent-audit/current_state_verify_wrapper.py) across Phases `02–20` with zero unauthorized modifications or git commits.

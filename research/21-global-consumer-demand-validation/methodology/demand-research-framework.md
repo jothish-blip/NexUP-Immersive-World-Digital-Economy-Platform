@@ -1,11 +1,11 @@
 # Phase 21 — Global Primary Consumer Research Framework
 
-> **EXECUTION STATUS: UNEXECUTED — ZERO EXTERNAL FIELDWORK CONDUCTED.**
-> Zero interviews, surveys, concept tests, ads, or prototype trials have been initiated or executed during Phase 21. All sample responses remain **unknown** until founder authorization, consent protocols, and age/privacy legal guardrails are cleared.
+> **EXECUTION STATUS: ZERO PRIMARY FIELDWORK EXECUTED.**
+> Zero interviews, surveys, concept tests, ads, or prototype trials have been initiated or executed during Phase 21. Do NOT initiate external outreach without explicit authorization. All sample responses and purchase commitments remain **unknown**.
 
 ## 1. Purpose and Epistemological Discipline
 
-Secondary evidence establishes that comparable markets exist (`\$216.9B` global gaming, `6.15B` internet users, Shopify `+94%` dimensional 3D lift, `Labster` higher-ed STEM gains), yet establishes **D0** direct validation for NexUP specifically. Primary research exists to **falsify weak assumptions** rather than gather encouraging compliments.
+Secondary evidence establishes that comparable markets exist (`\$216.9B` global gaming, `6.15B` internet users, `UNESCO ~269M` tertiary students, conditional `Shopify 3D` and `Labster` STEM effects), yet establishes **D0** direct validation for NexUP specifically. Primary research exists to **falsify weak assumptions** rather than gather encouraging compliments.
 
 ### Separation of Stated Interest vs. Demonstrated Behavior (D1 vs. D6–D8)
 
@@ -16,7 +16,19 @@ Secondary evidence establishes that comparable markets exist (`\$216.9B` global 
 | **D6** | Behavioral action (30-min live clickstream, bookmark, invited friend, signed pilot LOI) | High (non-monetary behavioral cost) | Required pre-build gate (`Phase 17 VPLAN-01/02`) |
 | **D7–D8** | Refundable paid deposit, paid subscription past Day 90 without promos | Gold Standard (`WTP` + retention proof) | Required before fleet scale (`Phase 17 VPLAN-04`) |
 
-## 2. Sampling Architecture, Geography, and Statistical Precision
+## 2. Five Separate Research Pathways (Mandatory Track Separation)
+
+Never average active gamers, mainstream non-gamers, commercial merchants, universities, and creators into one generic questionnaire:
+
+| Pathway ID | Target Participant Segment | Assigned Instrument File | Primary Falsification Objective |
+|---|---|---|---|
+| **PW-GAMER** | Competitive/Sandbox Gamers (`>=2 hrs/wk`) | [`INST-02A` in structured-surveys](structured-surveys-gamer-vs-non-gamer.md) | Measures whether engagement survives if combat/rank objectives are stripped, plus friend-squad switching resistance |
+| **PW-NONGAMER** | Mainstream Non-Gamers & Everyday Consumers | [`INST-01` Interviews](consumer-interviews.md) & [`INST-02B` Survey](structured-surveys-gamer-vs-non-gamer.md) | Tests `Fast 2D App` vs `Direct 1-Click 3D Link` vs `Walking Virtual World` across `6` daily tasks + affordability/UI friction |
+| **PW-MERCH** | High-Consideration Retail & Showroom Merchants | [`INST-03` Merchant Track](merchant-educator-creator-interviews.md) | Audits actual return/COD RTO loss per SKU, zero-login web embed vs virtual mall ROI, and `₹1,499/mo` / `\$100+/mo` tolerance |
+| **PW-INST** | Higher-Ed STEM Directors & Event/Training Hosts | [`INST-04A` Institution Track](merchant-educator-creator-interviews.md) | Tests LTI integration requirements beyond free `PhET`, `<30 min` instructor prep limits, and per-seat PPP procurement caps |
+| **PW-CREATOR** | 3D Creators, Studios, Service Pros & Event Promoters | [`INST-04B` Creator/Host Track](merchant-educator-creator-interviews.md) | Measures unpaid hours threshold prior to buyer liquidity, open `glTF/USD` export requirements, and `~87.5%` net split sufficiency |
+
+## 3. Sampling Architecture, Geography, and Statistical Precision
 
 To avoid extrapolating US/India English-speaking urban tech enthusiasts onto the world, any future funded study must stratify across **three primary geographic tiers** and **four behavioral archetypes**:
 

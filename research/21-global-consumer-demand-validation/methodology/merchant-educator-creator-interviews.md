@@ -1,7 +1,7 @@
 # Instruments INST-03 & INST-04 — B2B Merchant, Institutional Educator, and Creator Discovery Scripts
 
-> **STATUS: UNEXECUTED READY-TO-USE INTERVIEW PROTOCOLS. ZERO EXTERNAL CONTACTS MADE.**
-> Designed directly alongside Phase 17 `VPLAN-01/04` guardrails to measure economic pain, switching friction, and ROI payback thresholds without making non-existent product promises.
+> **STATUS: ZERO PRIMARY FIELDWORK EXECUTED. UNEXECUTED INTERVIEW PROTOCOLS. ZERO EXTERNAL CONTACTS MADE.**
+> Covers Pathways `PW-MERCH` (`INST-03`), `PW-INST` (`INST-04A`), and `PW-CREATOR` / Event Hosts (`INST-04B`) cross-linked to Phase 17 `VPLAN-01/04` to measure economic pain, switching friction, and ROI payback thresholds without leading product claims.
 
 ---
 
@@ -28,10 +28,10 @@
 
 ---
 
-## INST-04B — 3D Creator, Developer & Service Freelancer Discovery Script
-**Target (`n = 15–20`):** `Roblox/UEFN` creators, `Blender` artists, `Second Life` merchants, `Upwork/Preply` freelancers.
+## INST-04B — 3D Creator, Service Freelancer & Event Organizer Discovery Script
+**Target (`n = 15–20` per sub-group):** `Roblox/UEFN` creators, `Blender` artists, `Second Life` merchants, `Upwork/Preply` freelancers, and paid concert/workshop/conference organizers.
 
-1. Across the platforms where you earned real income in the past 12 months, what was your **actual net take-home pay** after platform cuts (`Roblox ~31% DevEx`, `Upwork 10–18.7%`, `Second Life ~90% net`), taxes, and unpaid setup/discovery hours?
-2. How many unpaid hours do you refuse to risk on an unproven new creator platform before knowing real paying buyers exist there?
-3. Would you accept rebuilding your scenes/scripts in a custom proprietary tool if exported assets cannot move back out (`portable glTF/USD`), or is open export portability a dealbreaker?
-4. For independent service pros (architects, tutors, coaches): would your paying clients realistically click an unfamiliar 3D world meeting link vs Google Meet/Zoom + screen share? Under what exact client scenario would 3D win?
+1. Across the platforms where you earned real income in the past 12 months, what was your **actual net take-home pay** after platform cuts (`Roblox ~30.7% GAAP rev DevEx`, `Upwork 10–18.7%`, `Second Life ~90% net`), taxes, refund chargebacks, and unpaid setup/discovery hours?
+2. How many unpaid hours are you willing—or unwilling—to invest in an unproven new platform before knowing real paying buyers exist there?
+3. Would you build scenes/scripts in a custom tool if assets cannot export cleanly (`portable glTF/USD`), or is open export portability mandatory?
+4. For independent service pros & event organizers: under what concrete audience size, ticket split (`~85%` organizer retained), and refund-handling rules would clients/attendees click a browser 3D room vs Google Meet, Eventbrite, or YouTube Live?

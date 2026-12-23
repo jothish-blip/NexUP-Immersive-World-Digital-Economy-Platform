@@ -1,7 +1,7 @@
 # Instrument INST-01 — Everyday Consumer Discovery Interview Guide
 
-> **STATUS: UNEXECUTED READY-TO-USE INSTRUMENT. ZERO INTERVIEWS CONDUCTED. RESULTS UNKNOWN.**
-> Follows non-leading ("Mom Test") past-behavior inquiry: **never pitch NexUP in the first 25 minutes**. Ask about last week's actual routines, failures, and money spent before introducing concepts.
+> **STATUS: ZERO PRIMARY FIELDWORK EXECUTED. UNEXECUTED READY-TO-USE INTERVIEW GUIDE.**
+> Follows non-leading ("Mom Test") past-behavior inquiry: **never pitch NexUP in the first 25 minutes**. Ask about last week's actual routines, failures, and money spent before introducing neutral storyboards.
 
 ## Target Participant Profile & Duration
 - **Duration:** `35–40 minutes` (recorded with written opt-in consent only).
@@ -31,5 +31,5 @@
 12. Looking honestly at your routine last Tuesday evening: at what exact hour would you open something like this, and what existing app would it replace?
 13. Which part feels genuinely useful to you personally, and which part feels like unnecessary extra steps?
 14. If entering this space required downloading a `500 MB` app and creating a full avatar first vs opening a `2-second` browser preview, where would you quit?
-15. *(Anti-hypothetical test)* What is the **maximum** per month you pay *today* for a social/utility community tool (`Discord/YouTube/Spotify` tier)—and would you actually spend `\$5` / `₹99` today for a private customizable club room if your friends weren't there yet?
+15. *(Anti-hypothetical pricing test)* What is the **maximum** per month you pay *today* for a social/utility community tool (`Discord/YouTube/Spotify` tier)—and if you had a private customizable club room with none of your real-life friends yet, what monthly fee (`\$0` up to `\$10` / `₹199`) would feel reasonable or unacceptable?
 16. *(Behavioral Action Gate)* Without asking for praise: would you want a link to a 10-minute live text/clickable mockup later, or would you honestly never click it once this call ends? *(Record behavioral click-through rate separately.)*

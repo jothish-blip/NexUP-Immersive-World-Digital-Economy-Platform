@@ -1,40 +1,26 @@
-# Report 03 — Persistent World and Social Interaction Demand Research
+# Report 03 — Persistent World and Social Interaction Demand Research (Corrected v2)
 
-> **Central Hypothesis Tested (Sections 5 & 7):** Do ordinary consumers genuinely want a persistent avatar identity, customizable digital home, and shared ongoing virtual city where they maintain friendships and return daily—and what do 23 years of real virtual-world evidence show?
+> **Balanced Analytical Frame (Sections 5, 7 & Correction #3):** Evaluates persistent avatars, homes, social clubs, and world architectures rigorously—**refusing BOTH naive hype ("gamers will live in NexWorld") AND premature over-generalization ("Horizon/Decentraland failures prove all persistent immersive experiences fail")**.
 > **Dataset Reference:** [persistent_world_and_social.csv](../data/persistent_world_and_social.csv)
 
 ---
 
-## 1. Empirical Scorecard: Persistent Virtual Worlds (Successes vs. Retrenchments)
+## 1. Empirical Scorecard: Avoiding Both Survivorship Bias and Failure Over-Generalization
 
-Studying operating longevity, active cohorts, and post-2021 collapses across ten real-world platforms separates marketing hype from durable human behavior:
-
-| Platform Cohort | 2026 Reality | Root Cause of Observed Outcome |
-|---|---|---|
-| **Second Life** (`PW-01`) | Operating 23 yrs (`~620k–900k` est MAU; `~\$650M` internal GDP; `\$1.1B+` payouts) | Endured via **low `10%` marketplace take rate** and deep hobby/roleplay subcultures—*yet brutal UI learning curves froze it out of mainstream mobile growth*. |
-| **Minecraft Realms / Private Servers** (`PW-09`) | Enduring mass habit inside `~140M–155M` MAU franchise | Succeeds because **existing close friends share small private realms** safely without public harassment or random strangers. |
-| **VRChat** (`PW-02`) | Growing niche (`78k–79.6k` all-time Steam CCU Feb 2026; est `~370k` DAU) | Creative avatar/world freedom + free desktop screen mode sustained loyal evening tribes—*while "crasher" exploits, toxic lobbies & accessibility mod friction alienate mainstream adults*. |
-| **Discord** (`PW-03`) | Dominant social layer (`200M+` MAU / `90M+` DAU; `~\$950M` 2025 rev) | **Zero-GPU passive voice** runs cleanly in the background while friends already play or work across separate apps—*the single hardest incumbent social habit for NexUP to displace*. |
-| **Meta Horizon Worlds & Workrooms** (`PW-05/06`) | Reality Labs **~\$95B** cumulative losses (`FY25 -\$19.2B`, `Q2/Q3 2026 >\$4B/qtr`); `Workrooms` shutdown; early-2026 VR client deprecation panic/reversal | Proved that **spending tens of billions on VR rendering cannot buy daily social retention** without urgent organic utility or existing friend density; Guardian whistleblower reports exposed severe minor/safety evasion (`SRC21-21`). |
-| **Rec Room / Spatial / ENGAGE XR** (`PW-07`) | **2026 Retrenchments & Contractions** (documented in Phase 04 & Phase 06 audits) | Venture-subsidized virtual events and generic corporate VR campuses suffered massive Day-90 non-renewal once physical travel resumed. |
-| **Decentraland & The Sandbox** (`PW-08`) | **-90% to -95% land floor drawdown** (`SRC21-25`); dozens-to-low-hundreds plaza concurrency | Catastrophic "empty ghost town" loop: artificial scarcity attracted speculators instead of real daily friends, ensuring ordinary visitors saw dead streets and never returned. |
+| Platform Cohort | 2026 Reality (`Verified Sources`) | Why That Specific Design Succeeded or Failed | Why It Does NOT Universally Disprove Persistent Worlds |
+|---|---|---|---|
+| **Second Life** (`PW-01`, `SRC21-42/43`) | **23 yrs operating**: operator reports `~\$650M` internal GDP / `\$1.1B+` payouts (`~10%` fee); **independent 2025 grid telemetry shows `~25k–45k` avg CCU** (`~620k–900k` historical MAU tier) | Fair `10%` fee & real creator property utility sustained veteran clubs, *while steep desktop UI slowed mass growth*. | Proves *persistent social & economic spaces work without crypto* when creator take-home stays `~90%`. |
+| **Minecraft Realms** (`PW-09`, `SRC21-15`) | Mass enduring cohort inside `~140M–155M` est MAU ecosystem | **Small, private, friend-owned spaces** avoid stranger toxicity and sustain multi-year persistence. | Proves private invited persistent rooms beat giant empty public streets on retention. |
+| **VRChat** (`PW-02`, `SRC21-41`) | Growing Steam peaks (**`>78k–79.6k` CCU Feb 2026**; est `~370k` cross-platform DAU) | Screen-mode PC accessibility + creative communities drove organic tribes—despite "crasher" & moderation tension. | Proves organic persistent social avatars thrive when creative expression isn't throttled by corporate polish rules. |
+| **Roblox** (`PW-04`, `SRC21-01/03`) | `127M` avg FY25 DAU (`144M` Q4 2025); `\$6.79B` bookings vs **`-\$1.07B` GAAP Net Loss** | Mobile instant-join UGC scaled globally, yet youth risk & safety expenses crushed GAAP net margins. | Shows monetization + moderation economics—not zero demand—is the hardest enterprise hurdle. |
+| **Discord** (`PW-03`, `SRC21-40`) | `200M+` MAU / `90M+` DAU (`~\$950M` est rev; `~3.6%` Nitro) | Zero-latency background voice while friends play/work across apps. | Proves NexUP must *complement or beat* specific activities via instant links—never ask people to replace quick text pings. |
+| **Meta Horizon / Workrooms & 2026 Retrenchments** (`PW-05/06/07`, `SRC21-37/38/39`) | Reality Labs **`~\$95B` cum losses** (`FY25 -\$19.2B`); `Workrooms` shutdown; early-2026 Horizon VR shock; `ENGAGE XR/Spatial` retrenchments | Failed because they forced heavy VR headsets, uninspired corporate standups, and empty public rooms without concrete utility. | **CRITICAL DISTINCTION:** Corporate headset-gated standup clones failed—that proves *forced VR standups & empty plazas fail*, **NOT that browser-first 3D commerce or curriculum STEM labs fail!** |
+| **Decentraland & The Sandbox** (`PW-08`, `SRC21-44`) | Land floors down **`-90% to -95%`**; dozens-to-low-hundreds plaza CCU | Failed due to **financial scarcity speculation** (`80%+` speculators leaving ghost towns), *not* because consumers hate well-designed digital clubs. | Removing scarcity speculation (`NexHousing` on-demand hibernation) fixes the toxic root cause. |
 
 ---
 
-## 2. Social Interaction Mechanics: Why People Meet Online
+## 2. Social Interaction Reality & Dual-Entry Interconnected Architecture
 
-Examining Section 7 questions across `YouGov` (`26%` US adult past-year virtual interaction, driven by `50%` visual quality, `44%` activity fit, `42%` smooth UX, `40%` hardware cost, `36%` social connection; `SRC21-27`) alongside actual community behavior reveals four clear consumer truths:
-
-1. **Profiles vs. Avatars:** Avatars unlock high value *during pseudonymous creative play, roleplay, long-distance watch parties, and shy community clubs* (`VRChat`, `Second Life`, `Roblox`). For everyday practical life (`doctor consults, banking, quick friend catch-ups, shopping checkout`), ordinary adults prefer clean real-world profiles, instant text, and optional video over cartoon puppets.
-2. **Voice, Text, and Spatial Presence Hierarchy:** Text messaging remains dominant globally because it is **asynchronous and silent** across buses, classrooms, and shared households (`51.6%` rural women India shared phones in Phase 04). Spatial voice wins strictly during scheduled multi-person social evenings inside **private voice-gated rooms**, not involuntary public street proximity where harassment spikes.
-3. **Why Public Plazas Fail vs. Private/Curated Spaces:** Open uncurated virtual cities suffer the **paradox of two extremes**: either **deserted ghost towns** (`Decentraland`, uncurated stores) or **noisy toxic/child-flooded lobbies** (`Horizon Worlds`, public voice hubs). Sustainable social retention concentrates in **small, invitation-based private clubs and friend spaces** (`Minecraft Realms`, private `Discord` servers).
-4. **The Cold-Start Friend Graph Barrier:** A single motivated user joining NexUP leaves inside 10 minutes if their 5 closest WhatsApp/Discord friends are absent. Moving an established 6-person group chat onto an unfamiliar 3D client requires **zero-install instant guest links** inside the browser *paired with a concrete shared activity* (watching a showcase, co-browsing a wedding purchase, running a study group)—never passive roaming alone.
-
----
-
-## 3. Single Interconnected World vs. Federated Smaller Environments
-
-Consumers rarely walk seamlessly from a scientific chemistry lab into an electronics store via virtual sidewalks (`RB-13` navigation fatigue). Instead, demand supports a **federated architecture wrapped inside optional regional hubs**:
-- **90%+ of practical entries** arrive via **direct deep links** straight to a friend room, merchant product showroom, concert room, or university campus instance (`Phase 07 PL10` / `A15`).
-- **Regional districts and plazas** serve **scheduled public events, seasonal exhibitions, and voluntary hobby exploration**—never forced daily commutes (`Section 5` synthesis).
-- **Safety & Privacy Rule:** Because anonymous adult/minor voice mixing triggered regulatory action and parent backlash (`Meta whistleblowers`, `Roblox Kids/Select 2026`, `UK Ofcom Children's Codes`, `India DPDP Rule 10`), voluntary privacy compartmentalization, 1-tap safe exit, mute/block bubbles, and strict adult-vs-verified-school separation are demand prerequisites—not optional compliance patches.
+1. **Profiles vs. Avatars:** Avatars drive belonging in voluntary creative/social clubs (`VRChat`, `Roblox`); lightweight web profiles & crisp 3D views outperform cartoonish avatars during urgent shopping or clinical/academic tasks (`YouGov 44%` want activity fit, `SRC21-47`).
+2. **One Interconnected World vs. Direct Entry:** Consumers refuse walking 3 minutes across a plaza just to check furniture dimensions. Yet once optional districts, shared events, and private clubrooms connect behind **instant direct web deep-links (`A15`)**, users get **zero-friction utility Day-1** while preserving `NexWorld`'s long-term interconnected social discovery layer.
+3. **Safety as a Demand Foundation:** Because `The Guardian` whistleblower findings (`SRC21-38`) and Roblox age-gating shifts (`SRC21-03`) proved underage/adult mixing sparks parent boycotts and `24%+` T&S cost drags, voluntary opt-in participation, 1-click mute/exit, private-by-default group rooms, and adult/LTI Day-1 boundaries preserve consumer trust cleanly.

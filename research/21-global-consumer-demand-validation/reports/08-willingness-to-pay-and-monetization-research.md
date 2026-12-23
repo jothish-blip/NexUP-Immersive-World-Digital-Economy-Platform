@@ -1,42 +1,48 @@
-# Report 08 — Willingness-to-Pay and Monetization Research
+# Report 08 — Willingness-to-Pay, Commercial Unit Economics & Stakeholder P&L (Corrected v2)
 
-> **Scope (Section 14):** Evaluates all 13 proposed NexUP revenue models against actual global consumer spending, India vs. high-income purchasing-power parity (`PPP`), refund expectations, and canonical Phase 04 `WTP-01..10` limits ([consumer_wtp_and_monetization.csv](../data/consumer_wtp_and_monetization.csv)).
-
----
-
-## 1. Benchmark Willingness-to-Pay Anchors (Measured Reality vs. Fantasy)
-
-| Segment (`Phase 04 Crosswalk`) | Real-World Verified Benchmark | Practical Price Ceiling & Churn Trigger |
-|---|---|---|
-| **Global High-Income Consumer (`WTP-01`)** | `Netflix ~\$11.70/mo` (`325M` paid), `Spotify ~€4.63–4.89/mo` (`290M` paid), `Discord Nitro ~3.6%` paid (`~\$38/yr`), `Minecraft Realms ~\$7.99/mo` | **96%+ stay free** inside social platforms (`Discord`); Gen-Z SVOD churn runs high (`Deloitte`)—consumers demand free entry and pay strictly for group hosting or trusted high-value extras. |
-| **India / LMIC Consumer (`WTP-02`)** | `Lumikai 25%` gaming payers (`₹5–₹49` micro-sachets), `71%` India OTT bundled via telecom, rural entertainment MPCE `~₹42/mo` (`Phase 04`), **80%+ UPI** | **Acute PPP Wall:** Even `₹149/mo` consumer social subscriptions (`A13`) remain unproven (`D0`) outside exam/career skilling outcomes or telecom bundling. |
-| **High-Consideration Merchant (`WTP-03/04`)** | `Shopify 3D/AR`, `Matterport` SaaS, global B2B retargeting | **US/EU:** `\$100–\$500+/mo`; **India SME:** **`₹1,499/mo` (`~ \$18/mo`) maximum upfront tolerance** (`Phase 06 S11`) unless clear return drops / verified leads appear before Day 90. |
-| **Higher-Ed / Vocational Institutions (`WTP-06`)** | `Labster` (`\$5k+/yr` university cohorts), UK tenders | Institutions pay `\$12–\$28/student/yr` blended cleanly via annual procurement—**zero K-12 personal pay appetite (`\$0` PhET baseline)**. |
-| **Creators & Freelancers (`WTP-08/09`)** | `Second Life ~10%` fee (`\$1.1B+` payouts), `Unreal Fab 88/12`, `Roblox 31%` rev DevEx (`\$1.5B`), `Upwork 10%–18.7%` | **Zero subscription willingness upfront** from new creators/workers; tolerates `10%–15%` escrow/marketplace cut *strictly after buyer demand is proven*. |
+> **v2 Commercial Correction (`P21-CORR-04`):** Extended willingness-to-pay (`MON-01..13`, Phase 04 `WTP-01..10`) into a **full revenue-to-operating-income P&L waterfall** built cleanly on top of [`market_sizing_tam_sam_som.csv`](../data/market_sizing_tam_sam_som.csv) (`\$0.3993M / \$3.9599M / \$29.9099M` Year-5 Gross Platform Revenue).
+> **Reconciled Model Outputs:** [commercial_unit_economics_model.py](../analysis/commercial_unit_economics_model.py) · [commercial_pnl_scenarios.csv](../data/commercial_pnl_scenarios.csv) · [stakeholder_economics_breakdown.csv](../data/stakeholder_economics_breakdown.csv) · [consumer_wtp_and_monetization.csv](../data/consumer_wtp_and_monetization.csv)
 
 ---
 
-## 2. Evaluation of All 13 Revenue Models (`MON-01..MON-13`)
+## 1. Stakeholder Money Separation: GMV vs. Participant Funds vs. Platform Profit
 
-1. **Consumer Base Subscriptions (`MON-01`) — WEAK DAY-1 GATE:** Charging entry or core access (`RB-10`) triggers immediate consumer collapse against free `Roblox`, `Discord`, and `YouTube`. Basic entry must remain `$0`.
-2. **Premium Consumer Club Hosting (`MON-02`) — NICHE VIABLE:** Just like `Minecraft Realms` or `VRChat Plus`, one organizer paying `\$5–\$10/mo` (`₹99–₹199/mo` India urban clubs) for persistent 10–25 person group rooms has realistic retention once social clusters exist.
-3. **Avatar Customization & Cosmetics (`MON-03`) — SOCIAL-GRAPH DEPENDENT:** Massive in active gaming tribes (`Free Fire 10.2–10.9% QPU`, `Roblox`), yet **near zero inside solitary utility malls**. Revenue lags active daily peer density by years.
-4. **Virtual Residential Rentals (`MON-04`) — WEAK MAINSTREAM:** Ordinary users expect free customizable starter spaces; paid residential tiers remain niche (`Second Life ~620k–900k` MAU).
-5. **Property Furniture / Templates (`MON-05`) — SELECTIVE ADD-ON:** Low-friction `\$3–\$25` templated packs work if creators earn fair payouts and buyer rights remain protected (`A20`).
-6. **B2B Storefront & Showroom SaaS (`MON-06`) — STRONGEST EARLY REVENUE ENGINE:** Merchants pay `\$50–\$500/mo` globally / `₹1,499/mo` in India for **direct web-embeddable 3D product rooms** solving returns/fit uncertainty.
-7. **Attributed Physical Product Commissions (`MON-07`) — CONDITIONAL COMPLEMENT:** `1%–5%` attributed conversion commissions work cleanly *if* payments stay **Merchant-Direct (`Stripe / Razorpay / UPI`)** (`A25`), shielding NexUP from MoR chargebacks and India Section 194-O / PA compliance traps (note UPI `0-MDR` expectations squeeze micro-margins).
-8. **Event Tickets (`MON-08`) — HYBRID EPISODIC:** Brand-sponsored free shows drive awareness (`Fortnite`), while intimate creator/masterclass/conference VIP rooms (`\$3–\$25`) yield real margins per seat without stadium audio licensing burns.
-9. **Educational & Lab Licensing (`MON-09`) — HIGH INSTITUTIONAL SUSTAINABILITY:** Semester-cycle LTI contracts solve urgent equipment scarcity where free `PhET` stops (`MON-09`).
-10. **Creator Asset Marketplace (`MON-10`) — BUYER-GATED:** `85%–90%` creator net split (`Second Life ~10%` comparator) attracts 3D talent faster than Roblox's `31%` rev DevEx, **yet dies unless B2B merchants/clubs spend money**.
-11. **Application / Simulation Purchases (`MON-11`) — HIGH-MARGIN B2B NICHE:** Specialized industrial/medical/architectural tools earn clean enterprise margins.
-12. **Service / Freelance Escrow Commissions (`MON-12`) — PHASE-2 WORKER INCOME:** Tutors (`Preply`), interior designers, and 3D builders can earn real-world income via `10%–15%` protected milestone escrow *once* client demand congregates.
-13. **Commercial Space / Venue Usage Hosting (`MON-13`) — ELASTIC ONLY:** Works strictly when idle rooms hibernate cleanly (`$0` server burn) and hosts pay only for active scheduled events or commercial traffic (`A04`).
+Treating gross sales volume (`GMV`) flowing through merchants, event hosts, or creators as NexUP revenue violates basic marketplace accounting (`Phase 06` + `Phase 13`):
+- Across our **Base Year-5 Trajectory (`\$21.5074M` Total Ecosystem GMV)**, **`\$17.5475M` (`81.6%`) never belongs to NexUP**—it stays directly with **Merchants (`92%` of retail order GMV via `PS01`)**, **Event Organizers (`~84.6%` of ticket proceeds)**, and **Creators / Service Providers (`87.5%` net payouts)**.
+- NexUP recognizes **`\$3.9599M` Gross Platform Revenue**, from which **payment processing, refunds, variable cloud/CDN, trust/safety moderation, and retention-driven `CAC`** must all be deducted before paying fixed R&D & compliance salaries.
 
 ---
 
-## 3. Can Creators, Merchants & Workers Earn Real-World Income Sustainably?
+## 2. Reconciled 6-Lane Commercial Waterfall (`Base Year-5 = \$3.9599M Gross Rev`)
 
-Yes—**if and only if NexUP matches real buyer wallets to low platform friction rather than inventing closed artificial tokens (`Section 14`)**:
-- **Merchants** earn profit when higher conversion / lower freight return savings exceed `3D SKU modeling + SaaS cost` (`A12`).
-- **Creators & Spatial Studios** earn net income fastest not by selling `$1` avatar hats to empty plazas, **but by building reusable 3D showrooms, architectural twins, and educational lab modules for paying B2B buyers (`B2B2C`)**, supported later by fair `~85%–90%` consumer marketplace splits.
-- **Tutors, Sales Advisors & Specialists** earn real hourly/project pay only when pre-qualified buyers arrive via existing search/commerce traffic rather than waiting unpaid inside deserted lobbies (`Phase 05` guardrails).
+All numbers directly computed in [`stakeholder_economics_breakdown.csv`](../data/stakeholder_economics_breakdown.csv):
+
+| Commercial Pathway (`COM-01..06`) | Gross `GMV` (`\$M`) | Retained by Participant (`\$M`) | Platform Gross Rev (`\$M`) | Payment & Refund Reserve | Hosting + Moderation | Annual `CAC` Spend | **Lane Contribution (`\$M` / `%`)** | Annual Logo Retention (`Base`) |
+|---|---|---|---|---|---|---|---|---|
+| **COM-01 Social Consumers** (`70% SEG-01`) | `\$1.6596M` | `\$0` | `\$1.1617M` | `-\$0.1046M` (`9%`) | `-\$0.4415M` (`38%`) | `-\$0.6389M` (`55%`) | **`-\$0.0232M (-2.0%)`** | `42%` |
+| **COM-02 Private Virtual Spaces** (`30% SEG-01`) | `\$0.4979M` | `\$0` | `\$0.4979M` | `-\$0.0283M` (`5.7%`) | `-\$0.0896M` (`18%`) | `-\$0.1693M` (`34%`) | **`+\$0.2106M (+42.3%)`** | `62%` |
+| **COM-03 Commercial Merchants** (`SEG-02`) | `\$17.3975M` | `\$16.0057M` (`92%`) | `\$1.3918M` | `-\$0.1016M` (`7.3%`) | `-\$0.1253M` (`9%`) | `-\$0.4175M` (`30%`) | **`+\$0.7474M (+53.7%)`** | `72%` |
+| **COM-04 Educational Institutions** (`SEG-03`) | `\$0.6701M` | `\$0` | `\$0.6701M` | `-\$0.0235M` (`3.5%`) | `-\$0.0670M` (`10%`) | `-\$0.1742M` (`26%`) | **`+\$0.4054M (+60.5%)`** | `82%` |
+| **COM-05 Event Organizers** (`SEG-04`) | `\$0.5505M` | `\$0.4658M` (`84.6%`) | `\$0.0847M` | `-\$0.0098M` (`11.5%`) | `-\$0.0178M` (`21%`) | `-\$0.0296M` (`35%`) | **`+\$0.0275M (+32.5%)`** | `54%` |
+| **COM-06 Creators & Service Pros** (`SEG-05`) | `\$1.2296M` | `\$1.0759M` (`87.5%`) | `\$0.1537M` | `-\$0.0123M` (`8.0%`) | `-\$0.0215M` (`14%`) | `-\$0.0430M` (`28%`) | **`+\$0.0768M (+50.0%)`** | `64%` |
+| **Portfolio Total (`Base Year-5`)** | **`\$21.5074M`** | **`\$17.5475M`** | **`\$3.9599M`** | **`-\$0.2800M`** | **`-\$0.7626M`** | **`-\$1.4727M`** | **`+\$1.4446M (+36.5%)`** | *Blended mix* |
+
+*(Look at the sharp unit-level contrast in `COM-01` vs `COM-02/03/04`: Open consumer social avatars lose money (`-\$0.0232M`, `-2.0%` lane contribution) because high minor/public `22%` moderation + `55%` churn-driven CAC swallow net fees—echoing Roblox's real-world `-\$1.065B` FY25 GAAP net loss! Meanwhile `COM-03` Merchants and `COM-04` University STEM Labs drive **`79.8%` of positive total contribution (`\$1.1528M` of `\$1.4446M`)**.)*
+
+---
+
+## 3. Company Consolidated Operating P&L Scenarios (`commercial_pnl_scenarios.csv`)
+
+Subtracting annualized core fixed R&D, compliance (`DPDP/Ofcom/EAA/AppSec`), and administrative overhead (`\$1.05M` Cons / `\$2.15M` Base / `\$7.80M` Opt) exposes the honest operating reality:
+
+| Scenario (`Year-5`) | Total `GMV` (`\$M`) | Retained Funds (`\$M`) | Platform Gross Rev (`\$M`) | Contribution Margin (`\$M`) | Fixed Core OpEx (`\$M`) | **Operating Income (`\$M` / `%`)** | Sustainability Verdict |
+|---|---|---|---|---|---|---|---|
+| **Conservative** | `\$2.1165M` | `\$1.7172M` | `\$0.3993M` | `+\$0.0196M` | `-\$1.0500M` | **`-\$1.0304M (-258.05%)`** | **STRUCTURAL LOSS** |
+| **Base** | `\$21.5074M` | `\$17.5475M` | `\$3.9599M` | `+\$1.4446M` | `-\$2.1500M` | **`-\$0.7054M (-17.81%)`** | **STRUCTURAL DEFICIT** *(needs `SENS-05` B2B scale or `< \$1.4M/yr` ultra-lean fixed OpEx)* |
+| **Optimistic** | `\$170.8775M` | `\$140.9676M` | `\$29.9099M` | `+\$16.1762M` | `-\$7.8000M` | **`+\$8.3762M (+28.00%)`** | **SURPLUS ONLY IF** `72%–90%` B2B/Inst retention & client-first infra hold |
+
+---
+
+## 4. Consumer & Participant Earnings Reality (`MON-01..MON-13`)
+
+- **India (`GEO-LMI 0.15x PPP`) vs. High-Income (`GEO-HI 1.00x`):** With India telecom-bundled OTT norms (`71%` bundled, rural entertainment `~₹42/mo`), charging consumers mandatory monthly rent fails (`MON-01/04`). Consumer access stays `\$0` base; revenue leans on `COM-02` group hosting (`1 payer for 6–12 friends`), `COM-03` B2B commerce (`<= ₹1,499/mo` India / `\$100/mo` US Base), `COM-04` LTI STEM labs, and `COM-06` `87.5%` creator payouts fed *strictly after* B2B buyers exist.

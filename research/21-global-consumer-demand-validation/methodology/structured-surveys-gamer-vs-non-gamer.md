@@ -1,7 +1,7 @@
 # Instrument INST-02 — Structured Consumer Surveys (Active Gamer vs. Mainstream Non-Gamer Control)
 
-> **STATUS: UNEXECUTED READY-TO-USE QUESTIONNAIRES. ZERO SURVEYS FIELDED. ZERO RESPONSES COLLECTED.**
-> Quota Requirement: Minimum `n = 400` per arm (`±4.9%` margin at `95% CI`) split strictly between `INST-02A` (Multiplayer/Sandbox Gamers) and `INST-02B` (Non-Gamers / Light-Casual Users). Never generalize `INST-02A` answers onto `INST-02B`.
+> **STATUS: ZERO PRIMARY FIELDWORK EXECUTED. UNEXECUTED READY-TO-USE QUESTIONNAIRES.**
+> Quota Requirement: Minimum `n = 400` per arm (`±4.9%` margin at `95% CI`) split strictly between `INST-02A` (Pathway `PW-GAMER`) and `INST-02B` (Pathway `PW-NONGAMER`). Never generalize `INST-02A` answers onto `INST-02B`. Randomize option ordering `(A/B/C)` on forced-choice items in survey software to eliminate order bias.
 
 ---
 
@@ -31,7 +31,7 @@
 
 1. **Existing Daily Digital Stack:** Rank your top 3 digital activities by daily minutes: `[Messaging/Calls, Short Video, Long Video/OTT, Online Shopping, Work/Study, Payments/Banking]`.
 2. **App-Consolidation Attitude:** "Having to open separate specialized apps (WhatsApp, Amazon/Flipkart, YouTube, Zoom) is a major daily problem I wish one giant 3D virtual world replaced." (`1 = Strongly Disagree` to `5 = Strongly Agree`).
-3. **Control Ergonomics Comfort:** Rate how comfortable you feel steering a walking 3D character avatar with on-screen thumbsticks or keyboard `WASD` keys for 20 minutes to visit a store or clinic (`1 = Hate it / dizzy / slow` to `5 = Very comfortable`).
+3. **Control Ergonomics Comfort (Neutral Symmetrical Scale):** Rate your comfort level using keyboard `WASD` keys or on-screen thumbsticks for 15–20 minutes to move a character through a virtual store (`1 = Very uncomfortable / high effort`, `2 = Somewhat uncomfortable`, `3 = Neutral`, `4 = Somewhat comfortable`, `5 = Very comfortable / effortless`).
 4. **2D vs. 3D Task Preference Matrix (Forced Choice per Task):**
    For each task below, choose: `(A) Fast 2D App/Web`, `(B) Direct 1-Click 3D Model Preview without Avatar`, or `(C) Walk Avatar inside Shared 3D World`:
    - Ordering weekly groceries/essentials (`__`)

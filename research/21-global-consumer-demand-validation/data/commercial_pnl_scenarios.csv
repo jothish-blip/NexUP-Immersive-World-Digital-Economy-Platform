@@ -1,0 +1,4 @@
+scenario,total_ecosystem_gmv_usd_m,merchant_and_creator_funds_retained_usd_m,recognized_platform_gross_revenue_usd_m,payment_fees_and_refund_reserves_usd_m,net_revenue_after_payment_refunds_usd_m,variable_hosting_and_cdn_cost_usd_m,moderation_and_safety_ops_cost_usd_m,annual_customer_acquisition_cac_usd_m,total_contribution_margin_usd_m,fixed_core_rd_compliance_opex_usd_m,platform_operating_income_usd_m,platform_operating_margin_pct,sustainability_verdict
+Conservative,2.1165,1.7172,0.3993,0.0279,0.3714,0.0559,0.0609,0.2349,0.0196,1.05,-1.0304,-258.05,STRUCTURAL LOSS (Scale insufficient for Fixed R&D/Safety Floor)
+Base,21.5074,17.5475,3.9599,0.28,3.6799,0.3815,0.3811,1.4727,1.4446,2.15,-0.7054,-17.81,STRUCTURAL LOSS (Scale insufficient for Fixed R&D/Safety Floor)
+Optimistic,170.8775,140.9676,29.9099,2.1112,27.7987,2.0945,2.1576,7.3705,16.1762,7.8,8.3762,28.0,OPERATING SURPLUS ONLY IF B2B/INST RETENTION & LIGHT INFRA HOLD
