@@ -1,22 +1,23 @@
-sweep_id,parameter,param_value,recognized_rev_m,infra_monthly_usd,gross_margin_pct,ebitda_monthly_usd
-SW-GPU-0,Cloud GPU Streaming Share (%),0% (occ 85%),461780.0,2677.634,71.7227,9200.856
-SW-GPU-5,Cloud GPU Streaming Share (%),5% (occ 85%),461780.0,13476.709,69.3841,-1598.219
-SW-GPU-15,Cloud GPU Streaming Share (%),15% (occ 30%),461780.0,110668.384,48.3369,-98789.894
-SW-GPU-30,Cloud GPU Streaming Share (%),30% (occ 30%),461780.0,218659.134,24.9511,-206780.644
-SW-GPU-50,Cloud GPU Streaming Share (%),50% (occ 30%),461780.0,362646.8007,-6.2299,-350768.3107
-SW-OCC-10,Commercial Room Occupancy (%),10% occ @ 15% stream,461780.0,326649.884,1.5654,-314771.394
-SW-OCC-25,Commercial Room Occupancy (%),25% occ @ 15% stream,461780.0,132266.534,43.6597,-120388.044
-SW-OCC-50,Commercial Room Occupancy (%),50% occ @ 15% stream,461780.0,67472.084,57.6912,-55593.594
-SW-OCC-75,Commercial Room Occupancy (%),75% occ @ 15% stream,461780.0,45873.934,62.3683,-33995.444
-SW-OCC-90,Commercial Room Occupancy (%),90% occ @ 15% stream,461780.0,38674.5507,63.9274,-26796.0607
-SW-SCALE-250,Paying B2B Organizations Count,250 B2B orgs,86630.0,8635.9139,46.3142,-281877.9939
-SW-SCALE-500,Paying B2B Organizations Count,500 B2B orgs,162260.0,8740.693,60.1209,-224447.863
-SW-SCALE-1000,Paying B2B Organizations Count,1000 B2B orgs,312020.0,8948.886,67.6677,-110863.226
-SW-SCALE-1500,Paying B2B Organizations Count,1500 B2B orgs,461780.0,9157.079,70.3195,2721.411
-SW-SCALE-2500,Paying B2B Organizations Count,2500 B2B orgs,761300.0,9573.465,72.4932,229890.685
-SW-SCALE-5000,Paying B2B Organizations Count,5000 B2B orgs,1510100.0,10614.43,74.1549,797813.87
-SW-REF-2,Refund & Destination Clawback Shock (%),2% ref / 0.1% clawback,465140.0,9157.079,73.0362,17720.391
-SW-REF-5,Refund & Destination Clawback Shock (%),5% ref / 0.3% clawback,460100.0,9157.079,70.0143,135.771
-SW-REF-10,Refund & Destination Clawback Shock (%),10% ref / 1.0% clawback,451700.0,9157.079,60.8866,-46975.179
-SW-REF-15,Refund & Destination Clawback Shock (%),15% ref / 2.0% clawback,443300.0,9157.079,47.5457,-111229.929
-SW-REF-25,Refund & Destination Clawback Shock (%),25% ref / 3.5% clawback,426500.0,9157.079,26.4237,-209303.079
+sweep_id,parameter,param_value,recognized_rev_m,infra_monthly_usd,gross_margin_pct,ebitda_monthly_usd,free_cash_flow_monthly_usd
+SW-GPU-0,Cloud GPU Streaming Share (%) [Scenario S04 Test],0% (occ 85%),461780.0,2677.634,75.296,25701.726,16888.3463
+SW-GPU-5,Cloud GPU Streaming Share (%) [Scenario S04 Test],5% (occ 85%),461780.0,13476.709,72.9574,14902.651,8465.0678
+SW-GPU-10,Cloud GPU Streaming Share (%) [Scenario S04 Test],10% (occ 85%),461780.0,24275.784,70.6188,4103.576,41.7893
+SW-GPU-15,Cloud GPU Streaming Share (%) [Scenario S04 Test],15% (occ 30%),461780.0,110668.384,51.9102,-82289.024,-86339.024
+SW-GPU-30,Cloud GPU Streaming Share (%) [Scenario S04 Test],30% (occ 30%),461780.0,218659.134,28.5245,-190279.774,-194329.774
+SW-GPU-50,Cloud GPU Streaming Share (%) [Scenario S04 Test],50% (occ 30%),461780.0,362646.8007,-2.6566,-334267.4407,-338317.4407
+SW-OCC-10,Always-On Room Occupancy (%) [Scenario S04 @ 15% GPU],10% occ @ 15% stream,461780.0,326649.884,5.1387,-298270.524,-302320.524
+SW-OCC-25,Always-On Room Occupancy (%) [Scenario S04 @ 15% GPU],25% occ @ 15% stream,461780.0,132266.534,47.2331,-103887.174,-107937.174
+SW-OCC-50,Always-On Room Occupancy (%) [Scenario S04 @ 15% GPU],50% occ @ 15% stream,461780.0,67472.084,61.2645,-39092.724,-43142.724
+SW-OCC-75,Always-On Room Occupancy (%) [Scenario S04 @ 15% GPU],75% occ @ 15% stream,461780.0,45873.934,65.9417,-17494.574,-21544.574
+SW-OCC-90,Always-On Room Occupancy (%) [Scenario S04 @ 15% GPU],90% occ @ 15% stream,461780.0,38674.5507,67.5007,-10295.1907,-14345.1907
+SW-SCALE-250,Paying B2B Organizations Count [Scenario S04 Test],250 B2B orgs,86630.0,8635.9139,49.4814,-279134.2239,-283184.2239
+SW-SCALE-500,Paying B2B Organizations Count [Scenario S04 Test],500 B2B orgs,162260.0,8740.693,63.5107,-218947.573,-222997.573
+SW-SCALE-1000,Paying B2B Organizations Count [Scenario S04 Test],1000 B2B orgs,312020.0,8948.886,71.1933,-99862.646,-103912.646
+SW-SCALE-1500,Paying B2B Organizations Count [Scenario S04 Test],1500 B2B orgs,461780.0,9157.079,73.8928,19222.281,11834.3792
+SW-SCALE-2500,Paying B2B Organizations Count [Scenario S04 Test],2500 B2B orgs,761300.0,9573.465,76.1056,257392.135,197606.8653
+SW-SCALE-5000,Paying B2B Organizations Count [Scenario S04 Test],5000 B2B orgs,1510100.0,10614.43,77.7973,852816.77,662038.0806
+SW-REF-2,MoR Escrow Refund & Clawback Shock (%) [S04 Switched to MoR],2% ref / 0.1% clawback,465140.0,9157.079,70.3622,5282.841,961.616
+SW-REF-5,MoR Escrow Refund & Clawback Shock (%) [S04 Switched to MoR],5% ref / 0.3% clawback,460100.0,9157.079,67.3111,-12301.779,-16351.779
+SW-REF-10,MoR Escrow Refund & Clawback Shock (%) [S04 Switched to MoR],10% ref / 1.0% clawback,451700.0,9157.079,58.1331,-59412.729,-63462.729
+SW-REF-15,MoR Escrow Refund & Clawback Shock (%) [S04 Switched to MoR],15% ref / 2.0% clawback,443300.0,9157.079,45.3378,-121017.429,-125067.429
+SW-REF-25,MoR Escrow Refund & Clawback Shock (%) [S04 Switched to MoR],25% ref / 3.5% clawback,426500.0,9157.079,24.1288,-219090.579,-223140.579

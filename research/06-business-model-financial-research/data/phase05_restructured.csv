@@ -1,33 +1,33 @@
-row_id,model,phase04_task,architecture_mode,orders,gtv_usd,escrow_funds_handled_usd,recognized_platform_rev_usd,platform_var_cost_usd,platform_contrib_usd,platform_fixed_alloc_usd,platform_net_alloc_usd,merchant_net_result_usd,joint_surplus_usd,platform_breakeven_orders,diagnosis_note
-P05R-goods-P05_MoR_Baseline,goods,DAX103,P05_MoR_Baseline,20,4800.0,4151.04,264.96,207.0,57.96,60.0,-2.04,381.04,379.0,21,Unit contrib neg on ticket (-$0.16) / sub-scale on others
-P05R-goods-Merchant_Acquirer_C,goods,DAX103,Merchant_Acquirer_C,20,4800.0,0.0,264.96,39.0941,225.8659,60.0,165.8659,207.04,372.9059,6,Removes GTV card MoR drag cleanly
-P05R-goods-B2B_SaaS_Restructured,goods,DAX103,B2B_SaaS_Restructured,20,4800.0,0.0,128.0,35.944,92.056,60.0,32.056,344.0,376.056,14,SaaS pricing aligns fee with infra+fixed
-P05R-goods-Scaled_2x_Modular_C,goods,DAX103,Scaled_2x_Modular_C,40,9600.0,0.0,529.92,78.1882,451.7318,60.0,391.7318,564.08,955.8118,6,Removes GTV card MoR drag cleanly
-P05R-education-P05_MoR_Baseline,education,DAX105,P05_MoR_Baseline,60,1200.0,1003.2,136.8,120.0,16.8,45.0,-28.2,183.2,155.0,161,Unit contrib neg on ticket (-$0.16) / sub-scale on others
-P05R-education-Merchant_Acquirer_C,education,DAX105,Merchant_Acquirer_C,60,1200.0,0.0,136.8,63.1464,73.6536,45.0,28.6536,123.2,151.8536,37,Removes GTV card MoR drag cleanly
-P05R-education-B2B_SaaS_Restructured,education,DAX105,B2B_SaaS_Restructured,60,1200.0,0.0,150.0,63.45,86.55,45.0,41.55,110.0,151.55,32,SaaS pricing aligns fee with infra+fixed
-P05R-education-Scaled_2x_Modular_C,education,DAX105,Scaled_2x_Modular_C,120,2400.0,0.0,273.6,126.2928,147.3072,45.0,102.3072,316.4,418.7072,37,Removes GTV card MoR drag cleanly
-P05R-professional-P05_MoR_Baseline,professional,DAX038,P05_MoR_Baseline,10,1800.0,1606.32,139.68,91.0,48.68,60.0,-11.32,316.32,305.0,13,Unit contrib neg on ticket (-$0.16) / sub-scale on others
-P05R-professional-Merchant_Acquirer_C,professional,DAX038,Merchant_Acquirer_C,10,1800.0,0.0,139.68,28.2126,111.4674,60.0,51.4674,250.32,301.7874,6,Removes GTV card MoR drag cleanly
-P05R-professional-B2B_SaaS_Restructured,professional,DAX038,B2B_SaaS_Restructured,10,1800.0,0.0,135.0,28.105,106.895,60.0,46.895,255.0,301.895,6,SaaS pricing aligns fee with infra+fixed
-P05R-professional-Scaled_2x_Modular_C,professional,DAX038,Scaled_2x_Modular_C,20,3600.0,0.0,279.36,56.4253,222.9347,60.0,162.9347,630.64,793.5747,6,Removes GTV card MoR drag cleanly
-P05R-asset-P05_MoR_Baseline,asset,DAX099,P05_MoR_Baseline,30,900.0,744.48,101.52,61.5,40.02,42.0,-1.98,94.48,92.5,32,Unit contrib neg on ticket (-$0.16) / sub-scale on others
-P05R-asset-Merchant_Acquirer_C,asset,DAX099,Merchant_Acquirer_C,30,900.0,0.0,101.52,23.335,78.185,42.0,36.185,53.98,90.165,17,Removes GTV card MoR drag cleanly
-P05R-asset-B2B_SaaS_Restructured,asset,DAX099,B2B_SaaS_Restructured,30,900.0,0.0,86.0,22.978,63.022,42.0,21.022,69.5,90.522,20,SaaS pricing aligns fee with infra+fixed
-P05R-asset-Scaled_2x_Modular_C,asset,DAX099,Scaled_2x_Modular_C,60,1800.0,0.0,203.04,46.6699,156.3701,42.0,114.3701,157.96,272.3301,17,Removes GTV card MoR drag cleanly
-P05R-space-P05_MoR_Baseline,space,DAX073,P05_MoR_Baseline,8,800.0,675.84,92.16,70.4,21.76,75.0,-53.24,175.84,122.6,28,Unit contrib neg on ticket (-$0.16) / sub-scale on others
-P05R-space-Merchant_Acquirer_C,space,DAX073,Merchant_Acquirer_C,8,800.0,0.0,92.16,42.1197,50.0403,75.0,-24.9597,145.44,120.4803,12,Removes GTV card MoR drag cleanly
-P05R-space-B2B_SaaS_Restructured,space,DAX073,B2B_SaaS_Restructured,8,800.0,0.0,155.0,43.565,111.435,75.0,36.435,82.6,119.035,6,SaaS pricing aligns fee with infra+fixed
-P05R-space-Scaled_2x_Modular_C,space,DAX073,Scaled_2x_Modular_C,16,1600.0,0.0,184.32,84.2394,100.0806,75.0,25.0806,470.88,495.9606,12,Removes GTV card MoR drag cleanly
-P05R-support-P05_MoR_Baseline,support,DAX054,P05_MoR_Baseline,80,1920.0,1694.784,167.616,159.2,8.416,55.0,-46.584,478.784,432.2,523,Unit contrib neg on ticket (-$0.16) / sub-scale on others
-P05R-support-Merchant_Acquirer_C,support,DAX054,Merchant_Acquirer_C,80,1920.0,0.0,167.616,71.8552,95.7608,55.0,40.7608,387.584,428.3448,46,Removes GTV card MoR drag cleanly
-P05R-support-B2B_SaaS_Restructured,support,DAX054,B2B_SaaS_Restructured,80,1920.0,0.0,193.0,72.439,120.561,55.0,65.561,362.2,427.761,37,SaaS pricing aligns fee with infra+fixed
-P05R-support-Scaled_2x_Modular_C,support,DAX054,Scaled_2x_Modular_C,160,3840.0,0.0,335.232,143.7103,191.5217,55.0,136.5217,895.168,1031.6897,46,Removes GTV card MoR drag cleanly
-P05R-ticket-P05_MoR_Baseline,ticket,DAX100,P05_MoR_Baseline,100,7000.0,6384.0,336.0,352.0,-16.0,50.0,-66.0,774.0,708.0,NO_FINITE_BE,Unit contrib neg on ticket (-$0.16) / sub-scale on others
-P05R-ticket-Merchant_Acquirer_C,ticket,DAX100,Merchant_Acquirer_C,100,7000.0,0.0,336.0,84.728,251.272,50.0,201.272,499.0,700.272,20,Removes GTV card MoR drag cleanly
-P05R-ticket-B2B_SaaS_Restructured,ticket,DAX100,B2B_SaaS_Restructured,100,7000.0,0.0,297.0,83.831,213.169,50.0,163.169,538.0,701.169,24,SaaS pricing aligns fee with infra+fixed
-P05R-ticket-Scaled_2x_Modular_C,ticket,DAX100,Scaled_2x_Modular_C,200,14000.0,0.0,672.0,169.456,502.544,50.0,452.544,1178.0,1630.544,20,Removes GTV card MoR drag cleanly
-P05R-custom-P05_MoR_Baseline,custom,DAX055,P05_MoR_Baseline,2,3000.0,2622.0,228.0,155.6,72.4,120.0,-47.6,272.0,224.4,4,Unit contrib neg on ticket (-$0.16) / sub-scale on others
-P05R-custom-Merchant_Acquirer_C,custom,DAX055,Merchant_Acquirer_C,2,3000.0,0.0,228.0,55.244,172.756,120.0,52.756,166.4,219.156,2,Removes GTV card MoR drag cleanly
-P05R-custom-B2B_SaaS_Restructured,custom,DAX055,B2B_SaaS_Restructured,2,3000.0,0.0,250.0,55.75,194.25,120.0,74.25,144.4,218.65,2,SaaS pricing aligns fee with infra+fixed
-P05R-custom-Scaled_2x_Modular_C,custom,DAX055,Scaled_2x_Modular_C,4,6000.0,0.0,456.0,110.488,345.512,120.0,225.512,582.8,808.312,2,Removes GTV card MoR drag cleanly
+row_id,model,phase04_task,architecture_mode,orders,gtv_usd,escrow_funds_handled_usd,recognized_platform_rev_usd,platform_var_cost_usd,platform_contrib_usd,platform_fixed_alloc_usd,platform_net_alloc_usd,merchant_net_result_usd,joint_surplus_usd,platform_breakeven_orders,saas_breakeven_monthly_fee_usd,diagnosis_note
+P05R-goods-P05_MoR_Baseline,goods,DAX103,P05_MoR_Baseline,20,4800.0,4151.04,264.96,207.0,57.96,60.0,-2.04,381.04,379.0,21,N/A (Take Rate),Unit contrib neg on ticket (-$0.16) / sub-scale on others
+P05R-goods-Merchant_Acquirer_C,goods,DAX103,Merchant_Acquirer_C,20,4800.0,0.0,264.96,39.0941,225.8659,60.0,165.8659,207.04,372.9059,6,N/A (Take Rate),Removes GTV card MoR drag cleanly
+P05R-goods-B2B_SaaS_Restructured,goods,DAX103,B2B_SaaS_Restructured,20,4800.0,0.0,128.0,35.944,92.056,60.0,32.056,344.0,376.056,N/A (Fixed Monthly SaaS),62.1894,Fixed monthly SaaS fee decoupled from order count
+P05R-goods-Scaled_2x_Modular_C,goods,DAX103,Scaled_2x_Modular_C,40,9600.0,0.0,529.92,78.1882,451.7318,60.0,391.7318,564.08,955.8118,6,N/A (Take Rate),Removes GTV card MoR drag cleanly
+P05R-education-P05_MoR_Baseline,education,DAX105,P05_MoR_Baseline,60,1200.0,1003.2,136.8,120.0,16.8,45.0,-28.2,183.2,155.0,161,N/A (Take Rate),Unit contrib neg on ticket (-$0.16) / sub-scale on others
+P05R-education-Merchant_Acquirer_C,education,DAX105,Merchant_Acquirer_C,60,1200.0,0.0,136.8,63.1464,73.6536,45.0,28.6536,123.2,151.8536,37,N/A (Take Rate),Removes GTV card MoR drag cleanly
+P05R-education-B2B_SaaS_Restructured,education,DAX105,B2B_SaaS_Restructured,60,1200.0,0.0,150.0,63.45,86.55,45.0,41.55,110.0,151.55,N/A (Fixed Monthly SaaS),47.4719,Fixed monthly SaaS fee decoupled from order count
+P05R-education-Scaled_2x_Modular_C,education,DAX105,Scaled_2x_Modular_C,120,2400.0,0.0,273.6,126.2928,147.3072,45.0,102.3072,316.4,418.7072,37,N/A (Take Rate),Removes GTV card MoR drag cleanly
+P05R-professional-P05_MoR_Baseline,professional,DAX038,P05_MoR_Baseline,10,1800.0,1606.32,139.68,91.0,48.68,60.0,-11.32,316.32,305.0,13,N/A (Take Rate),Unit contrib neg on ticket (-$0.16) / sub-scale on others
+P05R-professional-Merchant_Acquirer_C,professional,DAX038,Merchant_Acquirer_C,10,1800.0,0.0,139.68,28.2126,111.4674,60.0,51.4674,250.32,301.7874,6,N/A (Take Rate),Removes GTV card MoR drag cleanly
+P05R-professional-B2B_SaaS_Restructured,professional,DAX038,B2B_SaaS_Restructured,10,1800.0,0.0,135.0,28.105,106.895,60.0,46.895,255.0,301.895,N/A (Fixed Monthly SaaS),62.001,Fixed monthly SaaS fee decoupled from order count
+P05R-professional-Scaled_2x_Modular_C,professional,DAX038,Scaled_2x_Modular_C,20,3600.0,0.0,279.36,56.4253,222.9347,60.0,162.9347,630.64,793.5747,6,N/A (Take Rate),Removes GTV card MoR drag cleanly
+P05R-asset-P05_MoR_Baseline,asset,DAX099,P05_MoR_Baseline,30,900.0,744.48,101.52,61.5,40.02,42.0,-1.98,94.48,92.5,32,N/A (Take Rate),Unit contrib neg on ticket (-$0.16) / sub-scale on others
+P05R-asset-Merchant_Acquirer_C,asset,DAX099,Merchant_Acquirer_C,30,900.0,0.0,101.52,23.335,78.185,42.0,36.185,53.98,90.165,17,N/A (Take Rate),Removes GTV card MoR drag cleanly
+P05R-asset-B2B_SaaS_Restructured,asset,DAX099,B2B_SaaS_Restructured,30,900.0,0.0,86.0,22.978,63.022,42.0,21.022,69.5,90.522,N/A (Fixed Monthly SaaS),43.4831,Fixed monthly SaaS fee decoupled from order count
+P05R-asset-Scaled_2x_Modular_C,asset,DAX099,Scaled_2x_Modular_C,60,1800.0,0.0,203.04,46.6699,156.3701,42.0,114.3701,157.96,272.3301,17,N/A (Take Rate),Removes GTV card MoR drag cleanly
+P05R-space-P05_MoR_Baseline,space,DAX073,P05_MoR_Baseline,8,800.0,675.84,92.16,70.4,21.76,75.0,-53.24,175.84,122.6,28,N/A (Take Rate),Unit contrib neg on ticket (-$0.16) / sub-scale on others
+P05R-space-Merchant_Acquirer_C,space,DAX073,Merchant_Acquirer_C,8,800.0,0.0,92.16,42.1197,50.0403,75.0,-24.9597,145.44,120.4803,12,N/A (Take Rate),Removes GTV card MoR drag cleanly
+P05R-space-B2B_SaaS_Restructured,space,DAX073,B2B_SaaS_Restructured,8,800.0,0.0,155.0,43.565,111.435,75.0,36.435,82.6,119.035,N/A (Fixed Monthly SaaS),77.7073,Fixed monthly SaaS fee decoupled from order count
+P05R-space-Scaled_2x_Modular_C,space,DAX073,Scaled_2x_Modular_C,16,1600.0,0.0,184.32,84.2394,100.0806,75.0,25.0806,470.88,495.9606,12,N/A (Take Rate),Removes GTV card MoR drag cleanly
+P05R-support-P05_MoR_Baseline,support,DAX054,P05_MoR_Baseline,80,1920.0,1694.784,167.616,159.2,8.416,55.0,-46.584,478.784,432.2,523,N/A (Take Rate),Unit contrib neg on ticket (-$0.16) / sub-scale on others
+P05R-support-Merchant_Acquirer_C,support,DAX054,Merchant_Acquirer_C,80,1920.0,0.0,167.616,71.8552,95.7608,55.0,40.7608,387.584,428.3448,46,N/A (Take Rate),Removes GTV card MoR drag cleanly
+P05R-support-B2B_SaaS_Restructured,support,DAX054,B2B_SaaS_Restructured,80,1920.0,0.0,193.0,72.439,120.561,55.0,65.561,362.2,427.761,N/A (Fixed Monthly SaaS),57.8956,Fixed monthly SaaS fee decoupled from order count
+P05R-support-Scaled_2x_Modular_C,support,DAX054,Scaled_2x_Modular_C,160,3840.0,0.0,335.232,143.7103,191.5217,55.0,136.5217,895.168,1031.6897,46,N/A (Take Rate),Removes GTV card MoR drag cleanly
+P05R-ticket-P05_MoR_Baseline,ticket,DAX100,P05_MoR_Baseline,100,7000.0,6384.0,336.0,352.0,-16.0,50.0,-66.0,774.0,708.0,NO_FINITE_BE,N/A (Take Rate),Unit contrib neg on ticket (-$0.16) / sub-scale on others
+P05R-ticket-Merchant_Acquirer_C,ticket,DAX100,Merchant_Acquirer_C,100,7000.0,0.0,336.0,84.728,251.272,50.0,201.272,499.0,700.272,20,N/A (Take Rate),Removes GTV card MoR drag cleanly
+P05R-ticket-B2B_SaaS_Restructured,ticket,DAX100,B2B_SaaS_Restructured,100,7000.0,0.0,297.0,83.831,213.169,50.0,163.169,538.0,701.169,N/A (Fixed Monthly SaaS),52.9898,Fixed monthly SaaS fee decoupled from order count
+P05R-ticket-Scaled_2x_Modular_C,ticket,DAX100,Scaled_2x_Modular_C,200,14000.0,0.0,672.0,169.456,502.544,50.0,452.544,1178.0,1630.544,20,N/A (Take Rate),Removes GTV card MoR drag cleanly
+P05R-custom-P05_MoR_Baseline,custom,DAX055,P05_MoR_Baseline,2,3000.0,2622.0,228.0,155.6,72.4,120.0,-47.6,272.0,224.4,4,N/A (Take Rate),Unit contrib neg on ticket (-$0.16) / sub-scale on others
+P05R-custom-Merchant_Acquirer_C,custom,DAX055,Merchant_Acquirer_C,2,3000.0,0.0,228.0,55.244,172.756,120.0,52.756,166.4,219.156,2,N/A (Take Rate),Removes GTV card MoR drag cleanly
+P05R-custom-B2B_SaaS_Restructured,custom,DAX055,B2B_SaaS_Restructured,2,3000.0,0.0,250.0,55.75,194.25,120.0,74.25,144.4,218.65,N/A (Fixed Monthly SaaS),124.002,Fixed monthly SaaS fee decoupled from order count
+P05R-custom-Scaled_2x_Modular_C,custom,DAX055,Scaled_2x_Modular_C,4,6000.0,0.0,456.0,110.488,345.512,120.0,225.512,582.8,808.312,2,N/A (Take Rate),Removes GTV card MoR drag cleanly

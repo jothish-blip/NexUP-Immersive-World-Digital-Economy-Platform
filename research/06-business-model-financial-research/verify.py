@@ -1,16 +1,20 @@
 #!/usr/bin/env python3
 """
-Phase 06 Automated QA & Verification Suite.
+Phase 06 Automated QA & Non-Mutating Verification Suite.
 Verifies:
   1. All 11 Phase 06 CSVs: exact widths, zero empty required cells, unique primary keys.
   2. Sources register: 31 canonical HTTPS URLs, zero grounding-api-redirect links, accessed == 2026-12-23.
-  3. Exact deterministic reproduction of phase05_restructured.csv (32 rows),
-     company_scenarios.csv (12 rows), and sensitivity_matrix.csv (21 rows) via model.py.
-  4. Exact numeric reconciliation of P05_MoR_Baseline against Phase 05 transactions.csv.
-  5. Cross-phase FK integrity (Phase 01 O13/O15/O80, Phase 04 DAX IDs, Phase 05 K01-K14 & E/J/P citations).
-  6. All 6 consolidated reports + 10 sequential Founder Q&As present.
+  3. Non-mutating reproduction: reads committed CSVs from disk FIRST, then compares row-by-row against
+     model.compute_*() in memory (phase05_restructured.csv: 32 rows, company_scenarios.csv: 13 rows incl S13,
+     sensitivity_matrix.csv: 22 rows). Zero files written by verify.py.
+  4. Key-joined reconciliation of P05_MoR_Baseline against Phase 05 transactions.csv by exact model name
+     (never positional zip), plus fixed monthly SaaS break-even separation checks.
+  5. Cross-phase FK integrity (Phase 01, Phase 04 DAX IDs, Phase 05/06 source IDs).
+  6. All 6 consolidated reports + 10 sequential Founder Q&As + no premature tech lock-in wording +
+     exact narrative numeric consistency (S05 EBITDA margin 15.25%, S13 equal-footing client D FCF > 0,
+     S04 WC $483,000, S09 WC $538,190.25, S12 WC $627,000).
   7. Relative Markdown links across Phase 06 & entire repository (0 broken links).
-  8. Strict boundaries: Phases 07-19 NOT STARTED, learning/progress-tracker.md all 15 NOT STARTED,
+  8. Strict governance boundaries: Phase 06 ACCEPTED FOR PROGRESSION, Phases 08-19 & learning/ NOT STARTED,
      assumptions A04 & A12-A14 strictly OPEN.
 """
 import csv
@@ -84,68 +88,74 @@ valid_src = (
 )
 record('sources_verified', valid_src, f'{len(srcs)} unique canonical HTTPS URLs (zero grounding redirects, accessed 2026-12-23)')
 
-# 3. Deterministic model.py reproduction
-exp_p05 = model.run_phase05_restructuring()
-exp_sc = model.run_company_scenarios()
-exp_sw = model.run_sensitivity()
+# 3. Non-mutating disk-before-compute reproduction
+actual_p05 = read_dicts(DATA / 'phase05_restructured.csv')
+actual_sc = read_dicts(DATA / 'company_scenarios.csv')
+actual_sw = read_dicts(DATA / 'sensitivity_matrix.csv')
 
-def cmp_gen(fn, expected):
-    actual = read_dicts(DATA / f'{fn}.csv')
+exp_p05 = model.compute_phase05_restructuring()
+exp_sc = model.compute_company_scenarios()
+exp_sw = model.compute_sensitivity()
+
+
+def cmp_gen(actual, expected):
     if len(actual) != len(expected):
         return False
     for a, e in zip(actual, expected):
+        if set(a.keys()) != set(e.keys()):
+            return False
         for k, v in e.items():
             fv = str(round(v, 4) if isinstance(v, float) else v)
             if a[k] != fv:
                 return False
     return True
 
-record('model_repro_p05', cmp_gen('phase05_restructured', exp_p05), f'{len(exp_p05)}/32 restructured Phase 05 rows match model.py exactly')
-record('model_repro_scenarios', cmp_gen('company_scenarios', exp_sc), f'{len(exp_sc)}/12 company scenarios match model.py exactly')
-record('model_repro_sensitivity', cmp_gen('sensitivity_matrix', exp_sw), f'{len(exp_sw)}/21 sensitivity sweeps match model.py exactly')
 
-# 4. Exact match of P05_MoR_Baseline against Phase 05 transactions.csv middle rows
-p05_tx = [r for r in read_dicts(RESEARCH / '05-digital-economy-employment/data/transactions.csv') if r['scenario'] == 'middle']
-p06_mor = [r for r in read_dicts(DATA / 'phase05_restructured.csv') if r['architecture_mode'] == 'P05_MoR_Baseline']
-p05_match = (len(p05_tx) == 8 and len(p06_mor) == 8 and all(
-    math.isclose(float(a['platform_result']), float(b['platform_net_alloc_usd']), abs_tol=1e-4)
-    and math.isclose(float(a['joint_surplus']), float(b['joint_surplus_usd']), abs_tol=1e-4)
-    for a, b in zip(p05_tx, p06_mor)
-))
-record('p05_math_reconcile', p05_match, 'All 8 P05_MoR_Baseline scenarios reproduce Phase 05 transactions.csv down to 1e-4')
+record('model_repro_p05', cmp_gen(actual_p05, exp_p05), f'{len(actual_p05)}/32 restructured Phase 05 disk rows match pure compute_phase05_restructuring()')
+record('model_repro_scenarios', cmp_gen(actual_sc, exp_sc) and len(actual_sc) == 13, f'{len(actual_sc)}/13 company scenario disk rows match pure compute_company_scenarios()')
+record('model_repro_sensitivity', cmp_gen(actual_sw, exp_sw) and len(actual_sw) == 22, f'{len(actual_sw)}/22 sensitivity sweep disk rows match pure compute_sensitivity()')
 
-# Scenario stress assertions (proving model doesn't fabricate universal profit)
-sc_map = {r['scenario_id']: r for r in read_dicts(DATA / 'company_scenarios.csv')}
+# 4. Key-joined Phase 05 reconciliation & fixed-SaaS break-even check
+p05_by_model = {r['model']: r for r in read_dicts(RESEARCH / '05-digital-economy-employment/data/transactions.csv') if r['scenario'] == 'middle'}
+p06_mor_by_model = {r['model']: r for r in actual_p05 if r['architecture_mode'] == 'P05_MoR_Baseline'}
+p06_saas = [r for r in actual_p05 if r['architecture_mode'] == 'B2B_SaaS_Restructured']
+p05_match = (
+    len(p05_by_model) == 8
+    and set(p05_by_model.keys()) == set(p06_mor_by_model.keys())
+    and all(
+        math.isclose(float(p05_by_model[m]['platform_result']), float(p06_mor_by_model[m]['platform_net_alloc_usd']), abs_tol=1e-4)
+        and math.isclose(float(p05_by_model[m]['joint_surplus']), float(p06_mor_by_model[m]['joint_surplus_usd']), abs_tol=1e-4)
+        for m in p05_by_model
+    )
+    and all(r['platform_breakeven_orders'] == 'N/A (Fixed Monthly SaaS)' and float(r['saas_breakeven_monthly_fee_usd']) > 0 for r in p06_saas)
+)
+record('p05_math_reconcile', p05_match, 'All 8 P05_MoR_Baseline rows joined by exact model key match Phase 05; B2B_SaaS separates fixed monthly BE')
+
+# Scenario & Equal-Footing Persistent World (S13) & Merchant-Direct Escrow reconciliation assertions
+sc_map = {r['scenario_id']: r for r in actual_sc}
 stress_ok = (
     float(sc_map['S01']['recognized_rev_monthly_usd']) == 0.0
-    and float(sc_map['S01']['ebitda_monthly_usd']) < 0
-    and float(sc_map['S04']['ebitda_monthly_usd']) > 0
-    and float(sc_map['S05']['ebitda_monthly_usd']) > 0
-    and float(sc_map['S06']['ebitda_monthly_usd']) < -5000000
-    and float(sc_map['S07']['ebitda_monthly_usd']) < 0
-    and float(sc_map['S08']['ebitda_monthly_usd']) < 0
-    and float(sc_map['S09']['ebitda_monthly_usd']) < 0
-    and float(sc_map['S10']['ebitda_monthly_usd']) < 0
+    and float(sc_map['S01']['free_cash_flow_monthly_usd']) < 0
+    and all(float(sc_map[s]['escrow_funds_liability_usd']) == 0.0 for s in sc_map if s != 'S09')
+    and float(sc_map['S09']['escrow_funds_liability_usd']) > 1000000
+    and float(sc_map['S04']['free_cash_flow_monthly_usd']) > 0
+    and float(sc_map['S05']['free_cash_flow_monthly_usd']) > 0
+    and math.isclose(float(sc_map['S05']['ebitda_margin_pct']), 15.2514, abs_tol=1e-3)
+    and float(sc_map['S13']['recognized_rev_monthly_usd']) == float(sc_map['S05']['recognized_rev_monthly_usd'])
+    and float(sc_map['S13']['free_cash_flow_monthly_usd']) > 300000
+    and float(sc_map['S06']['free_cash_flow_monthly_usd']) < -6000000
+    and float(sc_map['S07']['free_cash_flow_monthly_usd']) < 0
+    and float(sc_map['S08']['free_cash_flow_monthly_usd']) < 0
+    and float(sc_map['S09']['free_cash_flow_monthly_usd']) < 0
+    and float(sc_map['S10']['free_cash_flow_monthly_usd']) < 0
 )
-record('scenario_stress_sanity', stress_ok, 'Zero-rev, GPU-shock (Approach D), churn, occupancy, refund & payout stresses behave accurately')
+record('scenario_stress_sanity', stress_ok, 'Merchant-direct $0 escrow, S09 MoR escrow stress, CapEx/FCF separation, & S05/S13/S06 equal-footing verified')
 
-# 5. Cross-phase citation checks
-p04_tasks = {r['case_id'] for r in read_dicts(RESEARCH / '04-consumer-business-demand/28-datasets/application-demand-assessment.csv')}
+# 5. Cross-phase FK integrity
 p05_srcs = set()
 for sf in (RESEARCH / '05-digital-economy-employment/data').glob('sources-*.csv'):
     p05_srcs.update(r['id'] for r in read_dicts(sf))
 p06_src_ids = {r['id'] for r in srcs}
-p06_bm = {r['id'] for r in read_dicts(DATA / 'business_models.csv')}
-all_valid_anchors = p06_src_ids | p05_srcs | p06_bm | p04_tasks | {
-    f'PF{i:02d}' for i in range(1, 9)
-} | {f'SH{i:02d}' for i in range(1, 9)} | {f'ARCH{i:02d}' for i in range(1, 9)} | {
-    f'RK{i:02d}' for i in range(1, 13)
-} | {f'CMP{i:02d}' for i in range(1, 14)} | {f'TF{i:02d}' for i in range(1, 16)} | {
-    f'S{i:02d}' for i in range(1, 13)
-} | {f'F{i:02d}' for i in range(1, 25)} | {f'H{i:02d}' for i in range(1, 13)} | {
-    f'H{i}' for i in range(1, 11)
-} | {'O13', 'O15', 'O80', 'O38', 'O39', 'O47', 'O52', 'FPT-02', 'P04-UQ02', 'P04-UQ04', 'P04-UQ05', 'P04-UQ06', 'P04-UQ07'}
-# Check sources column references inside comparators, tariffs, business_models
 fk_bad = []
 for fn in ('comparators.csv', 'tariffs.csv'):
     for r in read_dicts(DATA / fn):
@@ -158,7 +168,7 @@ for r in read_dicts(DATA / 'business_models.csv'):
             fk_bad.append(f'business_models:{tok}')
 record('fk_sources', not fk_bad, f'All source citations resolve cleanly to Phase 05/06 registers (bad={fk_bad})')
 
-# 6. Reports & 10 Founder Questions
+# 6. Reports, 10 Founder Questions & Narrative consistency checks
 expected_reports = [
     '01-global-business-models-and-monetization.md',
     '02-platform-architecture-and-stakeholder-value.md',
@@ -173,7 +183,9 @@ record('reports_6', not missing_rep, f'6/6 consolidated reports present (missing
 rep6_txt = (P06 / '06-consolidated-findings-and-completion-report.md').read_text(encoding='utf-8')
 sec1_txt = rep6_txt.split('## 2. Deliverable Inventory')[0]
 q10 = [int(m) for m in re.findall(r'^(\d{1,2})\.\s\*\*[^*]+\*\*', sec1_txt, flags=re.M)]
-record('founder_10_questions', q10 == list(range(1, 11)), f'{len(q10)}/10 Section 9 founder questions answered sequentially')
+rep4_txt = (P06 / '04-financial-scenario-modelling-and-sensitivity.md').read_text(encoding='utf-8')
+narrative_consistent = ('15.25%' in rep4_txt and '$483,000' in rep4_txt and '$627,000' in rep4_txt and '$331,815' in rep4_txt and '12.8%' not in rep4_txt and '2.12M' not in rep4_txt)
+record('founder_10_and_narrative', q10 == list(range(1, 11)) and narrative_consistent, f'{len(q10)}/10 Section 9 answers & 100% consistent narrative figures matching CSVs')
 
 # 7. Repo-wide relative Markdown link verification
 all_mds = [p for p in sorted(REPO.rglob('*.md')) if '.git' not in p.parts]
@@ -197,27 +209,27 @@ for mp in all_mds:
             broken.append(f'{mp.relative_to(REPO)} -> {target}')
 record('markdown_links', not broken, f'{p06_links}/{p06_links} Phase 06 links & {repo_links}/{repo_links} repo-wide links clean across {len(all_mds)} MD files (broken={broken[:5]})')
 
-# 8. Boundary & Governance Guards
+# 8. Governance Boundaries (Phase 06 Accepted with limitations; Phases 08-19 & learning/ NOT STARTED)
 rm = (RESEARCH / '00-program-foundation/research-roadmap.md').read_text(encoding='utf-8')
 rs = (RESEARCH / '00-program-foundation/research-status.md').read_text(encoding='utf-8')
 lt = (REPO / 'learning/progress-tracker.md').read_text(encoding='utf-8')
 lt_rows = [ln for ln in lt.splitlines() if re.match(r'^\|\s+[A-O]\s+', ln)]
 assump = read_dicts(RESEARCH / '00-program-foundation/research-assumptions-register.csv')
 a_open = [r['ID'] for r in assump if r['Phase'] == '06' and r['Status'] == 'OPEN']
-p07_19_ok = all(
+p08_19_ok = all(
     any(ln.startswith(f'| {i:02d} |') and 'NOT STARTED' in ln for ln in rm.splitlines())
     and 'NOT STARTED' in next(RESEARCH.glob(f'{i:02d}-*/README.md')).read_text(encoding='utf-8')
-    for i in range(7, 20)
+    for i in range(8, 20)
 )
 gov_ok = (
     'ACCEPTED FOR PROGRESSION' in next(ln for ln in rm.splitlines() if ln.startswith('| 05 |'))
-    and 'IN REVIEW' in next(ln for ln in rm.splitlines() if ln.startswith('| 06 |'))
-    and 'Phase 06 · IN REVIEW' in rs
+    and 'ACCEPTED FOR PROGRESSION' in next(ln for ln in rm.splitlines() if ln.startswith('| 06 |'))
+    and 'ACCEPTED FOR PROGRESSION' in rs
     and len(lt_rows) == 15 and all('| NOT STARTED |' in ln for ln in lt_rows)
     and set(a_open) >= {'A04', 'A12', 'A13', 'A14'}
-    and p07_19_ok
+    and p08_19_ok
 )
-record('governance_boundaries', gov_ok, 'Phase 05 ACCEPTED FOR PROGRESSION; Phase 06 IN REVIEW; Phases 07-19 & learning/ NOT STARTED; A04 & A12-A14 OPEN')
+record('governance_boundaries', gov_ok, 'Phase 06 ACCEPTED FOR PROGRESSION; Phases 08-19 & learning/ NOT STARTED; A04 & A12-A14 OPEN')
 
 print(f'=== PHASE 06 QA VERIFICATION SUMMARY ({len(checks)} CHECKS) ===')
 for n, st, msg in checks:

@@ -1,6 +1,8 @@
 # Research navigation
 
-[Phase 06 · Business models, monetization and financial feasibility (in review)](06-business-model-financial-research/README.md)
+[Phase 07 · NexWorld: Persistent world & human experience architecture (in review)](07-nexworld/README.md)
+
+[Phase 06 · Business models, monetization and financial feasibility (accepted for progression)](06-business-model-financial-research/README.md)
 
 [Phase 05 · Digital economy and employment (accepted for progression)](05-digital-economy-employment/README.md)
 
