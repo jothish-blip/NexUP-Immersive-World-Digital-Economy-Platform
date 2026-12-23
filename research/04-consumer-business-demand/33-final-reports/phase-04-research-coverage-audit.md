@@ -1,5 +1,7 @@
 # Phase 04 Research Coverage Audit & Quality Assurance Verification
 
+> Historical baseline. The [23 December provenance review](../29-evidence/source-verification-notes.md) supersedes original URL, independence and claim classifications for economic reuse.
+
 **Audit Date:** `2026-12-23` · **Validation Script:** [verify.py](../31-scripts-and-validation/verify.py) · **Charter:** [phase-04-research-charter.md](../phase-04-research-charter.md)
 
 ---

@@ -1,9 +1,13 @@
 # 04 · Global Consumer and Business Demand Research
 
-**Status:** **IN REVIEW** (`Phase 04 desk research completed and prepared for founder review. Direct customer and commercial validation remain pending.`)
+**Accepted for progression.** Direct customer and commercial validation remain pending.
 **Completion Breakdown:** Tracks `A–D` (Secondary Demand, Public Feedback, Comparable Spending, Validation Preparation) = **DONE** · Tracks `E–H` (Direct Primary Interviews, `D6` Prototype Behaviour, `D7` NexUP Commercial Validation, `D8` Repeat Renewals) = **PENDING (Zero outreach or synthetic responses; all NexUP evidence `D0`)**.
 
 ---
+
+## Current evidence limits · 23 December 2026
+
+Apply the [provenance corrections](29-evidence/provenance-corrections.csv) to the original source register before economic reuse. [Method and remaining gaps](29-evidence/source-verification-notes.md). Counts in the original reports describe historical collection and tagging. They cannot establish the number of verified independent publications. Phase 05 separately examines modular activities within a persistent world.
 
 ## Quick Start for Founder Review
 

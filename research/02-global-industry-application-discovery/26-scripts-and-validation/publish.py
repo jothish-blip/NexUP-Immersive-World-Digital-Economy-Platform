@@ -430,7 +430,7 @@ Screening notes contain a division, decision, constraint and ordered sequence of
 Keep original attribution and file notices. This local research copy grants no additional redistribution rights. Consult each publisher before external distribution. No third-party source is represented as endorsing NexUP.""")
 write('README.md',"""# Phase 02 · Global industry and application discovery
 
-**NexUP Global Immersive World and Digital Economy Research** · IN REVIEW
+**NexUP Global Immersive World and Digital Economy Research** · ACCEPTED FOR PROGRESSION
 
 [Start with the synthesis](28-final-reports/nexup-global-industry-and-application-research.md) · [Progress](progress.md) · [Charter](phase-02-research-charter.md) · [Program](../README.md)
 

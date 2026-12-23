@@ -4,6 +4,28 @@
 
 ---
 
+## Active correction for economic use · 23 December 2026
+
+Join the [correction table](provenance-corrections.csv) to the [historical register](../28-datasets/source-evidence-register.csv) one to one on source_id. For downstream economic analysis the correction governs publisher, URL, date, scope and admissibility. Keep the original row for traceability. A destination host may be a distributor or a forum. OPEN means unknown. Do not infer authorship from a hostname or restore legacy confidence from a successful redirect.
+
+The targeted check requested the first response from all 630 original grounding links without following the destination automatically. The HTTP 302 Location fields yielded 600 links to 591 distinct destination strings. Nine repeated destinations reference the first matching source ID. Even distinct addresses may share underlying evidence. Thirty requests returned HTTP 404. The remaining 25 original URLs bypassed this check. Across both sets there were 616 distinct nonempty destination strings. This invalidates reuse of the historical headline counts below as proof of independence.
+
+| Status | Rows | Economic use |
+|---|---:|---|
+| Page reviewed | 20 | Retain only the reviewed scope. One repeats a destination |
+| Related publication | 7 | Use support_url for the narrower observation only. Includes alternative evidence for two HTTP 404s, 599 and 621 |
+| Prior review | 7 | Exact URL matches with the [Phase 03 source register](../../03-competitor-historical-research/29-datasets/index.md). The suffix identifies the reviewed record |
+| Withhold | 2 | NPCI page content unavailable in retrieval and Ofgem mirror chronology in doubt |
+| Destination only | 567 | Redirect recovered. Original content, publisher attribution and claim remain unverified here |
+| Direct baseline | 24 | Existing direct or DOI reference outside the focused checks |
+| Unresolved | 28 | No destination or reviewed substitute |
+
+Checked records the reconciliation date. Prior reviews retain their own access dates. For the new page and related-publication checks, access was on 23 December 2026. Publication period may identify only a table vintage. The support URL may differ from the redirect when a fuller study or more relevant public record was found. This does not identify where an expired redirect once led. To repeat a transport check use a single ordinary GET to the original grounding URL, record status and the Location header, then compare destination strings before manual review. Destination changes over time remain possible.
+
+The Roblox median for the year to December 2024 (167) and the later Phase 03 W37 window have different reference periods. Fiverr's linked exhibit (506) is a results announcement. Upwork's active clients (620) are purchasers. Neither is a wage sample. Retain a country-bounded age observation for 621 and exclude the former global share. Use 611 only as a forecast. The UK procurement search for 619 did not verify the three historical award amounts through original notices.
+
+## Historical baseline · retained as recorded
+
 ## 1. Source Scale & Independence Breakdown (Accessed `2026-12-22` & `2026-12-23`)
 
 - **Total Unique Phase 04 External URLs:** **655** (distinct from the **213** Phase 03 URLs preserved via reconciliation).

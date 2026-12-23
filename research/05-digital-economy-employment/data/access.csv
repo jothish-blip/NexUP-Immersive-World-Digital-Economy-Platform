@@ -1,0 +1,14 @@
+id,phase02_gx,test_context,national_internet_pct_2023,national_fixed_per_100_2023,national_gdp_ppp_per_capita_current_international_dollars_2023,local_hypothesis_to_check,sources
+ACC01,GXUSA,United States,93.53,38.09,82587,Verify employer headset provision for support shifts and compare actual hours against local paid alternatives,J01 J17
+ACC02,GXGBR,United Kingdom,95.45,41.44,61102,Check whether a small studio can meet university procurement requirements and finance delivery during approval,J20
+ACC03,GXJPN,Japan,85.01,38.63,52726,Test Japanese caption accuracy and expert review cost for bilingual training before translating fixed costs into pay,J17
+ACC04,GXBRA,Brazil,84.15,22.42,21193,Check Portuguese support coverage and local settlement costs on small commissions,J17
+ACC05,GXKEN,Kenya,32.07,2.39,6322,Compare local device pool against personal access for annotation. Include travel and unreliable transfers,J19
+ACC06,GXPHL,Philippines,77.87,6.54,10995,Check whether a client pays for overseas support shift gaps and backup power,J17
+ACC07,GXIDN,Indonesia,69.21,4.82,15428,Test small downloads and postponed uploads before requiring live interpretation,J19
+ACC08,GXZAF,South Africa,78.34,3.41,15857,Check cost of uninterrupted sessions and availability of support in the requested language,J19
+ACC09,GXIND,India metro,60.25,2.75,9886,Agency developer compares paid browser testing with device lab rental and commuting. Confirm vendor invoice cycle,J15 J16 J18
+ACC10,GXIND,India Tier-2,60.25,2.75,9886,Training centre schedules shared devices and pays bilingual tutor for preparation and missed sessions,J15 J16
+ACC11,GXIND,India Tier-3,60.25,2.75,9886,Small manufacturer funds variant identification only if fewer repeat dispatches cover catalogue updates,J16
+ACC12,GXIND,India small town,60.25,2.75,9886,Independent tailor measures paid consultation against messaging and final physical fitting. Test refund receipt in preferred language,J15 J16 J18
+ACC13,GXIND,India rural,60.25,2.75,9886,Check private account access on shared phone and payment recovery after a failed upload. Include cost of reaching training centre,J15 J18

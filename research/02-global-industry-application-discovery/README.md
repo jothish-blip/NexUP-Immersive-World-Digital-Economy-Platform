@@ -1,6 +1,6 @@
 # Phase 02 · Global industry and application discovery
 
-**NexUP Global Immersive World and Digital Economy Research** · IN REVIEW
+**NexUP Global Immersive World and Digital Economy Research** · ACCEPTED FOR PROGRESSION
 
 [Start with the synthesis](28-final-reports/nexup-global-industry-and-application-research.md) · [Progress](progress.md) · [Charter](phase-02-research-charter.md) · [Program](../README.md)
 

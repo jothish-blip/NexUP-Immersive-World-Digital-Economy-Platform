@@ -1,0 +1,16 @@
+id,mechanism,jurisdiction,observed_basis,proposed_control,unresolved,sources
+PM01,Merchant checkout,US,Domestic standard card 2.99% plus USD 0.49,Show full charge before payment and reconcile unique order,Negotiated terms and method mix,P16
+PM02,Card processing,Australia and Singapore,Localized domestic tariffs differ,Calculate fixed fee burden separately by market,Tax and volume tiers,P01 P02
+PM03,Merchant settlement,Eligible provider accounts,Direct and destination balances respond differently to reversals,Separate transfer receivable and bank settlement reconciliations,Who ultimately covers negative balances,P15 P17
+PM04,Bank-linked consumer payment,India,UPI Help distinguishes pending failed and approved states,Check existing reference before retry and offer staffed escalation,Participant bank timeouts,P04
+PM05,Aggregated collection,India,RBI differentiates aggregation and technology routing,Map custody and settlement before partner selection,Authorisation escrow and PA-CB classification,P03
+PM06,Employee payroll,US,Worker relationship depends on facts. Rule transition announced,Use employer payroll and retain hours independent of customer refund,Effective wage and state tests on start date,P08 P09
+PM07,Labor platform,EU,Control facts can trigger employment presumption,Document supervision scheduling and rating effects,Member state application,P10
+PM08,Creator withdrawal,Supported countries,Identity requirements differ by country,Check payout eligibility before commissioning work and limit identity access,Documents minors sanctions and supported rails,P14 P18
+PM09,Service commission,US and EU,Gig income and platform reporting treated separately,Record gross seller amount fees refunds and payout,Applicable tax forms and seller exclusions,P07 P13
+PM10,Recurring workspace subscription,EU,Payment authentication standards and distance rights apply by scope,Disclose renewal obtain consent and record cancellation,Local rules on renewal and exemptions,P11 P12
+PM11,Refund and delivery,US,Shipping delay can require consent or refund,Assign shipping clock to merchant,Coverage of mixed goods and services,P06
+PM12,Consumer remedy,India,Grievance process for covered e-commerce entity,Offer ticket tracking and language support,Local scope and later amendments,P05
+PM13,Cross-border contractor,Multiple,Recipient locations constrain provider support,Disclose FX rate spread payout cost and expected receipt,Corridor legality and withholding,P03 P18
+PM14,Fraud prevention,US evidence,Task scams solicit deposits to release income,Block pay-to-work offers and review employers before listing,Effectiveness and false positives,P19
+PM15,Chargeback,Provider dependent,Debited account depends on charge type,Reconcile pending dispute before refund and budget unrecovered balance,Chargeback windows and evidence standards,P17

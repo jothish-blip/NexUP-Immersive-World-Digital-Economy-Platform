@@ -1,0 +1,15 @@
+id,risk,exposed_party,warning_measure,response_to_test,remaining_question,sources
+K01,Insufficient paid orders,Workers,Bids per accepted job and zero-income share,Schedule against funded work,How many customers repeat without discounts,E14 J17
+K02,Unpaid tests or compulsory presence,Applicants,Minutes spent on rejected work,Pay for usable samples and reserve roster hours,Which time is legally payable locally,J17 P09
+K03,Job fraud,Applicants,Requests to deposit money before withdrawal,Block deposit-to-work offers and review employers,Can victims recover disputed funds,E15 P19
+K04,Creator concentration,New sellers,Median net including zeros versus leading studios,Separate commissioned work from discovery royalties,Who remains profitable after updates,E01 E02
+K05,Fee stacking and FX,Small earners,Delivered bank cash divided by gross volume,Pre-disclose effective cost by country and ticket size,What minimum settlement is viable,E09 E14 P18
+K06,Artificial participation,Operator,Returning customers after rewards stop,Exclude incentives from earned demand,Would any buyers remain at full cost,E04 E06
+K07,Land speculation and vacancy,Tenants,Useful sessions excluding trading,Price service independently of transfers,Can rent survive zero resale value,E10 E11
+K08,High infrastructure and moderation cost,Operator,Cost per successful session at low occupancy,Model dormant state separately from live presence,What peak capacity is unavoidable,E13
+K09,Returns and double recovery,Merchant,Refunds after payout and duplicate disputes,Match reversals to original payment and delivery,Who eats a negative balance,E07 P17
+K10,Provider exit or account lock,Creators,Revenue tied to one distribution channel,Exercise export and payment continuity,Which rights survive termination,E11 E03
+K11,Automation displacement,Support and clerical staff,Paid minutes per resolved issue and escalation error,Compare assisted and automated paths with appeal,Does freed time lead to paid redeployment,E16
+K12,Exclusion through cost or device,Local professionals,Failure by device and payout route,Offer text phone and offline options,Who pays for equipment and data,J15 J18
+K13,Misclassified or unprotected work,Workers and employer,Unpaid mandated shifts and unresolved deactivation,Document control and preserve review rights,What local classification applies,P09 P10
+K14,IP and client data misuse,Creator and client,Disputed assets per revision,Obtain licenses and test deletion after handover,What can travel with an exported scene,E07 E08

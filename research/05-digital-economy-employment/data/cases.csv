@@ -1,0 +1,9 @@
+model,phase04,unit,budget_owner,acceptance,price,orders,worker,creator,fulfilment,content,merchant_fixed,take_pct,refund_pct,infra,support,platform_fixed
+goods,DAX103,assisted cabinet order,furniture retailer,correct variant delivered,240,20,12,3,165,1,150,6,8,0.45,1.2,60
+education,DAX105,one learner session,training provider,assessed session completed,20,60,9,2,1,0.5,70,12,5,0.4,0.6,45
+professional,DAX038,one plan review,design practice,revision and exceptions accepted,180,10,105,6,4,1,130,8,3,1,1.5,60
+asset,DAX099,one template license,content reseller,rights and device tests pass,30,30,1,18,0,1,50,12,6,0.2,0.5,42
+space,DAX073,one staffed venue booking,venue operator,accessible event space handed over,100,8,24,9,3,4,180,12,4,3,2,75
+support,DAX054,one paid service desk resolution,telecom service contractor,correct model confirmed and case closed,24,80,12,0.5,1,0.2,120,9,3,0.25,0.6,55
+ticket,DAX100,one event admission,event organizer,ticket issued against confirmed seat,70,100,3,1,50,0.3,180,5,4,0.12,0.65,50
+custom,DAX055,one commissioned interactive module,production studio,approved release against signed brief,1500,2,200,750,50,50,250,8,5,5,20,120
