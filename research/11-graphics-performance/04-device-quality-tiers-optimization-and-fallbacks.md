@@ -12,7 +12,7 @@
 
 | Tier (`ID`) | Target Hardware & API (`Web / Native`) | Render Res & FPS | Provisional `p50 / p95 / p99` (`ms`) | CPU / GPU Caps | RAM / VRAM / Cache (`MB`) | Thermal (`Min`) / Battery | Wire / Sync (`MB/hr`) |
 |---|---|---|---|---|---|---|---|
-| **`DQT-01` Low Android** | `4GB RAM` (`Helio G81/Unisoc`, `64GB`, Android 12–14 `WebGL2`) | `540×960` DRS `0.65×` @ `30 FPS` | `26.0 / 33.0 / 46.0` | `65% / 75%` | `550 / 180 / 65` | `15 min` / `18%/hr` | `12 MB` (`14/hr`) |
+| **`DQT-01` Low Android** | `4GB RAM` (`Helio G81/Unisoc`, `64GB`, Android 12–14 `WebGL2`) | `360×800 CSS` (`0.65–0.75× DRS` ~`468×1040`–`540×1200`) @ `30 FPS` | `26.0 / 33.0 / 46.0` | `65% / 75%` | `550 / 180 / 65` | `15 min` / `18%/hr` | `12 MB` (`14/hr`) |
 | **`DQT-02` Mid Android** | `6–8GB` (`Snapdragon 6/7`, `WebGPU Ch121+` / `WebGL2`) | `720p–900p` DRS @ `30 FPS` | `22.0 / 31.0 / 40.0` | `60% / 78%` | `950 / 380 / 120` | `28 min` / `15%/hr` | `22 MB` (`18/hr`) |
 | **`DQT-03` iOS / iPadOS** | `4–8GB` (`A15–M2`, Metal 3 / `WKWebView` Jetsam cap) | `0.75–1.0×` MetalFX @ `60 FPS` | `13.5 / 16.6 / 24.0` | `55% / 72%` | `850 / 360 / 120` | `35 min` / `14%/hr` | `22 MB` (`18/hr`) |
 | **`DQT-04` Windows PC** | `8GB Iris iGPU (Base)` to `RTX 3060+ (Ultra)` (`WebGPU/DX12`) | `1080p (FSR2)`–`1440p` @ `60 FPS` | `13.0 / 16.6 / 25.0` | `50% / 75%` | `1800 / 1100 / 350` | `120 min` / `22%/hr` | `25 MB` (`22/hr`) |

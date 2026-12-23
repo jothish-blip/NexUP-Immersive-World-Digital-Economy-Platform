@@ -1,27 +1,26 @@
-# 14 · Security, safety and governance
+# Phase 14 — Security, Safety, Privacy, and Governance
 
-**NOT STARTED** · [Roadmap](../00-program-foundation/research-roadmap.md) · [Evidence rules](../00-program-foundation/evidence-standards.md)
+**Phase Status:** `IN REVIEW` (`Phase 13 audited & accepted P13-AUD-01..05` including `RWI-04/08/09` & `REC-04` fixes plus `5` cross-phase consistency gaps; mapped `20` security trust boundaries & assets `TM01–TM20`, `15` social harm & minor protections `SH01–SH15`, `12` privacy/retention classes `PRIV01–PRIV12`, `12` statutory jurisdiction mappings `JM01–JM12`, `12` reconciled RBAC/staff roles `RBAC01–12`, `12` due-process & appeal workflows `GOV01–12`, `14` provisional quantitative risk tolerances `RTOL-01..14`, `10` costed scale & adverse safety ops scenarios `SEC-OPS-01..10`, `12` strictly local unexecuted synthetic security test cases `STEST-01..12`, & `10` launch barriers/counsel handoffs `LGATE-01..10` backed by `32` HTTP-200 verified primary/external sources `SG01–SG32`; **ZERO live penetration scans, user data collection, legal clearance, or production controls verified; Phases `15–19` `NOT STARTED`**).
 
-## Purpose and scope
+**Dependencies:** Accepted architectures, pricing, and unresolved boundaries from **Phase 07 (`NexWorld`)**, **Phase 08 (`NexEngine`)**, **Phase 09 (`NexHousing`)**, **Phase 10 (`NexNodes`)**, **Phase 12 (`Cross-Platform`)**, and **Phase 13 (`Real-World Integration`, `P13-AUD-01..05`)**.
 
-Review identity, harassment, minors, data rights and economic abuse.
+## Six Consolidated Reports
 
-## Research questions
+1. [01 · Phase 13 Audit Reconciliation, Cross-Phase Inconsistencies & Threat Model](01-p13-audit-cross-phase-inconsistencies-and-threat-model.md) — Records `P13-AUD-01..05` fixes (`RWI-08` dispute double-count, `RWI-09` IAP net split, `RWI-04` India GST/TDS/TCS, `REC-04` accounting credit), resolves cross-phase (`07–13`) identity/recovery/creator/economic contradictions, adds **Mermaid Diagram 1 (`Trust Boundaries & PII Vault`)**, & models `20` threats (`TM01–TM20`).
+2. [02 · Social Harm Modeling, Minor Safeguards & Privacy-Respecting Monitoring](02-social-harm-minor-safety-and-privacy-respecting-controls.md) — Models `15` harms (`SH01–SH15`: harassment, stalking, impersonation, voice abuse, grooming, CSAM/`NCMEC 2258A`, task scams, coercion, bias, dark patterns, manipulative streaks, accessibility exclusion, fake reviews, AI agents, bystander recording), enforcing voluntary exit & zero silent blanket recording.
+3. [03 · Data Rights, Crypto-Shredding Retention & Multi-Jurisdictional Applicability](03-privacy-retention-data-rights-and-jurisdictional-law.md) — Defines `12` retention/deletion schedules (`PRIV01–12`, reconciling `DPDP/GDPR` erasure with `7–10 yr` tax locks) & `12` jurisdictional analyses (`JM01–12` across India `DPDP §9/Rules 2025/CERT-In 6h/IT Rules/CPA`, US `COPPA 2025/2258A/INFORM/BIPA`, EU `GDPR/DSA/EAA 2025`, & UK `Online Safety Act/Ofcom/HMRC`) flagging external legal gates.
+4. [04 · Role Permissions, Due Process, Takedown Governance & Appeal Workflows](04-rbac-governance-due-process-and-appeal-workflows.md) — Reconciles `12` roles (`RBAC01–12` `AC01–11` + dual-key `AC11` staff) and `12` due-process workflows (`GOV01–12` `DSA Art 17` statements, India `48h/30d`, IP vs voluntary sunset `O117`, non-self-review independent appeals `O25/O113/O124`) + **Mermaid Diagram 2 (`Appeal & Due-Process State Flow`)**.
+5. [05 · Costed Security & Safety Operations Plan & Provisional Risk Tolerances](05-costed-safety-ops-economics-and-risk-tolerances.md) — Reconciles `10` costed scale & shock models (`SEC-OPS-01..10`) cleanly against Phase `06/10/12` (`highlighting -$4.8k to -$10.8k early legal/AppSec under-budgeting vs Roblox FY25 $1.15B 24% rev`), plus `14` provisional quantitative tolerances (`RTOL-01..14`).
+6. [06 · Synthetic Security Verification, Launch Barriers & Downstream Handoffs](06-synthetic-security-tests-launch-barriers-and-handoffs.md) — Specifies `12` local safe synthetic verification tests (`STEST-01..12` — **NO live probing**), `10` counsel/launch barriers & connections (`LGATE-01..10`) into **Phases `15` (experiments), `16` (budget/staffing), and `17` (pilot eligibility)**, & complete Phase 01 traceability (`F22`, `O04–O124`, `J30/33/34`, `H11`, `A11`, `A26–A28`).
 
-Who can intervene or appeal? What remains after deletion?
+## Normalized Datasets (`data/`), Reproducible Model & Verification
 
-## Dependencies
-
-Review accepted findings and open limitations from 07,08,09,10,13 before opening this investigation.
-
-## Expected deliverables
-
-Risk register, controls and escalation policy.
-
-## Evidence requirements
-
-Incident histories, abuse cases and qualified regional advice. Record conflicts and the strongest alternative explanation.
-
-## Completion criteria
-
-Assign residual risks, review paths and launch barriers. Submit supporting records and unresolved questions for review.
+- [model.py](model.py) · [verify.py](verify.py)
+- [sources.csv](data/sources.csv) (`32` curated live `HTTP 200` primary/comparator citations `SG01–SG32` verified `2026-12-23`)
+- [threat_model_and_assets.csv](data/threat_model_and_assets.csv) (`20` trust-boundary threat rows `TM01–TM20`)
+- [social_harm_and_minor_safety.csv](data/social_harm_and_minor_safety.csv) (`15` social harm & minor safety specifications `SH01–SH15`)
+- [privacy_retention_and_jurisdictions.csv](data/privacy_retention_and_jurisdictions.csv) (`12` privacy/retention classes `PRIV01–12` + `12` jurisdiction matrices `JM01–12`)
+- [role_permissions_and_governance_appeals.csv](data/role_permissions_and_governance_appeals.csv) (`12` RBAC/dual-key staff roles `RBAC01–12` + `12` due-process governance workflows `GOV01–12`)
+- [security_ops_economics.csv](data/security_ops_economics.csv) (`10` scale & shock safety Ops models `SEC-OPS-01..10` generated by `model.py`)
+- [risk_tolerances_and_thresholds.csv](data/risk_tolerances_and_thresholds.csv) (`14` provisional quantitative tolerances `RTOL-01..14` generated by `model.py`)
+- [security_test_cases_and_launch_gates.csv](data/security_test_cases_and_launch_gates.csv) (`12` unexecuted synthetic security tests `STEST-01..12` + `10` launch barriers/handoffs `LGATE-01..10`)

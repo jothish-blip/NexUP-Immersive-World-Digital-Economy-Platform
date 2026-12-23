@@ -1,6 +1,12 @@
 # Research navigation
 
-[Phase 11 · Graphics & Performance: Quality tiers, 419-ISIC workloads, fallback rules & rendering cost/energy (in review)](11-graphics-performance/06-benchmark-protocols-p10-reconciliation-and-completion-report.md)
+[Phase 14 · Security, Safety & Governance: 20 threat models, 15 social harms, crypto-shredding/DPDP §9/COPPA/Ofcom/DSA/EAA compliance, 12 RBAC/appeal workflows, costed safety Ops (`SEC-OPS-01..10`) & 12 local synthetic `STEST` specs (in review)](14-security-safety-governance/06-synthetic-security-tests-launch-barriers-and-handoffs.md)
+
+[Phase 13 · Real-World Integration: Audited `P13-AUD-01..05` · 419-ISIC sector integrations, Stripe/Razorpay/ONDC/LTI contracts, multi-jurisdiction tax/PA rules, `REC-01..06` ledgers & `RWI-01..12` unit economics (accepted for progression)](13-real-world-integration/05-unexecuted-tests-p13-conclusions-and-handoffs.md)
+
+[Phase 12 · Cross-Platform Technology: 12 OS matrices, EU EAA 2025 inputs, offline revocation sync & store/QA cost curves (accepted for progression)](12-cross-platform-technology/05-consolidated-findings-p11-audit-and-completion-report.md)
+
+[Phase 11 · Graphics & Performance: Quality tiers, 419-ISIC workloads, fallback rules & rendering cost/energy (accepted for progression)](11-graphics-performance/06-benchmark-protocols-p10-reconciliation-and-completion-report.md)
 
 [Phase 10 · NexNodes: Internal backend, distributed systems, persistence & scalability (accepted for progression)](10-nexnodes/07-consolidated-findings-and-completion-report.md)
 

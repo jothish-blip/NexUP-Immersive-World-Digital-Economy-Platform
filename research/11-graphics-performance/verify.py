@@ -47,8 +47,9 @@ def read_dicts(path):
         return list(csv.DictReader(f))
 
 
-# 1. CSV integrity checks across all 8 Phase 11 CSVs
+# 1. CSV integrity checks across all 9 Phase 11 CSVs
 expected_csvs = sorted([
+    'audit_and_correction_register.csv',
     'benchmark_protocols_and_handoffs.csv',
     'device_quality_tiers.csv',
     'fallback_and_accuracy_rules.csv',
@@ -59,7 +60,7 @@ expected_csvs = sorted([
     'workload_taxonomy_global.csv',
 ])
 actual_csvs = sorted(p.name for p in DATA.glob('*.csv'))
-record('csv_count', actual_csvs == expected_csvs, f'{len(actual_csvs)}/8 normalized CSVs in research/11-graphics-performance/data/')
+record('csv_count', actual_csvs == expected_csvs, f'{len(actual_csvs)}/9 normalized CSVs in research/11-graphics-performance/data/')
 
 bad_widths, empty_cells, dup_pks = [], [], []
 total_rows = 0
@@ -102,9 +103,11 @@ record('sources_verified', url_ok, f'{len(srcs)} unique canonical HTTPS URLs (HT
 c_wl = read_dicts(DATA / 'workload_taxonomy_global.csv')
 c_dq = read_dicts(DATA / 'device_quality_tiers.csv')
 c_re = read_dicts(DATA / 'optimization_and_rendering_economics.csv')
+c_aud = read_dicts(DATA / 'audit_and_correction_register.csv')
 r_wl = model.compute_workload_taxonomy()
 r_dq = model.compute_device_quality_tiers()
 r_re = model.compute_rendering_economics()
+r_aud = model.compute_audit_register()
 
 
 def row_match(c_rows, r_rows, pk):
@@ -125,7 +128,16 @@ def row_match(c_rows, r_rows, pk):
 m_wl, msg_wl = row_match(c_wl, r_wl, 'workload_id')
 m_dq, msg_dq = row_match(c_dq, r_dq, 'tier_id')
 m_re, msg_re = row_match(c_re, r_re, 'record_id')
-record('model_repro', m_wl and m_dq and m_re, f'18/18 workloads ({msg_wl}), 8/8 device tiers ({msg_dq}) & 12/12 opt/cost rows ({msg_re}) matched cleanly')
+m_aud, msg_aud = row_match(c_aud, r_aud, 'issue_id')
+rcm_sum_ok = all(
+    math.isclose(
+        float(r['compute_and_gpu_usd_hr']) + float(r['network_delivery_usd_hr']) + float(r['voice_db_ops_contingency_usd_hr']),
+        float(r['total_infra_usd_per_user_hr']),
+        abs_tol=1e-3,
+    )
+    for r in c_re
+)
+record('model_repro', m_wl and m_dq and m_re and m_aud and rcm_sum_ok, f'18/18 workloads ({msg_wl}), 8/8 device tiers ({msg_dq}), 12/12 opt/cost ({msg_re}), 4/4 audit ({msg_aud}) & exact component sum verified')
 
 # 4. Domain Coverage & Strict Measurement Honesty Check
 gts = read_dicts(DATA / 'graphics_techniques_and_realism.csv')
@@ -188,7 +200,7 @@ for mp in all_mds:
             broken.append(f'{mp.relative_to(REPO)} -> {target}')
 record('markdown_links', not broken, f'{p11_links}/{p11_links} Phase 11 links & {repo_links}/{repo_links} repo-wide links clean across {len(all_mds)} MD files (broken={broken[:5]})')
 
-# 7. Governance Boundaries (Phases 09-10 Accepted, Phase 11 IN REVIEW, Phases 12-19 & learning/ NOT STARTED)
+# 7. Governance Boundaries (Phases 09-11 Accepted, Phases 13-19 & learning/ NOT STARTED)
 rm = (RESEARCH / '00-program-foundation/research-roadmap.md').read_text(encoding='utf-8')
 rs = (RESEARCH / '00-program-foundation/research-status.md').read_text(encoding='utf-8')
 lt = (REPO / 'learning/progress-tracker.md').read_text(encoding='utf-8')
@@ -196,22 +208,22 @@ lt_rows = [ln for ln in lt.splitlines() if re.match(r'^\|\s+[A-O]\s+', ln)]
 assump = read_dicts(RESEARCH / '00-program-foundation/research-assumptions-register.csv')
 open_ids = {r['ID'] for r in assump if r['Status'] == 'OPEN'}
 req_open = {f'A{i:02d}' for i in range(4, 24)}
-p12_19_ok = all(
+p13_19_ok = all(
     any(ln.startswith(f'| {i:02d} |') and 'NOT STARTED' in ln for ln in rm.splitlines())
     and 'NOT STARTED' in next(RESEARCH.glob(f'{i:02d}-*/README.md')).read_text(encoding='utf-8')
-    for i in range(12, 20)
+    for i in range(15, 20)
 )
 gov_ok = (
     any(ln.startswith('| 10 |') and 'ACCEPTED FOR PROGRESSION' in ln for ln in rm.splitlines())
-    and any(ln.startswith('| 11 |') and 'IN REVIEW' in ln for ln in rm.splitlines())
+    and any(ln.startswith('| 11 |') and 'ACCEPTED FOR PROGRESSION' in ln for ln in rm.splitlines())
     and 'Phase 10 · ACCEPTED FOR PROGRESSION' in rs
-    and 'Phase 11 · IN REVIEW' in rs
-    and p12_19_ok
+    and 'Phase 11 · ACCEPTED FOR PROGRESSION' in rs
+    and p13_19_ok
     and len(lt_rows) == 15
     and all('NOT STARTED' in ln for ln in lt_rows)
     and req_open.issubset(open_ids)
 )
-record('governance_boundaries', gov_ok, f'Phase 10 Accepted, Phase 11 IN REVIEW, Phases 12-19 & 15/15 learning/ NOT STARTED, A04-A23 OPEN ({len(open_ids)} total OPEN)')
+record('governance_boundaries', gov_ok, f'Phases 10-11 Accepted, Phases 13-19 & 15/15 learning/ NOT STARTED, A04-A23 OPEN ({len(open_ids)} total OPEN)')
 
 fails = sum(1 for _, ok, _ in results if not ok)
 print(f'\n=== PHASE 11 STRUCTURAL & REPRODUCIBILITY QA SUMMARY ({len(results)} CHECKS) ===')

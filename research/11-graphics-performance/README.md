@@ -1,6 +1,6 @@
 # Phase 11 — Graphics and Performance
 
-**Phase Status:** `IN REVIEW` (Desk research, Phase 10 pre-execution audit & correction acceptance complete, 14-domain graphics/avatar/audio/accessibility analysis, 10-engine evaluation without lock-in, 419-ISIC global workload taxonomy, 8-device provisional quality tiers, reproducible asset/streaming/energy cost model & 14 preregistered unexecuted benchmarks complete; **zero engine, stack, MVP, or pricing committed; Phases `12–19` `NOT STARTED`**).
+**Phase Status:** `ACCEPTED FOR PROGRESSION` (Desk research, Phase 10 audit `P10-AUD-01..05` & Phase 11 audit `P11-AUD-01..04` complete: algebraic `eval_arch()` sync on `RCM-01..08` + `voice/DB/ops` column + `DQT-01` portrait DRS fix + `audit_and_correction_register.csv` added preserving original baselines; **zero engine, stack, MVP, or pricing committed; `A09, A23 & EXP_G01–G14` remain `OPEN` for Phases `12–15`**).
 
 **Dependencies:** Accepted findings and open limits from **Phases 07 (`NexWorld`), 08 (`NexEngine`), and 10 (`NexNodes`, corrected `P10-AUD-01..05`)**.
 
@@ -17,6 +17,7 @@
 
 - [model.py](model.py) · [verify.py](verify.py)
 - [sources.csv](data/sources.csv) (`28` canonical `HTTP 200` primary URLs `GR01–GR28` accessed `2026-12-23`; Unreal EULA `403` curl note recorded cleanly)
+- [audit_and_correction_register.csv](data/audit_and_correction_register.csv) (`4` Phase 11 pre-Phase-12 audit & baseline-preservation records `P11-AUD-01..04`)
 - [graphics_techniques_and_realism.csv](data/graphics_techniques_and_realism.csv) (`14` rendering, avatar, cloth, audio & accessibility trade-offs `GT01–14`)
 - [rendering_engine_comparison.csv](data/rendering_engine_comparison.csv) (`10` engines & architectures `ENG01–10`)
 - [workload_taxonomy_global.csv](data/workload_taxonomy_global.csv) (`18` normalized workloads mapping ALL `419/419` ISIC classes `WLG-AP01..AP18`)
