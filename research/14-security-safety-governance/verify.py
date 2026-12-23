@@ -43,8 +43,9 @@ def read_dicts(path):
         return list(csv.DictReader(f))
 
 
-# 1. CSV integrity checks across all 8 Phase 14 CSVs
+# 1. CSV integrity checks across all 9 Phase 14 CSVs
 expected_csvs = sorted([
+    'audit_and_correction_register.csv',
     'privacy_retention_and_jurisdictions.csv',
     'risk_tolerances_and_thresholds.csv',
     'role_permissions_and_governance_appeals.csv',
@@ -55,7 +56,7 @@ expected_csvs = sorted([
     'threat_model_and_assets.csv',
 ])
 actual_csvs = sorted(p.name for p in DATA.glob('*.csv'))
-record('csv_count', actual_csvs == expected_csvs, f'{len(actual_csvs)}/8 normalized CSVs in research/14-security-safety-governance/data/')
+record('csv_count', actual_csvs == expected_csvs, f'{len(actual_csvs)}/9 normalized CSVs in research/14-security-safety-governance/data/')
 
 bad_widths, empty_cells, dup_pks = [], [], []
 total_rows = 0
@@ -76,7 +77,7 @@ for name in actual_csvs:
         dup_pks.append(name)
 
 record('csv_widths', not bad_widths, f'0 width mismatches across {total_rows} data rows (bad={bad_widths[:5]})')
-record('csv_non_empty', not empty_cells, f'0 empty required cells across 8 CSVs (bad={empty_cells[:5]})')
+record('csv_non_empty', not empty_cells, f'0 empty required cells across 9 CSVs (bad={empty_cells[:5]})')
 record('csv_unique_pks', not dup_pks, f'All primary keys unique (dups={dup_pks})')
 
 # 2. Sources check (32 canonical HTTP 200 URLs SG01-SG32)
@@ -132,10 +133,10 @@ stest_rows = [r for r in st if r['record_id'].startswith('STEST-')]
 lgate_rows = [r for r in st if r['record_id'].startswith('LGATE-')]
 
 cov_ok = (
-    len(tm) == 20
+    len(tm) == 22
     and any('WKWebView' in r['attack_vector_or_failure_mode'] and 'Wasm' in ''.join(x['trust_boundary_and_asset'] for x in tm) for r in tm)
     and any('revocation_wal' in r['enforced_technical_mechanism'] for r in tm)
-    and len(sh) == 15
+    and len(sh) == 16
     and any('zero blanket permanent audio' in r['moderation_and_privacy_preserving_detection'] for r in sh)
     and len(priv_rows) == 12
     and any('crypto-shred' in r['architecture_interpretation_and_control'] or 'crypto-shred' in r['retention_deletion_and_export_rule'] for r in priv_rows)
@@ -143,13 +144,13 @@ cov_ok = (
     and len(rbac_rows) == 12
     and any('non-originating L2 reviewer' in r['actor_workflow_or_case'] or 'non-originating' in r['authority_scope_and_constraints'] for r in gov_rows)
     and len(gov_rows) == 12
-    and len(stest_rows) == 12
+    and len(stest_rows) == 14
     and all('UNEXECUTED' in r['execution_status'] for r in stest_rows)
     and len(lgate_rows) == 10
     and all('PROVISIONAL TARGET' in r['epistemic_status'] for r in disk_tol)
-    and any(float(r['p14_pct_modeled_rev']) > 200.0 for r in disk_ops if r['scenario_id'] == 'SEC-OPS-08')
+    and any(float(r['p14_pct_modeled_rev']) > 300.0 for r in disk_ops if r['scenario_id'] == 'SEC-OPS-08')
 )
-record('domain_coverage_and_honesty', cov_ok, f'20 threats, 15 harms, 12 privacy + 12 legal jurisdictions, 12 RBAC + 12 governance workflows, 12 unexecuted STEST, 10 LGATE & 14 provisional RTOL verified')
+record('domain_coverage_and_honesty', cov_ok, f'22 threats, 16 harms, 12 privacy + 12 legal jurisdictions, 12 RBAC + 12 governance workflows, 14 unexecuted STEST, 10 LGATE & 14 provisional RTOL verified')
 
 # 5. Reports, diagrams, P13-AUD lineage & P01 O-questions traceability
 req_reports = [
@@ -168,13 +169,14 @@ trace_ok = (
     all((ROOT / name).exists() for name in req_reports)
     and mermaid_cnt >= 2
     and 'P13-AUD-01' in rep_text and 'P13-AUD-05' in rep_text
+    and 'P14-AUD-01' in rep_text and 'P14-AUD-04' in rep_text
     and all(q in rep_text for q in p14_o_qs)
     and 'F22' in rep_text and 'H11' in rep_text and 'A11' in rep_text
     and all(a in rep_text for a in ['A26', 'A27', 'A28'])
     and 'Roblox' in rep_text and '1,153.5M' in rep_text
-    and 'IN REVIEW' in (ROOT / 'README.md').read_text(encoding='utf-8')
+    and 'ACCEPTED FOR PROGRESSION' in (ROOT / 'README.md').read_text(encoding='utf-8')
 )
-record('reports_trace_and_diagrams', trace_ok, f'6/6 consolidated reports, {mermaid_cnt} Mermaid diagrams, P13-AUD-01..05, 12/12 P01 O-questions, F22/H11/A11/A26-28 & non-clearance verified')
+record('reports_trace_and_diagrams', trace_ok, f'6/6 consolidated reports, {mermaid_cnt} Mermaid diagrams, P13-AUD + P14-AUD, 12/12 P01 O-questions, F22/H11/A11/A26-28 & non-clearance verified')
 
 # 6. Markdown internal link hygiene across Phase 14 and entire repository
 all_mds = sorted(REPO.rglob('*.md'))
@@ -205,19 +207,19 @@ req_open = {f'A{i:02d}' for i in range(4, 29)}
 p15_19_ok = all(
     any(ln.startswith(f'| {i:02d} |') and 'NOT STARTED' in ln for ln in rm.splitlines())
     and 'NOT STARTED' in next(RESEARCH.glob(f'{i:02d}-*/README.md')).read_text(encoding='utf-8')
-    for i in range(15, 20)
+    for i in range(17, 20)
 )
 gov_ok = (
     any(ln.startswith('| 13 |') and 'ACCEPTED FOR PROGRESSION' in ln for ln in rm.splitlines())
-    and any(ln.startswith('| 14 |') and 'IN REVIEW' in ln for ln in rm.splitlines())
+    and any(ln.startswith('| 14 |') and 'ACCEPTED FOR PROGRESSION' in ln for ln in rm.splitlines())
     and 'Phase 13 · ACCEPTED FOR PROGRESSION' in rs
-    and 'Phase 14 · IN REVIEW' in rs
+    and 'Phase 14 · ACCEPTED FOR PROGRESSION' in rs
     and p15_19_ok
     and len(lt_rows) == 15
     and all('NOT STARTED' in ln for ln in lt_rows)
     and req_open.issubset(open_ids)
 )
-record('governance_boundaries', gov_ok, f'Phase 13 Accepted, Phase 14 IN REVIEW, Phases 15-19 & 15/15 learning/ NOT STARTED, A04-A28 OPEN ({len(open_ids)} total OPEN)')
+record('governance_boundaries', gov_ok, f'Phase 13-14 Accepted, Phases 15-19 & 15/15 learning/ NOT STARTED, A04-A28 OPEN ({len(open_ids)} total OPEN)')
 
 fails_cnt = sum(1 for _, ok, _ in results if not ok)
 print(f'\n=== PHASE 14 STRUCTURAL & REPRODUCIBILITY QA SUMMARY ({len(results)} CHECKS) ===')

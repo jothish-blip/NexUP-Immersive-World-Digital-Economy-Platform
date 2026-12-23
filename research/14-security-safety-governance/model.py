@@ -43,12 +43,18 @@ def compute_safety_ops_scenarios():
     s13_ts = float(p06['S13']['ts_support_monthly_usd'])
     arch02_sec_obs = float(p10['ARCH-02']['security_waf_usd']) + float(p10['ARCH-02']['observability_usd'])
     arch10_sec_obs = float(p10['ARCH-10']['security_waf_usd']) + float(p10['ARCH-10']['observability_usd'])
+    # Scale WAF/observability proportionally from ARCH-02 (480k MAU = $5,532.02/mo) with $250/mo base WAF/SIEM floor
+    def scaled_sec_obs(mau_n):
+        return round(max(250.0, arch02_sec_obs * (mau_n / 480000.0)), 2) if mau_n > 50 else 0.0
 
     # Note: Phase 12 CPC-01 budgets $8,500/mo CI & Device QA Lab; allocate ~25% ($2,125) to EAA accessibility testing once live
     eaa_qa_p12 = 2125.0
 
+    # Continuous 24/7 seat multiplier: 8,760 hrs/yr / 1,920 productive hrs/FTE = 4.5625 FTEs/seat * 160 hrs/mo = 730 hrs/mo/seat
+    HRS_PER_24X7_DESK_MO = 730.0
+
     # Pure unit parameters (no synthetic external revenue forecast claims; D0 operational staffing bounds)
-    # Blended moderation labor reflects India hybrid hubs (~$12-$16/hr) + US/EU legal/appeal leads (~$38-$48/hr).
+    # Blended moderation labor reflects India hybrid hubs (~$12-$16.50/hr) + US/EU legal/appeal leads (~$38-$48/hr).
     specs = [
         dict(
             sid='SEC-OPS-01',
@@ -56,7 +62,7 @@ def compute_safety_ops_scenarios():
             regime='Pre-Launch / Gated',
             p_anchor='P06 S01 ($0 rev · 50 internal users)',
             mau=50, paying_orgs=0, inst_orgs=0, rev_mo=float(p06['S01']['recognized_rev_monthly_usd']),
-            report_rate=0.0, auto_filter=0.0, tickets_hr=15.0, l1_rate_hr=18.0, l1_floor=0.0,
+            report_rate=0.0, auto_filter=0.0, tickets_hr=15.0, l1_rate_hr=18.0, min_desks=0.0, l1_floor=0.0,
             appeal_share=0.0, ip_disputes=0, appeals_hr=3.0, l2_rate_hr=42.0, l2_floor=0.0,
             hash_nlp_mo=0.0, kyb_new=0, kyb_unit=2.0, age_new=0, age_unit=1.2,
             sec_eng_fte=0.15, eng_fte_mo=4500.0, pentest_bounty_mo=500.0, ir_burst=0.0,
@@ -70,13 +76,13 @@ def compute_safety_ops_scenarios():
             regime='Closed Pilot (PS01/PS07)',
             p_anchor='P06 S02 (25 orgs · 2 inst · 4k MAU)',
             mau=4000, paying_orgs=25, inst_orgs=2, rev_mo=float(p06['S02']['recognized_rev_monthly_usd']),
-            report_rate=0.0015, auto_filter=0.50, tickets_hr=14.0, l1_rate_hr=15.0, l1_floor=250.0,
-            appeal_share=0.10, ip_disputes=2, appeals_hr=2.5, l2_rate_hr=40.0, l2_floor=200.0,
+            report_rate=0.0015, auto_filter=0.50, tickets_hr=14.0, l1_rate_hr=15.0, min_desks=0.0, l1_floor=450.0,
+            appeal_share=0.10, ip_disputes=2, appeals_hr=2.5, l2_rate_hr=40.0, l2_floor=300.0,
             hash_nlp_mo=150.0, kyb_new=10, kyb_unit=2.0, age_new=0, age_unit=0.0,
             sec_eng_fte=0.35, eng_fte_mo=5500.0, pentest_bounty_mo=800.0, ir_burst=0.0,
             legal_retainer=2000.0, eaa_audit_mo=600.0, escrow_gtv=0.0, scam_loss_rate=0.0,
-            p06_ts_base=s02_ts, p10_sec_obs_base=180.0, p12_eaa_base=800.0,
-            diag='Gating minors strictly behind school LTI SSO eliminates consumer age APIs; S02 $358 T&S budget understates AppSec+legal ($5.95k) by ~$4.79k/mo'
+            p06_ts_base=s02_ts, p10_sec_obs_base=scaled_sec_obs(4000), p12_eaa_base=800.0,
+            diag='LTI SSO gates minors; sync hash block runs <1s, human triage operates business-hours only ($450/mo); S02 $358 understates AppSec+legal ($6.25k) by ~$5.09k/mo'
         ),
         dict(
             sid='SEC-OPS-03',
@@ -84,13 +90,13 @@ def compute_safety_ops_scenarios():
             regime='Early Base (Approach C)',
             p_anchor='P06 S03 (120 orgs · 8 inst · 25k MAU)',
             mau=25000, paying_orgs=120, inst_orgs=8, rev_mo=float(p06['S03']['recognized_rev_monthly_usd']),
-            report_rate=0.003, auto_filter=0.72, tickets_hr=16.0, l1_rate_hr=15.0, l1_floor=950.0,
-            appeal_share=0.08, ip_disputes=8, appeals_hr=2.5, l2_rate_hr=42.0, l2_floor=650.0,
+            report_rate=0.003, auto_filter=0.72, tickets_hr=16.0, l1_rate_hr=15.0, min_desks=0.25, l1_floor=1600.0,
+            appeal_share=0.08, ip_disputes=8, appeals_hr=2.5, l2_rate_hr=42.0, l2_floor=800.0,
             hash_nlp_mo=600.0, kyb_new=45, kyb_unit=2.2, age_new=120, age_unit=1.25,
             sec_eng_fte=1.0, eng_fte_mo=6500.0, pentest_bounty_mo=1500.0, ir_burst=0.0,
             legal_retainer=3500.0, eaa_audit_mo=1200.0, escrow_gtv=18000.0, scam_loss_rate=0.003,
-            p06_ts_base=s03_ts, p10_sec_obs_base=850.0, p12_eaa_base=eaa_qa_p12,
-            diag='First public India/EU launch triggers IN 48h Grievance Officer, DSA notices & AppSec FTE ($15.20k/mo vs $2.28k S03 T&S; +$10.80k gap incl. EAA)'
+            p06_ts_base=s03_ts, p10_sec_obs_base=scaled_sec_obs(25000), p12_eaa_base=eaa_qa_p12,
+            diag='First public India/EU launch triggers IN 48h Grievance Officer, DSA notices & AppSec FTE ($17.14k/mo vs $2.28k S03 T&S; +$12.74k gap incl. EAA)'
         ),
         dict(
             sid='SEC-OPS-04',
@@ -98,13 +104,13 @@ def compute_safety_ops_scenarios():
             regime='Growth Base (PS01/PS07)',
             p_anchor='P06 S04 ($461.8k rev) + P12 CPC-01',
             mau=250000, paying_orgs=1500, inst_orgs=45, rev_mo=float(p06['S04']['recognized_rev_monthly_usd']),
-            report_rate=0.004, auto_filter=0.80, tickets_hr=18.0, l1_rate_hr=16.0, l1_floor=2500.0,
+            report_rate=0.004, auto_filter=0.80, tickets_hr=18.0, l1_rate_hr=16.0, min_desks=1.0, l1_floor=2500.0,
             appeal_share=0.05, ip_disputes=35, appeals_hr=2.5, l2_rate_hr=42.0, l2_floor=1800.0,
             hash_nlp_mo=2400.0, kyb_new=250, kyb_unit=2.0, age_new=1800, age_unit=1.10,
             sec_eng_fte=2.5, eng_fte_mo=7500.0, pentest_bounty_mo=3500.0, ir_burst=0.0,
-            legal_retainer=6500.0, eaa_audit_mo=2000.0, escrow_gtv=120000.0, scam_loss_rate=0.004,
-            p06_ts_base=s04_ts, p10_sec_obs_base=3200.0, p12_eaa_base=eaa_qa_p12,
-            diag='S04 $30.5k T&S + $2.1k EAA vs $40.41k full T&S/AppSec/DPO leaves +$7.82k/mo delta, tightening S04 $11.83k/mo FCF down to +$4.01k/mo (+$0.81k post-WAF)'
+            legal_retainer=6500.0, eaa_audit_mo=2000.0, escrow_gtv=0.0, scam_loss_rate=0.0,
+            p06_ts_base=s04_ts, p10_sec_obs_base=scaled_sec_obs(250000), p12_eaa_base=eaa_qa_p12,
+            diag='1 full 24/7 L1 seat ($11.68k) + L2/SOC/DPO ($49.11k total) exceeds S04 $30.5k T&S+$2.1k EAA by +$16.52k/mo, wiping S04 +$11.83k/mo FCF down to -$4.69k without higher ARPU/org density!'
         ),
         dict(
             sid='SEC-OPS-05',
@@ -112,13 +118,13 @@ def compute_safety_ops_scenarios():
             regime='Large Persistent Base',
             p_anchor='P06 S13 ($3.429M rev) + P10 ARCH-02',
             mau=2000000, paying_orgs=8000, inst_orgs=180, rev_mo=float(p06['S13']['recognized_rev_monthly_usd']),
-            report_rate=0.0045, auto_filter=0.84, tickets_hr=20.0, l1_rate_hr=16.5, l1_floor=8000.0,
+            report_rate=0.0045, auto_filter=0.84, tickets_hr=20.0, l1_rate_hr=16.5, min_desks=3.0, l1_floor=8000.0,
             appeal_share=0.05, ip_disputes=220, appeals_hr=2.5, l2_rate_hr=44.0, l2_floor=6000.0,
             hash_nlp_mo=18000.0, kyb_new=1100, kyb_unit=1.8, age_new=22000, age_unit=0.95,
             sec_eng_fte=8.0, eng_fte_mo=9500.0, pentest_bounty_mo=14000.0, ir_burst=0.0,
             legal_retainer=28000.0, eaa_audit_mo=6000.0, escrow_gtv=850000.0, scam_loss_rate=0.005,
             p06_ts_base=s13_ts, p10_sec_obs_base=arch02_sec_obs, p12_eaa_base=eaa_qa_p12,
-            diag='Reconciles cleanly inside S13 ($228.7k T&S + $2.1k EAA): $188.9k safety/AppSec/legal (-$41.9k cushion; $194.5k incl. ARCH-02 WAF/Obs)'
+            diag='3 continuous 24/7 multilingual L1 desks (13.7 FTE = $36.14k) + L2/SOC/DPO ($217.06k total) fits inside S13 $228.7k T&S+$2.1k EAA (-$13.80k cushion; $222.59k w/ ARCH-02 WAF)'
         ),
         dict(
             sid='SEC-OPS-06',
@@ -126,13 +132,13 @@ def compute_safety_ops_scenarios():
             regime='Global Scale (SWL-10M)',
             p_anchor='P10 ARCH-10 ($3.65M D0 rev)',
             mau=4320000, paying_orgs=50000, inst_orgs=600, rev_mo=float(p10['ARCH-10']['modeled_d0_rev_usd']),
-            report_rate=0.005, auto_filter=0.86, tickets_hr=20.0, l1_rate_hr=18.0, l1_floor=15000.0,
+            report_rate=0.005, auto_filter=0.86, tickets_hr=20.0, l1_rate_hr=18.0, min_desks=6.0, l1_floor=15000.0,
             appeal_share=0.05, ip_disputes=550, appeals_hr=2.5, l2_rate_hr=46.0, l2_floor=12000.0,
             hash_nlp_mo=42000.0, kyb_new=4500, kyb_unit=1.6, age_new=55000, age_unit=0.85,
             sec_eng_fte=16.0, eng_fte_mo=10500.0, pentest_bounty_mo=25000.0, ir_burst=0.0,
             legal_retainer=55000.0, eaa_audit_mo=10000.0, escrow_gtv=2400000.0, scam_loss_rate=0.005,
             p06_ts_base=s13_ts, p10_sec_obs_base=arch10_sec_obs, p12_eaa_base=eaa_qa_p12,
-            diag='At 4.32M MAU, multi-language 24/7 mod + SOC/legal consumes $410.9k/mo (11.3% of $3.65M rev; $449.5k w/ WAF/Obs vs Roblox 10-K 24% Infra+T&S)'
+            diag='6 continuous 24/7 multilingual L1 desks (27.4 FTE = $78.84k) + L2/SOC/legal hits $474.78k/mo (13.01% of $3.65M rev; $513.35k w/ WAF/Obs vs Roblox 10-K 24% Infra+T&S)'
         ),
         dict(
             sid='SEC-OPS-07',
@@ -140,13 +146,13 @@ def compute_safety_ops_scenarios():
             regime='Adverse Raid Shock',
             p_anchor='P06 S13 + 5x Flag Surge Stress',
             mau=2000000, paying_orgs=8000, inst_orgs=180, rev_mo=float(p06['S13']['recognized_rev_monthly_usd']),
-            report_rate=0.020, auto_filter=0.65, tickets_hr=15.0, l1_rate_hr=21.0, l1_floor=12000.0,
+            report_rate=0.020, auto_filter=0.65, tickets_hr=15.0, l1_rate_hr=21.0, min_desks=8.0, l1_floor=12000.0,
             appeal_share=0.08, ip_disputes=480, appeals_hr=2.2, l2_rate_hr=48.0, l2_floor=10000.0,
             hash_nlp_mo=38000.0, kyb_new=1100, kyb_unit=1.8, age_new=22000, age_unit=0.95,
             sec_eng_fte=9.0, eng_fte_mo=9500.0, pentest_bounty_mo=14000.0, ir_burst=25000.0,
             legal_retainer=35000.0, eaa_audit_mo=6000.0, escrow_gtv=850000.0, scam_loss_rate=0.008,
             p06_ts_base=s13_ts, p10_sec_obs_base=arch02_sec_obs, p12_eaa_base=eaa_qa_p12,
-            diag='Coordinated raid spikes L1 mod + DSA Art 20 appeals to $333.1k/mo (+$102.2k over S13 T&S+EAA baseline) compressing EBITDA without auto-mute isolation'
+            diag='Coordinated raid demands 8 surge L1 desks ($122.64k) + DSA Art 20 appeals ($80.29k) pushing total to $436.11k/mo (+$205.26k over S13 T&S+EAA baseline!)'
         ),
         dict(
             sid='SEC-OPS-08',
@@ -154,13 +160,13 @@ def compute_safety_ops_scenarios():
             regime='Adverse Unmonetized Surge',
             p_anchor='P10 ARCH-09 ($45k rev stress)',
             mau=1000000, paying_orgs=250, inst_orgs=10, rev_mo=float(p10['ARCH-09']['modeled_d0_rev_usd']),
-            report_rate=0.006, auto_filter=0.80, tickets_hr=18.0, l1_rate_hr=16.5, l1_floor=4000.0,
+            report_rate=0.006, auto_filter=0.80, tickets_hr=18.0, l1_rate_hr=16.5, min_desks=2.0, l1_floor=4000.0,
             appeal_share=0.06, ip_disputes=140, appeals_hr=2.5, l2_rate_hr=42.0, l2_floor=3000.0,
             hash_nlp_mo=11000.0, kyb_new=80, kyb_unit=1.8, age_new=45000, age_unit=1.10,
             sec_eng_fte=3.5, eng_fte_mo=8500.0, pentest_bounty_mo=5000.0, ir_burst=0.0,
             legal_retainer=14000.0, eaa_audit_mo=3000.0, escrow_gtv=40000.0, scam_loss_rate=0.005,
             p06_ts_base=s04_ts, p10_sec_obs_base=arch02_sec_obs, p12_eaa_base=eaa_qa_p12,
-            diag='Consumer age tokens (45k*$1.10=$49.5k) + L1/SOC push safety ops to $125.0k/mo (277.8% of $45k rev!) — unverified free minor social entry stays unviable!'
+            diag='Consumer age tokens (45k*$1.10=$49.5k) + 2 24/7 desks ($24.09k) + SOC push safety ops to $145.08k/mo (322.4% of $45k rev!) — unverified free minor social stays unviable'
         ),
         dict(
             sid='SEC-OPS-09',
@@ -168,27 +174,27 @@ def compute_safety_ops_scenarios():
             regime='Adverse Cyber Incident',
             p_anchor='P06 S04 + Acute Breach Response Month',
             mau=250000, paying_orgs=1500, inst_orgs=45, rev_mo=float(p06['S04']['recognized_rev_monthly_usd']),
-            report_rate=0.005, auto_filter=0.78, tickets_hr=16.0, l1_rate_hr=18.0, l1_floor=3000.0,
+            report_rate=0.005, auto_filter=0.78, tickets_hr=16.0, l1_rate_hr=18.0, min_desks=1.0, l1_floor=3000.0,
             appeal_share=0.06, ip_disputes=60, appeals_hr=2.5, l2_rate_hr=44.0, l2_floor=2500.0,
             hash_nlp_mo=2400.0, kyb_new=250, kyb_unit=2.0, age_new=1800, age_unit=1.10,
             sec_eng_fte=2.5, eng_fte_mo=7500.0, pentest_bounty_mo=15000.0, ir_burst=95000.0,
-            legal_retainer=45000.0, eaa_audit_mo=2000.0, escrow_gtv=120000.0, scam_loss_rate=0.015,
-            p06_ts_base=s04_ts, p10_sec_obs_base=3200.0, p12_eaa_base=eaa_qa_p12,
-            diag='Acute IR + CERT-In 6h / GDPR 72h legal counsel + churn spikes monthly safety cost to $187.9k (IBM 2025 avg global breach=$4.44M!)'
+            legal_retainer=45000.0, eaa_audit_mo=2000.0, escrow_gtv=0.0, scam_loss_rate=0.0,
+            p06_ts_base=s04_ts, p10_sec_obs_base=scaled_sec_obs(250000), p12_eaa_base=eaa_qa_p12,
+            diag='Acute IR + CERT-In 6h / GDPR 72h legal counsel + 1 24/7 desk spikes monthly safety cost to $196.27k (IBM 2025 avg global breach=$4.44M!)'
         ),
         dict(
             sid='SEC-OPS-10',
-            name='Adverse Shock 4: Platform-MoR Fraud, Fake Storefront & Scammer Clawback Stress (S09 Parity)',
+            name='Adverse Shock 4: Platform-MoR KYB/Dispute Ops Surge Without Clawback Double-Count (S09 Parity)',
             regime='Adverse MoR Fraud (PS04)',
             p_anchor='P06 S09 + P13 RWI-02/REC-05',
             mau=250000, paying_orgs=1500, inst_orgs=45, rev_mo=float(p06['S09']['recognized_rev_monthly_usd']),
-            report_rate=0.008, auto_filter=0.75, tickets_hr=14.0, l1_rate_hr=18.0, l1_floor=3500.0,
+            report_rate=0.008, auto_filter=0.75, tickets_hr=14.0, l1_rate_hr=18.0, min_desks=1.0, l1_floor=3500.0,
             appeal_share=0.10, ip_disputes=180, appeals_hr=2.0, l2_rate_hr=45.0, l2_floor=4500.0,
             hash_nlp_mo=3200.0, kyb_new=1200, kyb_unit=2.50, age_new=1800, age_unit=1.10,
             sec_eng_fte=3.0, eng_fte_mo=8000.0, pentest_bounty_mo=4000.0, ir_burst=0.0,
-            legal_retainer=18000.0, eaa_audit_mo=2000.0, escrow_gtv=1004756.25, scam_loss_rate=0.035,
-            p06_ts_base=s09_ts, p10_sec_obs_base=3200.0, p12_eaa_base=eaa_qa_p12,
-            diag='Pooling $1.005M buyer escrow (PS04) inflates merchant KYB/fraud ops + 3.5% unrecovered clawbacks to $103.4k/mo (+ $170.7k S09 disputes -> cash collapse)'
+            legal_retainer=18000.0, eaa_audit_mo=2000.0, escrow_gtv=1004756.25, scam_loss_rate=0.012,
+            p06_ts_base=s09_ts, p10_sec_obs_base=scaled_sec_obs(250000), p12_eaa_base=eaa_qa_p12,
+            diag='Pooling $1.005M buyer escrow (PS04) adds KYB vetting + 1.2% incremental dispute ops reserve ($89.93k P14 safety Ops ALONGSIDE P06 S09 $170.71k payment/clawback loss — zero double-count)'
         ),
     ]
 
@@ -196,8 +202,9 @@ def compute_safety_ops_scenarios():
     for s in specs:
         tot_flags = s['mau'] * s['report_rate']
         human_flags = tot_flags * (1.0 - s['auto_filter'])
-        l1_raw = (human_flags / s['tickets_hr']) * s['l1_rate_hr'] if s['tickets_hr'] else 0.0
-        l1_cost = round(max(s['l1_floor'], l1_raw), 2)
+        l1_ticket_raw = (human_flags / s['tickets_hr']) * s['l1_rate_hr'] if s['tickets_hr'] else 0.0
+        l1_desk_min = s['min_desks'] * HRS_PER_24X7_DESK_MO * s['l1_rate_hr']
+        l1_cost = round(max(s['l1_floor'], l1_ticket_raw, l1_desk_min), 2)
 
         appeals_vol = tot_flags * s['appeal_share'] + s['ip_disputes']
         l2_raw = (appeals_vol / s['appeals_hr']) * s['l2_rate_hr'] if s['appeals_hr'] else 0.0
@@ -253,11 +260,11 @@ def compute_safety_ops_scenarios():
 def compute_risk_tolerances():
     items = [
         dict(tid='RTOL-01', domain='CSAM / Child Exploitation Detection & NCMEC Filing',
-             thresh='0 confirmed active CSAM tolerances; urgent containment <15m post-flag; 18 U.S.C. §2258A / CyberTipline filing <=24h',
+             thresh='0 confirmed active CSAM tolerances; <1s sync automated ingestion hash block; human escalation <=24h in pilot (<15m once 24/7 SEC-OPS-04+ desks live) & 18 U.S.C. §2258A filing <=24h',
              owner='Trust & Safety Lead + Legal Counsel', lik=2, imp=5,
              ctrl='PhotoDNA/hash filter on ingestion + automated quarantine + isolated read-only T&S queue + hard <18 plaza barrier',
              resid='Encrypted E2EE DM evasion or synthetic adversarial distortion can bypass hash matching -> requires behavior + human escalation',
-             val='Phase 15 synthetic CSAM-hash-safe marker upload test (`STEST-06`) & UK Ofcom/Legal compliance review pre-pilot',
+             val='Phase 15 synthetic EICAR/safe-hash upload isolation test (`STEST-06`) & UK Ofcom/Legal compliance review pre-pilot',
              stat='PROVISIONAL TARGET — UNVALIDATED'),
         dict(tid='RTOL-02', domain='Minor (<18) Tracking, Behavioral Ads & Spend Gate (DPDP §9 / COPPA)',
              thresh='0 bytes third-party behavioral/ad telemetry; 0 unauthorized real-money minor purchases; fail-closed parental/LTI token check',

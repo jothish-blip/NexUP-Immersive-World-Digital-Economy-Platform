@@ -1,6 +1,10 @@
 # Research navigation
 
-[Phase 14 · Security, Safety & Governance: 20 threat models, 15 social harms, crypto-shredding/DPDP §9/COPPA/Ofcom/DSA/EAA compliance, 12 RBAC/appeal workflows, costed safety Ops (`SEC-OPS-01..10`) & 12 local synthetic `STEST` specs (in review)](14-security-safety-governance/06-synthetic-security-tests-launch-barriers-and-handoffs.md)
+[Phase 16 · Engineering Team & Funding: `20`-domain WBS (`26–43 PM` MVP), India (`1.168x`) vs US BLS (`1.4286x`) payroll scenarios (`RES-01..06`: `$23.6k/mo` India MVP vs `$113.4k/mo` US Seed), staged cash flows + 5 downsides (`DOWN-01..05`), `SISFS`/MeitY/credits/SAFE dilution & Phase 17 gates (in review)](16-engineering-team-funding/05-risks-operational-capacity-and-phase17-handoffs.md)
+
+[Phase 15 · Technology Selection & Experiments: `102` local runs (`C++20 -ffp-contract=off`/Node/Python, SQLite DR WAL, Wasm watchdog, loopback ledger/UDP-TCP, Zipf CDN edge), preserved `X01–X14` history, `15`-category build-vs-buy TCO & conditional `ADR-01..06` w/ undecided hardware/compiler/SFU gates (accepted for progression)](15-technology-selection-experiments/05-conditional-decision-records-reversals-and-handoffs.md)
+
+[Phase 14 · Security, Safety & Governance: `22` threat models (`TM01–22`), `16` social harms (`SH01–16`), crypto-shredding/DPDP §9/COPPA/Ofcom/DSA/EAA compliance, `12` RBAC/appeal workflows, costed `24/7` safety Ops (`SEC-OPS-01..10`) & `14` local synthetic `STEST` specs (accepted for progression)](14-security-safety-governance/06-synthetic-security-tests-launch-barriers-and-handoffs.md)
 
 [Phase 13 · Real-World Integration: Audited `P13-AUD-01..05` · 419-ISIC sector integrations, Stripe/Razorpay/ONDC/LTI contracts, multi-jurisdiction tax/PA rules, `REC-01..06` ledgers & `RWI-01..12` unit economics (accepted for progression)](13-real-world-integration/05-unexecuted-tests-p13-conclusions-and-handoffs.md)
 

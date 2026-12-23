@@ -238,7 +238,7 @@ req_open = {f'A{i:02d}' for i in range(4, 23)}
 p12_19_ok = all(
     any(ln.startswith(f'| {i:02d} |') and 'NOT STARTED' in ln for ln in rm.splitlines())
     and 'NOT STARTED' in next(RESEARCH.glob(f'{i:02d}-*/README.md')).read_text(encoding='utf-8')
-    for i in range(15, 20)
+    for i in range(17, 20)
 )
 gov_ok = (
     any(ln.startswith('| 09 |') and 'ACCEPTED FOR PROGRESSION' in ln for ln in rm.splitlines())
