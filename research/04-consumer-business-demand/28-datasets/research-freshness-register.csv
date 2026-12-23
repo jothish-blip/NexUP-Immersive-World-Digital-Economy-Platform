@@ -1,0 +1,9 @@
+fresh_id,topic_or_metric,last_verified_date,volatility_rating,revalidation_cadence,trigger_events_requiring_immediate_recheck,source_baseline
+FR-01,Smartphone DRAM pricing & sub-$100 Android affordability (India/Global),2026-12-22,High,Quarterly (every 3 months),AI data-center memory squeeze relief or new OEM price floors,IDC Q1 2026 / GSMA 2026
+FR-02,"Competitor closures, M&A & VR/mobile pivots (Meta Horizon, Spatial, ENGAGE XR, PTC)",2026-12-22,High,Quarterly (every 3 months),Vuforia/Teams Immersive April 2027 EOL dates; HoloLens Dec 2027 EOL; ByondXR/Rove status updates,Phase 04.00 Batches A-D
+FR-03,"Creator payout rules & splits (Roblox DevEx 18+, UEFN In-Island V-Bucks, Fab)",2026-12-22,High,Semi-annually,Epic Feb 2027 V-Bucks 100%->50% promo change; Roblox DevEx rate/policy shifts,Batches A/B/C
+FR-04,"India telecom ARPU, data usage, UPI volume & cyber-fraud figures",2026-12-22,Moderate-High,Quarterly / Semi-annually,TRAI quarterly PI PDFs; MoSPI PLFS 2026 digital-platform experimental series; NPCI monthly tables,Batch H TRAI/NPCI/MoSPI
+FR-05,"AI 3D generation tools (Meshy ARR/quality, Cube 3D, World Labs) & AI backlash",2026-12-22,Very High,Quarterly,Rapid topology/LOD improvements OR creator/platform policy bans,Batch C C180/184; Batch E F21
+FR-06,Lightweight XR/AI smart glasses vs bulky VR headset shipments,2026-12-22,High,Semi-annually,Apple/Meta/Samsung/Android XR 2027 hardware launches,IDC / Counterpoint 2026
+FR-07,"Privacy, minor-protection & digital competition regulation (DPDP India, GDPR, TikTok/Discord bans, DOJ Live Nation)",2026-12-22,High,Semi-annually,DPDP Rules enforcement milestones; Live Nation structural antitrust remedy rulings,Batches D/H
+FR-08,"Peer-reviewed human psychology & cognitive load baselines (SDT, CAMIL, cybersickness)",2026-12-22,Low-Moderate,Annually,Major post-2025 HMD-generation clinical/edu meta-analyses,Batch E P1-P20

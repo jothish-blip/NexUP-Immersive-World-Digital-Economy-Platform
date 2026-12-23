@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="694" viewBox="0 0 1120 694" style="background:#0f172a;font-family:Inter,system-ui,-apple-system,sans-serif;">
+  <rect x="0" y="0" width="1120" height="694" fill="#0f172a" rx="10"/>
+  <text x="32" y="38" fill="#f8fafc" font-size="20" font-weight="700">Opportunity Prioritization: Top 10 vs. Bottom 6 Cases &amp; Sensitivity Rank Shifts</text>
+  <text x="32" y="60" fill="#94a3b8" font-size="13">Baseline composite score (1.00-3.00 scale) paired with max rank shift across 5 weighting schemes</text>
+  <text x="32" y="676" fill="#64748b" font-size="11">Source: opportunity-prioritization.csv &amp; prioritization-sensitivity.csv | Analytical ordinal composite.</text>
+  <rect x="910" y="20" width="180" height="24" rx="12" fill="#f59e0b" opacity="0.2"/>
+  <text x="1000" y="36" fill="#f59e0b" font-size="11" font-weight="700" text-anchor="middle">ANALYTICAL SCORE</text>
+  <text x="358" y="115" fill="#e2e8f0" font-size="12" text-anchor="end">#1 DAX096 (AP13, Cat A) Eyewear/watch/jewelry mo</text>
+  <rect x="370" y="101" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="101" width="356.2" height="18" rx="4" fill="#22c55e"/>
+  <text x="734.2" y="114" fill="#f1f5f9" font-size="11.5" font-weight="600">2.85 / 3.0 · max rank shift: 31</text>
+  <text x="358" y="149" fill="#e2e8f0" font-size="12" text-anchor="end">#2 DAX100 (AP03, Cat A) Interactive 3D stadium s</text>
+  <rect x="370" y="135" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="135" width="333.8" height="18" rx="4" fill="#22c55e"/>
+  <text x="711.8" y="148" fill="#f1f5f9" font-size="11.5" font-weight="600">2.67 / 3.0 · max rank shift: 40</text>
+  <text x="358" y="183" fill="#e2e8f0" font-size="12" text-anchor="end">#3 DAX099 (AP09, Cat A) AI-assisted 3D mesh prot</text>
+  <rect x="370" y="169" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="169" width="332.5" height="18" rx="4" fill="#22c55e"/>
+  <text x="710.5" y="182" fill="#f1f5f9" font-size="11.5" font-weight="600">2.66 / 3.0 · max rank shift: 3</text>
+  <text x="358" y="217" fill="#e2e8f0" font-size="12" text-anchor="end">#4 DAX103 (AP14, Cat A) Room-scale furniture cle</text>
+  <rect x="370" y="203" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="203" width="328.7" height="18" rx="4" fill="#22c55e"/>
+  <text x="706.8" y="216" fill="#f1f5f9" font-size="11.5" font-weight="600">2.63 / 3.0 · max rank shift: 16</text>
+  <text x="358" y="251" fill="#e2e8f0" font-size="12" text-anchor="end">#5 DAX007 (AP13, Cat A) Risk to verify · The cho</text>
+  <rect x="370" y="237" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="237" width="327.5" height="18" rx="4" fill="#22c55e"/>
+  <text x="705.5" y="250" fill="#f1f5f9" font-size="11.5" font-weight="600">2.62 / 3.0 · max rank shift: 22</text>
+  <text x="358" y="285" fill="#e2e8f0" font-size="12" text-anchor="end">#6 DAX012 (AP13, Cat A) Risk to verify · A carpe</text>
+  <rect x="370" y="271" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="271" width="327.5" height="18" rx="4" fill="#22c55e"/>
+  <text x="705.5" y="284" fill="#f1f5f9" font-size="11.5" font-weight="600">2.62 / 3.0 · max rank shift: 22</text>
+  <text x="358" y="319" fill="#e2e8f0" font-size="12" text-anchor="end">#7 DAX014 (AP13, Cat A) Risk to verify · A rigid</text>
+  <rect x="370" y="305" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="305" width="327.5" height="18" rx="4" fill="#22c55e"/>
+  <text x="705.5" y="318" fill="#f1f5f9" font-size="11.5" font-weight="600">2.62 / 3.0 · max rank shift: 22</text>
+  <text x="358" y="353" fill="#e2e8f0" font-size="12" text-anchor="end">#8 DAX016 (AP13, Cat A) Risk to verify · Printed</text>
+  <rect x="370" y="339" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="339" width="327.5" height="18" rx="4" fill="#22c55e"/>
+  <text x="705.5" y="352" fill="#f1f5f9" font-size="11.5" font-weight="600">2.62 / 3.0 · max rank shift: 22</text>
+  <text x="358" y="387" fill="#e2e8f0" font-size="12" text-anchor="end">#9 DAX030 (AP13, Cat A) Risk to verify · A cabin</text>
+  <rect x="370" y="373" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="373" width="327.5" height="18" rx="4" fill="#22c55e"/>
+  <text x="705.5" y="386" fill="#f1f5f9" font-size="11.5" font-weight="600">2.62 / 3.0 · max rank shift: 22</text>
+  <text x="358" y="421" fill="#e2e8f0" font-size="12" text-anchor="end">#10 DAX066 (AP13, Cat A) Risk to verify · Adjace</text>
+  <rect x="370" y="407" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="407" width="327.5" height="18" rx="4" fill="#22c55e"/>
+  <text x="705.5" y="420" fill="#f1f5f9" font-size="11.5" font-weight="600">2.62 / 3.0 · max rank shift: 22</text>
+  <text x="358" y="455" fill="#e2e8f0" font-size="12" text-anchor="end">#100 DAX004 (AP05, Cat G) Risk to verify · Visit</text>
+  <rect x="370" y="441" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="441" width="211.2" height="18" rx="4" fill="#64748b"/>
+  <text x="589.2" y="454" fill="#f1f5f9" font-size="11.5" font-weight="600">1.69 / 3.0 · max rank shift: 4</text>
+  <text x="358" y="489" fill="#e2e8f0" font-size="12" text-anchor="end">#101 DAX006 (AP10, Cat G) Risk to verify · Resto</text>
+  <rect x="370" y="475" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="475" width="211.2" height="18" rx="4" fill="#64748b"/>
+  <text x="589.2" y="488" fill="#f1f5f9" font-size="11.5" font-weight="600">1.69 / 3.0 · max rank shift: 4</text>
+  <text x="358" y="523" fill="#e2e8f0" font-size="12" text-anchor="end">#102 DAX088 (AP08, Cat G) Risk to verify · Deleg</text>
+  <rect x="370" y="509" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="509" width="211.2" height="18" rx="4" fill="#64748b"/>
+  <text x="589.2" y="522" fill="#f1f5f9" font-size="11.5" font-weight="600">1.69 / 3.0 · max rank shift: 4</text>
+  <text x="358" y="557" fill="#e2e8f0" font-size="12" text-anchor="end">#103 DAX085 (AP13, Cat E) Risk to verify · Clien</text>
+  <rect x="370" y="543" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="543" width="200.0" height="18" rx="4" fill="#94a3b8"/>
+  <text x="578.0" y="556" fill="#f1f5f9" font-size="11.5" font-weight="600">1.6 / 3.0 · max rank shift: 6</text>
+  <text x="358" y="591" fill="#e2e8f0" font-size="12" text-anchor="end">#104 DAX043 (AP14, Cat D) Risk to verify · House</text>
+  <rect x="370" y="577" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="577" width="191.2" height="18" rx="4" fill="#f97316"/>
+  <text x="569.2" y="590" fill="#f1f5f9" font-size="11.5" font-weight="600">1.53 / 3.0 · max rank shift: 5</text>
+  <text x="358" y="625" fill="#e2e8f0" font-size="12" text-anchor="end">#105 DAX065 (AP14, Cat D) Risk to verify · Displ</text>
+  <rect x="370" y="611" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="611" width="191.2" height="18" rx="4" fill="#f97316"/>
+  <text x="569.2" y="624" fill="#f1f5f9" font-size="11.5" font-weight="600">1.53 / 3.0 · max rank shift: 5</text>
+</svg>

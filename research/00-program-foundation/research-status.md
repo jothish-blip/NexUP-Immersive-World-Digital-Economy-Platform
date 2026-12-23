@@ -8,4 +8,6 @@
 
 **Phase 03 · IN REVIEW** · [Combined findings](../03-competitor-historical-research/34-final-reports/completion.md) · [Execution register](../03-competitor-historical-research/execution.md)
 
-**Phases 04–19 · NOT STARTED.** No customer demand, worker outcomes, property model, software selection, MVP, commercial viability, funding or production performance has been established for this program. Historical material supplies research inputs only. [Founder progress](../../learning/progress-tracker.md) requires personal evidence.
+**Phase 04 · IN REVIEW (Desk complete · Primary pending)** · [Completion report](../04-consumer-business-demand/33-final-reports/phase-04-completion-report.md) · [Execution register](../04-consumer-business-demand/execution-progress.md)
+
+**Direct Phase 04 primary validation and Phases 05–19 · NOT STARTED.** No NexUP-specific customer demand (`D6–D8`), worker outcomes, property model, software selection, MVP, pricing, commercial viability, funding or production performance has been established for this program. External secondary evidence and competitor data supply research inputs only. [Founder progress](../../learning/progress-tracker.md) requires personal evidence.

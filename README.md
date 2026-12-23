@@ -4,7 +4,7 @@
 
 NexUP is the proposed parent company and platform ecosystem for a persistent, realistic and interconnected digital world. People should be able to meet, learn, work, create, run businesses and leave freely while shared environments persist. Research will examine whether these experiences support meaningful real-world outcomes such as paid work, physical delivery and fulfilled services.
 
-**Phase 00.0 approved. Phase 01 approved. Phase 02 corrections and Phase 03 IN REVIEW. Phases 04–19 NOT STARTED.** [Status](research/00-program-foundation/research-status.md) · [Migration report](research/00-program-foundation/phase-00-completion-report.md) · [Research index](research/README.md)
+**Phase 00.0 approved. Phase 01 approved. Phase 02 corrections, Phase 03 and Phase 04 desk research IN REVIEW. Direct primary validation and Phases 05–19 NOT STARTED.** [Status](research/00-program-foundation/research-status.md) · [Migration report](research/00-program-foundation/phase-00-completion-report.md) · [Research index](research/README.md)
 
 [Combined Phase 02 and 03 research report](research/03-competitor-historical-research/34-final-reports/completion.md)
 

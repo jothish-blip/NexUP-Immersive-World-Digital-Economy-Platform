@@ -1,0 +1,106 @@
+case_id,ap_family,industry,specific_application,d01_prob_exist,d02_prob_sev,d03_prob_freq,d04_existing_spend,d05_buyer_id,d06_buyer_auth,d07_wtp_evid,d08_alt_dissat,d09_imm_val,d10_soc_val,d11_pers_val,d12_eco_val,d13_repeat_use,d14_switch_barrier,d15_dev_access,d16_impl_burden,d17_creator_effort,d18_worker_opp,d19_maint_cost,d20_evid_qual,preliminary_category
+DAX001,AP10,IS0112,WF01: Risk to verify · Parcel plans omit elevation differences,3,2,1,2,3,2,2,2,3,2,2,1,1,2,3,2,2,2,2,2,B
+DAX002,AP10,IS0210,WF02: Risk to verify · A canopy proposal crosses property boundaries,3,2,1,2,3,2,2,2,3,2,2,1,1,2,3,2,2,2,2,2,B
+DAX003,AP16,IS0322,WF03: Risk to verify · A collection vehicle cannot turn at the pond,2,2,2,3,3,2,2,1,2,2,2,1,2,3,2,3,2,1,2,2,E
+DAX004,AP05,IS0510,WF05: Risk to verify · Visitors arrive unfamiliar with permitted spaces,2,2,1,U,2,2,U,2,2,1,1,1,1,2,1,2,2,1,2,1,G
+DAX005,AP10,IS0610,WF06: Risk to verify · Residents cannot compare landscape effects,3,2,1,2,3,2,2,2,3,2,2,1,1,2,3,2,2,2,2,2,B
+DAX006,AP10,IS0710,WF07: Risk to verify · Restoration drawings mix survey dates,2,2,1,U,2,2,U,2,2,1,1,1,1,2,1,2,2,1,2,1,G
+DAX007,AP13,IS0810,WF08: Risk to verify · The chosen grain runs across a seam,3,3,3,3,3,3,3,3,3,1,2,2,2,2,3,2,2,2,2,3,A
+DAX008,AP15,IS0910,WF09: Risk to verify · A visitor cannot verify entrance access,3,2,2,3,3,2,1,2,2,1,1,2,2,2,2,2,2,1,2,2,C
+DAX009,AP13,IS1071,WF10: Risk to verify · A centrepiece blocks the place settings,2,1,1,U,2,2,U,1,2,1,1,1,1,2,2,2,2,1,2,1,G
+DAX010,AP17,IS1102,WF11: Risk to verify · Guests cannot locate heritage collection points,2,2,1,2,3,2,2,2,3,2,2,1,1,2,3,2,2,2,2,2,C
+DAX011,AP07,IS1200,WF12: Risk to verify · Product records become hard to retrieve,2,1,3,3,3,2,1,1,1,1,1,1,3,3,3,2,1,1,1,3,E
+DAX012,AP13,IS1393,WF13: Risk to verify · A carpet motif disappears beneath furniture,3,3,3,3,3,3,3,3,3,1,2,2,2,2,3,2,2,2,2,3,A
+DAX013,AP13,IS1410,WF14: Risk to verify · Clients interpret hem length differently,3,2,3,3,3,3,2,2,1,1,1,1,2,2,3,3,3,2,3,2,F
+DAX014,AP13,IS1512,WF15: Risk to verify · A rigid item will not fit the bag,3,3,3,3,3,3,3,3,3,1,2,2,2,2,3,2,2,2,2,3,A
+DAX015,AP01,IS1622,WF16: Risk to verify · Two planned doors collide,3,3,2,3,3,3,3,2,3,2,3,2,2,2,2,2,2,3,2,2,A
+DAX016,AP13,IS1702,WF17: Risk to verify · Printed instructions fold out of sight,3,3,3,3,3,3,3,3,3,1,2,2,2,2,3,2,2,2,2,3,A
+DAX017,AP09,IS1811,WF18: Risk to verify · Curvature distorts a signed flat proof,3,2,3,3,2,2,3,2,3,2,3,3,3,2,2,2,2,3,2,3,C
+DAX018,AP07,IS1920,WF19: Risk to verify · Receipts lose transaction references,2,1,3,3,3,2,1,1,1,1,1,1,3,3,3,2,1,1,1,3,E
+DAX019,AP13,IS2022,WF20: Risk to verify · Lighting changes apparent colour,2,2,2,2,2,2,1,2,2,1,1,1,2,2,3,2,2,1,2,2,C
+DAX020,AP07,IS2100,WF21: Risk to verify · Product codes are misread from imagery,2,1,3,3,3,2,1,1,1,1,1,1,3,3,3,2,1,1,1,3,E
+DAX021,AP02,IS2220,WF22: Risk to verify · A casing fouls the adjoining part,3,3,2,3,3,3,3,2,3,2,3,2,3,3,2,3,3,3,2,3,A
+DAX022,AP01,IS2396,WF23: Risk to verify · A slab joint crosses a cutout,3,3,2,3,3,3,3,2,3,2,3,2,2,2,2,2,2,3,2,2,A
+DAX023,AP02,IS2431,WF24: Risk to verify · The proposed casting differs from the sample,3,3,2,3,3,3,3,2,3,2,3,2,3,3,2,3,3,3,2,3,A
+DAX024,AP02,IS2511,WF25: Risk to verify · A connection overlaps another assembly,3,3,2,3,3,3,3,2,3,2,3,2,3,3,2,3,3,3,2,3,A
+DAX025,AP02,IS2620,WF26: Risk to verify · A connector cannot be reached,3,3,2,3,3,3,3,2,3,2,3,2,3,3,2,3,3,3,2,3,A
+DAX026,AP01,IS2740,WF27: Risk to verify · A fixture obstructs a seated view,3,3,2,3,3,3,3,2,3,2,3,2,2,2,2,2,2,3,2,2,A
+DAX027,AP02,IS2813,WF28: Risk to verify · Maintenance space is inaccessible,3,3,2,3,3,3,3,2,3,2,3,2,3,3,2,3,3,3,2,3,A
+DAX028,AP03,IS2910,WF29: Risk to verify · Boarding dimensions omit mobility aids,3,2,2,3,3,2,2,3,3,1,2,2,2,2,3,2,2,2,2,2,B
+DAX029,AP01,IS3020,WF30: Risk to verify · A carriage aisle narrows at a bend,3,3,2,3,3,3,3,2,3,2,3,2,2,2,2,2,2,3,2,2,A
+DAX030,AP13,IS3100,WF31: Risk to verify · A cabinet cannot clear the stairs,3,3,3,3,3,3,3,3,3,1,2,2,2,2,3,2,2,2,2,3,A
+DAX031,AP06,IS3220,WF32: Risk to verify · A recording conceals the feel of an instrument,2,2,2,3,3,2,1,1,1,1,1,1,2,3,3,2,1,1,1,3,E
+DAX032,AP04,IS3312,WF33: Risk to verify · A technician brings the wrong variant,3,2,3,3,3,2,2,2,2,1,2,2,3,2,3,2,2,2,2,2,B
+DAX033,AP10,IS3510,WF35: Risk to verify · Residents dispute easement boundaries,3,2,1,2,3,2,2,2,3,2,2,1,1,2,3,2,2,2,2,2,B
+DAX034,AP10,IS3600,WF36: Risk to verify · A service map leaves edge addresses ambiguous,3,2,1,2,3,2,2,2,3,2,2,1,1,2,3,2,2,2,2,2,B
+DAX035,AP07,IS3700,WF37: Risk to verify · Residents miss a temporary notice,2,1,3,3,3,2,1,1,1,1,1,1,3,3,3,2,1,1,1,3,E
+DAX036,AP16,IS3811,WF38: Risk to verify · A parked vehicle blocks collection,2,2,2,3,3,2,2,1,2,2,2,1,2,3,2,3,2,1,2,2,E
+DAX037,AP10,IS3900,WF39: Risk to verify · An outdated terrain image misleads reviewers,3,2,1,2,3,2,2,2,3,2,2,1,1,2,3,2,2,2,2,2,B
+DAX038,AP01,IS4100,WF41: Risk to verify · A clearance conflict emerges after approval,3,3,2,3,3,3,3,2,3,2,3,2,2,2,2,2,2,3,2,2,A
+DAX039,AP10,IS4210,WF42: Risk to verify · Pedestrians cannot compare crossing visibility,3,2,1,2,3,2,2,2,3,2,2,1,1,2,3,2,2,2,2,2,B
+DAX040,AP01,IS4322,WF43: Risk to verify · Two trades reserve the same ceiling space,3,3,2,3,3,3,3,2,3,2,3,2,2,2,2,2,2,3,2,2,A
+DAX041,AP04,IS4520,WF45: Risk to verify · A damage report omits the panel side,3,2,3,3,3,2,2,2,2,1,2,2,3,2,3,2,2,2,2,2,B
+DAX042,AP02,IS4653,WF46: Risk to verify · An implement cannot clear a gate,3,3,2,3,3,3,3,2,3,2,3,2,3,3,2,3,3,3,2,3,A
+DAX043,AP14,IS4759,WF47: Risk to verify · Household members disagree on placement,2,1,2,2,2,2,1,1,2,2,1,1,1,3,2,3,2,1,3,2,D
+DAX044,AP03,IS4911,WF49: Risk to verify · A platform change adds steps,3,2,2,3,3,2,2,3,3,1,2,2,2,2,3,2,2,2,2,2,B
+DAX045,AP03,IS5011,WF50: Risk to verify · A passenger cannot verify the boarding route,3,2,2,3,3,2,2,3,3,1,2,2,2,2,3,2,2,2,2,2,B
+DAX046,AP03,IS5110,WF51: Risk to verify · The approach to a reserved seat is too narrow,3,2,2,3,3,2,2,3,3,1,2,2,2,2,3,2,2,2,2,2,B
+DAX047,AP16,IS5210,WF52: Risk to verify · Two shifts claim a staging bay,2,2,2,3,3,2,2,1,2,2,2,1,2,3,2,3,2,1,2,2,E
+DAX048,AP07,IS5320,WF53: Risk to verify · Delivery evidence is split across conversations,2,1,3,3,3,2,1,1,1,1,1,1,3,3,3,2,1,1,1,3,E
+DAX049,AP03,IS5510,WF55: Risk to verify · A booked room differs from advertised access,3,2,2,3,3,2,2,3,3,1,2,2,2,2,3,2,2,2,2,2,B
+DAX050,AP01,IS5621,WF56: Risk to verify · Queues block seating,3,3,2,3,3,3,3,2,3,2,3,2,2,2,2,2,2,3,2,2,A
+DAX051,AP09,IS5811,WF58: Risk to verify · A static drawing obscures internal relationships,3,2,3,3,2,2,3,2,3,2,3,3,3,2,2,2,2,3,2,3,C
+DAX052,AP09,IS5911,WF59: Risk to verify · Actors collide in a planned shot,3,2,3,3,2,2,3,2,3,2,3,3,3,2,2,2,2,3,2,3,C
+DAX053,AP12,IS6020,WF60: Risk to verify · Remote viewers cannot participate,2,2,2,3,3,2,2,2,2,3,1,2,2,2,2,3,3,2,3,2,C
+DAX054,AP04,IS6110,WF61: Risk to verify · A caller misidentifies a device,3,2,3,3,3,2,2,2,2,1,2,2,3,2,3,2,2,2,2,2,B
+DAX055,AP09,IS6201,WF62: Risk to verify · A client signs off on the wrong interaction,3,2,3,3,2,2,3,2,3,2,3,3,3,2,2,2,2,3,2,3,C
+DAX056,AP09,IS6311,WF63: Risk to verify · An exhibit exceeds the visitor device budget,3,2,3,3,2,2,3,2,3,2,3,3,3,2,2,2,2,3,2,3,C
+DAX057,AP07,IS6419,WF64: Risk to verify · A transaction dispute lacks a usable receipt,2,1,3,3,3,2,1,1,1,1,1,1,3,3,3,2,1,1,1,3,E
+DAX058,AP04,IS6512,WF65: Risk to verify · Damage location is ambiguous,3,2,3,3,3,2,2,2,2,1,2,2,3,2,3,2,2,2,2,2,B
+DAX059,AP11,IS6621,WF66: Risk to verify · Evidence accounts conflict,2,2,3,3,3,3,1,1,1,1,1,1,3,3,3,2,1,1,1,3,E
+DAX060,AP03,IS6820,WF68: Risk to verify · A listing omits the approach route,3,2,2,3,3,2,2,3,3,1,2,2,2,2,3,2,2,2,2,2,B
+DAX061,AP07,IS6920,WF69: Risk to verify · A filing lacks an attachment,2,1,3,3,3,2,1,1,1,1,1,1,3,3,3,2,1,1,1,3,E
+DAX062,AP11,IS7020,WF70: Risk to verify · Stakeholders cannot compare reporting structures,2,2,3,3,3,3,1,1,1,1,1,1,3,3,3,2,1,1,1,3,E
+DAX063,AP01,IS7110,WF71: Risk to verify · Seated users cannot see proposed signage,3,3,2,3,3,3,3,2,3,2,3,2,2,2,2,2,2,3,2,2,A
+DAX064,AP17,IS7210,WF72: Risk to verify · An uncertain contour appears exact,2,2,1,2,3,2,2,2,3,2,2,1,1,2,3,2,2,2,2,2,C
+DAX065,AP14,IS7310,WF73: Risk to verify · Display placement biases feedback,2,1,2,2,2,2,1,1,2,2,1,1,1,3,2,3,2,1,3,2,D
+DAX066,AP13,IS7410,WF74: Risk to verify · Adjacent finishes clash,3,3,3,3,3,3,3,3,3,1,2,2,2,2,3,2,2,2,2,3,A
+DAX067,AP06,IS7500,WF75: Risk to verify · Remote advice delays an examination,2,2,2,3,3,2,1,1,1,1,1,1,2,3,3,2,1,1,1,3,E
+DAX068,AP02,IS7730,WF77: Risk to verify · A hired unit cannot enter the site,3,3,2,3,3,3,3,2,3,2,3,2,3,3,2,3,3,3,2,3,A
+DAX069,AP15,IS7810,WF78: Risk to verify · Applicants cannot judge mobility demands,3,2,2,3,3,2,1,2,2,1,1,2,2,2,2,2,2,1,2,2,C
+DAX070,AP03,IS7912,WF79: Risk to verify · A scheduled stop is inaccessible,3,2,2,3,3,2,2,3,3,1,2,2,2,2,3,2,2,2,2,2,B
+DAX071,AP15,IS8010,WF80: Risk to verify · A candidate misunderstands reception duties,3,2,2,3,3,2,1,2,2,1,1,2,2,2,2,2,2,1,2,2,C
+DAX072,AP01,IS8130,WF81: Risk to verify · Seasonal growth blocks a path,3,3,2,3,3,3,3,2,3,2,3,2,2,2,2,2,2,3,2,2,A
+DAX073,AP12,IS8230,WF82: Risk to verify · Stands constrict visitor flow,2,2,2,3,3,2,2,2,2,3,1,2,2,2,2,3,3,2,3,2,C
+DAX074,AP10,IS8411,WF84: Risk to verify · A plan obscures the view from street level,3,2,1,2,3,2,2,2,3,2,2,1,1,2,3,2,2,2,2,2,B
+DAX075,AP05,IS8522,WF85: Risk to verify · A learner misses an assembly conflict,3,3,3,3,3,2,3,2,2,2,2,2,3,2,2,2,2,2,2,3,B
+DAX076,AP05,IS8610,WF86: Risk to verify · Shift details are lost in conversation,3,3,3,3,3,2,3,2,2,2,2,2,3,2,2,2,2,2,2,3,B
+DAX077,AP03,IS8730,WF87: Risk to verify · The common room is inaccessible,3,2,2,3,3,2,2,3,3,1,2,2,2,2,3,2,2,2,2,2,B
+DAX078,AP11,IS8890,WF88: Risk to verify · An applicant cannot attend a referral appointmen,2,2,3,3,3,3,1,1,1,1,1,1,3,3,3,2,1,1,1,3,E
+DAX079,AP12,IS9000,WF90: Risk to verify · Audience choices arrive too late,2,2,2,3,3,2,2,2,2,3,1,2,2,2,2,3,3,2,3,2,C
+DAX080,AP17,IS9102,WF91: Risk to verify · A fragile object cannot be turned,2,2,1,2,3,2,2,2,3,2,2,1,1,2,3,2,2,2,2,2,C
+DAX081,AP07,IS9200,WF92: Risk to verify · An exit request takes too many steps,2,1,3,3,3,2,1,1,1,1,1,1,3,3,3,2,1,1,1,3,E
+DAX082,AP03,IS9311,WF93: Risk to verify · Seat geometry hides a blind spot,3,2,2,3,3,2,2,3,3,1,2,2,2,2,3,2,2,2,2,2,B
+DAX083,AP08,IS9412,WF94: Risk to verify · A mentoring session loses context,2,2,3,2,2,2,2,2,2,3,3,2,3,3,2,2,2,1,3,2,C
+DAX084,AP04,IS9522,WF95: Risk to verify · Equipment dimensions prevent transport,3,2,3,3,3,2,2,2,2,1,2,2,3,2,3,2,2,2,2,2,B
+DAX085,AP13,IS9602,WF96: Risk to verify · Client and stylist mean different cuts,2,1,2,2,2,2,1,1,1,1,1,1,2,3,2,3,2,1,2,2,E
+DAX086,AP07,IS9700,WF97: Risk to verify · An appointment time is disputed,2,1,3,3,3,2,1,1,1,1,1,1,3,3,3,2,1,1,1,3,E
+DAX087,AP08,IS9810,WF98: Risk to verify · A relative cannot attend a demonstration,2,2,3,2,2,2,2,2,2,3,3,2,3,3,2,2,2,1,3,2,C
+DAX088,AP08,IS9900,WF99: Risk to verify · Delegates interpret a shared exhibit differently,1,1,1,U,2,2,U,1,2,2,1,1,1,2,2,2,2,1,2,1,G
+DAX089,AP05,IS8530,WF85: Risk to verify · A student cannot explain moving parts,3,3,3,3,3,2,3,2,2,2,2,2,3,2,2,2,2,2,2,3,B
+DAX090,AP05,IS2813,WF28: Risk to verify · Similar equipment variants are confused,3,3,3,3,3,2,3,2,2,2,2,2,3,2,2,2,2,2,2,3,B
+DAX091,AP05,IS4100,WF41: Risk to verify · A trainee misreads a sign,3,3,3,3,3,2,3,2,2,2,2,2,3,2,2,2,2,2,2,3,B
+DAX092,AP05,IS5110,WF51: Risk to verify · An agent misunderstands a passenger request,3,3,3,3,3,2,3,2,2,2,2,2,3,2,2,2,2,2,2,3,B
+DAX093,AP05,IS7020,WF70: Risk to verify · A vague brief produces scope drift,3,3,3,3,3,2,3,2,2,2,2,2,3,2,2,2,2,2,2,3,B
+DAX094,AP05,IS8220,WF82: Risk to verify · An interrupted call loses escalation details,3,3,3,3,3,2,3,2,2,2,2,2,3,2,2,2,2,2,2,3,B
+DAX095,AP05,IS8542,WF85: Risk to verify · A student misjudges foreshortening,3,3,3,3,3,2,3,2,2,2,2,2,3,2,2,2,2,2,2,3,B
+DAX096,AP13,IS47,Eyewear/watch/jewelry mobile WebAR fit check,3,3,3,3,3,3,3,3,3,1,1,2,2,1,3,1,2,1,1,3,A
+DAX097,AP08,IS62,Virtual multi-monitor workspace for remote travelers,3,2,3,3,3,3,3,2,3,1,2,1,3,2,2,2,1,1,1,2,B
+DAX098,AP05,IS35,Hazardous electrical substation & gas safety VR training,3,3,2,3,3,3,3,3,3,2,3,2,2,2,2,3,2,2,2,3,A
+DAX099,AP09,IS74,AI-assisted 3D mesh prototyping & low-poly web export,3,3,3,3,3,2,3,3,3,1,2,3,3,1,3,2,2,3,2,3,A
+DAX100,AP03,IS93,Interactive 3D stadium seat sightline checkout widget,3,2,2,3,3,3,3,3,3,1,2,2,2,1,3,2,2,1,1,3,A
+DAX101,AP05,IS85,Cadaver-free 3D anatomy & AYUSH clinical rehearsal,3,3,3,3,3,2,3,3,3,2,2,2,3,2,2,2,2,2,2,2,B
+DAX102,AP08,IS94,Private social belonging clubrooms for distant/neurodivergent groups,2,2,3,2,2,2,2,2,2,3,3,2,3,3,2,2,2,1,3,2,C
+DAX103,AP14,IS47,Room-scale furniture clearance & dyad placement AR,3,3,2,3,3,3,3,3,3,2,2,2,2,2,3,2,2,2,2,3,A
+DAX104,AP01,IS68,True-scale residential/commercial pre-lease walkthrough,3,3,1,3,3,3,3,3,3,1,2,2,1,2,3,2,2,2,2,3,A
+DAX105,AP05,IS85,Indic-language <20MB vocational micro-training on budget phones,3,3,3,2,2,2,1,2,2,2,2,2,2,2,1,2,2,2,2,2,F

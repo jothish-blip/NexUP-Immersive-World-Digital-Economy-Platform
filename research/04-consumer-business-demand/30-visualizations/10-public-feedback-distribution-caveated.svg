@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="252" viewBox="0 0 1120 252" style="background:#0f172a;font-family:Inter,system-ui,-apple-system,sans-serif;">
+  <rect x="0" y="0" width="1120" height="252" fill="#0f172a" rx="10"/>
+  <text x="32" y="38" fill="#f8fafc" font-size="20" font-weight="700">Public Customer Feedback Sample Composition (n = 28 Deduplicated Clusters F01-F28)</text>
+  <text x="32" y="60" fill="#94a3b8" font-size="13">WARNING: Self-selected public forums — reflects qualitative failure themes, NOT market prevalence</text>
+  <text x="32" y="234" fill="#64748b" font-size="11">Source: public-feedback-register.csv | All quotes paraphrased; zero usernames/PII collected.</text>
+  <rect x="910" y="20" width="180" height="24" rx="12" fill="#f59e0b" opacity="0.2"/>
+  <text x="1000" y="36" fill="#f59e0b" font-size="11" font-weight="700" text-anchor="middle">QUALITATIVE SAMPLE ONLY</text>
+  <text x="358" y="115" fill="#e2e8f0" font-size="12" text-anchor="end">Negative feedback items (F01-F28)</text>
+  <rect x="370" y="101" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="101" width="327.3" height="18" rx="4" fill="#ef4444"/>
+  <text x="705.3" y="114" fill="#f1f5f9" font-size="11.5" font-weight="600">18 clusters · self-selected vocal complaint skew</text>
+  <text x="358" y="149" fill="#e2e8f0" font-size="12" text-anchor="end">Mixed / Comparative feedback items</text>
+  <rect x="370" y="135" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="135" width="218.2" height="18" rx="4" fill="#eab308"/>
+  <text x="596.2" y="148" fill="#f1f5f9" font-size="11.5" font-weight="600">12 clusters · nuanced trade-offs (F01, F05, F09, F12, </text>
+  <text x="358" y="183" fill="#e2e8f0" font-size="12" text-anchor="end">Positive feedback items (w/ context)</text>
+  <rect x="370" y="169" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="169" width="54.5" height="18" rx="4" fill="#22c55e"/>
+  <text x="432.5" y="182" fill="#f1f5f9" font-size="11.5" font-weight="600">3 clusters · VRChat belonging (F08), WebAR eyewear (F1</text>
+</svg>

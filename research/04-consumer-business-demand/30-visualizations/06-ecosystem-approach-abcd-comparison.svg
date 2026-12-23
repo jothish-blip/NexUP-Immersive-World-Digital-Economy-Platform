@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="286" viewBox="0 0 1120 286" style="background:#0f172a;font-family:Inter,system-ui,-apple-system,sans-serif;">
+  <rect x="0" y="0" width="1120" height="286" fill="#0f172a" rx="10"/>
+  <text x="32" y="38" fill="#f8fafc" font-size="20" font-weight="700">Integrated Ecosystem Evaluation: Approach A vs. B vs. C vs. D Across 20 Criteria</text>
+  <text x="32" y="60" fill="#94a3b8" font-size="13">Number of Section 22 criteria led (or co-led primary) by each architectural route</text>
+  <text x="32" y="268" fill="#64748b" font-size="11">Source: platform-alternative-comparison.csv | Analytical comparison across 20 criteria; test in EXP-05.</text>
+  <rect x="910" y="20" width="180" height="24" rx="12" fill="#f59e0b" opacity="0.2"/>
+  <text x="1000" y="36" fill="#f59e0b" font-size="11" font-weight="700" text-anchor="middle">ANALYTICAL COMPARISON</text>
+  <text x="358" y="115" fill="#e2e8f0" font-size="12" text-anchor="end">Approach A · Independent Conventional Apps</text>
+  <rect x="370" y="101" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="101" width="400.0" height="18" rx="4" fill="#38bdf8"/>
+  <text x="778.0" y="114" fill="#f1f5f9" font-size="11.5" font-weight="600">12 criteria · Wins convenience, setup, access, compute</text>
+  <text x="358" y="149" fill="#e2e8f0" font-size="12" text-anchor="end">Approach C · Connected Modular Immersive (Shared</text>
+  <rect x="370" y="135" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="135" width="166.7" height="18" rx="4" fill="#22c55e"/>
+  <text x="544.7" y="148" fill="#f1f5f9" font-size="11.5" font-weight="600">5 criteria · Wins comms, continuity, ROI, control, N=1</text>
+  <text x="358" y="183" fill="#e2e8f0" font-size="12" text-anchor="end">Approach B · Standalone Immersive Widget</text>
+  <rect x="370" y="169" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="169" width="33.3" height="18" rx="4" fill="#eab308"/>
+  <text x="411.3" y="182" fill="#f1f5f9" font-size="11.5" font-weight="600">1 criteria · Tied/strong on privacy &amp; instant task fit</text>
+  <text x="358" y="217" fill="#e2e8f0" font-size="12" text-anchor="end">Approach D · Single Persistent Shared World</text>
+  <rect x="370" y="203" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="203" width="66.7" height="18" rx="4" fill="#f43f5e"/>
+  <text x="444.7" y="216" fill="#f1f5f9" font-size="11.5" font-weight="600">2 criteria · Leads ONLY conditionally on social/person</text>
+</svg>

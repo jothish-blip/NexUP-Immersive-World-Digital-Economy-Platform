@@ -1,0 +1,23 @@
+entity_id,entity_type,entity_name,problem_evidence_level,solution_evidence_level,payment_evidence_level,retention_evidence_level,nexup_specific_evidence_level,evidence_justification_and_limits
+AP01,Application Family,Layout sign-off (Architecture/Real Estate),D4,D5,D5,D4,D0,Birmingham GBP 2M BIM; Matterport $1.6B acq; Coban g>1.0; Zillow exit flags dependency; D0 NexUP
+AP02,Application Family,Equipment review (Engineering/Industrial),D4,D5,D5,D5,D0,"BMW Virtual Factory, Siemens/Omniverse, PTC CAD/PLM; Vuforia sale shows AR limits; D0 NexUP"
+AP03,Application Family,Accessible preview & seat sightlines,D4,D5,D5,D4,D0,3DDV Secutix/FC Barcelona; Matterport hotels; accessibility scan upkeep unverified; D0 NexUP
+AP04,Application Family,Support triage (Parts/Repair),D4,D4,D4,D4,D0,BLS $21.53/hr contact center; D365 Remote Assist EOL Dec 2026 favors lightweight photo/video; D0 NexUP
+AP05,Application Family,Assessed rehearsal (Edu & Hazardous Safety),D4,D5,D5,D4,D0,"Ofgem £600k, Swansea £750k, Labster $5k+, Immersive Labz; Makransky 2019 load caveat; D0 NexUP"
+AP06,Application Family,Physical performance (Clinical/Tactile),D3,D2,D4,D4,D0,FAIR Health 4.7-5.2% telehealth plateau & Optum exit prove physical touch stays primary; D0 NexUP
+AP07,Application Family,Record completion (Admin/Forms),D2,D1,D4,D4,D0,Standard web portals + WCAG 2.2 strictly beat 3D avatar counters; zero D5 proof; D0 NexUP
+AP08,Application Family,Community gathering & persistent rooms,D4,D5,D5,D4,D0,"VRChat 79.6k peak, SL $650M, Cluster 35M vs Rec Room/Workrooms/Altspace closures; D0 NexUP"
+AP09,Application Family,Interactive publishing & AI/3D creation,D4,D5,D5,D4,D0,"Roblox $1.5B DevEx, UEFN $352M, Meshy >$100M ARR, Fab 88/12 vs severe Pareto skew; D0 NexUP"
+AP10,Application Family,Civic alternatives & planning,D4,D4,D4,D3,D0,Municipal planning/GIS spend exists; mandatory WCAG 2.2 written fallbacks; episodic use; D0 NexUP
+AP11,Application Family,Private consultation (Legal/Tax/Medical),D3,D2,D4,D4,D0,Zoom/Calendly/LinkedIn spend massive; avatars & 3D rejected in sensitive B2B consults; D0 NexUP
+AP12,Application Family,Live performance & shared events,D4,D5,D5,D3,D0,"Ticketmaster $3.1B, Cluster 35M, Fortnite concerts vs Wave VR retreat; high fixed burn; D0 NexUP"
+AP13,Application Family,Custom fit & scale preview (Furniture/Eyewear/Maker),D4,D5,D5,D4,D0,"NRF 19.3% returns, VTO -27% returns, IKEA Kreativ, Shopify 3D vs cloth/shade limits; D0 NexUP"
+AP14,Application Family,Group choice & social shopping,D3,D3,D3,D2,D0,Walmart Land shut down; 85% YouGov brand rejection; Roblox-Shopify margin unverified; D0 NexUP
+AP15,Application Family,Job preview & talent matching,D4,D3,D4,D3,D0,"Upwork $4.03B, LinkedIn $19.8B vs -81% metaverse jobs; 3D preview vs 3-min video untested; D0 NexUP"
+AP16,Application Family,Handoff planning (Logistics/Warehouse),D4,D4,D4,D3,D0,BMW/Siemens planning twins active; live warehouse shift ops strictly stay in 2D WMS; D0 NexUP
+AP17,Application Family,Exhibit interpretation (Museums/Heritage),D3,D4,D4,D2,D0,Cultural digitization grants exist; post-grant hosting churn & low repeat visits; D0 NexUP
+SYS-WORLD,Internal System,NexWorld (Persistent Shared World),D4,D4,D4,D3,D0,Roblox/SL/VRChat prove gaming/niche social demand; generic mall/office worlds closed; D0 NexUP
+SYS-ENGINE,Internal System,NexEngine (Creation & Publishing Tools),D4,D5,D5,D4,D0,Unity/Unreal/Roblox/Meshy prove huge tool demand; Pareto creator pay & fee trust limits; D0 NexUP
+SYS-HOUSING,Internal System,NexHousing (Virtual Property Admin),D3,D5,D5,D4,D0,SL regions ($4-$199) & Realms ($3.99-$29.99) prove utility rent; crypto land crashed -89%/-95%; D0 NexUP
+SYS-NODES,Internal System,NexNodes (Identity/Payments/Sync/Integrations),D4,D5,D5,D5,D0,Upwork/Escrow/Stripe/UPI/3DDV API prove strong transaction/escrow spine independent of 3D; D0 NexUP
+ECO-FULL,Integrated Vision,Approach D (All-in-One Persistent World vs C/A),D3,D2,D2,D2,D0,No single all-domain consumer+B2B persistent world proven profitable at scale; Approach C favored; D0 NexUP

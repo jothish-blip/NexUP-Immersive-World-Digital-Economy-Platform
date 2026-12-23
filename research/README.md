@@ -1,5 +1,7 @@
 # Research navigation
 
+[Phase 04 · Global consumer and business demand (IN REVIEW — desk complete, primary pending)](04-consumer-business-demand/README.md)
+
 [Phase 03 · Competitors, history and ecosystems](03-competitor-historical-research/README.md)
 
 [Phase 02 · Global industry and application discovery](02-global-industry-application-discovery/README.md)

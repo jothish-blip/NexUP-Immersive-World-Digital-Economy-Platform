@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="422" viewBox="0 0 1120 422" style="background:#0f172a;font-family:Inter,system-ui,-apple-system,sans-serif;">
+  <rect x="0" y="0" width="1120" height="422" fill="#0f172a" rx="10"/>
+  <text x="32" y="38" fill="#f8fafc" font-size="20" font-weight="700">Phase 04 External Source Verification Breakdown (n = 655 Unique URLs, 505 Groups)</text>
+  <text x="32" y="60" fill="#94a3b8" font-size="13">560 non-vendor URLs across 428 independent source groups; 95 vendor URLs bias-flagged</text>
+  <text x="32" y="404" fill="#64748b" font-size="11">Source: source-evidence-register.csv | Plus 213 Phase 03 URLs preserved via reconciliation.</text>
+  <rect x="910" y="20" width="180" height="24" rx="12" fill="#22c55e" opacity="0.2"/>
+  <text x="1000" y="36" fill="#22c55e" font-size="11" font-weight="700" text-anchor="middle">PROVENANCE AUDIT</text>
+  <text x="358" y="115" fill="#e2e8f0" font-size="12" text-anchor="end">Independent external publication</text>
+  <rect x="370" y="101" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="101" width="369.2" height="18" rx="4" fill="#22c55e"/>
+  <text x="747.2" y="114" fill="#f1f5f9" font-size="11.5" font-weight="600">443 URLs · 67.6%</text>
+  <text x="358" y="149" fill="#e2e8f0" font-size="12" text-anchor="end">First party / vendor</text>
+  <rect x="370" y="135" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="135" width="79.2" height="18" rx="4" fill="#f97316"/>
+  <text x="457.2" y="148" fill="#f1f5f9" font-size="11.5" font-weight="600">95 URLs · 14.5%</text>
+  <text x="358" y="183" fill="#e2e8f0" font-size="12" text-anchor="end">Official government / regulator</text>
+  <rect x="370" y="169" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="169" width="35.0" height="18" rx="4" fill="#22c55e"/>
+  <text x="413.0" y="182" fill="#f1f5f9" font-size="11.5" font-weight="600">42 URLs · 6.4%</text>
+  <text x="358" y="217" fill="#e2e8f0" font-size="12" text-anchor="end">Independent academic</text>
+  <rect x="370" y="203" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="203" width="29.2" height="18" rx="4" fill="#22c55e"/>
+  <text x="407.2" y="216" fill="#f1f5f9" font-size="11.5" font-weight="600">35 URLs · 5.3%</text>
+  <text x="358" y="251" fill="#e2e8f0" font-size="12" text-anchor="end">Multilateral / standards body</text>
+  <rect x="370" y="237" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="237" width="18.3" height="18" rx="4" fill="#22c55e"/>
+  <text x="396.3" y="250" fill="#f1f5f9" font-size="11.5" font-weight="600">22 URLs · 3.4%</text>
+  <text x="358" y="285" fill="#e2e8f0" font-size="12" text-anchor="end">Industry association / body</text>
+  <rect x="370" y="271" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="271" width="7.5" height="18" rx="4" fill="#22c55e"/>
+  <text x="385.5" y="284" fill="#f1f5f9" font-size="11.5" font-weight="600">9 URLs · 1.4%</text>
+  <text x="358" y="319" fill="#e2e8f0" font-size="12" text-anchor="end">Commercial analyst / analytics</text>
+  <rect x="370" y="305" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="305" width="5.0" height="18" rx="4" fill="#22c55e"/>
+  <text x="383.0" y="318" fill="#f1f5f9" font-size="11.5" font-weight="600">6 URLs · 0.9%</text>
+  <text x="358" y="353" fill="#e2e8f0" font-size="12" text-anchor="end">First party (audited filing)</text>
+  <rect x="370" y="339" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="339" width="2.5" height="18" rx="4" fill="#22c55e"/>
+  <text x="380.5" y="352" fill="#f1f5f9" font-size="11.5" font-weight="600">3 URLs · 0.5%</text>
+</svg>

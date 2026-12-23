@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="728" viewBox="0 0 1120 728" style="background:#0f172a;font-family:Inter,system-ui,-apple-system,sans-serif;">
+  <rect x="0" y="0" width="1120" height="728" fill="#0f172a" rx="10"/>
+  <text x="32" y="38" fill="#f8fafc" font-size="20" font-weight="700">Global 17 Sub-Regions Reconciled From 217 Economies (2023 Median Internet % &amp; GDP PPP)</text>
+  <text x="32" y="60" fill="#94a3b8" font-size="13">Stratified reconciliation of Phase 02 World Bank data; internet access != NexUP willingness to pay</text>
+  <text x="32" y="710" fill="#64748b" font-size="11">Source: geographic-demand-register.csv (World Bank 217-economy series) | GSMA usage gap ~3.1B globally.</text>
+  <rect x="910" y="20" width="180" height="24" rx="12" fill="#22c55e" opacity="0.2"/>
+  <text x="1000" y="36" fill="#22c55e" font-size="11" font-weight="700" text-anchor="middle">MEASURED WORLD BANK</text>
+  <text x="358" y="115" fill="#e2e8f0" font-size="12" text-anchor="end">Western Europe</text>
+  <rect x="370" y="101" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="101" width="380.4" height="18" rx="4" fill="#22c55e"/>
+  <text x="758.4" y="114" fill="#f1f5f9" font-size="11.5" font-weight="600">97.0% · 9/9 econ | med GDP PPP $74583</text>
+  <text x="358" y="149" fill="#e2e8f0" font-size="12" text-anchor="end">Northern Europe</text>
+  <rect x="370" y="135" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="135" width="374.9" height="18" rx="4" fill="#22c55e"/>
+  <text x="752.9" y="148" fill="#f1f5f9" font-size="11.5" font-weight="600">95.6% · 10/13 econ | med GDP PPP $68458</text>
+  <text x="358" y="183" fill="#e2e8f0" font-size="12" text-anchor="end">Australia and New Zealand</text>
+  <rect x="370" y="169" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="169" width="371.4" height="18" rx="4" fill="#22c55e"/>
+  <text x="749.4" y="182" fill="#f1f5f9" font-size="11.5" font-weight="600">94.7% · 2/2 econ | med GDP PPP $63699</text>
+  <text x="358" y="217" fill="#e2e8f0" font-size="12" text-anchor="end">North America</text>
+  <rect x="370" y="203" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="203" width="367.8" height="18" rx="4" fill="#22c55e"/>
+  <text x="745.8" y="216" fill="#f1f5f9" font-size="11.5" font-weight="600">93.8% · 2/4 econ | med GDP PPP $80746</text>
+  <text x="358" y="251" fill="#e2e8f0" font-size="12" text-anchor="end">Central Asia</text>
+  <rect x="370" y="237" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="237" width="352.9" height="18" rx="4" fill="#22c55e"/>
+  <text x="730.9" y="250" fill="#f1f5f9" font-size="11.5" font-weight="600">90.0% · 4/5 econ | med GDP PPP $13385</text>
+  <text x="358" y="285" fill="#e2e8f0" font-size="12" text-anchor="end">Middle East</text>
+  <rect x="370" y="271" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="271" width="349.0" height="18" rx="4" fill="#22c55e"/>
+  <text x="727.0" y="284" fill="#f1f5f9" font-size="11.5" font-weight="600">89.0% · 15/17 econ | med GDP PPP $41980</text>
+  <text x="358" y="319" fill="#e2e8f0" font-size="12" text-anchor="end">Southern Europe</text>
+  <rect x="370" y="305" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="305" width="347.1" height="18" rx="4" fill="#22c55e"/>
+  <text x="725.1" y="318" fill="#f1f5f9" font-size="11.5" font-weight="600">88.5% · 15/16 econ | med GDP PPP $48154</text>
+  <text x="358" y="353" fill="#e2e8f0" font-size="12" text-anchor="end">East Asia</text>
+  <rect x="370" y="339" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="339" width="342.7" height="18" rx="4" fill="#22c55e"/>
+  <text x="720.7" y="352" fill="#f1f5f9" font-size="11.5" font-weight="600">87.4% · 6/7 econ | med GDP PPP $55065</text>
+  <text x="358" y="387" fill="#e2e8f0" font-size="12" text-anchor="end">Eastern Europe</text>
+  <rect x="370" y="373" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="373" width="338.0" height="18" rx="4" fill="#22c55e"/>
+  <text x="716.0" y="386" fill="#f1f5f9" font-size="11.5" font-weight="600">86.2% · 12/13 econ | med GDP PPP $39066</text>
+  <text x="358" y="421" fill="#e2e8f0" font-size="12" text-anchor="end">South America</text>
+  <rect x="370" y="407" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="407" width="311.4" height="18" rx="4" fill="#38bdf8"/>
+  <text x="689.4" y="420" fill="#f1f5f9" font-size="11.5" font-weight="600">79.4% · 12/12 econ | med GDP PPP $21193</text>
+  <text x="358" y="455" fill="#e2e8f0" font-size="12" text-anchor="end">North Africa</text>
+  <rect x="370" y="441" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="441" width="310.6" height="18" rx="4" fill="#38bdf8"/>
+  <text x="688.6" y="454" fill="#f1f5f9" font-size="11.5" font-weight="600">79.2% · 4/5 econ | med GDP PPP $14052</text>
+  <text x="358" y="489" fill="#e2e8f0" font-size="12" text-anchor="end">Southeast Asia</text>
+  <rect x="370" y="475" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="475" width="306.3" height="18" rx="4" fill="#38bdf8"/>
+  <text x="684.3" y="488" fill="#f1f5f9" font-size="11.5" font-weight="600">78.1% · 9/11 econ | med GDP PPP $15034</text>
+  <text x="358" y="523" fill="#e2e8f0" font-size="12" text-anchor="end">Caribbean</text>
+  <rect x="370" y="509" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="509" width="296.1" height="18" rx="4" fill="#38bdf8"/>
+  <text x="674.1" y="522" fill="#f1f5f9" font-size="11.5" font-weight="600">75.5% · 13/22 econ | med GDP PPP $31313</text>
+  <text x="358" y="557" fill="#e2e8f0" font-size="12" text-anchor="end">Central America</text>
+  <rect x="370" y="543" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="543" width="257.3" height="18" rx="4" fill="#38bdf8"/>
+  <text x="635.3" y="556" fill="#f1f5f9" font-size="11.5" font-weight="600">65.6% · 8/8 econ | med GDP PPP $13725</text>
+  <text x="358" y="591" fill="#e2e8f0" font-size="12" text-anchor="end">Pacific island economies</text>
+  <rect x="370" y="577" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="577" width="251.4" height="18" rx="4" fill="#f97316"/>
+  <text x="629.4" y="590" fill="#f1f5f9" font-size="11.5" font-weight="600">64.1% · 9/17 econ | med GDP PPP $6711</text>
+  <text x="358" y="625" fill="#e2e8f0" font-size="12" text-anchor="end">South Asia</text>
+  <rect x="370" y="611" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="611" width="200.8" height="18" rx="4" fill="#f97316"/>
+  <text x="578.8" y="624" fill="#f1f5f9" font-size="11.5" font-weight="600">51.2% · 7/8 econ | med GDP PPP $9521</text>
+  <text x="358" y="659" fill="#e2e8f0" font-size="12" text-anchor="end">Sub-Saharan Africa</text>
+  <rect x="370" y="645" width="400" height="18" rx="4" fill="#1e293b"/>
+  <rect x="370" y="645" width="141.2" height="18" rx="4" fill="#f97316"/>
+  <text x="519.2" y="658" fill="#f1f5f9" font-size="11.5" font-weight="600">36.0% · 43/48 econ | med GDP PPP $4051</text>
+</svg>
