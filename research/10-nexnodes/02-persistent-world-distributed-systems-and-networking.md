@@ -1,0 +1,36 @@
+# 02 · Persistent World Compute, Distributed Systems, and Multiplayer Networking
+
+**Phase 10 · 23 December 2026 · Hibernated Persistence (`O02`), Consensus vs Eventual Consistency (`DCF01–14`) & Transport/Interest Netcode (`TR01–08`).** Resolves how millions of persistent properties remain continuously reachable without running millions of servers, classifies which operations require strict transactional consensus vs eventual sync, and designs multiplayer transport and interest-management mechanics across crowded concerts (`O03`), mobile 4G networks, and WebRTC voice rooms.
+
+[Distributed Consistency & Failures CSV](data/distributed_consistency_and_failures.csv) · [Networking & Transport CSV](data/networking_and_transport.csv) · [Scale Workloads CSV](data/scale_workloads.csv)
+
+---
+
+## 1. Persistent Worlds Without Dedicated Servers Per Property (`Section 4` & `O02`)
+
+Reconciling Phase 07 (`PL01–10`) and Phase 09 (`HS01 vs HS02`) confirms NexWorld achieves perceived permanence through **three decoupled mechanics rather than `24/7` warm per-room processes**:
+1. **Cold State Storage + Checkpoints (`Active -> Dormant -> Cold Archive`):** When occupant count drops to zero, the shared simulation host flushes any pending `Layer 3/5` delta diff to durable object storage (`R2/S3` class) + SQL revision log (`SVC06`) and frees RAM completely. Millions of idle personal homes or off-semester labs consume **`~0` CPU/RAM** between visits.
+2. **Multi-Tenant Shared Simulation Workers (`1 Node Hosts Hundreds of Light Rooms`):** Rather than spinning up one heavy VM (`Minecraft Realms CMP-NN03`) or dedicated OS container (`$11.50/mo` anti-pattern `ARCH-01`) per property, a single lightweight worker pool runs **300+ lightly active rooms concurrently** (`EXP_B01`) by isolating state objects cleanly inside multiplexed event loops or partitioned workers.
+3. **Single-Flight Cold Activation & Background Business Decoupling (`DCF09`, `O02`):** When visitors click a merchant URL or book a concert (`50` people hitting one dormant store at once), a single-flight activation mutex coalesces duplicate loads into **1 snapshot fetch**, aiming at a **`<2,000 ms` provisional hydration target (`SLO-03`, unvalidated until `EXP_B02`)**. Scheduled auctions, reservations (`TN05`), and physical shipping updates run via central background job queues (`SVC14`) — **never requiring an empty 3D scene to burn CPU ticks just to track calendar dates!**
+
+---
+
+## 2. Distributed Systems, Consistency Tiers & Failure Containment (`Section 5` · `DCF01–14`)
+
+Using distributed consensus (`Raft/Paxos` `NN06/15`) everywhere would crush interactive frame rates (`30–80ms` WAN quorum RTT); using naive eventual consistency on everything causes double-spent leases and duplicate charges (`Jepsen NN27` hazard). NexNodes strictly partitions consistency by operation criticality:
+
+| Consistency Class | Assigned NexUP Operations | Concurrency & Recovery Mechanism | Behavior Under Network Partition / Crash |
+|---|---|---|---|
+| **Strict Serializable ACID (`Zero Tolerance`)** | Virtual property lease buys/transfers (`J32`), calendar room reservations (`TN05`), sublease expiry boundaries (`J07`), & double-entry economic ledger (`SVC13`) | Serializable SQL / Distributed Quorum (`CockroachDB/Postgres`) + monotonically increasing **`fencing_token`** (`NEVER wall-clock NTP!`) + `idempotency_key` (`DCF01/02/04`) | **Fail-Closed (`HTTP 503 Retry Safely`):** Minority or partitioned node rejects conflicting writes cleanly rather than creating dual owners (`O84, EXP_B08`) |
+| **Causal Push + Fail-Closed Edge Verification** | Employee SSO offboarding (`INT10` `O119`), forwarded invite revokes (`O55`), global safety blocks (`INT06`), & creator DMCA strikes (`DSP06`) | Increasing `revocation_epoch` pushed asynchronously to all active workers & SFUs (`<5s` provisional target `SLO-04`) + verified on every sensitive mutation | Edge node rejects mutations cleanly on auth mismatch (`DCF03`); crash recovery **must replay post-backup `revocation_log` BEFORE opening traffic (`DCF14`, `O87`)** |
+| **Optimistic Concurrency Control (`OCC`)** | Multi-admin Layer 3 interior edits (`EXP_H06`), interactive lab bench steps, & catalog metadata edits | Expected revision check (`rev N -> N+1`); serialized server intent commit (`DCF05`) | Losing offline edit on cellular handoff triggers deterministic visual delta rebase (`<=3s` target `flows.md 13`) without silent overwrite |
+| **Eventual / Pure Ephemeral (`Drop-Tolerant`)** | 20 Hz avatar movement poses (`SVC08`), spatial reactions, public search directories (`1–5s` lag), & observability metrics | In-memory server room actor (`SVC07`), unordered UDP/WebRTC DataChannel frames, CDC indexing | Dropped movement frames interpolate client-side (`no DB touch!`); search outages fail cleanly to direct merchant portal URLs (`SVC15`) |
+
+---
+
+## 3. Multiplayer Networking, Spatial Interest & Crowded Events (`Section 6` · `TR01–08`)
+
+1. **Dual-Plane Transport Selection (`Web Universal + Strategic QUIC`):** Reliable actions (login, checkout, chat, room layout commits) run on encrypted **WebSocket (`TR01`)** with `zstd` delta compression (`Discord -40% traffic pattern NN28`). Continuous 20 Hz avatar transforms prefer **WebRTC Unreliable DataChannels (`TR02`)** (eliminating TCP Head-of-Line freezing on bumpy mobile cellular links), upgrading long-term toward **WebTransport over QUIC (`RFC 9000` `TR04`)** whose native 0/1-RTT resumption and WiFi-to-4G connection migration eliminate tunnel drop reloads (`DCF12`) while preserving WebSocket fallback for strict corporate proxies.
+2. **Spatial Interest Management Over Global `N^2` Broadcast (`NN29`):** Without spatial pruning, `100` active visitors in a shopping mall require `10,000` updates per tick (`10^4` quadratic cliff). Using **Replication Graph-style spatial grids + frequency tiers (`TR07`)**, NexNodes computes full simulation state server-side (`20 Hz` avatars vs `2 Hz` static props) while sending each client updates strictly for the nearest `~25–40` visible/audible actors — keeping average per-user sync delta near `~18–30 MB/hr`.
+3. **Resolving Crowds Without `EVE TiDi` Slow-Motion (`O03`, `CS-NN04/06/08`):** While `EVE Online`'s Time Dilation (`NN30`) slows physics down to `10%` speed to let `5,000` warships fight on one node, slow-motion voice and distorted shopping UX ruin commerce and classrooms. Instead, NexNodes uses `VRChat`/`Roblox`-proven **capped interactive room shards (`~80` users provisional `W04/O03`)** paired with read-only **Overflow Spectator Shards (`TR08`)**: `10,000` concert attendees (`J24`) sit inside parallel `80`-person friend clusters receiving one shared live stage/audio feed (`<1.5s` broadcast margin).
+4. **Tiered Spatial Voice Topology (`Section 9 & 18 Cost Protection`):** Managed cloud WebRTC SFUs (`TR03`, `NN13/14`) ensure clients upload only `1` audio stream regardless of audience size, yet unconstrained cloud SFUs cost `~$0.025–$0.048/voice-hr` (`$0.0008/min` or `$0.05/GB` edge SFU). Therefore, free 2–4 user private homes (`HS01`) prefer direct peer-to-peer WebRTC/text chat cleanly before invoking managed SFUs for multi-user malls, classrooms, and stages (`EXP_B14`).

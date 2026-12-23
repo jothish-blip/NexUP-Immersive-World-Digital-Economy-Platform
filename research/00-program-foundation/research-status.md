@@ -18,6 +18,8 @@
 
 **Phase 08 · ACCEPTED FOR PROGRESSION (Corrected NexEngine architecture · Authoring/sandbox/WTP tests pending)** · [NexEngine](../08-nexengine/07-consolidated-findings-and-completion-report.md)
 
-**Phase 09 · IN REVIEW (NexHousing virtual property, occupancy, rights & dispute research complete · Legal & live occupancy trials pending)** · [NexHousing completion report](../09-nexhousing/07-consolidated-findings-and-completion-report.md) · [Occupancy scenarios](../09-nexhousing/05-property-economics-commercial-feasibility-and-competitors.md)
+**Phase 09 · ACCEPTED FOR PROGRESSION (Corrected NexHousing architecture & reconciled occupancy economics · Legal & live occupancy trials pending)** · [NexHousing completion report](../09-nexhousing/07-consolidated-findings-and-completion-report.md) · [Occupancy scenarios](../09-nexhousing/05-property-economics-commercial-feasibility-and-competitors.md)
 
-**Direct Phase 04 primary validation pending. Phases 10–19 · NOT STARTED.** No NexUP-specific customer demand (`D6–D8`), worker outcomes, property model, software selection, MVP, pricing, commercial viability, funding or production performance has been established for this program. External secondary evidence and competitor data supply research inputs only. [Founder progress](../../learning/progress-tracker.md) requires personal evidence.
+**Phase 10 · IN REVIEW (NexNodes internal backend, persistence, networking, workload & cost research complete · Load/chaos/cache benchmarks pending in Phase 15)** · [NexNodes completion report](../10-nexnodes/07-consolidated-findings-and-completion-report.md) · [Workload economics](../10-nexnodes/05-workload-based-infrastructure-economics-and-cost-optimization.md)
+
+**Direct Phase 04 primary validation pending. Phases 11–19 · NOT STARTED.** No NexUP-specific customer demand (`D6–D8`), worker outcomes, property model, software selection, MVP, pricing, commercial viability, funding or production performance has been established for this program. External secondary evidence and competitor data supply research inputs only. [Founder progress](../../learning/progress-tracker.md) requires personal evidence.

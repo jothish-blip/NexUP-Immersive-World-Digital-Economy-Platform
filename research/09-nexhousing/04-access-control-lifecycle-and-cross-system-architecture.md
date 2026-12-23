@@ -18,7 +18,7 @@ stateDiagram-v2
   Creation_Assembly --> Customization: Place L3 Slots, Furnishings (L4) & Set ACLs (<30m target)
   Customization --> Active_Occupancy: Public/Private Open · Wake On Visitor Demand
   Active_Occupancy --> Hibernated_Dormant: Zero Visitors -> Flush Dirty Delta ($0 idle compute)
-  Hibernated_Dormant --> Active_Occupancy: First Authorized Visitor Wakes State (<target O02)
+  Hibernated_Dormant --> Active_Occupancy: First Authorized Visitor Wakes State (provisional O02 target)
   Active_Occupancy --> Modification_Upgrade: Staff Tweak / Non-Breaking L1 Template Opt-In
   Modification_Upgrade --> Active_Occupancy: Version Check Pass / 1-Click Rollback Ready
   Active_Occupancy --> Renewal_or_Transfer: Billing Auto-Notice / Controlled KYC Novation (J32)
@@ -35,7 +35,7 @@ stateDiagram-v2
 ## 2. Eleven-Role Permissions & Governance Summary (`access_control_matrix.csv`)
 
 1. **Strict Separation of Commercial Tenant Data from Operator Control (`AC01`, `AC02`):** A mall operator (`AC01`) controls common corridors and booth allocations, yet holds **zero access to tenant POS logs, private back-office rooms, or tenant `Layer 4` stock (`O59`)**. Even if an operator violates platform policy (`DSP10`), innocent sub-tenants keep clean access to their stores and export files during migration.
-2. **Synchronous Offboarding & Time-Boxed Contractors (`AC04`, `AC05`, `AC08`, `INT10`):** When an employer revokes an employee badge (`O119`) or a university term ends (`AC08/09`), NexNodes emits an atomic revocation invalidating spatial entrance, edit scopes, and active WebRTC voice streams (`O108`, tested in `EXP_H08`). Temporary interior/event contractors (`AC05`) operate under expiring project staging tokens preventing stale backdoor edits (`O87`).
+2. **Synchronous Offboarding & Time-Boxed Contractors (`AC04`, `AC05`, `AC08`, `INT10`):** When an employer revokes an employee badge (`O119`) or a university term ends (`AC08/09`), NexNodes emits an atomic revocation invalidating spatial entrance, edit scopes, and active WebRTC voice streams (`O108`, with latency treated as a **provisional target** pending `EXP_H08` benchmark validation). Temporary interior/event contractors (`AC05`) operate under expiring project staging tokens preventing stale backdoor edits (`O87`).
 3. **Creator Boundary Enforcement (`AC10`):** Selling a virtual architectural template grants **zero uninvited entry into a buyer's live private home or store**.
 4. **Privacy-Preserving Guest Presence & Minor Safeguards (`AC06`, `AC08`, `O55`, `O56`, `O118`):** Non-forwardable invite links block uninvited link-sharing (`J03`, `O55`); guests exit cleanly unseen (`O26`, `O29`); hosts see live presence inside their room without global user tracking logs (`O06`); and student classrooms enforce default non-recording locks unless explicit institutional consent passes (`O118`).
 5. **Two-Person Audit on Emergency Moderation (`AC11`):** Moderators (`AC11`) have zero ambient spying rights into private apartments; emergency DMCA/safety inspections trigger dual-party tamper-proof audit logs and preserve user appeals (`O25`, `O113`).
@@ -48,8 +48,8 @@ Extending Phase 07 `INT03/04/08/10` and Phase 08 `XSYS02` cleanly while keeping 
 
 | Extended Interface | Systems Coupled | Exchanged Contracts & State | Failure Containment & Deferred Boundary |
 |---|---|---|---|
-| **`NXH-IF01` (`INT03`)** | `NexWorld ↔ NexHousing ↔ NexNodes` | `check_entry(room_id, actor_token, invite_id)` verifying lease active, occupancy cap, & private guest ACL (`O56`, `O108`) | Fail-closed on ambiguous permissions (`J31` clear summary card); zero tracking across non-room exits |
-| **`NXH-IF02` (`INT04`)** | `NexHousing ↔ NexWorld ↔ NexNodes` | Dormant snapshot hydration on arrival, `0`-visitor idle flush (`HS01`), & event crowd overflow shard triggers (`J24`) | Unrecovered write halts conflicting lease mutation cleanly (`J35`); latency benchmarked in Phase 10/15 (`EXP_H10`) |
+| **`NXH-IF01` (`INT03`)** | `NexWorld ↔ NexHousing ↔ NexNodes` | `check_entry(room_id, actor_token, invite_id)` verifying lease active, occupancy cap, & private guest ACL (`O56`, provisional `O108` timing target) | Fail-closed on ambiguous permissions (`J31` clear summary card); zero tracking across non-room exits |
+| **`NXH-IF02` (`INT04`)** | `NexHousing ↔ NexWorld ↔ NexNodes` | Dormant snapshot hydration on arrival, provisional `0`-visitor idle flush (`HS01`), & event crowd overflow shard triggers (`J24`) | Unrecovered write halts conflicting lease mutation cleanly (`J35`); actual wake latency & idle savings remain unvalidated until `Phase 10/15` (`EXP_H10`) |
 | **`NXH-IF03` (`INT08/XSYS02`)** | `NexHousing ↔ NexEngine` | Binds immutable `release_id`, declared Layer 1 template attach-points, & voluntary creator deprecation freeze (`INT08`) | Voluntary removal protects paid active tenant snapshot where contracted; DMCA takedowns swap offending item ONLY (`DSP06`) |
 | **`NXH-IF04` (`INT10`)** | `NexHousing ↔ NexNodes ↔ External PA` | Metered `active_space_minutes`, atomic enterprise staff badge offboarding (`O119`), & PA invoice hooks | Settlement escrow rules, chargeback liability & India `§194-O` tax workflows strictly deferred to Phase 13 (`PA integration`) |
 | **`NXH-IF05` (`J07`)** | `NexHousing Internal Isolation` | Coordinate/namespace bounding boxes for mall units + cascaded sublease ceiling validation (`sub_end <= master_end`) | Rejects overlapping booth footprints (`O59`); isolates operator suspension cleanly from tenant shops (`DSP10`) |

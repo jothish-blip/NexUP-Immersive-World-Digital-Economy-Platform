@@ -39,9 +39,9 @@
 5. **`EXP_H05` Multi-Tenant Mall Isolation Drill (`J07, O59`):** `10`-shop mall boundary stress + simulated operator suspension (`Pass: 0 overlaps; innocent shops unaffected by operator freeze`).
 6. **`EXP_H06` Lease Expiry & Data Preservation (`J05, J32, O57, O84`):** Force expiry/delinquency on populated stores (`Pass: 100% Layer 4 UGC + order CSVs export intact while Layer 1 master locks`).
 7. **`EXP_H07` Concurrent Transfer & Double-Booking Race (`O42, O84`):** Parallel overlapping buyout & reservation requests across shards (`Pass: 1 atomic commit winner, 0 double-bookings`).
-8. **`EXP_H08` Instant Access Revocation (`O56, O108, O119`):** Revoke live employee/forwarded link mid-voice session (`Pass: peer evicted from audio & scene `<5s` provisional bound, 0 cache leaks`).
+8. **`EXP_H08` Instant Access Revocation (`O56, O108, O119`):** Revoke live employee/forwarded link mid-voice session (`Pass: peer evicted from audio & scene within provisional <5s design target, 0 cache leaks`).
 9. **`EXP_H09` Non-Speculative Occupancy Renewal Cohort (`A07, P04-UQ05`):** Flat rent vs elastic pay-per-event cohort renewal without resale upside (`Pass: >=75% 90d active cohort retention`).
-10. **`EXP_H10` Active vs Dormant Hibernation Compute Telemetry (`O02, HS01–03`):** Load test `1,000` WebSocket idle/waking rooms (`Pass: $0 idle duration bill per NH13; graceful resume within Phase 10 latency SLA`).
+10. **`EXP_H10` Active vs Dormant Hibernation Compute Telemetry (`O02, HS01–03`):** Load test `1,000` WebSocket idle/waking rooms (`Pass: verifies actual idle duration charges & measured cold wake latency against provisional <2s / NH13 baseline targets`).
 11. **`EXP_H11` Template v2 Upgrade & Safe Rollback (`O14, O107, O117`):** Upgrade populated storefront shell and trigger rollback (`Pass: slot diffs flagged cleanly pre-apply; 100% Layer 3/4 preservation`).
 12. **`EXP_H12` Multi-Jurisdiction Legal Counsel Tabletop (`A07, NH03/09/11`):** External US/EU/India legal counsel walkthrough against `DSP01–17` (`Pass: zero statutory unfair-forfeiture, consumer-conformity, or ECO tax blindspots`).
 13. **`EXP_H13` External Cross-Platform Re-Import Round-Trip (`VC05, O05, J33`):** Export `10` rooms (`glTF/USD + JSON`) cleanly into Blender / Three.js (`Pass: 100% meshes, PBR materials & spatial placements load intact outside NexUP`).
