@@ -1,6 +1,8 @@
 # Research navigation
 
-[Phase 10 · NexNodes: Internal backend, distributed systems, persistence & scalability (in review)](10-nexnodes/07-consolidated-findings-and-completion-report.md)
+[Phase 11 · Graphics & Performance: Quality tiers, 419-ISIC workloads, fallback rules & rendering cost/energy (in review)](11-graphics-performance/06-benchmark-protocols-p10-reconciliation-and-completion-report.md)
+
+[Phase 10 · NexNodes: Internal backend, distributed systems, persistence & scalability (accepted for progression)](10-nexnodes/07-consolidated-findings-and-completion-report.md)
 
 [Phase 09 · NexHousing: Virtual property, occupancy rights & spaces (accepted for progression)](09-nexhousing/07-consolidated-findings-and-completion-report.md)
 

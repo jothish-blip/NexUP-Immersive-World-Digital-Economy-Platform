@@ -169,19 +169,19 @@ lt = (REPO / 'learning/progress-tracker.md').read_text(encoding='utf-8')
 lt_rows = [ln for ln in lt.splitlines() if re.match(r'^\|\s+[A-O]\s+', ln)]
 assump = read_dicts(RESEARCH / '00-program-foundation/research-assumptions-register.csv')
 open_ids = {r['ID'] for r in assump if r['Status'] == 'OPEN'}
-p11_19_ok = all(
+p12_19_ok = all(
     any(ln.startswith(f'| {i:02d} |') and 'NOT STARTED' in ln for ln in rm.splitlines())
     and 'NOT STARTED' in next(RESEARCH.glob(f'{i:02d}-*/README.md')).read_text(encoding='utf-8')
-    for i in range(11, 20)
+    for i in range(12, 20)
 )
 gov_ok = (
     'ACCEPTED FOR PROGRESSION' in next(ln for ln in rm.splitlines() if ln.startswith('| 07 |'))
     and any(s in next(ln for ln in rm.splitlines() if ln.startswith('| 08 |')) for s in ('IN REVIEW', 'ACCEPTED FOR PROGRESSION'))
     and len(lt_rows) == 15 and all('| NOT STARTED |' in ln for ln in lt_rows)
     and {'A04', 'A05', 'A06', 'A12', 'A13', 'A14', 'A15', 'A16', 'A17', 'A18'} <= open_ids
-    and p11_19_ok
+    and p12_19_ok
 )
-record('governance_boundaries', gov_ok, 'Phase 07 Accepted, Phase 08 Validated/Accepted, Phases 11-19 & learning/ NOT STARTED, A04-A18 OPEN')
+record('governance_boundaries', gov_ok, 'Phase 07 Accepted, Phase 08 Validated/Accepted, Phases 12-19 & learning/ NOT STARTED, A04-A18 OPEN')
 
 print(f'=== PHASE 08 STRUCTURAL QA SUMMARY ({len(checks)} CHECKS · NON-EMPIRICAL INTEGRITY CHECK) ===')
 for n, st, msg in checks:

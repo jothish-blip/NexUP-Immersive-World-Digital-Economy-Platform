@@ -16,8 +16,8 @@ Phase 00 covers foundation work under 00.0. Numbering defines the review sequenc
 | 07 | [NexWorld](../07-nexworld/README.md) | 01,04,05 | ACCEPTED FOR PROGRESSION |
 | 08 | [NexEngine](../08-nexengine/README.md) | 07 | ACCEPTED FOR PROGRESSION |
 | 09 | [NexHousing](../09-nexhousing/README.md) | 05,07,08 | ACCEPTED FOR PROGRESSION |
-| 10 | [NexNodes](../10-nexnodes/README.md) | 07,08,09 | IN REVIEW |
-| 11 | [Graphics and performance](../11-graphics-performance/README.md) | 07,08,10 | NOT STARTED |
+| 10 | [NexNodes](../10-nexnodes/README.md) | 07,08,09 | ACCEPTED FOR PROGRESSION |
+| 11 | [Graphics and performance](../11-graphics-performance/README.md) | 07,08,10 | IN REVIEW |
 | 12 | [Cross-platform technology](../12-cross-platform-technology/README.md) | 10,11 | NOT STARTED |
 | 13 | [Real-world integration](../13-real-world-integration/README.md) | 05,09,10,12 | NOT STARTED |
 | 14 | [Security, safety and governance](../14-security-safety-governance/README.md) | 07,08,09,10,13 | NOT STARTED |

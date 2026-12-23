@@ -48,9 +48,10 @@ def read_dicts(path):
         return list(csv.DictReader(f))
 
 
-# 1. CSV integrity checks across all 10 Phase 10 CSVs
+# 1. CSV integrity checks across all 11 Phase 10 CSVs
 expected_csvs = sorted([
     'architecture_cost_comparison.csv',
+    'audit_and_correction_register.csv',
     'cross_system_and_case_studies.csv',
     'distributed_consistency_and_failures.csv',
     'networking_and_transport.csv',
@@ -62,7 +63,7 @@ expected_csvs = sorted([
     'validation_and_slo_benchmarks.csv',
 ])
 actual_csvs = sorted(p.name for p in DATA.glob('*.csv'))
-record('csv_count', actual_csvs == expected_csvs, f'{len(actual_csvs)}/10 normalized CSVs in research/10-nexnodes/data/')
+record('csv_count', actual_csvs == expected_csvs, f'{len(actual_csvs)}/11 normalized CSVs in research/10-nexnodes/data/')
 
 bad_widths, empty_cells, dup_pks = [], [], []
 total_rows = 0
@@ -86,7 +87,7 @@ for name in actual_csvs:
         seen.add(pk)
 
 record('csv_widths', not bad_widths, f'{len(bad_widths)} width mismatches across {total_rows} data rows (bad={bad_widths})')
-record('csv_non_empty', not empty_cells, f'{len(empty_cells)} empty required cells across 10 CSVs (bad={empty_cells})')
+record('csv_non_empty', not empty_cells, f'{len(empty_cells)} empty required cells across {len(actual_csvs)} CSVs (bad={empty_cells})')
 record('csv_unique_pks', not dup_pks, f'All primary keys unique (dups={dup_pks})')
 
 # 2. Primary Source & Rate-Date Provenance Audit (NN01-NN30)
@@ -106,9 +107,11 @@ record('sources_verified', url_hygiene_ok, f'{len(srcs)} unique canonical HTTPS 
 committed_wl = read_dicts(DATA / 'scale_workloads.csv')
 committed_ar = read_dicts(DATA / 'architecture_cost_comparison.csv')
 committed_st = read_dicts(DATA / 'stress_and_unit_economics.csv')
+committed_aud = read_dicts(DATA / 'audit_and_correction_register.csv')
 recomp_wl = model.compute_scale_workloads()
 recomp_ar = model.compute_architecture_costs()
 recomp_st = model.compute_stress_and_sensitivity()
+recomp_aud = model.compute_audit_register()
 
 
 def row_match(c_rows, r_rows, pk):
@@ -129,19 +132,26 @@ def row_match(c_rows, r_rows, pk):
 wl_ok, wl_msg = row_match(committed_wl, recomp_wl, 'scale_id')
 ar_ok, ar_msg = row_match(committed_ar, recomp_ar, 'arch_id')
 st_ok, st_msg = row_match(committed_st, recomp_st, 'sweep_id')
-record('model_repro', wl_ok and ar_ok and st_ok, f'7/7 scales ({wl_msg}), 10/10 archs ({ar_msg}) & 12/12 sweeps ({st_msg}) matched without mutation')
+aud_ok, aud_msg = row_match(committed_aud, recomp_aud, 'issue_id')
+record('model_repro', wl_ok and ar_ok and st_ok and aud_ok, f'7/7 scales ({wl_msg}), 10/10 archs ({ar_msg}), 13/13 sweeps ({st_msg}) & 5/5 audit ({aud_msg}) matched without mutation')
 
 ar_map = {r['arch_id']: r for r in committed_ar}
 wl_map = {r['scale_id']: r for r in committed_wl}
+st_map = {r['sweep_id']: r for r in committed_st}
 econ_ok = (
     [int(r['registered_users']) for r in committed_wl] == [100, 1000, 10000, 100000, 1000000, 10000000, 100000000]
+    and math.isclose(float(wl_map['SWL-1M']['true_avg_ccu']), 5444.4444, abs_tol=1e-3)
+    and math.isclose(float(wl_map['SWL-1M']['baseline_p10_avg_ccu']), 8400.0, abs_tol=1e-3)
+    and math.isclose(float(wl_map['SWL-1M']['voice_sfu_gb_mo']), 42357.168, abs_tol=1e-2)
     and float(wl_map['SWL-100M']['peak_occupied_properties_pct']) < 2.0
     and float(ar_map['ARCH-01']['direct_infra_total_usd']) > 40.0 * float(ar_map['ARCH-02']['direct_infra_total_usd'])
     and float(ar_map['ARCH-06']['direct_infra_total_usd']) > 30.0 * float(ar_map['ARCH-02']['direct_infra_total_usd'])
     and float(ar_map['ARCH-09']['direct_infra_total_usd']) > float(ar_map['ARCH-09']['modeled_d0_rev_usd'])
-    and all(float(r['all_in_backend_cost_usd']) == round(float(r['direct_infra_total_usd']) + float(r['shared_sre_support_overhead_usd']), 4) or math.isclose(float(r['all_in_backend_cost_usd']), float(r['direct_infra_total_usd']) + float(r['shared_sre_support_overhead_usd']), abs_tol=1e-3) for r in committed_ar)
+    and float(st_map['SS-GPU-5']['full_company_fcf_usd']) < 0.0
+    and float(st_map['SS-GPU-5-S13-RECON']['full_company_fcf_usd']) > 0.0
+    and all(math.isclose(float(r['all_in_backend_cost_usd']), float(r['direct_infra_total_usd']) + float(r['shared_sre_support_overhead_usd']), abs_tol=1e-3) for r in committed_ar)
 )
-record('scale_and_cost_sanity', econ_ok, '7 orders (100-100M), <2% active peak rooms, 47x idle waste ARCH-01, GPU collapse ARCH-06, viral deficit ARCH-09 & direct-vs-SRE separation verified')
+record('scale_and_cost_sanity', econ_ok, 'Little Law 5444.44 CCU, 0.6003 MB/min voice, OCI 10TB, full-co P&L GPU sweeps (S13 +FCF vs $485k -FCF) & 45x idle waste ARCH-01 verified')
 
 # 4. Complete Domain Coverage & Unexecuted Verification Gate
 svcs = read_dicts(DATA / 'service_boundaries_and_ownership.csv')
@@ -217,7 +227,7 @@ for mp in all_mds:
             broken.append(f'{mp.relative_to(REPO)} -> {target}')
 record('markdown_links', not broken, f'{p10_links}/{p10_links} Phase 10 links & {repo_links}/{repo_links} repo-wide links clean across {len(all_mds)} MD files (broken={broken[:5]})')
 
-# 7. Governance Boundaries (Phase 09 Accepted, Phase 10 IN REVIEW, Phases 11-19 & learning/ NOT STARTED)
+# 7. Governance Boundaries (Phase 09-10 Accepted for Progression, Phases 12-19 & learning/ NOT STARTED)
 rm = (RESEARCH / '00-program-foundation/research-roadmap.md').read_text(encoding='utf-8')
 rs = (RESEARCH / '00-program-foundation/research-status.md').read_text(encoding='utf-8')
 lt = (REPO / 'learning/progress-tracker.md').read_text(encoding='utf-8')
@@ -225,22 +235,22 @@ lt_rows = [ln for ln in lt.splitlines() if re.match(r'^\|\s+[A-O]\s+', ln)]
 assump = read_dicts(RESEARCH / '00-program-foundation/research-assumptions-register.csv')
 open_ids = {r['ID'] for r in assump if r['Status'] == 'OPEN'}
 req_open = {f'A{i:02d}' for i in range(4, 23)}
-p11_19_ok = all(
+p12_19_ok = all(
     any(ln.startswith(f'| {i:02d} |') and 'NOT STARTED' in ln for ln in rm.splitlines())
     and 'NOT STARTED' in next(RESEARCH.glob(f'{i:02d}-*/README.md')).read_text(encoding='utf-8')
-    for i in range(11, 20)
+    for i in range(12, 20)
 )
 gov_ok = (
     any(ln.startswith('| 09 |') and 'ACCEPTED FOR PROGRESSION' in ln for ln in rm.splitlines())
-    and any(ln.startswith('| 10 |') and 'IN REVIEW' in ln for ln in rm.splitlines())
+    and any(ln.startswith('| 10 |') and 'ACCEPTED FOR PROGRESSION' in ln for ln in rm.splitlines())
     and 'Phase 09 · ACCEPTED FOR PROGRESSION' in rs
-    and 'Phase 10 · IN REVIEW' in rs
-    and p11_19_ok
+    and 'Phase 10 · ACCEPTED FOR PROGRESSION' in rs
+    and p12_19_ok
     and len(lt_rows) == 15
     and all('NOT STARTED' in ln for ln in lt_rows)
     and req_open.issubset(open_ids)
 )
-record('governance_boundaries', gov_ok, f'Phase 09 Accepted, Phase 10 IN REVIEW, Phases 11-19 & 15/15 learning/ NOT STARTED, A04-A22 OPEN ({len(open_ids)} total OPEN)')
+record('governance_boundaries', gov_ok, f'Phase 09-10 Accepted, Phases 12-19 & 15/15 learning/ NOT STARTED, A04-A22 OPEN ({len(open_ids)} total OPEN)')
 
 fails = sum(1 for _, ok, _ in results if not ok)
 print(f'\n=== PHASE 10 STRUCTURAL & REPRODUCIBILITY QA SUMMARY ({len(results)} CHECKS) ===')

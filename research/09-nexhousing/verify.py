@@ -230,7 +230,7 @@ for mp in all_mds:
             broken.append(f'{mp.relative_to(REPO)} -> {target}')
 record('markdown_links', not broken, f'{p09_links}/{p09_links} Phase 09 links & {repo_links}/{repo_links} repo-wide links clean across {len(all_mds)} MD files (broken={broken[:5]})')
 
-# 7. Governance Boundaries (Phase 09 ACCEPTED FOR PROGRESSION; Phases 11-19 NOT STARTED)
+# 7. Governance Boundaries (Phase 09 ACCEPTED FOR PROGRESSION; Phases 12-19 NOT STARTED)
 rm = (RESEARCH / '00-program-foundation/research-roadmap.md').read_text(encoding='utf-8')
 rs = (RESEARCH / '00-program-foundation/research-status.md').read_text(encoding='utf-8')
 lt = (REPO / 'learning/progress-tracker.md').read_text(encoding='utf-8')
@@ -238,21 +238,21 @@ lt_rows = [ln for ln in lt.splitlines() if re.match(r'^\|\s+[A-O]\s+', ln)]
 assump = read_dicts(RESEARCH / '00-program-foundation/research-assumptions-register.csv')
 open_ids = {r['ID'] for r in assump if r['Status'] == 'OPEN'}
 req_open = {f'A{i:02d}' for i in range(4, 21)}
-p11_19_ok = all(
+p12_19_ok = all(
     any(ln.startswith(f'| {i:02d} |') and 'NOT STARTED' in ln for ln in rm.splitlines())
     and 'NOT STARTED' in next(RESEARCH.glob(f'{i:02d}-*/README.md')).read_text(encoding='utf-8')
-    for i in range(11, 20)
+    for i in range(12, 20)
 )
 gov_ok = (
     any(ln.startswith('| 08 |') and 'ACCEPTED FOR PROGRESSION' in ln for ln in rm.splitlines())
     and any(ln.startswith('| 09 |') and 'ACCEPTED FOR PROGRESSION' in ln for ln in rm.splitlines())
     and 'Phase 09 · ACCEPTED FOR PROGRESSION' in rs
-    and p11_19_ok
+    and p12_19_ok
     and len(lt_rows) == 15
     and all('NOT STARTED' in ln for ln in lt_rows)
     and req_open.issubset(open_ids)
 )
-record('governance_boundaries', gov_ok, f'Phase 09 ACCEPTED FOR PROGRESSION, Phases 11-19 & 15/15 learning/ NOT STARTED, A04-A20 OPEN ({len(open_ids)} total OPEN)')
+record('governance_boundaries', gov_ok, f'Phase 09 ACCEPTED FOR PROGRESSION, Phases 12-19 & 15/15 learning/ NOT STARTED, A04-A20 OPEN ({len(open_ids)} total OPEN)')
 
 fails = sum(1 for _, ok, _ in results if not ok)
 print(f'\n=== PHASE 09 STRUCTURAL & REPRODUCIBILITY QA SUMMARY ({len(results)} CHECKS) ===')
