@@ -1,0 +1,34 @@
+scenario,market_id,region_or_country,geo_tier_id,within_tier_weight,allocated_tam_net_rev_usd_m,allocated_sam_net_rev_usd_m,allocated_som_yr5_net_rev_usd_m,market_entry_posture
+Conservative,MKT-02,United States,GEO-HI,0.38,210.6446,29.0297,0.1164,Primary high-ARPU B2B retail + university STEM hub
+Conservative,MKT-03,United Kingdom,GEO-HI,0.1,55.4328,7.6394,0.0306,High-ARPU English higher-ed & retail (Ofcom Children's Codes compliant)
+Conservative,MKT-04,European Union (Tracked Core),GEO-HI,0.26,144.1253,19.8624,0.0797,Strong B2B/cultural tier strictly post-GDPR & EU EAA June 2025
+Conservative,MKT-06,Japan,GEO-HI,0.1,55.4328,7.6394,0.0306,Niche VTuber/creator/retail showcase (localization required)
+Conservative,MKT-07,South Korea,GEO-HI,0.08,44.3462,6.1115,0.0245,High-fiber early avatar & creator testbed
+Conservative,MKT-09-GCC,Middle East (GCC Anchor),GEO-HI,0.08,44.3462,6.1115,0.0245,High-AOV luxury showroom & partner event market
+Conservative,MKT-10,Latin America (Brazil/Mexico Core),GEO-UMI,0.45,104.2335,9.2646,0.0319,Mobile-first growth tier w/ Pix fintech; light <22MB asset constraint
+Conservative,MKT-08-UMI,Southeast Asia (MY/TH/VN/Rest-UMI),GEO-UMI,0.3,69.489,6.1764,0.0213,Video/live-commerce heavy ASEAN upper-middle segment
+Conservative,MKT-05-EX,Rest UMI & Deferred China Note,GEO-UMI,0.25,57.9075,5.147,0.0177,China (~1.30B) tracked separately & deferred pending NPPA/JV license
+Conservative,MKT-01,India,GEO-LMI,0.62,91.8803,4.4218,0.0136,Supply/pilot core (~1.03B online / UPI); strict 0.15x PPP B2B/LTI constraint
+Conservative,MKT-08-LMI,Southeast Asia (Indonesia/PH LMI + Rest),GEO-LMI,0.38,56.3137,2.7102,0.0084,High mobile gamer volume (~45 Mbps ID) requiring 2D/light WebGL
+Base,MKT-02,United States,GEO-HI,0.38,476.8707,101.3243,1.1562,Primary high-ARPU B2B retail + university STEM hub
+Base,MKT-03,United Kingdom,GEO-HI,0.1,125.4923,26.6643,0.3043,High-ARPU English higher-ed & retail (Ofcom Children's Codes compliant)
+Base,MKT-04,European Union (Tracked Core),GEO-HI,0.26,326.28,69.3272,0.7911,Strong B2B/cultural tier strictly post-GDPR & EU EAA June 2025
+Base,MKT-06,Japan,GEO-HI,0.1,125.4923,26.6643,0.3043,Niche VTuber/creator/retail showcase (localization required)
+Base,MKT-07,South Korea,GEO-HI,0.08,100.3938,21.3314,0.2434,High-fiber early avatar & creator testbed
+Base,MKT-09-GCC,Middle East (GCC Anchor),GEO-HI,0.08,100.3938,21.3314,0.2434,High-AOV luxury showroom & partner event market
+Base,MKT-10,Latin America (Brazil/Mexico Core),GEO-UMI,0.45,227.8368,31.4928,0.3154,Mobile-first growth tier w/ Pix fintech; light <22MB asset constraint
+Base,MKT-08-UMI,Southeast Asia (MY/TH/VN/Rest-UMI),GEO-UMI,0.3,151.8912,20.9952,0.2103,Video/live-commerce heavy ASEAN upper-middle segment
+Base,MKT-05-EX,Rest UMI & Deferred China Note,GEO-UMI,0.25,126.576,17.496,0.1752,China (~1.30B) tracked separately & deferred pending NPPA/JV license
+Base,MKT-01,India,GEO-LMI,0.62,195.4717,14.7727,0.1342,Supply/pilot core (~1.03B online / UPI); strict 0.15x PPP B2B/LTI constraint
+Base,MKT-08-LMI,Southeast Asia (Indonesia/PH LMI + Rest),GEO-LMI,0.38,119.8053,9.0543,0.0823,High mobile gamer volume (~45 Mbps ID) requiring 2D/light WebGL
+Optimistic,MKT-02,United States,GEO-HI,0.38,1099.5604,321.8505,8.8009,Primary high-ARPU B2B retail + university STEM hub
+Optimistic,MKT-03,United Kingdom,GEO-HI,0.1,289.358,84.6975,2.316,High-ARPU English higher-ed & retail (Ofcom Children's Codes compliant)
+Optimistic,MKT-04,European Union (Tracked Core),GEO-HI,0.26,752.3308,220.2135,6.0217,Strong B2B/cultural tier strictly post-GDPR & EU EAA June 2025
+Optimistic,MKT-06,Japan,GEO-HI,0.1,289.358,84.6975,2.316,Niche VTuber/creator/retail showcase (localization required)
+Optimistic,MKT-07,South Korea,GEO-HI,0.08,231.4864,67.758,1.8528,High-fiber early avatar & creator testbed
+Optimistic,MKT-09-GCC,Middle East (GCC Anchor),GEO-HI,0.08,231.4864,67.758,1.8528,High-AOV luxury showroom & partner event market
+Optimistic,MKT-10,Latin America (Brazil/Mexico Core),GEO-UMI,0.45,506.2851,96.2311,2.3337,Mobile-first growth tier w/ Pix fintech; light <22MB asset constraint
+Optimistic,MKT-08-UMI,Southeast Asia (MY/TH/VN/Rest-UMI),GEO-UMI,0.3,337.5234,64.1541,1.5558,Video/live-commerce heavy ASEAN upper-middle segment
+Optimistic,MKT-05-EX,Rest UMI & Deferred China Note,GEO-UMI,0.25,281.2695,53.4618,1.2965,China (~1.30B) tracked separately & deferred pending NPPA/JV license
+Optimistic,MKT-01,India,GEO-LMI,0.62,421.3495,43.9549,0.9694,Supply/pilot core (~1.03B online / UPI); strict 0.15x PPP B2B/LTI constraint
+Optimistic,MKT-08-LMI,Southeast Asia (Indonesia/PH LMI + Rest),GEO-LMI,0.38,258.2465,26.9401,0.5942,High mobile gamer volume (~45 Mbps ID) requiring 2D/light WebGL

@@ -27,7 +27,7 @@ Randomized between-subjects online test (`n >= 400/arm` matching Phase 17 `VPLAN
 
 ---
 
-## INST-06 — Prototype Performance & Behavioral Retention Telemetry Schema (Future Phase 17 Ready)
+## INST-06 (Standardized Reference inside wtp-and-concept-tests.md §2) — Prototype Performance & Behavioral Retention Telemetry Schema (Future Phase 17 Ready)
 
 When a safe local prototype is tested with **explicitly consenting adult test participants**, collect purely anonymous session events (zero unauthorized PII tracking):
 - `t_first_byte_ms`, `t_interactive_ms`, `bundle_transfer_mb` (testing whether mobile users abandon past `22 MB` / `>8s` cellular load).

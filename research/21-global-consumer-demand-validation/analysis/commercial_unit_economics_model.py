@@ -256,6 +256,50 @@ def compute_commercial_models() -> tuple[List[Dict[str, object]], List[Dict[str,
     return stakeholder_rows, pnl_rows
 
 
+def compute_breakeven(pnl_rows: List[Dict[str, object]], seg_rows: List[Dict[str, object]]) -> List[Dict[str, object]]:
+    # Reconciles exact break-even revenue, GMV, and implied paying B2B/Inst org counts (Audit A08)
+    out: List[Dict[str, object]] = []
+    for p in pnl_rows:
+        scen = str(p["scenario"])
+        gross_rev = float(p["recognized_platform_gross_revenue_usd_m"])
+        contrib = float(p["total_contribution_margin_usd_m"])
+        fixed_opex = float(p["fixed_core_rd_compliance_opex_usd_m"])
+        gmv = float(p["total_ecosystem_gmv_usd_m"])
+
+        contrib_margin_ratio = (contrib / gross_rev) if gross_rev > 0 else 0.0
+        gmv_mult = (gmv / gross_rev) if gross_rev > 0 else 1.0
+        be_gross_rev = (fixed_opex / contrib_margin_ratio) if contrib_margin_ratio > 0 else 0.0
+        be_gmv = be_gross_rev * gmv_mult
+        rev_gap = be_gross_rev - gross_rev
+
+        tot_row = [r for r in seg_rows if r["scenario"] == scen and r["row_type"] == "Portfolio_Total_Separated"][0]
+        yr5_orgs_k = float(tot_row["som_yr5_paying_organizations_k"])
+        # Blended implied orgs scaled linearly by Break-Even/Yr5 SOM ratio (hypothetical scale multiple)
+        scale_mult = (be_gross_rev / gross_rev) if gross_rev > 0 else 0.0
+        implied_be_orgs = yr5_orgs_k * 1000.0 * scale_mult
+
+        if scen == "Conservative":
+            note = "UNVIABLE AT 4.91% CONTRIBUTION MARGIN (requires $21.39M rev from COM-01 heavy social mix); proves social-heavy low-retention fails."
+        elif scen == "Base":
+            note = "Requires $5.894M Platform Gross Rev (+$1.934M vs Base Yr-5 $3.960M) OR lean India-only OpEx <=$1.44M/yr (~1.66k Phase 19/20 orgs vs ~4.0k blended)."
+        else:
+            note = "Already past $14.422M break-even inside Optimistic Yr-5 ($29.910M), generating +$8.376M operating surplus IF retention & light infra hold."
+
+        out.append({
+            "scenario": scen,
+            "projected_yr5_gross_rev_usd_m": round(gross_rev, 4),
+            "fixed_annual_opex_usd_m": round(fixed_opex, 4),
+            "blended_contribution_margin_ratio": round(contrib_margin_ratio, 4),
+            "breakeven_platform_gross_rev_usd_m": round(be_gross_rev, 4),
+            "breakeven_ecosystem_gmv_usd_m": round(be_gmv, 4),
+            "revenue_gap_to_breakeven_usd_m": round(rev_gap, 4),
+            "scale_multiple_vs_yr5_som": round(scale_mult, 3),
+            "implied_breakeven_paying_orgs_blended": round(implied_be_orgs, 0),
+            "breakeven_interpretation": note,
+        })
+    return out
+
+
 def write_csv(path: Path, rows: List[Dict[str, object]]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     if not rows:
@@ -273,17 +317,18 @@ def main() -> None:
     args = parser.parse_args()
 
     s_rows, p_rows = compute_commercial_models()
+    seg_rows, _ = compute_geo_ppp_and_segments()
+    be_rows = compute_breakeven(p_rows, seg_rows)
     write_csv(args.out_dir / "data" / "stakeholder_economics_breakdown.csv", s_rows)
     write_csv(args.out_dir / "data" / "commercial_pnl_scenarios.csv", p_rows)
+    write_csv(args.out_dir / "data" / "commercial_breakeven_analysis.csv", be_rows)
 
-    for p in p_rows:
+    for b in be_rows:
         print(
-            f"{p['scenario']}: GMV=${p['total_ecosystem_gmv_usd_m']}M | "
-            f"Retained=${p['merchant_and_creator_funds_retained_usd_m']}M | "
-            f"PlatGrossRev=${p['recognized_platform_gross_revenue_usd_m']}M | "
-            f"Contrib=${p['total_contribution_margin_usd_m']}M | "
-            f"FixedOpEx=${p['fixed_core_rd_compliance_opex_usd_m']}M | "
-            f"PlatOpInc=${p['platform_operating_income_usd_m']}M ({p['platform_operating_margin_pct']}%) -> {p['sustainability_verdict']}"
+            f"BE {b['scenario']}: ContribRatio={b['blended_contribution_margin_ratio']} | "
+            f"BE_GrossRev=${b['breakeven_platform_gross_rev_usd_m']}M | "
+            f"BE_GMV=${b['breakeven_ecosystem_gmv_usd_m']}M | "
+            f"Gap=${b['revenue_gap_to_breakeven_usd_m']}M | BE_Orgs={b['implied_breakeven_paying_orgs_blended']}"
         )
 
 

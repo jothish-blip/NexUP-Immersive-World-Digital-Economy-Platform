@@ -1,0 +1,4 @@
+scenario,projected_yr5_gross_rev_usd_m,fixed_annual_opex_usd_m,blended_contribution_margin_ratio,breakeven_platform_gross_rev_usd_m,breakeven_ecosystem_gmv_usd_m,revenue_gap_to_breakeven_usd_m,scale_multiple_vs_yr5_som,implied_breakeven_paying_orgs_blended,breakeven_interpretation
+Conservative,0.3993,1.05,0.0491,21.3911,113.3839,20.9918,53.571,17143.0,UNVIABLE AT 4.91% CONTRIBUTION MARGIN (requires $21.39M rev from COM-01 heavy social mix); proves social-heavy low-retention fails.
+Base,3.9599,2.15,0.3648,5.8935,32.0095,1.9336,1.488,4001.0,Requires $5.894M Platform Gross Rev (+$1.934M vs Base Yr-5 $3.960M) OR lean India-only OpEx <=$1.44M/yr (~1.66k Phase 19/20 orgs vs ~4.0k blended).
+Optimistic,29.9099,7.8,0.5408,14.4223,82.3954,-15.4876,0.482,8272.0,"Already past $14.422M break-even inside Optimistic Yr-5 ($29.910M), generating +$8.376M operating surplus IF retention & light infra hold."

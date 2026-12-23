@@ -17,6 +17,8 @@ Rather than applying Western `$10–$38/mo` consumer or `$100/mo` B2B pricing gl
 
 *Notice the decisive strategic consequence:* While `GEO-LMI` (`India` / `ASEAN-LMI`) represents `50%` of eligible individual population volume, low `0.15x` PPP affordability (`₹149/mo` / `₹1,499/mo`) plus `32%` device/connectivity reliability yields **`~74%–77%` of Base SAM and Year-5 net platform revenue originating inside `GEO-HI`**.
 
+- **10-Market Country Rollup Reconciliation (`A02`):** [`market_sizing_country_rollup.csv`](../data/market_sizing_country_rollup.csv) (`33` rows across all `3` scenarios) explicitly disaggregates the three PPP tiers back onto all `10` tracked markets (`MKT-01..10`) without changing tier totals (`US` `\$101.32M` SAM / `\$1.1562M` Base Yr-5 SOM; `EU Tracked` `\$69.33M` / `\$0.7911M`; `UK` & `Japan` `\$26.66M` / `\$0.3043M` each; `Brazil/LATAM Core` `\$31.49M` / `\$0.3154M`; `India` `\$14.77M` / `\$0.1342M`), linked directly to `adoption_migration_funnel.csv` (`A04`).
+
 ---
 
 ## 2. Device Accessibility Ceiling Across 9 Categories (`DEV-01..10`)

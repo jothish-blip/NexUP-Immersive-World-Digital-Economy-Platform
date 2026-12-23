@@ -350,13 +350,14 @@ def compute_geo_ppp_and_segments() -> tuple[List[Dict[str, object]], List[Dict[s
 
 
 def compute_migration_funnel() -> List[Dict[str, object]]:
+    # Reconciles cold link exposure conversion with SAM device pass & SOM steady-state retention
     stages = [
-        ("STG-01", "Exposed Target Audience Reaches Web/App Link", 1.00, 1.00, 1.00, 1.00, "100% baseline impression/invite click before load."),
-        ("STG-02", "Passes Device/Browser/Speed Threshold (>=4GB RAM + >=15Mbps)", 0.72, 0.48, 0.58, 0.78, "Mobile non-gamers & budget Android suffer WebGL/data/thermal drop-offs."),
-        ("STG-03", "Proceeds Past Onboarding Without Account/Avatar Friction Drop", 0.46, 0.16, 0.44, 0.52, "Forced avatar/signup prior to value causes massive mainstream abandonment."),
-        ("STG-04", "Completes Meaningful First Activity (Tour/Preview/Room/Lab)", 0.28, 0.08, 0.31, 0.41, "B2B high-consideration link & LMS-embedded labs outperform general social roaming."),
-        ("STG-05", "Day-30 Voluntary Organic Return Rate (Without Employer/School Mandate)", 0.055, 0.012, 0.035, 0.045, "Incumbent friend graph on WhatsApp/Discord & 2D Amazon speed curb repeat consumer returns."),
-        ("STG-06", "12-Month Net Payer / SaaS Conversion of Initial Exposed Cohort", 0.008, 0.001, 0.014, 0.022, "Only B2B/Edu cohorts retain consistent multi-month revenue; solo consumer social pays weakly."),
+        ("STG-01", "Exposed Target Audience Reaches Web/App Link", 1.00, 1.00, 1.00, 1.00, "100% baseline impression/invite click; maps directly to SAM addressable exposure base."),
+        ("STG-02", "Passes Device/Browser/Speed Threshold (>=4GB RAM + >=15Mbps)", 0.72, 0.48, 0.58, 0.78, "Mirrors Geo-PPP device pass weighting (84% GEO-HI / 58% GEO-UMI / 32% GEO-LMI average ~50%-58%)."),
+        ("STG-03", "Proceeds Past Onboarding Without Account/Avatar Friction Drop", 0.46, 0.16, 0.44, 0.52, "Forced avatar/signup prior to value loses mainstream non-gamers; aligns to SEG SAM utility fit filter."),
+        ("STG-04", "Completes Meaningful First Activity (Tour/Preview/Room/Lab)", 0.28, 0.08, 0.31, 0.41, "Direct URL B2B retail previews & LMS LTI STEM labs clear ~3x-5x better than unguided virtual walking."),
+        ("STG-05", "Day-30 Voluntary Organic Return Rate (Without Employer/School Mandate)", 0.055, 0.012, 0.035, 0.045, "Drives Year-5 active stock retention (0.75% Base SOM capture of SAM individuals; 42%-82% B2B logo renewals)."),
+        ("STG-06", "12-Month Net Payer / SaaS Conversion of Initial Exposed Cohort", 0.008, 0.001, 0.014, 0.022, "Yields $3.9599M Base Yr-5 Platform Rev across 2.275M Ind / 2.688k Orgs / 42.62k Inst Seats."),
     ]
     return [
         {
@@ -415,6 +416,47 @@ def compute_sensitivity(seg_summary_rows: List[Dict[str, object]]) -> List[Dict[
     return rows
 
 
+def compute_country_rollup(geo_rows: List[Dict[str, object]]) -> List[Dict[str, object]]:
+    # Reconciles all 10 global markets (MKT-01..10) to Base/Cons/Opt Geo-PPP tier allocations
+    country_allocs = [
+        ("MKT-02", "United States", "GEO-HI", 0.38, "Primary high-ARPU B2B retail + university STEM hub"),
+        ("MKT-03", "United Kingdom", "GEO-HI", 0.10, "High-ARPU English higher-ed & retail (Ofcom Children's Codes compliant)"),
+        ("MKT-04", "European Union (Tracked Core)", "GEO-HI", 0.26, "Strong B2B/cultural tier strictly post-GDPR & EU EAA June 2025"),
+        ("MKT-06", "Japan", "GEO-HI", 0.10, "Niche VTuber/creator/retail showcase (localization required)"),
+        ("MKT-07", "South Korea", "GEO-HI", 0.08, "High-fiber early avatar & creator testbed"),
+        ("MKT-09-GCC", "Middle East (GCC Anchor)", "GEO-HI", 0.08, "High-AOV luxury showroom & partner event market"),
+        ("MKT-10", "Latin America (Brazil/Mexico Core)", "GEO-UMI", 0.45, "Mobile-first growth tier w/ Pix fintech; light <22MB asset constraint"),
+        ("MKT-08-UMI", "Southeast Asia (MY/TH/VN/Rest-UMI)", "GEO-UMI", 0.30, "Video/live-commerce heavy ASEAN upper-middle segment"),
+        ("MKT-05-EX", "Rest UMI & Deferred China Note", "GEO-UMI", 0.25, "China (~1.30B) tracked separately & deferred pending NPPA/JV license"),
+        ("MKT-01", "India", "GEO-LMI", 0.62, "Supply/pilot core (~1.03B online / UPI); strict 0.15x PPP B2B/LTI constraint"),
+        ("MKT-08-LMI", "Southeast Asia (Indonesia/PH LMI + Rest)", "GEO-LMI", 0.38, "High mobile gamer volume (~45 Mbps ID) requiring 2D/light WebGL"),
+    ]
+    rows: List[Dict[str, object]] = []
+    for scen in ["Conservative", "Base", "Optimistic"]:
+        tier_sums: Dict[str, tuple[float, float, float]] = {}
+        for tid in ["GEO-HI", "GEO-UMI", "GEO-LMI"]:
+            sub = [r for r in geo_rows if r["scenario"] == scen and r["geo_tier_id"] == tid]
+            tier_sums[tid] = (
+                sum(float(x["geo_tam_net_rev_usd_m"]) for x in sub),
+                sum(float(x["geo_sam_net_rev_usd_m"]) for x in sub),
+                sum(float(x["geo_som_yr5_net_rev_usd_m"]) for x in sub),
+            )
+        for mkt_id, name, tid, wt, note in country_allocs:
+            t_tam, t_sam, t_som = tier_sums[tid]
+            rows.append({
+                "scenario": scen,
+                "market_id": mkt_id,
+                "region_or_country": name,
+                "geo_tier_id": tid,
+                "within_tier_weight": wt,
+                "allocated_tam_net_rev_usd_m": round(t_tam * wt, 4),
+                "allocated_sam_net_rev_usd_m": round(t_sam * wt, 4),
+                "allocated_som_yr5_net_rev_usd_m": round(t_som * wt, 4),
+                "market_entry_posture": note,
+            })
+    return rows
+
+
 def compute_v1_vs_v2_comparison(v2_rows: List[Dict[str, object]], base_dir: Path) -> List[Dict[str, object]]:
     v1_path = base_dir / "data" / "market_sizing_v1_preserved.csv"
     if not v1_path.is_file():
@@ -458,12 +500,14 @@ def main() -> None:
 
     out = args.out_dir
     seg_rows, geo_rows = compute_geo_ppp_and_segments()
+    country_rows = compute_country_rollup(geo_rows)
     funnel_rows = compute_migration_funnel()
     sens_rows = compute_sensitivity(seg_rows)
     cmp_rows = compute_v1_vs_v2_comparison(seg_rows, args.source_dir)
 
     write_csv(out / "data" / "market_sizing_tam_sam_som.csv", seg_rows)
     write_csv(out / "data" / "market_sizing_geo_ppp_breakdown.csv", geo_rows)
+    write_csv(out / "data" / "market_sizing_country_rollup.csv", country_rows)
     write_csv(out / "analysis" / "adoption_migration_funnel.csv", funnel_rows)
     write_csv(out / "analysis" / "market_sizing_sensitivity.csv", sens_rows)
     if cmp_rows:

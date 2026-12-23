@@ -41,6 +41,13 @@ Subtracting annualized core fixed R&D, compliance (`DPDP/Ofcom/EAA/AppSec`), and
 | **Base** | `\$21.5074M` | `\$17.5475M` | `\$3.9599M` | `+\$1.4446M` | `-\$2.1500M` | **`-\$0.7054M (-17.81%)`** | **STRUCTURAL DEFICIT** *(needs `SENS-05` B2B scale or `< \$1.4M/yr` ultra-lean fixed OpEx)* |
 | **Optimistic** | `\$170.8775M` | `\$140.9676M` | `\$29.9099M` | `+\$16.1762M` | `-\$7.8000M` | **`+\$8.3762M (+28.00%)`** | **SURPLUS ONLY IF** `72%–90%` B2B/Inst retention & client-first infra hold |
 
+### Explicit Scenario Break-Even Thresholds (`A08` — [`commercial_breakeven_analysis.csv`](../data/commercial_breakeven_analysis.csv))
+
+Using `Break-Even Gross Rev = Fixed Core OpEx / (Total Contribution Margin / Recognized Gross Revenue)`:
+- **Conservative (`4.91%` contrib ratio):** Requires **`\$21.3911M`** gross revenue (`\$113.3839M` GMV / `~17,143` blended paying orgs) — a `+\$20.9918M` gap above its `\$0.3993M` Yr-5 SOM, proving low-retention consumer-heavy adoption cannot cover fixed R&D/compliance overhead.
+- **Base (`36.48%` contrib ratio):** Requires **`\$5.8935M`** gross revenue (`\$32.0095M` GMV / `~4,001` blended paying orgs) — a `+\$1.9336M` gap above Base Yr-5 (`\$3.9599M`), closable either via B2B-heavy expansion (`SENS-05` `\$6.339M` SOM) or operating ultra-lean India-anchored Fixed OpEx (`<= \$1.44M/yr` at `~1.66k` paying orgs, Phase 19/20 baseline).
+- **Optimistic (`54.08%` contrib ratio):** Breaks even at **`\$14.4223M`** gross revenue (`\$82.3954M` GMV / `~8,272` blended paying orgs), leaving a `\$15.4876M` revenue cushion at `\$29.9099M` Yr-5 SOM.
+
 ---
 
 ## 4. Consumer & Participant Earnings Reality (`MON-01..MON-13`)
