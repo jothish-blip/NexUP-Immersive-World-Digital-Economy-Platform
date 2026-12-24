@@ -22,3 +22,16 @@ All external and internal quantitative claims in Phase 21 map individually insid
 
 ## 3. Clean Unbundled Architecture
 Every URL in [`sources.csv`](sources.csv) (`55` rows) links directly to a verified publisher endpoint with zero search-proxy redirect strings.
+
+
+---
+
+## 4. `v4` Consumer Behavior, Shopping Verticals, Medical/Vocational Ed & Cadence Audit (`SRC21-64..77`)
+
+Expanding the evidence base from `63 -> 77` verified unbundled records adds explicit empirical discipline across all newly requested domains:
+1. **NRF Retail Returns Benchmark (`SRC21-64`):** US overall returns averaged `16.9%` (`\$890B`; `17.6%` online) in 2024 and `15.8%` (`\$849.9B`; `19.3%` online) in 2025, with online apparel peaking at **`24%–30%+`** (`>50%` sizing failures, `26%` bracketing), validating why direct size/fit confidence tools hold real merchant pain value.
+2. **TikTok Shop Direct Store Shift (`SRC21-65`):** Even inside algorithmic video commerce (`~\$64B–\$66B` 2025 est GMV scaling past `\$112B` est), **`>50%` of attributed sales in 2026 moved into dedicated searchable `"Shop"` tabs**, contradicting assumptions that shoppers tolerate slower walking navigation.
+3. **Matterport & Threekit Vendor Claims (`SRC21-66 / 67`):** Both Matterport (`3x` dwell, `+87%` views, `31%` faster close) and Threekit (`+66%` 3D automotive engagement) reflect **self-selected high-value listings/configurators** (`vendor marketing disclosures`); treated as directional `D4-D5` hypotheses rather than guaranteed casual-SKU uplift.
+4. **Upwork FY2025 SEC 10-K (`SRC21-68`) & Patreon `\$10B+` (`SRC21-69`):** Audited Upwork SEC Form 10-K (`2026-02-13`) confirms **`785,000` active clients (`-6%` YoY vs `832k` in 2024)** alongside `\$5,129` GSV/client and `\$115.425M` GAAP net income—proving service platforms struggle without active buyer acquisition—while Patreon proves recurring creator income builds atop external audiences (`YouTube/podcasts`).
+5. **PhET Ceiling vs. Deployed STEM/Anatomy Evidence (`SRC21-70..73`):** Colorado `PhET` delivers `250M+` runs/yr (`50M` learners/yr, `1.9B+` cumulative) at **`\$0` free HTML5**, locking out paid simple physics sims; whereas **Labster** (`3,000+` institutions / `6M+` students; `Nature Biotechnology 2014` RCT `+76%` solo / `+101%` blended) and **BMC Medical Education 2024** 3D anatomy meta-analysis prove recurring institutional budgets ONLY when multi-user labs & LMS/LTI workflows justify subscription procurement.
+6. **Private Community Instances vs. Legacy Always-On Land (`SRC21-74..76`):** `Second Life` official `\$349/mo` Full / `\$149/mo` Homestead land pricing highlights why fixed always-on simulator costs block casual access, whereas `VRChat Groups` (`Group-Plus` moderated instances) demonstrate curated group boundaries solve griefers; meanwhile `Bigscreen Beta` (`~50–150` routine Steam CCU peaks) illustrates niche VR co-watching rather than replacement of living-room TVs (`SRC21-77`).

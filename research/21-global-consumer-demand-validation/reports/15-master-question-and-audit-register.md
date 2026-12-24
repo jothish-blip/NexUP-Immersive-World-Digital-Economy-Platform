@@ -102,3 +102,21 @@ Every single question in [Report 11](./11-consolidated-global-consumer-demand-as
 | **`DEL-12`** | Technology, Infrastructure, Accessibility & Trust Governance Synthesis (`Q11–Q12`) | [Report 14 §2–3](./14-nexup-growth-strategy-tech-trust-and-stage-1-to-4.md) + [Report 07](./07-competitor-and-consumer-dissatisfaction-analysis.md) · [`device_accessibility_matrix.csv`](../data/device_accessibility_matrix.csv) |
 | **`DEL-13`** | Consolidated Master Question (`Q01–Q15`) & Independent Audit Register (`A01–A15`) | **[This Document (`Report 15`)](./15-master-question-and-audit-register.md)** · [`phase21_master_question_register.csv`](../data/phase21_master_question_register.csv), [`phase21_audit_register.csv`](../data/phase21_audit_register.csv), [`phase21_model_parameters_and_sources.csv`](../data/phase21_model_parameters_and_sources.csv) |
 | **`DEL-14`** | One Final Consolidated Founder Report & Conditional Go/No-Go Roadmap | **[Report 16](./16-final-founder-consolidated-report.md)** (crosswalked to [Report 11](./11-consolidated-global-consumer-demand-assessment.md) & [`phase21_assumptions_register.csv`](../data/phase21_assumptions_register.csv)) |
+
+
+---
+
+## 6. `v4` Behavioral Depth, Repeat-Usage & Validation Protocol Integration (`P21-CORR-11..14`)
+
+Zero new overlapping master questions were created; all newly completed `Section 1–12` deliverables map natively into Frozen **`Q01–Q15`**:
+
+| Integrated Contribution (`v4`) | Mapped Dataset / Methodology Artifact | Updated Report Section | Mapped Master Questions |
+|---|---|---|---|
+| **Cross-Sphere Global Behaviour (`16` Comparators)** | [`gaming_platforms_demand.csv`](../data/gaming_platforms_demand.csv) (`GM-01..16`) & [`sources.csv`](../sources/sources.csv) (`SRC21-01..77`) | [Report 01 §4](./01-global-gaming-expenditure-and-consumer-behavior.md) | `Q01`, `Q02`, `Q03` |
+| **12-Experience NexUP Recurring-Usage Matrix (`7` Criteria)** | [`consumer_repeat_usage_and_cadence_matrix.csv`](../data/consumer_repeat_usage_and_cadence_matrix.csv) (`EXP-01..12`) | [Report 02 §4](./02-everyday-digital-lifestyle-and-immersive-adoption.md) | `Q01`, `Q02`, `Q08`, `Q10` |
+| **`4`-Way Comparison (`2D` vs `Embedded 3D` vs `Multiplayer 3D` vs `World`)** | [`interface_2d_3d_world_comparison.csv`](../data/interface_2d_3d_world_comparison.csv) (`INT-MODE-01..04`) | [Report 02 §5](./02-everyday-digital-lifestyle-and-immersive-adoption.md) | `Q02`, `Q04`, `Q11` |
+| **Private Invited vs Public Communities & Spend Separation** | [`virtual_property_economy.csv`](../data/virtual_property_economy.csv) (`VP-01..08`, `SL` `$349/$149` & `VRChat Groups`) | [Report 04 §3](./04-virtual-property-and-digital-economy-demand.md) | `Q01`, `Q08`, `Q10`, `Q12` |
+| **Shopping Models A/B/C, Retail Verticals, Medical Ed & Events** | [`commerce_edu_events_demand.csv`](../data/commerce_edu_events_demand.csv) (`CEE-01..14`, `NRF/Matterport/Threekit/PhET/BMC/Bigscreen`) | [Report 05 §4–6](./05-immersive-commerce-education-and-entertainment-demand.md) | `Q03`, `Q08`, `Q09` |
+| **9-Group Global Demographic & Privacy Matrix (`10` Regions)** | [`global_market_segmentation.csv`](../data/global_market_segmentation.csv) (`MKT-01..10`) | [Report 06 §4](./06-global-consumer-segmentation-and-market-sizing.md) | `Q05`, `Q12`, `Q13` |
+| **4-System Consumer Value & `10`-Stage Repeat Lifecycle** | [`consumer_lifecycle_10stage_model.csv`](../data/consumer_lifecycle_10stage_model.csv) (`LC-01..10` -> `STG-01..06`) | [Report 09 §4](./09-consumer-adoption-and-migration-analysis.md) & [Report 14 §4](./14-nexup-growth-strategy-tech-trust-and-stage-1-to-4.md) | `Q04`, `Q06`, `Q07`, `Q14` |
+| **4 Turnkey Consumer-Demand Validation Studies (`INST-01..06` + `S-M/U/C`)** | [`demand-research-framework.md §4`](../methodology/demand-research-framework.md) & [`merchant-educator-creator-interviews.md`](../methodology/merchant-educator-creator-interviews.md) | [Report 10 §2](./10-primary-research-methodology-and-questionnaires.md) | Validates `P21-A01..10` (`ZERO EXECUTED`) |

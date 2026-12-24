@@ -75,6 +75,9 @@ def main() -> int:
         "persistent_world_and_social.csv",
         "virtual_property_economy.csv",
         "commerce_edu_events_demand.csv",
+        "consumer_repeat_usage_and_cadence_matrix.csv",
+        "interface_2d_3d_world_comparison.csv",
+        "consumer_lifecycle_10stage_model.csv",
         "global_market_segmentation.csv",
         "device_accessibility_matrix.csv",
         "consumer_dissatisfaction_barriers.csv",
@@ -207,7 +210,7 @@ def main() -> int:
         assert math.isclose(calc_be, float(b_row["breakeven_platform_gross_rev_usd_m"]), abs_tol=0.01), f"Break-even mismatch in {scen}"
         assert math.isclose(float(b_row["breakeven_platform_gross_rev_usd_m"]) - float(b_row["projected_yr5_gross_rev_usd_m"]), float(b_row["revenue_gap_to_breakeven_usd_m"]), abs_tol=0.002)
 
-    # 4. CSV column width alignment + 63 unbundled sources integrity + ZERO proxy links
+    # 4. CSV column width alignment + 77 unbundled sources integrity + ZERO proxy links
     for csv_path in P21.rglob("*.csv"):
         with csv_path.open("r", encoding="utf-8", newline="") as f:
             raw_rows = list(csv.reader(f))
@@ -218,7 +221,7 @@ def main() -> int:
 
     sources = read_csv_rows(P21 / "sources" / "sources.csv")
     valid_src_ids = {r["source_id"] for r in sources}
-    assert len(sources) == 63, f"Expected 63 unbundled sources, got {len(sources)}"
+    assert len(sources) == 77, f"Expected 77 unbundled sources, got {len(sources)}"
     bad_proxy = "vertex" + "aisearch"
     for s in sources:
         url = s["canonical_url"].strip()
@@ -246,6 +249,9 @@ def main() -> int:
         "persistent_world_and_social.csv",
         "virtual_property_economy.csv",
         "commerce_edu_events_demand.csv",
+        "consumer_repeat_usage_and_cadence_matrix.csv",
+        "interface_2d_3d_world_comparison.csv",
+        "consumer_lifecycle_10stage_model.csv",
         "global_market_segmentation.csv",
         "device_accessibility_matrix.csv",
         "consumer_dissatisfaction_barriers.csv",
@@ -257,6 +263,28 @@ def main() -> int:
                 if sid.endswith("-Baseline"):
                     continue
                 assert sid in valid_src_ids, f"Unknown source_id '{sid}' in {csv_name}"
+
+    # 5b. Behavioral cadence (12 experiences), 4-way interface & 10-stage lifecycle integrity
+    exp_rows = read_csv_rows(P21 / "data" / "consumer_repeat_usage_and_cadence_matrix.csv")
+    assert len(exp_rows) == 12
+    for row in exp_rows:
+        note = row["return_frequency_comparator_vs_inferred"]
+        assert "OBSERVED_COMPARATOR:" in note and "INFERRED:" in note, f"Comparator vs inferred missing in {row['experience_id']}"
+
+    int_rows = read_csv_rows(P21 / "data" / "interface_2d_3d_world_comparison.csv")
+    assert len(int_rows) == 4
+
+    lc_rows = read_csv_rows(P21 / "data" / "consumer_lifecycle_10stage_model.csv")
+    assert len(lc_rows) == 10
+    valid_stg = {r["stage_id"] for r in read_csv_rows(P21 / "analysis" / "adoption_migration_funnel.csv")}
+    for row in lc_rows:
+        for stg_tok in row["mapped_funnel_stg_id"].split("/"):
+            clean_tok = stg_tok.strip().split(" ")[0]
+            assert clean_tok in valid_stg, f"Invalid STG mapping '{clean_tok}' in {row['lifecycle_stage_id']}"
+
+    assert len(read_csv_rows(P21 / "data" / "commerce_edu_events_demand.csv")) == 14
+    assert len(read_csv_rows(P21 / "data" / "virtual_property_economy.csv")) == 8
+    assert len(read_csv_rows(P21 / "data" / "gaming_platforms_demand.csv")) == 16
 
     # Verify PRM-01..12 parameter source traceability (A03, A05)
     prm_rows = read_csv_rows(P21 / "data" / "phase21_model_parameters_and_sources.csv")
@@ -285,7 +313,7 @@ def main() -> int:
     for del_idx in range(1, 15):
         assert f"DEL-{del_idx:02d}" in r15_txt, f"Missing DEL-{del_idx:02d} in Report 15"
 
-    assert len(read_csv_rows(P21 / "data" / "phase21_correction_register.csv")) == 10
+    assert len(read_csv_rows(P21 / "data" / "phase21_correction_register.csv")) == 14
     p00_assump = read_csv_rows(ROOT / "research" / "00-program-foundation" / "research-assumptions-register.csv")
     assert len(p00_assump) == 35 and all(r["Status"] == "OPEN" for r in p00_assump), "Frozen P00 assumptions mutated!"
     p00_ids = {r["ID"] for r in p00_assump}
@@ -302,9 +330,15 @@ def main() -> int:
         for wid in row["phase04_wtp_links"].split(";"):
             assert wid.strip() in p04_wtp, f"Invalid Phase 04 WTP link {wid}"
 
-    # Verify INST-06 standardization & 4 NexUP systems preservation (A11, A14)
+    # Verify INST-06 standardization & 4 NexUP systems preservation (A11, A14) & 4 Validation Studies
     wtp_meth = (P21 / "methodology" / "wtp-and-concept-tests.md").read_text(encoding="utf-8")
     assert "INST-06 (Standardized Reference" in wtp_meth
+    mec_meth = (P21 / "methodology" / "merchant-educator-creator-interviews.md").read_text(encoding="utf-8")
+    for mod in ["Survey Module `S-M`", "Survey Module `S-U`", "Survey Module `S-C`"]:
+        assert mod in mec_meth, f"Missing {mod} in merchant-educator-creator-interviews.md"
+    fw_meth = (P21 / "methodology" / "demand-research-framework.md").read_text(encoding="utf-8")
+    for st in ["Study 1:", "Study 2:", "Study 3:", "Study 4:"]:
+        assert st in fw_meth, f"Missing {st} in demand-research-framework.md"
     for rep in ["14-nexup-growth-strategy-tech-trust-and-stage-1-to-4.md", "15-master-question-and-audit-register.md", "16-final-founder-consolidated-report.md"]:
         rtxt = (P21 / "reports" / rep).read_text(encoding="utf-8")
         for sys_name in ["NexWorld", "NexEngine", "NexHousing", "NexNodes"]:
@@ -343,7 +377,7 @@ def main() -> int:
     ]:
         assert "21-global-consumer-demand-validation" in shared.read_text(encoding="utf-8")
 
-    print("PHASE_21_V3_VERIFY_ALL_PASS: 16 reports (14 deliverables), Q01-Q15 frozen, A01-A15 RESOLVED, 21 data + 3 analysis CSVs (9 regenerated byte-exact incl. MKT-01..10 country rollup & break-even), 63 unbundled sources, 4 systems preserved, and 5 hardened unexecuted instruments verified.")
+    print("PHASE_21_V4_VERIFY_ALL_PASS: 16 integrated reports (14 deliverables), Q01-Q15 frozen, A01-A15 RESOLVED, P21-CORR-01..14, 24 data + 3 analysis CSVs (9 regenerated byte-exact incl. MKT-01..10 country rollup & break-even), 12-exp cadence + 4-mode interface + 10-stage lifecycle, 77 unbundled sources, 4 systems preserved, and 4 turnkey unexecuted validation studies verified.")
     return 0
 
 

@@ -35,3 +35,25 @@
 2. How many unpaid hours are you willing—or unwilling—to invest in an unproven new platform before knowing real paying buyers exist there?
 3. Would you build scenes/scripts in a custom tool if assets cannot export cleanly (`portable glTF/USD`), or is open export portability mandatory?
 4. For independent service pros & event organizers: under what concrete audience size, ticket split (`~85%` organizer retained), and refund-handling rules would clients/attendees click a browser 3D room vs Google Meet, Eventbrite, or YouTube Live?
+
+
+---
+
+## Structured Quantitative Survey Extensions (`Studies 2, 3 & 4` — Companion to `INST-02A/02B`)
+
+> **ZERO PRIMARY FIELDWORK EXECUTED.** Administer strictly alongside the interview guides above (`n = 50–150` qualified decision-makers per B2B/creator segment) once authorized.
+
+### Survey Module `S-M` (`Study 2`: Merchant & Immersive Shopping Quantitative Block)
+- **M1 [Primary Return/Fit Cost]:** Exact trailing-12-month online return rate (`%`), average reverse-freight cost per returned unit, and share tied to visual/dimensional misfit.
+- **M2 [Direct 3D vs. Mall vs. Social Co-Buy Choice]:** Allocate `100` budget points across *(A) Direct 1-click website/WhatsApp 3D embed*, *(B) Rental booth inside shared virtual 3D mall*, and *(C) Invited friend co-shopping live advisor room*.
+- **M3 [Checkout & Attribution Threshold]:** Mandatory Merchant-Direct `Stripe / Razorpay / UPI` retention vs platform-held escrow tolerance (`yes / no / dealbreaker`), plus Day-90 conversion/return savings minimum required to renew (`₹1,499/mo` India / `\$100–\$300/mo` US/EU).
+
+### Survey Module `S-U` (`Study 3`: University & Institutional STEM Quantitative Block)
+- **U1 [Experimental vs. Production Criterion]:** What single failure stopped past classroom tech pilots? (`IT/LTI firewall block`, `Teacher prep >30 min`, `Per-seat price >$25/yr`, `Missing lab safety/hazardous realism vs free PhET`).
+- **U2 [Mandatory Procurement Gates]:** Rate non-negotiable requirement (`1–5` scale): `Canvas/Moodle LTI SSO`, zero student consumer account signup, `<22 MB` Chromebook browser support, graded telemetry export.
+- **U3 [Annual Budget Cap]:** Approved annual institutional seat ceiling (`\$0 free PhET tier only`, `\$1–\$5`, `\$6–\$15`, `\$16–\$30`, `>\$30/student/yr`).
+
+### Survey Module `S-C` (`Study 4`: Creator, Community Host & Event Organizer Quantitative Block)
+- **C1 [Cold-Start Tolerance]:** Maximum unpaid hours willing to invest (`0–5 hrs`, `6–20 hrs`, `21–50 hrs`) before first verified B2B buyer or paid group member arrives.
+- **C2 [Minimum Viable Take-Home & Portability]:** Lowest acceptable creator payout split (`70%`, `80%`, `87.5%`, `90%+`) and mandatory `glTF/OpenUSD` exit portability requirement (`Essential / Nice / Unnecessary`).
+- **C3 [Community Hosting Retention]:** Would real-world clubs/attendees pay `\$5–\$10/mo` (`₹99–₹199/mo`) or `\$5–\$15` VIP tickets for moderated private group rooms vs free `Discord / YouTube Live`? (`Ranked Barriers`).
