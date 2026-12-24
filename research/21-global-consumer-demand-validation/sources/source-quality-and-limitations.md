@@ -1,8 +1,8 @@
-# Phase 21 — Source Quality, Evidence Hierarchy, and Limitations (Corrected v2)
+# Phase 21 — Source Quality, Evidence Hierarchy, and Limitations (`Final Reconciled v4`)
 
 ## 1. Purpose and Classification Rules
 
-All external and internal quantitative claims in Phase 21 map individually inside the unbundled `55`-row [sources.csv](sources.csv) (`SRC21-01..SRC21-55`, preserving [`sources_v1_preserved.csv`](sources_v1_preserved.csv) for audit lineage) and follow the NexUP Demand Evidence Hierarchy (`D0–D8`):
+All external and internal quantitative claims in Phase 21 map individually inside the unbundled **`77`-row [`sources.csv`](sources.csv)** (`SRC21-01..SRC21-77`, documenting the full lineage `32 v1 bundles -> 55 v2 -> 63 v3 -> 77 v4` while preserving [`sources_v1_preserved.csv`](sources_v1_preserved.csv) untouched) and follow the NexUP Demand Evidence Hierarchy (`D0–D8`):
 
 - **D0 (Founder Hypothesis):** Proposed NexUP ecosystem claim with zero external NexUP-specific proof (`all direct consumer & merchant conversion assumptions remain D0`).
 - **D1–D2 (Stated Interest / Documented Problem):** Weighted surveys (`YouGov` 2025 US poll), community critiques, and digital friction evidence.
@@ -21,7 +21,7 @@ All external and internal quantitative claims in Phase 21 map individually insid
 7. **Netflix / Spotify Milestones (`SRC21-49 / 50`):** Recorded Spotify audited Q4 2025 (`751M MAU / 290M Paid / €2.9B TTM FCF`) alongside Netflix FY25 (`\$45.1B–\$45.2B` rev, `\$10.9B` net income, `315M–325M` reported milestone variants).
 
 ## 3. Clean Unbundled Architecture
-Every URL in [`sources.csv`](sources.csv) (`55` rows) links directly to a verified publisher endpoint with zero search-proxy redirect strings.
+Every URL in [`sources.csv`](sources.csv) (**`77` rows**, `SRC21-01..SRC21-77`) links directly to a verified publisher endpoint with zero search-proxy redirect strings (`P21-CORR-05` & `P21-CORR-11`).
 
 
 ---

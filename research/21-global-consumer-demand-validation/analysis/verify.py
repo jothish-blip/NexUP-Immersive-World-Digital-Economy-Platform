@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """
-NexUP Phase 21 (Final Reconciled v3) — Non-Mutating Independent Verification Suite.
+NexUP Phase 21 (Final Reconciled v4) — Non-Mutating Independent Verification Suite.
 
 Verifies:
-1. All 16 reports (mapped to DEL-01..14), 21 data CSVs, 3 analysis CSVs, 5 methodology instruments,
-   preserved v1 baselines, correction register, master question register (Q01-Q15), and audit register (A01-A15).
+1. All 16 reports (mapped to DEL-01..14), 24 data CSVs, 3 analysis CSVs, 2 source CSVs (29 total),
+   5 methodology instruments, preserved v1 baselines, v1-v4 correction register (P21-CORR-01..14),
+   frozen master question register (Q01-Q15), and audit register (A01-A15).
 2. Non-mutating temp-dir deterministic execution of BOTH:
    - market_sizing_and_demand_model.py
    - commercial_unit_economics_model.py
@@ -16,9 +17,10 @@ Verifies:
      into GEO-HI/UMI/LMI totals within tolerance.
    - Commercial P&L Gross Rev == Market Sizing Yr-5 SOM Rev to $0.001M; GMV - Retained == Platform Gross Rev.
    - Algebraic Break-Even identity: BE_GrossRev = Fixed_OpEx / (Contrib / GrossRev) & Gap == BE - SOM.
-4. Source traceability across 63 split sources (`SRC21-01..63`) in CSVs & Markdown reports, zero proxy redirects.
+4. Source traceability across 77 unbundled sources (`SRC21-01..77`) in all CSVs & Markdown reports (incl. ranges), zero proxy redirects, and zero stale 55/63 active counts.
 5. Standardized `INST-06` inside `wtp-and-concept-tests.md §2`, P21-A05 -> INST-04A, `R11-Q01..17` full
-   1:1 coverage inside Q01-Q15, all 15/15 A01-A15 RESOLVED, and preservation of all 4 NexUP systems.
+   1:1 coverage inside Q01-Q15, all 15/15 A01-A15 RESOLVED, 12-exp cadence matrix, 4-mode interface
+   comparison, 10-stage lifecycle, all 4 Primary Validation Studies, and preservation of all 4 NexUP systems.
 6. Preserved Phase 00 A01-A35 (35/35 OPEN) & Phase 04 WTP-01..10 crosswalks + CSV column-width alignment.
 7. Explicit ZERO PRIMARY FIELDWORK EXECUTED status, neutral methodology wording, & all relative Markdown links.
 """
@@ -267,17 +269,37 @@ def main() -> int:
     # 5b. Behavioral cadence (12 experiences), 4-way interface & 10-stage lifecycle integrity
     exp_rows = read_csv_rows(P21 / "data" / "consumer_repeat_usage_and_cadence_matrix.csv")
     assert len(exp_rows) == 12
+    assert [r["experience_id"] for r in exp_rows] == [f"EXP-{i:02d}" for i in range(1, 13)]
+    exp_req_cols = [
+        "why_users_visit_initially", "what_users_actually_do",
+        "return_frequency_comparator_vs_inferred", "what_encourages_repeat_participation",
+        "spending_triggers", "abandonment_triggers", "long_term_community_attachment",
+    ]
     for row in exp_rows:
+        for col in exp_req_cols:
+            assert row[col].strip(), f"Empty {col} in {row['experience_id']}"
         note = row["return_frequency_comparator_vs_inferred"]
         assert "OBSERVED_COMPARATOR:" in note and "INFERRED:" in note, f"Comparator vs inferred missing in {row['experience_id']}"
 
     int_rows = read_csv_rows(P21 / "data" / "interface_2d_3d_world_comparison.csv")
     assert len(int_rows) == 4
+    assert [r["interface_mode_id"] for r in int_rows] == [f"INT-MODE-{i:02d}" for i in range(1, 5)]
+    int_req_cols = [
+        "usability_and_learning_curve", "everyday_convenience_speed", "immersion_and_spatial_sense",
+        "device_and_bandwidth_accessibility", "social_presence_and_belonging", "task_completion_efficiency",
+        "purchasing_behaviour_and_checkout", "retention_pattern",
+    ]
+    for row in int_rows:
+        for col in int_req_cols:
+            assert row[col].strip(), f"Empty {col} in {row['interface_mode_id']}"
 
     lc_rows = read_csv_rows(P21 / "data" / "consumer_lifecycle_10stage_model.csv")
     assert len(lc_rows) == 10
+    assert [r["lifecycle_stage_id"] for r in lc_rows] == [f"LC-{i:02d}" for i in range(1, 11)]
     valid_stg = {r["stage_id"] for r in read_csv_rows(P21 / "analysis" / "adoption_migration_funnel.csv")}
     for row in lc_rows:
+        for col in ["measurable_kpi_indicator", "research_backed_benchmark_comparator", "audience_import_or_network_mechanism", "primary_drop_off_risk"]:
+            assert row[col].strip(), f"Empty {col} in {row['lifecycle_stage_id']}"
         for stg_tok in row["mapped_funnel_stg_id"].split("/"):
             clean_tok = stg_tok.strip().split(" ")[0]
             assert clean_tok in valid_stg, f"Invalid STG mapping '{clean_tok}' in {row['lifecycle_stage_id']}"
@@ -285,16 +307,23 @@ def main() -> int:
     assert len(read_csv_rows(P21 / "data" / "commerce_edu_events_demand.csv")) == 14
     assert len(read_csv_rows(P21 / "data" / "virtual_property_economy.csv")) == 8
     assert len(read_csv_rows(P21 / "data" / "gaming_platforms_demand.csv")) == 16
+    assert len(list(P21.rglob("*.csv"))) == 29, "Expected exact 29 CSV files under Phase 21"
 
-    # Verify PRM-01..12 parameter source traceability (A03, A05)
+    # Verify PRM-01..12 parameter source traceability (A03, A05), expanding SRC21-XX..YY ranges cleanly
     prm_rows = read_csv_rows(P21 / "data" / "phase21_model_parameters_and_sources.csv")
     assert len(prm_rows) == 12
     for row in prm_rows:
         for sid in row["source_ids"].split(";"):
             sid = sid.strip()
-            if ".." in sid or sid.endswith("-Baseline"):
+            if sid.endswith("-Baseline"):
                 continue
-            assert sid in valid_src_ids, f"Unknown source_id '{sid}' in phase21_model_parameters_and_sources.csv"
+            if ".." in sid:
+                m_rng = re.fullmatch(r"SRC21-(\d{2})\.\.(\d{2})", sid)
+                assert m_rng, f"Malformed range '{sid}' in PRM"
+                for k in range(int(m_rng.group(1)), int(m_rng.group(2)) + 1):
+                    assert f"SRC21-{k:02d}" in valid_src_ids, f"Out-of-range SRC21-{k:02d} in {sid}"
+            else:
+                assert sid in valid_src_ids, f"Unknown source_id '{sid}' in phase21_model_parameters_and_sources.csv"
 
     # 5. Master Question Register (Q01-Q15), Audit Register (A01-A15) & Crosswalks
     q_rows = read_csv_rows(P21 / "data" / "phase21_master_question_register.csv")
@@ -339,10 +368,28 @@ def main() -> int:
     fw_meth = (P21 / "methodology" / "demand-research-framework.md").read_text(encoding="utf-8")
     for st in ["Study 1:", "Study 2:", "Study 3:", "Study 4:"]:
         assert st in fw_meth, f"Missing {st} in demand-research-framework.md"
-    for rep in ["14-nexup-growth-strategy-tech-trust-and-stage-1-to-4.md", "15-master-question-and-audit-register.md", "16-final-founder-consolidated-report.md"]:
+    r10_txt = (P21 / "reports" / "10-primary-research-methodology-and-questionnaires.md").read_text(encoding="utf-8")
+    for st in ["Study 1 —", "Study 2 —", "Study 3 —", "Study 4 —"]:
+        assert st in r10_txt, f"Missing {st} in Report 10"
+    for comp in ["Objectives:", "Target Participants & Sampling:", "Interviews & Surveys:", "Concept Tests, WTP, Telemetry & Retention:", "Success / Failure Gate:"]:
+        assert r10_txt.count(comp) == 4, f"Expected '{comp}' across all 4 studies in Report 10"
+    for rep in ["11-consolidated-global-consumer-demand-assessment.md", "14-nexup-growth-strategy-tech-trust-and-stage-1-to-4.md", "15-master-question-and-audit-register.md", "16-final-founder-consolidated-report.md"]:
         rtxt = (P21 / "reports" / rep).read_text(encoding="utf-8")
         for sys_name in ["NexWorld", "NexEngine", "NexHousing", "NexNodes"]:
             assert sys_name in rtxt, f"System '{sys_name}' missing from {rep}"
+
+    # Verify v4 active status synchronization (zero stale 55/63 active counts across current headers)
+    p21_readme = (P21 / "README.md").read_text(encoding="utf-8")
+    assert "Final Reconciled v4" in p21_readme and "SRC21-01..77" in p21_readme and "63`-Source" not in p21_readme
+    sq_txt = (P21 / "sources" / "source-quality-and-limitations.md").read_text(encoding="utf-8")
+    assert "`77`-row" in sq_txt and "`55`-row" not in sq_txt
+    r16_txt = (P21 / "reports" / "16-final-founder-consolidated-report.md").read_text(encoding="utf-8")
+    assert "77` Verified Sources" in r16_txt and "63` Sources" not in r16_txt and "SRC21-01..77" in r16_txt
+    assert "`77` verified unbundled sources" in (P21 / "reports" / "11-consolidated-global-consumer-demand-assessment.md").read_text(encoding="utf-8")
+    assert "`77` individual canonical sources (`SRC21-01..77`)" in r15_txt and "`63` individual canonical sources" not in r15_txt
+    assert "`77` Sources" in r15_txt and "(`63` Sources)" not in r15_txt
+    a09_row = [r for r in a_rows if r["audit_id"] == "A09"][0]
+    assert "77" in a09_row["resolution_applied"] and "SRC21-01..77" in a09_row["audit_finding"]
 
     # 6. Primary fieldwork status, Section 20/23 completeness & neutral instruments check
     for m in required_meth:

@@ -1,4 +1,4 @@
-# Phase 21 — Global Consumer Demand, Digital Lifestyle & Immersive Economy Validation (`Final Reconciled v3`)
+# Phase 21 — Global Consumer Demand, Digital Lifestyle & Immersive Economy Validation (`Final Reconciled v4`)
 
 > **Executive Entry Points:**
 > - **[Report 16 — Final Consolidated Founder Report (`DEL-14`)](./reports/16-final-founder-consolidated-report.md)** *(One unified answer + Conditional **Option B** + Established / Promising / Unproven ledger)*
@@ -7,7 +7,7 @@
 
 ---
 
-## 1. Key Findings & Reconciled Models (`v2` Corrections + `v3` Final Closure)
+## 1. Key Findings, Reconciled Models & Research Lineage (`v1 -> v4`)
 
 1. **Five Non-Overlapping Market Sizing Segments & 10-Market Geo-PPP Rollup ([Report 06](./reports/06-global-consumer-segmentation-and-market-sizing.md)):**
    Replaced `v1`'s duplicated `6,150.0M` TAM column with `5` independent buyer pools across `GEO-HI` (`1.00x`), `GEO-UMI` (`0.38x`), and `GEO-LMI` (`0.15x`) tiers in [`market_sizing_tam_sam_som.csv`](./data/market_sizing_tam_sam_som.csv) (`18` rows) and [`market_sizing_country_rollup.csv`](./data/market_sizing_country_rollup.csv) (`33` rows mapping `MKT-01..10`). Base `Year-5`: **`\$2,076.50M` TAM / `\$360.45M` SAM / `\$3.9599M` Platform SOM** (`2.275M` Active Ind + `2,688` Orgs + `42.62k` Seats) alongside **`\$21.51M` GMV** (`~74%–77%` originating inside `GEO-HI`).
@@ -33,7 +33,7 @@
 | [`reports/09-consumer-adoption-and-migration-analysis.md`](./reports/09-consumer-adoption-and-migration-analysis.md) | `6`-Stage Onboarding Funnel (`STG-01..06`) & Sensitivity Shocks (`SENS-01..06`) | `DEL-09` · `Q05`, `Q06`, `Q07` |
 | [`reports/10-primary-research-methodology-and-questionnaires.md`](./reports/10-primary-research-methodology-and-questionnaires.md) | `5`-Pathway Research Methodology (`INST-01..06`, `ZERO EXECUTED`) | `DEL-10` · All Field Instruments |
 | [`reports/11-consolidated-global-consumer-demand-assessment.md`](./reports/11-consolidated-global-consumer-demand-assessment.md) | Detailed `17` Section-20 Q&As & Conditional **Option B** Evaluation | Crosswalked in `DEL-13` |
-| [`reports/12-evidence-register-validation-and-completion-report.md`](./reports/12-evidence-register-validation-and-completion-report.md) | `P21-CORR-01..10` Lineage & `63`-Source Evidence Validation Register | `DEL-11` · `A09`, `A13` |
+| [`reports/12-evidence-register-validation-and-completion-report.md`](./reports/12-evidence-register-validation-and-completion-report.md) | `P21-CORR-01..14` Lineage (`v1->v4`) & `77`-Source Evidence Validation Register | `DEL-11` · `A09`, `A13` |
 | [`reports/13-academic-research-and-product-opportunity-ranking.md`](./reports/13-academic-research-and-product-opportunity-ranking.md) | Peer-Reviewed Behavioral Literature & Ranked `8`-Category Opportunity Matrix | `DEL-03`, `DEL-05` · `Q03`, `Q08` |
 | [`reports/14-nexup-growth-strategy-tech-trust-and-stage-1-to-4.md`](./reports/14-nexup-growth-strategy-tech-trust-and-stage-1-to-4.md) | Stage `1 -> 4` Ecosystem Growth Mechanism, Tech & Trust Synthesis | `DEL-09`, `DEL-12` · `Q04`, `Q11`, `Q12`, `Q14` |
 | [`reports/15-master-question-and-audit-register.md`](./reports/15-master-question-and-audit-register.md) | **Frozen `Q01–Q15`, `A01–A15 RESOLVED`, `R11` & `PW/COM/SEG` Crosswalks** | **`DEL-13`** |

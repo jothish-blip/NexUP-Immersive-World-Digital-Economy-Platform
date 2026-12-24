@@ -12,7 +12,7 @@
 
 **Verdict: Conditionally viable ONLY under staged utility-led growth (`Conditional Option B`) — NOT as a Day-1 open social consumer metaverse (`Option A`).**
 
-Across `63` verified primary filings, market censuses, and peer-reviewed academic studies ([`sources.csv`](../sources/sources.csv)):
+Across **`77` verified primary filings, market censuses, and peer-reviewed academic studies** ([`sources.csv`](../sources/sources.csv), `SRC21-01..77`):
 1. **Why a Day-1 Social Avatar World Fails Economically (`COM-01` & Comparators):** Even with `127M–144M` DAU, *Roblox* recorded a **`-\$1.065B` FY25 GAAP net loss** after **`\$1.5B` DevEx** and heavy child-safety/moderation bills (`SRC21-01`). *Meta Reality Labs* absorbed **`~\$95B+`** cumulative operating losses (`SRC21-37`). *Decentraland* tokens/land lost **`90%–95%`**, and *Bailenson (2021)* documents severe nonverbal fatigue in always-on virtual offices (`SRC21-61`). In NexUP's own reconciled model ([`commercial_pnl_scenarios.csv`](../data/commercial_pnl_scenarios.csv)), open consumer social plazas (`COM-01`) lose money (`-\$0.0232M`, `-2.0%` lane contribution) because `42%` annual retention drives `55%` replacement CAC alongside `22%` trust/safety overhead.
 2. **Where Proven Expenditure & Positive Unit Economics Actually Exist:** B2B dimensional retailers (`Shopify` 3D retail previews, `COM-03`, `72%` retention, **`53.7%` lane margin**) and institutional STEM/vocational laboratories (`Labster Hedges' g 0.40–0.78` structured labs, `COM-04`, `82%` retention, **`60.5%` lane margin**) together supply **`79.8%` of positive Base portfolio contribution (`\$1.1528M` of `\$1.4446M`)**, complemented by private friend club rooms (`Minecraft Realms` logic, `COM-02`, **`42.3%` margin**) and B2B-seeded creator tooling (`COM-06`, **`87.5%` creator payout**).
 3. **What NexUP Must Deliver to Grow Into Its Full 4-System Vision:** Rather than forcing cold users through an empty 3D lobby (`STG-03` kills **`67%`** of surviving non-gamers at mandatory avatar onboarding), NexUP should preserve all four systems architecturally while sequencing launch as **Stage 1 (`Direct 1-Click Utility URLs` where merchants, schools & club hosts bring their own traffic) -> Stage 2 (`Atomic Buyer/Student Networks`) -> Stage 3 (`Portable Cross-Experience Identity & Asset Reuse`) -> Stage 4 (`Optional Interconnected NexWorld Exploration Hub`)** ([Report 14](./14-nexup-growth-strategy-tech-trust-and-stage-1-to-4.md)).
@@ -25,7 +25,7 @@ Across `63` verified primary filings, market censuses, and peer-reviewed academi
 
 Separated cleanly across `5` non-overlapping buyer universes (`2,718M` 18+ adults / `4.20M` dimensional stores / `22k orgs & 100M` STEM seats / `1.25M` event hosts / `2.40M` monetizing creators in Base) and stratified by `GEO-HI` (`1.00x`), `GEO-UMI` (`0.38x`), and `GEO-LMI` (`0.15x`):
 
-| Metric (`Reconciled v3`) | Conservative | Base | Optimistic | Key Strategic Consequence (`MKT-01..10`) |
+| Metric (`Reconciled v4`) | Conservative | Base | Optimistic | Key Strategic Consequence (`MKT-01..10`) |
 |---|---|---|---|---|
 | **`TAM` Platform Net Revenue** | `\$934.1518M` | **`\$2,076.5035M`** | `\$4,698.2537M` | Corrected from `v1`'s flawed `6.15B` flat-rate illusion |
 | **`SAM` Platform Net Revenue** | `\$104.1137M` | **`\$360.4541M`** | `\$1,131.7159M` | **`GEO-HI` (`US \$101.32M`, `EU \$69.33M`, `UK/JP \$26.66M`) = `74.0%` of Base SAM** |
@@ -55,7 +55,7 @@ Using exact waterfall accounting (`GMV - Participant Funds == Platform Gross Rev
 
 ## 4. Explicit Founder Evidence Synthesis Ledger
 
-| Category | Verified Evidence Summary (`Reports 01–15`, `63` Sources) |
+| Category | Verified Evidence Summary (`Reports 01–15`, `77` Verified Sources) |
 |---|---|
 | **1. Established Beyond Reasonable Doubt (`D4/D5` External Proof)** | **1)** Consumers already spend **\$189B–\$197B/yr** globally on video games (`SRC21-04/05`) for adrenaline, combat, and friend squads (`94.3%` co-play in *Free Fire*), not empty 3D navigation. **2)** **Social worlds carry brutal monetization/safety overhead**: *Roblox* lost `-\$1.065B` GAAP in FY25 despite `127M–144M` DAU; *Meta* lost `~\$95B+`; *Decentraland* tokens crashed `90%–95%`. **3)** **Low-end mobile & Geo-PPP ceiling is real**: India delivers `\$0.15x` PPP (`₹149 / ₹1,499`) and `32%` device/speed pass vs `74%–77%` of revenue from `GEO-HI`. **4)** `15/15` structural model audits (`A01–A15`) reconcile identically across zero-overlap sizing, country rollups, and P&L break-even math. |
 | **2. Promising & High-Leverage (`Requires Primary Proof`)** | **1)** **Browser-first Direct 3D Retail Previews (`COM-03`):** Supported by peer-reviewed 3D spatial presence studies (`SRC21-60`) & high-AOV return economics (`\$1.39M` Base SOM / `53.7%` margin; `+60.1%` breakout in `SENS-05`). **2)** **Multi-user `LTI` Higher-Ed & Vocational STEM Labs (`COM-04`):** Backed by `Frontiers` (`Hedges' g 0.40–0.78`) and `CAMIL` (`SRC21-58/59`), yielding **`60.5%`** lane margin when integrated cleanly past free `PhET`. **3)** **Private Group Hosting (`COM-02`):** Non-speculative shared club rooms mirror *Minecraft Realms* retention (`62%`) without public plaza toxicity. |
